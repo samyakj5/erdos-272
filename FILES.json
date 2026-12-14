@@ -102432,8 +102432,8 @@
    null
   ],
   "docs/bridge.md": [
-   "6eabfec6e92cccf51c105f768a8f12673f6df0bc826405b12baf0789a54639ab",
-   2457,
+   "ef276d544ad9d814a152185bf794091fa05ebb259b3f4ac0896213786f3ba3da",
+   2579,
    null
   ],
   "docs/endpoints.md": [
@@ -102507,8 +102507,8 @@
    null
   ],
   "docs/status.md": [
-   "04d83f4b79d6bd778ec8b2b9e9e7a5c7c5699139c4504fa5bcdee73f54a23be8",
-   3199,
+   "21cc14c010eefddc9da3c576c3a631fbc337d8dd332e27694c70a26f7300d502",
+   3213,
    null
   ],
   "docs/upper-70-149.md": [
@@ -102542,13 +102542,13 @@
    null
   ],
   "extensions/AuditExtensions.lean": [
-   "259ef863fcf56b50d958a92f2dcc7232f852d319230389ba356cbd3c5b5aba6e",
+   "5e921777ccd052391bef30e24493995d95687e72848b328c33441ab1eb69b216",
    1115,
    null
   ],
   "extensions/LeanNext.lean": [
-   "668a06ca72a3f024831203adf55aaea8c0cdaf006e83fe65aa75f5e340d6d0d3",
-   1206,
+   "3c80abedf9a8f61fb3c0e553dcb0b4712759f349096633a7f5eba3ce4259ba31",
+   1859,
    null
   ],
   "extensions/LeanNext/AvoidanceHeight.lean": [
@@ -102626,9 +102626,24 @@
    10976,
    null
   ],
+  "extensions/LeanNext/MiddleBridge.lean": [
+   "9f73c21a3880b152fa5c3052a3f6e8af38d4d1417cf3a22badc4b7aeb4bd2321",
+   8652,
+   null
+  ],
   "extensions/LeanNext/MissedGrids.lean": [
    "7c40ab835fbb495c3ecf7c01df39100786674864105d395b1d2cf56ccfc948b2",
    16645,
+   null
+  ],
+  "extensions/LeanNext/OpeningCharge.lean": [
+   "fb0d1b2ca70f444d597db8eb5f30c53cec2121ab086149ed93ad5f5287713781",
+   16716,
+   null
+  ],
+  "extensions/LeanNext/OpeningRectangle.lean": [
+   "8b9e039f781a7f32c9fa08a709c7144cd4dc448e592f4eff09e04a787d5258e8",
+   4059,
    null
   ],
   "extensions/LeanNext/OrbitRoot.lean": [
@@ -102646,9 +102661,19 @@
    12974,
    null
   ],
+  "extensions/LeanNext/PairBridge.lean": [
+   "c463898b0595437643a47c245c217f22eeff52cd6bd60b2c6e672effdef9c614",
+   9308,
+   null
+  ],
   "extensions/LeanNext/PairCells.lean": [
    "3817f2fe3e04b5622a910a694d9b2d2df1d7bb777c9071e78e9d1734550db372",
    14150,
+   null
+  ],
+  "extensions/LeanNext/PairDiscard.lean": [
+   "3459e1be234cf0483ae6f07a6cd079bc116a815f7f4f97ea6874b46f62467f39",
+   13432,
    null
   ],
   "extensions/LeanNext/PairFlags.lean": [
@@ -102659,6 +102684,11 @@
   "extensions/LeanNext/PairPivot.lean": [
    "5aa191fe6233c198e82870a5f204ceaf89ddb8f91fa61b6343edc4e67391bc91",
    6986,
+   null
+  ],
+  "extensions/LeanNext/PairShape.lean": [
+   "7afd1439d9ca66d4c12451cd1a78abd4d98cf383bbc01382d2fbb129fa550549",
+   9339,
    null
   ],
   "extensions/LeanNext/PairWindow.lean": [
@@ -102696,6 +102726,51 @@
    10893,
    null
   ],
+  "extensions/LeanNext/StarLeaves.lean": [
+   "c0d84d48af231c9bae29d7ee70f4b399336bae596e96d63170be5b41b8d86f4f",
+   13349,
+   null
+  ],
+  "extensions/LeanNext/StarNumerics.lean": [
+   "e5a464c7a8c8e04a2673c63540cbc360424d79d76a52a61384f7804ff645ba3c",
+   5436,
+   null
+  ],
+  "extensions/LeanNext/TriangleAbsent.lean": [
+   "3edd4eba5a0e1966d457b85e5c8014fea25c7fd768966872e0b5baf44584e089",
+   8659,
+   null
+  ],
+  "extensions/LeanNext/TriangleBridge.lean": [
+   "e436fd1e35b999a687feca392ea309eee92a36fe454e21157f32e4eae8f2e552",
+   2629,
+   null
+  ],
+  "extensions/LeanNext/TriangleCheck.lean": [
+   "7c51aa26442b99c16162883498b0eb71ca2e816cd0718bfab8b18fb35565f713",
+   8678,
+   null
+  ],
+  "extensions/LeanNext/TriangleCost.lean": [
+   "548dc3da93494b4435cb8eac8efff2510277aaef418fdd841144c7ab860d3eff",
+   9491,
+   null
+  ],
+  "extensions/LeanNext/TriangleData.lean": [
+   "9c5ac96bdc5516eac67609a31f2d5f780d5fa2bcb1f4cef2418761b6d065bbc6",
+   4268,
+   null
+  ],
+  "extensions/LeanNext/TriangleGrid.lean": [
+   "565734737ac29d27753d9c93625d870244ca603b314c264b98304f6f78bdfa1f",
+   12020,
+   null
+  ],
+  "extensions/LeanNext/TrianglePresent.lean": [
+   "fc5a197e69da3d68ffa4a5990a5110c63a005dbfc0884c2e2ad1900500ae1791",
+   6249,
+   null
+  ],
   "extensions/LeanNext/TripleCore.lean": [
    "8668b5401bc81c7e6c7083442c72bf0fe95fb6eab89f1b9a4b4b9d1b38f87966",
    19278,
@@ -102716,19 +102791,34 @@
    11368,
    null
   ],
+  "extensions/LeanNext/UnequalGap.lean": [
+   "3b41b03bdd1ac10ed2506738c1e466968e49cf19ec2e9cc6806ff7dcee9cdc87",
+   17305,
+   null
+  ],
+  "extensions/LeanNext/UnequalHigh.lean": [
+   "f3b50b90c47c4b100433dc072820308bf22f063585e904be605751219cce5b28",
+   18544,
+   null
+  ],
+  "extensions/LeanNext/UnequalOpenings.lean": [
+   "e8cf098d5b3a4626e4ea9b736aee85612fb8353a1ef4a982c6aec2c4f9dd967c",
+   16641,
+   null
+  ],
   "extensions/LeanNext/UnsplitRank.lean": [
    "3e6fc87e01fc2a5f40cbf752eb3c3460d7735f3a8e2d645c3127328f25e47539",
    16905,
    null
   ],
   "extensions/README.md": [
-   "a91f446857777b2e894f11c9dca30de9745dd6dd95421cfdbbf0b9dfd4f1f14b",
-   3656,
+   "84ad5800791915b1fc4b8b759ae05aae65bb4919952bb551ada587ff086afc65",
+   4918,
    null
   ],
   "extensions/SHA256SUMS": [
-   "c200a6cca92ad76356b3e3b6b40b6a4ae7e07d48ec327dd739815076fea60b15",
-   3303,
+   "bbd7243746a607ca981fa2f804acec480b5d36aff3c870ee2683f3178eaa0fda",
+   4982,
    null
   ],
   "paper/Erdos-272.pdf": [

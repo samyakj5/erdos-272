@@ -19,4 +19,4 @@ All 49 supplementary modules compiled and imported together. The axiom audit pas
 
 ## Further reductions
 
-The [additional Lean results](../extensions/README.md) prove the height part of `Preliminary` and the upper bound for explicit subcases of `Tests`. The restriction on two-element members and the remaining family bounds are still needed for the full argument.
+The [additional Lean results](../extensions/README.md) establish the height estimate and handle families containing a triangle of two-element sets. For a given board in 22–299, [`PairBridge.indexed`](../extensions/LeanNext/PairBridge.lean) gives the indexed statement conditional on the star arithmetic, the remaining triple cases and the tests for second minimum at least four.
