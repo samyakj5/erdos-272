@@ -19,4 +19,4 @@ All 49 supplementary modules compiled and imported together. The axiom audit pas
 
 ## Further reductions
 
-The [additional Lean results](../extensions/README.md) supply the pair input to [`MiddleBridge.indexed`](../extensions/LeanNext/MiddleBridge.lean) for 176–299 using [`StarUniform.pairCase`](../extensions/LeanNext/StarUniform.lean). On smaller boards in 22–175, [`StarSix.indexed`](../extensions/LeanNext/StarSix.lean) retains a residual star test. Both routes need the remaining triples and the cases with second minimum at least four.
+The [additional Lean results](../extensions/README.md) include [`ADFinal.triples`](../extensions/LeanNext/ADFinal.lean) for 160–299 and [`StarUniform.pairCase`](../extensions/LeanNext/StarUniform.lean) for 176–299. On 176–299, [`UpperOnly.indexed`](../extensions/LeanNext/UpperOnly.lean) gives the indexed maximum conditional on the assigned estimates for second minimum at least four. In the smaller range 22–175, [`MiddleBridge.indexed`](../extensions/LeanNext/MiddleBridge.lean) describes the remaining proof obligations.
