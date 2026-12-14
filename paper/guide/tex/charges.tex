@@ -1,0 +1,201 @@
+\section{What large avoidance sizes cost}\label{charges:main}
+
+Suppose that $22\le n\le299$ and that $\F$ has no common point.
+Keep the two largest avoidance sizes $h=m(c)\ge k=m(d)$, with
+$c\ne d$. Every member missing $c$ has at least $h$ points. We
+exploit this in two ways. A large crooked member either contains
+many triples that no other member can use, or has almost all its
+points on a progression. In the latter case we count the possible
+additions to the progression. The distinction also explains why
+the two largest minima enter the proof differently.
+
+\subsection{Triples that can be used only once}
+
+The least progression containing $x<y<z$ has endpoints $x,z$ and
+step $\gcd(y-x,z-y)$. Call the triple \emph{unspanned} in $X$
+if it belongs to $X$ but this progression does not lie in $X$.
+Let $v(X)$ count these triples. Each is private to $X$, since an
+intersection containing the triple contains its least progression.
+In particular a triple covered by any progression member is
+unavailable. Even before making this deduction,
+\[
+ \sum_{X\in\F} v(X)\le N(n):=\binom n3-\floor{(n-1)^2/4}.
+\]
+The subtracted triples are themselves progressions, counted by
+summing $n-2b$ over positive steps $b<n/2$.
+
+\begin{lemma}\label{charges:twelve}
+If $X$ has twelve terms and no nine-term progression, then
+$v(X)\ge64$.
+\end{lemma}
+\begin{proof}
+Write $A_{j+1}(X)$ for the number of progressions of $j$ gaps
+in $X$. For $m=\abs X$, partition the ordered terms into $j$
+consecutive blocks of sizes differing by at most one. A progression
+of $j+1$ terms has its $i$th and $(i+1)$st terms in block $i$
+for some $i$. Indeed, the block index minus the term index starts
+nonnegative, ends negative and decreases by at most one at each
+step. At its first transition from zero to $-1$ we obtain such a
+pair. The pair determines the progression since its block gives
+the indices. Writing $m=sj+b$, $0\le b<j$, we obtain
+\[
+ A_{j+1}(X)\le j\binom s2+bs=A_{j+1}([m]),
+\]
+where the equality follows by summing over steps. Each progression
+of $j\ge2$ gaps is the least progression of exactly $\varphi(j)$
+triples, one for each interior index coprime to $j$. Thus
+\[
+ v(X)=\sum_{j=2}^{m-1}\varphi(j)
+           \bigl(A_{j+1}([m])-A_{j+1}(X)\bigr).
+\]
+For $m=12$ the terms $j=8,\ldots,11$ contribute
+$4\cdot4+3\cdot6+2\cdot4+10=52$. Two distinct eight-term
+progressions in $X$ cannot share five terms. Such an overlap
+contains a consecutive pair from each progression, so each step
+divides the other, and the union contains a longer progression.
+Hence their four-point complements in $X$ are pairwise disjoint.
+There are at most three such progressions, against five in $[12]$.
+The term $j=7$ contributes at least $2\varphi(7)=12$ more.
+\end{proof}
+
+\subsection{Paying for progressions and crooked members together}
+
+Consider $k\ge5$, $h\ge12$ on $22\le n\le76$. Give each member
+weight $165$. Against this charge use $3v(X)+49r_c(X)$, where
+$r_c$ counts just the unspanned triples through $c$. Thus $55$
+private triples suffice, and the lemma leaves only long progressions
+inside a twelve-term exception. For members of sizes five through
+eleven the presence of $c$ is compulsory. Already $v\ge6$ and
+$r_c\ge3$ suffice since $18+147=165$.
+
+Let $E$ bound the sum of the positive shortfalls on crooked members
+and the full weights of progression members of size below five.
+The calculation in \cite[\S6.2]{long} obtains $E$ by counting
+exceptions. For example, in a longest progression $P$ of length
+$L$ the two immediate extensions are absent. For each $y\in
+X\setminus P$, a pair of points in $P$ gives a private triple
+with $y$ if the least progression of the three hits a forbidden
+extension, exceeds length $L$, or needs more than $\abs X-L$
+points outside $P$. These tests add over $y$. The full calculation
+also packs compatible exceptional shapes at each dilation and
+uses the common pair $c,d$ below size five.
+
+Write $D_c$ for the number of nonprogression triples through $c$
+on the board. Let $M$ count progression members of length at
+least five and let $V,V_c$ count distinct nonprogression triples
+covered by these members, respectively on the board and through
+$c$. A counterexample requires
+\begin{equation}\label{charges:paid}
+ 165(B(n)+1)\le E+3N(n)+49D_c+165M-3V-49V_c.
+\end{equation}
+This counts a private triple through $c$ in both supplies and
+deducts a covered one from both.
+
+To bound the last three terms, fix a common pivot $p$ of the
+interval hulls. At each step the progressions use one residue.
+On its grid mark every interval contained in a counted progression.
+The last marked right endpoint in each row of left endpoints is
+nondecreasing, using the left endpoint itself for an empty row.
+Thus a maximum over the next row's admissible endpoints suffices
+to optimize an additive price. Reward a marked interval only if
+it could be a member, in particular if its hull contains $p$ and
+it contains $c$ whenever its length is below twelve.
+
+For the deduction at $c$, use only triples whose offsets from
+$c$ have gcd one in grid units. Their gcd on the board identifies
+the step. For the global deduction use the ordinary and prime
+grids. For instance, suppose an ordinary marked interval has
+both endpoints in the chosen residue at prime step $\ell$, at
+distance $\ell u$. It accounts for at most
+$u-1-\mathbf 1_{2\mid u}$ common nonprogression triples with
+these endpoints. Move each endpoint inward by any of
+$0,\ldots,\ell-1$ positions. For $u\ge3$ this gives $\ell^2$
+marked intervals. For fixed $\ell$ and its chosen residue, the
+lists from distinct endpoint pairs are disjoint. Rounding outwards
+to that residue recovers the pair. This bounds the overlap by a fraction of ordinary
+coverage, as detailed in \cite[Lemma 6.3]{long}.
+The resulting upper bound on the right of \eqref{charges:paid}
+falls short by at least $1650$ on $71\le n\le76$ and by more
+on the preceding boards. These are imported finite comparisons
+from \cite[Proposition 6.2]{long}. For $h\ge11$ and $k\ge5$
+through $n=69$, the two weights change from $165,49$ to $135,39$.
+The proof also tests eleven-element sets with longest progression
+of length eight or nine, adjusts the size cutoffs and refines the
+parity overlap at $69$ \cite[Corollary 6.4]{long}.
+
+\subsection{Clipped counts and the same avoider}
+
+For a crooked $X$ let $f(X)$ count the points outside a longest
+progression in $X$. Put $b_X=\min(2,f(X))$. If a pair $x,y$
+is prescribed, requiring that progression to contain both points
+can only increase the cost. On $m$ available positions the sum
+of these prescribed costs through the pair is at most
+$m-2+J_2(\abs{x-y})$ by \cite[Lemma 6.9]{long}. Here $J_2$
+is the maximum in (41) of the corrections in (40) there. Positions
+outside every progression through the pair are private within
+the class. The correction accounts for differing subdivisions
+and extensions of the segment between the two points.
+
+Take an $h$-member $B$ missing $c$. Order its terms and assign
+each crooked member through $c$ to its first hit on $B$. The
+$i$th class excludes the $i-1$ earlier terms. Write $R$ for
+the number assigned, $R_1$ for those of prescribed cost one and
+$J$ for the sum of the corrections. Then
+\[
+ 2R-R_1\le R_0+J,\qquad R\le R_0:=h(n-2)-\binom h2 .
+\]
+The second inequality uses the unweighted pair bound
+\cite[Lemma 5.1]{long}. Put $C=R_0-R$. If $U_1$ counts crooked
+avoiders of $c$ with $f=1$, any joint estimate $U_1+R_1\le W$
+now gives
+\[
+ U_1\le W-R_0+J+2C .
+\]
+Thus a small saving $C$ forces many of the possible one-point
+additions to be spent on members through $c$. A large saving
+instead increases the number of avoiders needed for a
+counterexample. The comparison also keeps $B$ fixed across steps.
+Every progression member of length below $h$ through $c$ must reach
+the nearest point of $B$ on its grid on at least one side.
+The joint bounds are in \cite[Lemma 6.8 and \S\S6.6--6.7]{long}.
+
+\subsection{How a geometric comparison closes}
+
+For any measured collection $\mathcal G$ of crooked members,
+let $W_1$ bound the number with $f=1$. If an ordinary interval
+member $I$ omits few positions, then
+\[
+ 4\abs{\mathcal G}
+ \le 3W_1+\sum_{X\in\mathcal G}b_X^2
+ \le 3W_1+\sum_{x\notin I}
+                     \sum_{\substack{X\in\mathcal G\\x\in X}}b_X .
+\]
+Indeed $X\cap I$ is a progression, so $\abs{X\setminus I}\ge b_X$.
+The inner sums use first hits on avoiders of size at most $k$,
+except at $c$ where one uses $h$.
+
+Let $A$ count ordinary members, intervals of length at least three.
+In their union let the two arm lengths including $p$ be
+$\alpha,\beta$. Put $o=n+1-\alpha-\beta$ and $a=\abs{\alpha-\beta}$.
+Among the $\alpha\beta$ intervals through $p$, let $z$ be the
+number covered by no ordinary member and $e$ the number covered
+but absent from the ordinary subfamily. In particular, a covered
+singleton or pair counts towards $e$ even if it is in $\F$. Then
+\[
+ D=(n+1)^2-4A=o(2n+2-o)+a^2+4(z+e).
+\]
+If $j=\floor{\sqrt{2z}}<\min(\alpha,\beta)$, cutting at most
+$j$ terms from the ends gives $\binom{j+2}2>z$ choices through
+$p$. Some choice lies in an actual $I$, which therefore omits
+at most $o+j$ positions. An empty union uses $o=n,a=1,z=e=0$
+and makes no such deduction.
+
+On a box of parameter values, let $g$ bound $\abs{\mathcal G}$
+and $P$ bound all members outside $\mathcal G$ other than the
+ordinary ones. A counterexample forces
+$D\le(n+1)^2-4(B(n)+1-P-g)$. Compare this with the least
+possible $D$ in the box, tighten the range or subdivide. Success
+requires every child to close. The sharper prices, witness
+alternatives and complete comparisons used for the exclusions
+in \cite[Propositions 6.11--6.12]{long} are essential inputs.
+The displayed inequalities explain how to apply those comparisons.

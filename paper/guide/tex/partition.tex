@@ -1,0 +1,206 @@
+\section{The two avoidance minima}\label{partition:minima}
+
+Fix \(22\le n\le299\) and suppose that an admissible family \(\F\)
+on \([n]\) has more than \(B(n)\) members. By the common-point
+bound \cite[\S2]{long}, no point belongs to all members. There is
+no empty member, since there is another member to meet, and a
+singleton would give a common point. We can therefore define
+\[
+ m(x)=\min\{\abs X:X\in\F,\ x\notin X\}\qquad(x\in[n]).
+\]
+Choose \(c\) maximizing \(m\), then \(d\) maximizing \(m\) on
+\([n]\setminus\{c\}\), and put \(h=m(c)\), \(k=m(d)\).
+Break ties arbitrarily. The defining implications are
+\begin{align}
+ \abs X<h&\ \Longrightarrow\ c\in X,\qquad
+ \abs X<k\ \Longrightarrow\ \{c,d\}\subseteq X,
+                   &&X\in\F, \label{partition:contain}\\
+ x\ne c&\ \Longrightarrow\
+ \exists Y\in\F\quad x\notin Y,\quad \abs Y\le k,
+                   &&x\in[n]. \label{partition:avoid}
+\end{align}
+In particular, if \(h>k\), the members of size at most \(k\)
+have common intersection exactly \(\{c\}\).
+
+We use two results from the long proof. Proposition~5.3 of
+\cite{long} gives at most one two-element member and
+\(h\le H_n:=1+\floor{n/2}\). This preliminary estimate uses
+finite comparisons of progression counts and pairs at a centre.
+It implies \(k\ge3\), since even if a pair occurs, both its points
+have avoidance minimum at least three.
+
+Call a member \emph{crooked} if it is not a progression.
+By \cite[Lemma~5.1]{long}, the number of crooked members containing
+a fixed pair is at most the number of other positions in their
+union. Thus a class of crooked members requiring two positions
+and excluding \(j\) others has size at most \(n-2-j\). If the crooked
+members through \(c\) all meet a set of \(s\) other positions,
+there are at most
+\begin{equation}\label{partition:first}
+ L(n,s)=s(n-2)-\binom s2
+\end{equation}
+of them. Order the \(s\) positions and assign each member to
+its first hit. The \(i\)-th class requires \(c\) and the hit
+and excludes the preceding \(i-1\) positions.
+
+\subsection{When the second minimum is three}
+
+\paragraph{Equal minima.}
+If \(h=k=3\), the pairs and triples have empty total intersection.
+They give a small set of constraints on every member of \(\F\).
+To see this, suppose first there is a pair \(\{b,f\}\).
+A shortest avoider of each endpoint is a triple containing the
+other endpoint. These triples meet at some \(a\notin\{b,f\}\).
+
+If there is no pair, take an inclusion-minimal collection of
+triples with empty intersection. For each triple choose a point
+absent from it but present in all the others. These points are
+distinct. Hence there are at most four triples, and pairwise
+intersection requires at least three. Four give all triples on a
+four-point set. In the case of three, write \(A=\{a,b,f\}\) for
+the chosen points. The triples are
+\[
+                \{b,f,x\},\qquad\{a,f,y\},\qquad\{a,b,z\},
+                 \qquad x,y,z\notin A .
+\]
+In this three-triple case the extras cannot all coincide.
+The four-triple case has the same display with \(x=y=z\)
+and the additional triple \(A\). In the pair case take
+\(A=\{a,b,f\}\) and replace the first triple by \(\{b,f\}\).
+Here \(y=z\) is allowed.
+
+Here is a useful common count. Assign a crooked member containing
+at least two points of \(A\) to the first pair it contains in the
+order \(ab,af,bf\). The three bounds are \(n-2,n-3,n-3\).
+A member meeting \(A\) in just one point must contain the extra
+point of the witness omitting that point, or is impossible if
+that witness is a pair. This costs at most \(3(n-4)\).
+A member missing \(A\) is possible only in the three-triple case
+and must contain two specified extras, costing at most \(n-5\).
+Thus crooked members and the possible pair together number at
+most \(7n-25\), since in the pair case the last class is empty.
+
+At each step \(\ell\) all progressions of size at least three in
+the family lie on one residue and are intersecting intervals there.
+On a grid of \(v\ge3\) positions the number of such intervals is
+largest through a middle position, giving
+\(\floor{(v+1)^2/4}-3\) after deleting the three shorter intervals
+through that position. Consequently the further allowance is
+\[
+ A(n)=\sum_{\ell=1}^{\floor{(n-1)/2}}
+ \left(\floor{\frac{(2+\floor{(n-1)/\ell})^2}{4}}-3\right).
+\]
+The comparison \(A(n)+7n-25\le B(n)\) holds for \(94\le n\le299\).
+For smaller \(n\) one needs the positions of the witnesses.
+For example, an interval of consecutive integers in the family
+forces the trace of each crooked member on it to be a progression,
+reducing the available pair counts. The finite checks of the
+displayed sum and the refined bounds through \(93\) are in
+\cite[Proposition~5.8 and equation~(11)]{long}.
+
+\paragraph{Unequal minima.}
+Suppose \(k=3<h\). On the \(N=n-1\) points other than \(c\),
+put an edge \(xy\) for every triple \(\{c,x,y\}\) in the family.
+If \(\{c,x\}\) is a member, also join \(x\) to every other vertex.
+Every member missing \(c\) is a vertex cover. No vertex \(v\)
+belongs to every edge, since \eqref{partition:avoid} supplies
+a pair or triple through \(c\) missing \(v\).
+
+Let \(U\) count crooked members missing \(c\), and \(T\) crooked
+triples. The lower bound \(h\) on the size of a member missing
+\(c\) sharpens the fixed-pair estimate for \(U\).
+With two required vertices and
+\(j\le2\) further exclusions, the bound is \(M-j\), where
+\[
+ M=n-h+
+ \begin{cases}
+ {\bf1}_{h\le6},& n\le60,\\
+ {\bf1}_{h\le28},& n>60 .
+ \end{cases}
+\]
+We use \cite[Lemmas~5.9--5.10 and equation~(14)]{long} here.
+The graph gives
+\begin{equation}\label{partition:covers}
+ U\le4M-4,\qquad U>3M\ \Longrightarrow\ T\le h .
+\end{equation}
+Indeed, two disjoint edges give four first-hit classes with
+\(0,1,1,2\) exclusions. Otherwise the edges form a triangle,
+since they intersect pairwise without a common vertex. Each
+cover contains at least two triangle vertices, giving three
+classes of total size at most \(3M-2\) by first pair.
+If a vertex has two neighbours, covers missing it contain both,
+and covers containing it hit an edge missing it. These cost
+at most \(M\) and \(2M\), respectively. Thus \(U>3M\) forces
+a matching, of size at most \(h\) because a cover of size \(h\)
+exists. Every crooked triple supplies an edge.
+
+This tradeoff matters on the other side of the count as well.
+Let \(R\) count crooked members through \(c\). A member of size
+\(h\) missing \(c\) gives \(R\le L(n,h)\) by \eqref{partition:first}.
+Also call a pair off \(c\) in a member through \(c\) unspanned if
+no progression in that member contains the pair and \(c\).
+It is private among members through \(c\), by intersection.
+Each crooked member through \(c\) has such a pair
+\cite[Lemma~2.1]{long}. Let \(P\) count the distinct pairs off
+\(c\) used by progressions through \(c\) in the family.
+By \cite[Lemma~5.12]{long}, at most
+\(E=3\floor{N/4}+\floor{N/6}\) crooked members through \(c\) of size
+at least four have just one unspanned pair. Hence
+\[
+                      2R\le\binom N2-P+T+E .
+\]
+The full comparison combines these bounds with the cost of
+retaining progressions, including the loss of pairs measured by
+\(P\). We invoke \cite[Propositions~5.20, 5.16 and 5.13]{long}
+for the numerical exclusions. They treat, respectively, \(n\le51\),
+\(52\le n\le91\) with \(h\le20\), and all remaining \(k=3<h\)
+cases. This completes the reduction to \(4\le k\le h\le H_n\).
+
+\subsection{The three witness alternatives}
+
+\begin{lemma}\label{partition:alternatives}
+For \(k\ge4\) exactly one of the following holds.
+\begin{enumerate}[label=\arabic*.,nosep]
+\item A member has size below \(k\), or two \(k\)-members have
+between \(2\) and \(k-2\) points in common.
+\item No member is smaller than \(k\), and distinct \(k\)-members
+always meet in one point.
+\item No member is smaller than \(k\), distinct \(k\)-members meet
+in one or \(k-1\) points, and some two meet in \(k-1\) points.
+\end{enumerate}
+In alternatives two and three there are at most \(n\) members
+of size \(k\). In alternative two one can also use
+\(1+k(k-1)\) for \(h=k\) and
+\(\min\{h,\floor{(n-1)/(k-1)}\}\) for \(h>k\).
+\end{lemma}
+
+\begin{proof}
+The list follows by intersection. In the last two cases,
+equality or intersection in \(k-1\) points is transitive on the
+\(k\)-members, since two successive such overlaps force at least
+\(k-2>1\) common points. For the resulting classes \(D\), the
+Gram matrix of the incidence vectors is
+\[
+                        I+J+(k-2)\sum_D J_D ,
+\]
+where \(J\) is all ones and \(J_D\) is all ones on \(D\times D\)
+and zero elsewhere. This is positive definite and has rank at
+most \(n\), as in \cite[Lemma~6.10]{long}.
+
+In alternative two the \(k\)-members through any one point
+are disjoint off that point. For \(h=k\) each must hit an
+avoider of size at most \(k\), so each point has degree at
+most \(k\). Counting from a fixed \(k\)-member gives
+\(1+k(k-1)\). For \(h>k\) all \(k\)-members contain \(c\).
+Their disjoint remainders each use \(k-1\) positions and
+must each meet a fixed \(h\)-member missing \(c\).
+\end{proof}
+
+In the first case with minimum size \(k\), an intermediate
+intersection \(I\) need not be split by a \(k\)-member.
+If \(h>k\), choose \(x\in I\setminus\{c\}\).
+The avoider in \eqref{partition:avoid} has size \(k\) and
+contains \(c\in I\), so meets \(I\) in a nonempty proper subset.
+For \(h=k\) this argument fails. Any use of a splitting witness
+then requires a separate justification.
+

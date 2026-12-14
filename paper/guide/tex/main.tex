@@ -1,0 +1,329 @@
+\newcommand{\DoNotLoadEpstopdf}{}
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[expansion=false]{microtype}
+\usepackage{booktabs,enumitem}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdftitle={A guide to the proposed proof of Erdős problem 272},
+  pdfsubject={Erdős problem 272. Companion to version 3.7.2.},pdfauthor={Samyak Jain},
+  bookmarksnumbered=true,bookmarksdepth=2}
+\setlist{topsep=4pt,itemsep=2pt,leftmargin=*}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathcal F}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\pp}[1]{\bigl(#1\bigr)_{+}}
+\newcommand{\reviewnote}[1]{\par\smallskip\noindent #1\par\smallskip}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\allowdisplaybreaks[1]
+
+
+\title{Arithmetic progression intersections\\[3pt]
+  \large A guide to the proposed proof of Erd\H os problem 272}
+\author{Samyak Jain\\[2pt]\small University of Illinois Urbana-Champaign}
+\date{\small December 2026 \quad Companion to version 3.7.2}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+How many subsets of $\{1,\ldots,n\}$ can we choose if every two
+distinct sets must meet in a nonempty arithmetic progression?
+We explain the proposed answer $\binom n2+\lceil n/4\rceil$.
+The key parameters are the two largest values of the minimum size
+of a set avoiding a point. These put a lower bound on the cost of
+departing from a family with a common point. We give the construction,
+prove the common-point bound, and work through the counting arguments
+and selected finite comparisons. The full proof and its computational
+evidence are in the accompanying preprint~\cite{long}.
+\end{abstract}
+
+\section{The question}
+
+Write $[n]=\{1,\ldots,n\}$. A progression, or AP, is a set
+$\{a+jd:0\le j<r\}$ with $a,d,r$ integers, $d,r\ge1$,
+and $j$ running over the integers. Singletons and pairs qualify.
+Call $\F\subseteq2^{[n]}$ \emph{admissible} if for all distinct
+$X,Y\in\F$ the intersection $X\cap Y$ is a nonempty AP. The
+members themselves need not be APs. Let $t(n)$ be the largest
+size of an admissible family. This is the quantity asked for
+in Erd\H os problem~272~\cite{ep}.
+
+\begin{theorem}[Proposed in {\cite[Theorem 1.1]{long}}]\label{guide:theorem}
+For each positive integer $n$,
+\[
+ t(n)=B(n),\qquad
+ B(n):=\binom n2+\ceil{\frac n4}
+     =\binom n2+1+\floor{\frac{n-1}4}.
+\]
+\end{theorem}
+
+The construction giving the lower bound has a common point.
+That point need not exist in every optimal family. At $n=3$ the
+three pairs and $[3]$ achieve $B(3)=4$ and have empty total
+intersection. Here one can see optimality directly. A singleton
+forces a common point and then at most four sets are possible.
+In a family of size at least two without a singleton, only the
+three pairs and the full set are available.
+
+Simonovits and S\'os~\cite{ss} gave a quadratic upper bound.
+Szab\'o~\cite{sz} found the construction and determined the
+leading term. Yang~\cite{yang} proved the matching upper bound
+for families with a common point, determined the values for
+$3\le n\le12$, and proposed the formula in Theorem~\ref{guide:theorem}
+for all $n$. See also the large-order results of Wu~\cite{wu}
+and Li~\cite{li}.
+
+\newpage
+\paragraph{How to read the reduction.}
+Section~\ref{star:section} proves the common-point result.
+Section~\ref{guide:ends} explains the two formal ranges and
+the exceptional calculation at 21. For $22\le n\le299$, start
+with the two minima in Section~\ref{partition:minima}. A triple
+that cannot be completed to a progression within a member can
+belong to that member alone. Section~\ref{charges:main} explains
+how to count such triples. Sections~\ref{four:section}--\ref{middle:section}
+show what changes when the smaller of the two minima is four,
+five or six. Section~\ref{guide:coverage} assembles the argument.
+
+This guide uses the bounds and finite checks cited from~\cite{long}
+as inputs. In particular it omits the majority of the subdivisions
+of the finite cases. The proposed proof is under review.
+The computations on $21\le n\le299$ are external to Lean.
+The formal results for the outer ranges leave this interval open
+in the formalization.
+
+\input{star}
+
+\section{The outer ranges and the certificate at 21}\label{guide:ends}
+
+\subsection{The statement proved at the endpoints}
+
+We use \cite[Proposition 3.1]{long} for $1\le n\le20$ and $n\ge300$.
+The Lean development splits these ranges into $1$--$19$, $20$, and
+$300$ onward. The three declarations in the namespace
+\texttt{Conjectures.Erdos272} are
+\texttt{erdos\_272\_to\_19}, \texttt{erdos\_272\_twenty}, and
+\texttt{erdos\_272\_300}. The middle one uses $195=B(20)$.
+
+The endpoint statements say that $B(n)$ is the greatest $t$ admitting
+a list $A_0,\ldots,A_{t-1}$ of distinct subsets of $[n]$ satisfying
+the intersection condition. To pass from a family to a list, enumerate
+it. In the opposite direction, injectivity preserves its size.
+The arithmetic expression uses integer division of $n+3$ by four.
+The distinct-index condition permits a one-member family consisting
+of the empty set. At $n=1$ the two possible sets cannot occur together,
+so this convention gives $t(1)=1$. At $n=0$ it would give $1$ as
+well, explaining the positive lower limit.
+
+The \emph{Formal Conjectures} formulation~\cite{fc} takes the
+supremum of the possible family sizes. They form a nonempty finite
+set, so this is their maximum. An intersection here is finite, and
+its required progression length equals its cardinality. A zero step
+can give only a singleton, which also has a step-one representation.
+Thus the AP conventions agree. The file \texttt{Bridge.lean} proves
+the equivalence for an arbitrary proposed value. This translation
+alone supplies no equality on the remaining interval.
+
+\subsection{Why the 21-point certificates suffice}
+
+Here $B(21)=216$. Label the points $0,\ldots,20$. The construction
+with centre 10 supplies the lower bound. Its direct check uses
+$\binom{216}2=23\,220$ intersections. For the upper bound make a
+graph on the $2^{21}$ subsets and join two distinct vertices when
+their intersection is a nonempty AP. Admissible families are cliques.
+
+Order the reflection orbits of vertices of size at most three
+by increasing size, breaking ties as in the certificate.
+If a clique meets one of these orbits, take the first it meets
+and reflect if necessary to include the chosen representative.
+Delete all earlier orbits, fix the representative and retain its
+neighbours among the other candidates. The remaining target is 215.
+In particular, the reflected copy of the representative can survive.
+When there is no such small vertex, perform the same split at size
+four. One last case has only vertices of size at least five and
+target 216. The orbit counts follow by counting fixed vertices twice
+before division by two.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Size & Vertices & Fixed under reflection & Orbits \\
+\midrule
+$0$--$3$ & $1\,562$ & $22$ & $792$\\
+$4$ & $5\,985$ & $45$ & $3\,015$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Indeed, the ground set consists of ten pairs and one fixed point.
+A fixed subset of size at most three contains at most one whole
+pair, and a fixed four-set contains exactly two.
+The first $122$ orbits exhaust the $232$ vertices of size below
+three, of which $12$ are fixed under reflection.
+
+Two elementary implications explain the certificates.
+Let $V$ be a set of candidates with target $b$, meaning that
+every clique in $V$ should have size at most $b$.
+
+\begin{lemma}\label{guide:delete}
+For distinct $y_1,\ldots,y_s$ in $V$, it suffices to check target
+$b$ on $V\setminus\{y_1,\ldots,y_s\}$ and target $b-1$ on
+\[
+ \bigcup_{i=1}^s\bigl(N(y_i)\cap (V\setminus\{y_1,\ldots,y_i\})\bigr),
+\]
+where $N(y_i)$ denotes the neighbours of $y_i$.
+\end{lemma}
+\begin{proof}
+If a clique meets the list, remove its first listed vertex.
+All remaining vertices belong to the corresponding term of the union.
+\end{proof}
+
+\begin{lemma}\label{guide:cover}
+Suppose $w$ independent sets cover every candidate at least $m$
+times, where $m>0$. If $w<m(b+1)$, then the target holds.
+\end{lemma}
+\begin{proof}
+Each independent set contains at most one vertex of a clique $K$.
+Counting incidences gives $m\abs K\le w<m(b+1)$.
+\end{proof}
+
+For example, if $I=\{0,2,5\}$, every progression containing $I$
+contains the whole interval $[0,5]$ since the step divides both
+2 and 3. The vertices that contain $I$ and omit at least one point
+of $[0,5]$ are independent. In general use the progression hull
+of $I$. A further vertex can be inserted in an independent set
+after first deleting all its neighbours from that set.
+The multiplicities in Lemma~\ref{guide:cover} must be checked
+after these changes.
+
+The main certificate uses $791$ short roots, the four-set roots and
+the final case. The remaining short root, numbered 166 from zero,
+fixes $\{0,10,17\}$. There are no smaller members here. If the
+triples have a common point, it is one of these three positions.
+Otherwise a minimal collection of triples with empty intersection
+has three or four members, by the argument in
+Section~\ref{partition:minima}. Separate calculations handle these
+possibilities. We invoke \cite[Proposition 4.1]{long} for the
+certificates, including this exceptional root. The main verifier's
+node totals do not cover the exceptional calculation.
+
+\input{partition}
+\input{charges}
+\input{four}
+\input{small}
+\input{middle}
+
+\section{Covering the middle interval}\label{guide:coverage}
+
+To check the accounting, count a triple $(n,k,h)$ only once even
+when it has three witness alternatives. Within a triple every
+applicable alternative must be treated. We give the disjoint
+partition behind \cite[Proposition 9.1]{long}.
+
+\begin{proof}[Assembly of Theorem~\ref{guide:theorem} from the cited results]
+By Proposition~\ref{star:bound} and Section~\ref{guide:ends} we need
+only exclude an admissible family of size greater than $B(n)$
+without a common point on $22\le n\le299$. By
+Section~\ref{partition:minima}, $3\le k\le h\le H_n$, with
+$H_n=1+\floor{n/2}$. At $k=3$ there are $278$ equal and
+$21\,684$ unequal cases. The latter are exhausted by the three
+bounds there. For $k\ge4$ we have
+\[
+ \sum_{n=22}^{299}\sum_{k=4}^{H_n}(H_n-k+1)
+   =\sum_{n=22}^{299}\binom{H_n-2}2
+   =1\,080\,308 .
+\]
+
+First remove the union of Propositions~6.11 and 6.12 of~\cite{long},
+using the comparisons discussed in Section~\ref{charges:main}.
+The first proposition applies when both minima reach the indicated
+thresholds.
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+$n$ & $22$--$69$ & $70$--$149$ & $150$--$209$ & $210$--$257$ & $258$--$299$\\
+\midrule
+Least $k$ & 5 & 4 & 4 & 4 & 4\\
+Least $h$ & 11 & 11 & 12 & 13 & 16\\
+\bottomrule
+\end{tabular}
+\end{center}
+The second proposition covers $k\ge7$, or $k\ge5$ and $h\ge12$,
+or $k\ge5$ and $n\ge150$, or $k=4$ and $150\le n\le181$.
+Together they remove $1\,076\,196$ triples.
+
+The complement can be read directly from these conditions.
+At $k=4$ the first line below runs to $H_n$ because the first
+proposition requires $k\ge5$ there. No row is needed for
+$150\le n\le181$.
+\begin{center}
+\begin{tabular}{@{}lllr@{}}
+\toprule
+$k$ & $n$ & $h$ & Triples\\
+\midrule
+$4$ & $22$--$69$ & $4$--$H_n$ & $984$\\
+    & $70$--$149$ & $4$--$10$ & $560$\\
+    & $182$--$209$ & $4$--$11$ & $224$\\
+    & $210$--$257$ & $4$--$12$ & $432$\\
+    & $258$--$299$ & $4$--$15$ & $504$\\
+\midrule
+$5,6$ & $22$--$59$ & $k$--$10$ & $418$\\
+      & $60$--$79$ & $k$--$10$ & $220$\\
+      & $80$--$149$ & $k$--$10$ & $770$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Section~\ref{four:section} gives the argument for the $2\,704$
+triples at $k=4$. For instance $984$ comes from summing $H_n-3$
+on $22$--$69$. At $k=5,6$ there are $6+5=11$ triples per
+board. Use Proposition~\ref{small:bound} through 59 and
+Proposition~\ref{middle:claim} on $60$--$149$. This accounts for
+the remaining $1\,408$ triples. The disjoint counts sum to
+\[
+      1\,076\,196+2\,704+1\,408=1\,080\,308.\qedhere
+\]
+\end{proof}
+
+\paragraph{Checking the proof.}
+The script \texttt{examples/partition.py} checks the ranges above.
+The counts would be unchanged if a bound within one of them failed.
+For the underlying tests see
+\href{https://github.com/samyakj5/erdos-272/blob/v3.7.2/REPLAY.md}{the verification guide}
+and the archives accompanying~\cite{long}. The guide distinguishes
+recomputation from inspection of recorded data and describes how
+to replay the formal endpoint proofs with the Lean kernel.
+
+\paragraph{Acknowledgments.}
+GPT-6.3 Astra agents developed most of the mathematical arguments,
+wrote and tested verification programs, and performed internal audits.
+The author also used AI assistance in preparing the Lean development
+and writing this guide and the accompanying manuscript.
+
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt plus 1pt}
+\bibitem{long} S. Jain, \emph{Families with arithmetic progression intersections},
+\href{https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2}{preprint, code and certificates}, version 3.7.2 (2026).
+\bibitem{fc} Google DeepMind, \emph{Formal Conjectures},
+\href{https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjectures/ErdosProblems/272.lean}{Erd\H os problem 272}, revision \texttt{dafc97c4}.
+\bibitem{ep} T. F. Bloom, \href{https://www.erdosproblems.com/272}{Erd\H os problem 272}, problem record and discussion.
+\bibitem{ss} M. Simonovits and V. T. S\'os, Intersection properties of subsets of integers, \emph{European Journal of Combinatorics} \textbf{2} (1981), 363--372.
+\bibitem{sz} T. Szab\'o, Intersection properties of subsets of integers, \emph{European Journal of Combinatorics} \textbf{20} (1999), 429--444. See especially \S\S5--6.
+\bibitem{yang} Z. Yang, \emph{Exact values and exact upper bounds for families of integers with arithmetic progression intersections (Erd\H os Problem \#272)}, \href{https://arxiv.org/html/2607.23004v1}{arXiv:2607.23004v1} (2026). The star bound, private pairs and grid-primitive counting are from this source.
+\bibitem{wu} P. Wu, \href{https://github.com/TheJustinSunPrize/awards/pull/5526}{Independent partial proof for $N\ge4000$}, submission JSP-000233 (2026).
+\bibitem{li} Li Xiang, \href{https://github.com/lixiang90/Erdos272/tree/c9191399940f0fd6fc38039ff8ee2496eb8a9b3e}{Erd\H os problem 272, partial results}, development revision \texttt{c9191399}, 14 December 2026. The declaration \texttt{exact\_value} has hypothesis $736\le N$.
+\end{thebibliography}
+\end{document}

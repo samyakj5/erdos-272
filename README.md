@@ -4,7 +4,7 @@
 
 **Erdős #272 · Preprint for review.** The manuscript proposes a computer-assisted proof for every positive integer. A fresh end-to-end replay is in progress. The Lean development covers the outer ranges and parts of the reduction. No independent human review or all-range Lean verification is claimed.
 
-[Read the preprint](paper/Erdos-272.pdf) · [Paper, code and six archives](https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2) · [LaTeX](paper/tex/main.tex) · [Verification guide](REPLAY.md) · [Lean statements](docs/bridge.md)
+[19-page guide](paper/guide/Erdos-272-guide.pdf) · [525-page preprint](paper/Erdos-272.pdf) · [Paper, code and six archives](https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2) · [LaTeX](paper/tex/main.tex) · [Verification guide](REPLAY.md) · [Lean statements](docs/bridge.md)
 
 For a positive integer $n$, let $t(n)$ be the largest number of distinct subsets of $\{1,\ldots,n\}$ such that the intersection of each pair of distinct members is a nonempty arithmetic progression. A singleton counts as a progression.
 
@@ -13,6 +13,18 @@ Theorem 1.1 asserts the exact maximum
 $$t(n)=\binom n2+\left\lceil\frac n4\right\rceil \qquad(n\ge 1).$$
 
 This is the value attained by Szabó's construction. The result addresses [Erdős problem 272](https://www.erdosproblems.com/272) and the conjecture in [Yang's paper](https://arxiv.org/abs/2607.23004). The theorem concerns the maximum size. It makes no assertion that every extremal family has a common point.
+
+## Reading the proof
+
+The [short guide](paper/guide/Erdos-272-guide.pdf) gives the construction and proves the upper bound for families with a common point. Sections 4–8 explain how the proposed proof handles the remaining families. Section 9 assembles the ranges and cites the finite comparisons in the full preprint. The [guide’s LaTeX source](paper/guide/tex/main.tex) builds with pdfLaTeX.
+
+To check the counts in Section 9 and the estimate for equal minima of three on 94–299, run
+
+```bash
+python3 -ISB examples/partition.py
+```
+
+This short [script](examples/partition.py) needs only Python. It checks the parameter ranges. The proofs of the bounds within each range require the arguments and calculations below.
 
 ## Proof and verification
 

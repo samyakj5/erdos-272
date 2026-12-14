@@ -1,0 +1,149 @@
+\section{When the second minimum is four}\label{four:section}
+
+Let $22\le n\le299$ and let $\F$ be admissible with no common point.
+Suppose $h=m(c)\ge k=m(d)=4$. Call a four-element member a
+\emph{witness}. Every smaller member contains both $c$ and $d$.
+If $h>4$, every witness contains $c$. If $h=4$ and the minimum
+member size is four, every point has a witness avoiding it.
+
+There are three cases. In the first, a smaller member exists or
+two witnesses intersect in a pair. In the other two the minimum
+size is four and all intersections of distinct witnesses are odd.
+They are either all singletons or include a triple.
+The difficulty is that a bound for the number of crooked members
+(those which are not progressions) can leave too much room for
+intervals. We show how the presence of intervals itself lowers
+the bound for crooked members.
+
+\subsection{What the intervals force}
+
+Take an integer $p$ common to the interval hulls, for instance
+the largest of their left endpoints. Let $\mathcal O$ be the
+ordinary members, the intervals of length at least three.
+One can equally use a specified subfamily and count the other
+intervals separately. Suppose $\mathcal O$ has nonempty union
+$J=[L,R]$. Write $A=p-L+1$ and $T=R-p+1$. The $AT$ cells are
+\[
+             [p-i,p+j],\qquad 0\le i<A,\quad 0\le j<T .
+\]
+A cell is covered if some member of $\mathcal O$ contains it.
+Let $z$ count uncovered cells and $e$ count covered cells
+\emph{not in $\mathcal O$}. In particular a pair in $\F$ still
+counts towards $e$ if it is a covered cell. Then
+$\abs{\mathcal O}=AT-z-e$. Both axes are covered because
+members reach both ends of $J$.
+
+\begin{lemma}\label{four:cells}
+For a member $X$, take the distances to its nearest points weakly
+left and weakly right of $p$, truncated at $A,T$ respectively.
+Write these distances as $i,j$. Then $ij\le z+e$.
+If $x<y$ lie in $J$, put
+\[
+             l=\min(x,p)-L+1,\qquad r=R-\max(y,p)+1 .
+\]
+When $lr>z$, some member of $\mathcal O$ contains $x,y$.
+The union $I$ of all such members omits $a$ points on the left
+of $J$ and $b$ on the right, where
+\[
+        a<l,\qquad b<r,\qquad ar+lb-ab\le z .
+\]
+If also $y-x$ is a prime power or one, at most $n-\abs I$
+crooked members contain $x,y$.
+\end{lemma}
+
+\begin{proof}
+The $ij$ cells with reaches strictly below $i,j$ miss $X$ and
+so are absent from $\mathcal O$. If $p\in X$, both distances vanish.
+For the second assertion, there are $lr$ cells containing $x,y$.
+Any covered one supplies an ordinary member through the pair.
+The union $I$ contains $x,y,p$, giving the strict bounds on $a,b$.
+The $a$ outer rows and $b$ outer columns of the $l$ by $r$
+rectangle are uncovered. Subtract their overlap to obtain the inequality.
+
+For a crooked $X$ containing $x,y$, the trace $X\cap I$ is a
+progression. Indeed take two ordinary members through the pair
+reaching the respective ends of $I$, possibly the same member.
+Their intersections with $X$ agree on $[x,y]$, which contains
+at least two terms of each, so they have the same step and join.
+Extend this trace in $X$ at its step as far as possible in both
+directions. Choose a point $v$ of $X$ outside the extension.
+Such a point exists by crookedness and lies outside $I$.
+
+If two distinct members choose the same $v$, their trace steps
+both divide $y-x$. Under the gap hypothesis one divides the other.
+On $[x,y]$ their intersection therefore has the larger step.
+As the intersection is a progression through $x,y,v$, it extends
+the trace of larger step to $v$, contrary to the choice of $v$.
+This proves the count.
+\end{proof}
+
+Thus a small $z$ can sharply reduce the cost of specifying two
+points. There is also a converse restriction. Three consecutive
+terms of $X\cap J$ with unequal gaps force every cell containing
+them to be uncovered, since their gaps persist in the trace on
+any covering interval. These cells are disjoint from the $ij$
+cells missing $X$. Across several members one takes the union
+before counting. See \cite[Lemma~5.7 and \S7.7]{long} for the
+general gap bound and further restrictions.
+
+\subsection{A necessary interval count at thirty-one points}
+
+Take $n=31$, $h=4$ and either odd case. Every point has an avoiding
+witness, so there are at least two witnesses. Some two meet in
+a single point $w$. Otherwise choose witnesses $D\cup\{u\}$ and
+$D\cup\{v\}$ with $\abs D=3$. For each point of $D$ a witness
+avoiding it must contain the other two points and both $u,v$.
+This supplies all five four-subsets of a five-set. Every triple
+in it would then be a progression, which is impossible.
+
+A pair with $s$ other points excluded belongs to at most
+$n-2-s$ crooked members by \cite[Lemma~5.1]{long}. Count through
+$w$ by ordering the four points of a witness avoiding $w$ and
+assigning each member to its first hit. Off $w$, take the first
+hit on each of the two disjoint triples remaining from the
+original witnesses. Earlier points in each list are excluded.
+The crooked count is at most
+\[
+ \sum_{i=0}^3(n-2-i)+
+ \sum_{i,j=0}^2(n-3-i-j)=13n-59=344 .
+\]
+
+At each step $s\ge2$ the progressions use one residue by
+intersection. On a grid of at most $v=\ceil{31/s}$ points,
+length $l$ permits at most $\min(l,v+1-l)$ starts, since their
+indices differ by less than $l$. Summing over $5\le l\le v$
+for steps two through seven gives $62+26+10+6+3+1=108$.
+Length four permits at most two starts per step, since their
+pairwise differences in grid units must be odd. Steps eight
+through ten permit only one each. Thus at most $123$ progressions
+are nonordinary. Since $B(31)=473$, a counterexample requires
+\[
+                   AT-z-e\ge 473+1-344-123=7 .
+\]
+This also excludes an empty ordinary family.
+
+For a more local example take $A=T=11$, $z<10$, $w=p-1$,
+and suppose a witness avoiding $w$ contains $p+1$.
+List $p+1$ first. In Lemma~\ref{four:cells} we have $l=r=10$,
+so $a=b=0$. The gap is two and $I=J$ has length $21$.
+This first term now costs at most $10$ instead of $29$.
+The necessary ordinary count rises from $7$ to $26$.
+
+\subsection{Scope of the finite argument}
+
+With $\mathcal O$ nonempty the test is to bound the number of
+members outside $\mathcal O$ by $B(n)-AT+z+e$. The long proof subdivides the
+possible geometries and witness choices until a sufficient bound
+holds throughout each part. In some ranges it retains the entire
+boundary between covered and uncovered cells and charges a missing
+progression only once even when several witnesses forbid it.
+The reductions for shorter members, larger $h$ and the remaining
+geometries are essential. We invoke
+\cite[Proposition~7.1 and \S\S7.8--7.9, 7.38]{long} for their
+proof and the conclusion $\abs{\F}\le B(n)$ at $k=4$.
+
+The verification covers $9\,814$ indexed results and the common
+subdivisions on $70$--$181$. Appendix~C of \cite{long} checks
+the safety of the failure report separately.
+For the ranges assigned to the preliminary pair and large first
+minimum bounds one also needs \cite[Propositions~5.3 and~6.11]{long}.

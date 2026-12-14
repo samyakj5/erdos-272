@@ -1,0 +1,198 @@
+\section{Avoidance sizes five and six on at most 59 points}
+\label{small:section}
+
+\begin{proposition}\label{small:bound}
+If $22\le n\le59$ and $k\in\{5,6\}$, then $\abs{\F}\le B(n)$.
+\end{proposition}
+
+We give the argument using the finite comparisons of \cite[\S8]{long}.
+Suppose $\abs{\F}>B(n)$. The minimum member size is at most $k$,
+since some $k$-set misses $d$. Call an intersection $I$ of two
+$k$-members \emph{split} if a $k$-member $Y$ satisfies
+$0<\abs{I\cap Y}<\abs I$. We distinguish two cases.
+\begin{enumerate}
+\item There is a member smaller than $k$, or a split intersection
+of size $2$ through $k-2$.
+\item The minimum size is $k$ and no such split exists.
+\end{enumerate}
+In the second case an intersection of intermediate size can still
+occur. Its points are indistinguishable to all the $k$-members.
+This observation permits a rank bound even when the ordinary
+incidence matrix has repeated columns.
+
+\subsection{Identifying equal columns}
+
+\begin{lemma}[{\cite[Lemma 8.4]{long}}]\label{small:incidence}
+Let $\mathcal G$ be the $k$-members in the second case. Let $u$ count
+the steps supporting three progressions in $\mathcal G$, and let
+$R_k$ count the progressions in $\mathcal G$. Then
+\[
+ \abs{\mathcal G}\le n-(k-3)u,\qquad
+ R_k\le 2\floor{\frac{n-1}{k-1}}+u .
+\]
+\end{lemma}
+\begin{proof}
+We may assume there are at least two rows. Delete unused points and
+identify equal columns of the incidence matrix. Write $t(X)$ for
+the number of resulting classes in $X$. Each row has at least two
+classes, since a row consisting of one class would be contained in
+every row it meets.
+
+An intersection of distinct rows with at least two classes has size
+$k-1$. Let $\mathcal H$ be the set of these intersections and $v_I$
+the indicator vector of rows containing $I$. The compressed Gram
+matrix is
+\[
+ \mathbf1\mathbf1^{\mathsf T}
+ +\sum_{I\in\mathcal H}(t(I)-1)v_Iv_I^{\mathsf T}
+ +\operatorname{diag}(d_X),\qquad
+ d_X=t(X)-1-\sum_{\substack{I\in\mathcal H\\I\subset X}}(t(I)-1).
+\]
+Indeed, two distinct rows containing $I$ intersect exactly in $I$.
+With no such $I$ in $X$, we have $d_X\ge1$. With exactly one,
+the point of $X\setminus I$ forms a separate class and $d_X=1$.
+
+Suppose $X$ contains two, say $A,B$. These progressions share
+$k-2$ terms. Deleting one term from a progression of length at least
+four leaves a consecutive pair, so the least gap in the common terms
+gives both steps. Hence $A,B$ are the two windows of length $k-1$
+in the progression $X$. There is no third. Take other rows
+$A\cup\{x\},B\cup\{y\}$ with $x,y$ outside $X$. If $x=y$, their
+intersection is a third progression extending $C=A\cap B$ by one
+term. The same least-gap argument forces the original step, whose
+two extensions are already in $X$. Thus $x\ne y$, and $C$ itself
+is an intersection. It forms one class. The two endpoints are
+distinguished by the other rows, giving $t(X)=3$, $t(A)=t(B)=2$
+and $d_X=0$.
+
+Two rows with zero diagonal correction cannot share a window.
+They would extend it at opposite ends, making their middle classes
+overlap without coinciding. A vector annihilating the quadratic form
+therefore vanishes on rows with positive correction, then on each
+remaining row by orthogonality to its window vector. The Gram matrix
+is positive definite.
+
+On a fixed step all progressions have the same residue. Of three in
+order of starts, the last splits the intersection of the first two,
+which contains the starts of both the second and the third. Thus
+this intersection has size $k-1$. Reversing the order shows that
+the starts are consecutive on the grid. Four starts are impossible.
+The extreme rows meet in one class of size $k-2$, which determines
+the step. Distinct such classes are disjoint, so compression saves
+at least $(k-3)u$ columns. The rank bound and the count of possible
+steps give the assertions.
+\end{proof}
+
+\subsection{From rank to a finite inequality}
+
+Take the second case with $k=6$ and $35\le n\le53$. Let $v(X)$
+count triples in $X$ whose least containing progression has a term
+outside $X$. Each is private to $X$, since a progression containing the
+triple contains its least progression. Call a set crooked if it
+is not a progression. A crooked six-set contains at most one
+five-term progression by the window argument. The terms of
+denominators four and five in \cite[Lemma 6.1]{long} therefore
+give $v(X)\ge\varphi(4)+\varphi(5)=6$. Hence
+\[
+ \sum_{X\in\mathcal G}(21-v(X))
+ \le15\abs{\mathcal G}+6R_6
+ \le S_6-39u,\qquad S_6=15n+12\floor{(n-1)/5}.
+\]
+
+Let $\mathcal R$ consist of the progressions of size at least seven.
+Of the $N=\binom n3-\floor{(n-1)^2/4}$ nonprogression triples,
+let $P$ count those contained in at least one member of $\mathcal R$.
+None is private in the preceding count. Put
+\[
+ T=21\abs{\mathcal R}-P,\qquad
+ E=\sum_{\substack{X\in\F\ \text{crooked}\\ \abs X\ge7}}\pp{21-v(X)}.
+\]
+Summing $21=v(X)+(21-v(X))$ outside $\mathcal R$ gives
+$21\abs{\F}\le N+S_6+T+E$. Thus the required comparison is
+\begin{equation}\label{small:target}
+ T+E\le21(B(n)+1)-N-S_6-1 .
+\end{equation}
+
+Here is how the two terms interact. Fix a pivot in every interval
+hull. Enumerate the crooked candidates contributing positively to
+$E$ by adjoining new greatest elements. An unspanned triple in
+a prefix stays unspanned, so one can stop as soon as $v\ge21$. The selected
+candidates form a clique for adjacency by nonempty progression
+intersection. Partitioning candidates into independent classes
+bounds their weight by the sum of the largest weights in the classes.
+
+For $T$, divide one unit per nonprogression triple among the grids
+containing it. On each step choose one residue and mark the
+subintervals of actual progression members on that grid. Credit
+$21$ for each marked interval of length at least seven whose hull
+contains the pivot, and debit the
+shares of triples whose endpoint interval is marked. Every actual
+member earns credit and the total debit is at most $P$. The last
+marked endpoints in successive rows are nondecreasing, so one
+maximizes by a recurrence on the preceding endpoint. Requiring an
+exceptional candidate removes credit for every interval incompatible
+with it. This allows a separate bound for each possible last vertex
+of the clique, including its earlier neighbours, with the empty
+clique tested separately.
+
+The full calculation \cite[\S8.10, equation (93)]{long} proves
+\eqref{small:target} over all 423 reflected pivots. It includes
+the shape enumeration, the subdivision by interval extents and,
+on 53 points, a joint refinement using flow on nested intervals.
+We rely on those checks here.
+
+\subsection{Completing the two cases}
+
+For the first case the smaller member or the splitting member
+provides extra exclusions. For example, given witnesses $U,V$,
+first group rows by their first hit in $U\cap V$. A point of
+the intersection missed by a splitting member has that member
+as an avoider, giving a second hit. Rows missing the intersection
+have first hits in the disjoint lists $U\setminus V,V\setminus U$.
+Earlier positions in either list are forbidden. To see what to
+charge, fix a threshold $K$. Count shorter members by $S$, and
+among the others count intervals by $A$ and other progressions by
+$R$. Let $b(X)$ be the minimum number of deletions needed to
+obtain a progression, capped at two. Write $W$ for the number
+of members of size at least $K$ with $b(X)=1$. Then
+\[
+ 2\abs{\F}=2A+(2R+W)
+ +\biggl(2S+\sum_{\substack{X\in\F\\\abs X\ge K}}b(X)\biggr).
+\]
+The first parenthesis admits a weighted clique bound. The second uses the
+two prescribed hits and the exclusions \cite[\S\S8.1--8.7, 8.11--8.17]{long}.
+
+\begin{proof}[Conclusion of Proposition~\ref{small:bound}]
+Every member
+smaller than five contains $c,d$, and every member smaller than
+$H\le h$ contains $c$. Thus Propositions 8.13 and 8.12 of \cite{long}
+settle $22$--$24$ and, for $h\ge6$, $25$--$30$. Proposition 8.6
+settles $h\ge7,8,9,10$ through $n=33,42,52,59$, respectively.
+
+For $k=5$ use \cite[\S8.28]{long}. After the preceding reductions the
+first case uses the two lists of \S8.25 for $25\le n\le49$,
+$h=5$, and Proposition~8.9 for the remaining heights $h>5$
+on $31\le n\le49$.
+In the second case the rank bound gives at most $n$ five-members.
+Section 8.10 uses this at price 14 through 35, with price 15
+available at 34 and 35. Thereafter,
+if two five-members share two or three points, then $h=5$.
+Indeed, if $h>5$, both would contain $c$, and a smallest avoider of another
+shared point has size five and splits their intersection.
+Section 8.9 treats this common part. If intersections have size
+one or four, use \S8.10 at 36 and \S8.9 with Proposition 8.7
+on 37--49. Proposition 8.8 covers 50--59.
+
+For $k=6$, \cite[\S\S8.27, 8.29]{long} covers 31--34 and extends
+the common-pair estimates at $h=7,8,9$ through 37, 48, 59,
+respectively. At $h=6$ on 35--53 the first case uses
+\cite[\S\S8.22--8.24]{long} at the same pivots as the rank
+calculation. The remaining comparisons use \cite[\S\S8.26, 8.29]{long}
+at $h=6,7,8$ starting at 54, 38, 49, respectively, through 59.
+The first case takes $K=6$. At $(h,n)=(7,38),(7,39),(8,49)$,
+Proposition~8.7 of~\cite{long} already handles the split indices
+$62,63,64$. In the second case
+\eqref{small:target} suffices through 53, and from 54 one takes
+$K=7$, counting the six-members separately. Thus both cases
+exclude a family of size $B(n)+1$ or larger.
+\end{proof}

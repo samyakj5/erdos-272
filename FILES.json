@@ -37,8 +37,8 @@
    null
   ],
   "README.md": [
-   "93ee1a68fbdfe55e9e48d4e44ab89edc5d5cc3e24a5e820dcdb04fa1241a036d",
-   4610,
+   "fe52701ea6df31739780b9345e40fe047bdc68eb0161fb39174d4a5ec9120af3",
+   5387,
    null
   ],
   "REPLAY.md": [
@@ -102507,8 +102507,8 @@
    null
   ],
   "docs/status.md": [
-   "00f8a6cfb04614697361b65c8a7ab4c12dbc6908e243c161f0b11205ad8c0d13",
-   2271,
+   "abba80ea5b98da4d258353a88bdcac16bc6e8052df7df8b681f073441cc3ce6a",
+   2892,
    null
   ],
   "docs/upper-70-149.md": [
@@ -102524,6 +102524,11 @@
   "docs/upper-groups.md": [
    "8ad16e03311af585976326cf7d234ea8bef4742f0915a7ed698f248981437a81",
    2064,
+   null
+  ],
+  "examples/partition.py": [
+   "c86f756125ae274ec1d508539f558a3b0836411058819777b8569d1bbbaaef79",
+   3835,
    null
   ],
   "examples/prices.py": [
@@ -102544,6 +102549,46 @@
   "paper/README.md": [
    "31162253e424c9474d1fef0f72d7549c8b116e784e224ff1d1824bc7c18629de",
    798,
+   null
+  ],
+  "paper/guide/Erdos-272-guide.pdf": [
+   "ce24aaf1fc78bde8a857c7462c12f38bd7f2bf1c09a53c312e271f34c16fc915",
+   388812,
+   null
+  ],
+  "paper/guide/tex/charges.tex": [
+   "1002655445066332d5e4fddf91f91fb877828268fea842c223879cf7f102379b",
+   9742,
+   null
+  ],
+  "paper/guide/tex/four.tex": [
+   "59a05d73078736cddfbd938cf34a013611d38ff1356d4114fac05df10abc5089",
+   6962,
+   null
+  ],
+  "paper/guide/tex/main.tex": [
+   "1f823d110a8f34c4de91a90c7a12f2f604331e56ea014a92d95b5056ede259da",
+   15057,
+   null
+  ],
+  "paper/guide/tex/middle.tex": [
+   "26aa478a231d5d87bab842709573005703f4328de0a08c229e02ad54d5b5e206",
+   10132,
+   null
+  ],
+  "paper/guide/tex/partition.tex": [
+   "b0d19ef6e985c3ce91e822ab3cb5f3a09e1ac98e049bde71cc3359d34ef443ca",
+   9418,
+   null
+  ],
+  "paper/guide/tex/small.tex": [
+   "2fd343454cd3dd3f4044ad6e460d5311ab264d9631ade63386655fd2271dc722",
+   9391,
+   null
+  ],
+  "paper/guide/tex/star.tex": [
+   "50219b9beb23a0ec6f6feef36689d3bf69d35bba2e398c761901db3772482679",
+   5764,
    null
   ],
   "paper/tex/anchors.tex": [

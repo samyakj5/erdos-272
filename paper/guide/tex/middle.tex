@@ -1,0 +1,217 @@
+\section{Two small avoidance minima on 60 to 149 points}
+\label{middle:section}
+
+\begin{proposition}\label{middle:claim}
+Let $\F$ be admissible with no common point. If $60\le n\le149$,
+$k\in\{5,6\}$ and $k\le h\le10$, then $\abs{\F}\le B(n)$.
+\end{proposition}
+
+We give the reduction to the comparisons in \cite[Appendices A and B]{long}
+and work out how one of them gives the required bound. The central
+difficulty is that many crooked members may be possible if we ignore
+which progressions are present. Conversely, an estimate allowing every
+progression on a grid through a prescribed point may leave very little
+room for a crooked member to miss that point.
+
+\subsection{The inequality that a counterexample needs}
+
+Use the three alternatives of \cite[Lemma 6.10]{long}. In the first
+there is a member shorter than $k$, or two $k$-members meet in
+$2,\ldots,k-2$ points. Set $L=k$. Otherwise set $L=k+1$ and
+distinguish whether all distinct $k$-members meet in one point
+or some meet in $k-1$ points. Write $\mathcal G$ for the crooked
+members of size at least $L$.
+
+Take a common point $p$ of the interval hulls. Let $A$ count the
+ordinary members, the intervals of length at least three.
+For step $b\ge2$ put
+\[
+ g_b=1+\floor{(n-1)/b},\qquad
+ A_i(g)=\pp{\min(i,g-i+1)},\qquad
+ R=\sum_{b\ge2}\sum_{i\ge L} A_i(g_b).
+\]
+In fact all progressions of a given step in the family lie on one
+residue grid and, as pairwise intersecting intervals on that grid,
+share a grid point. There are at most $i$ starts covering that point
+at length $i$, and at most $g_b-i+1$ starts when $i\le g_b$.
+Let $\Delta$ be the unused part of $R$.
+
+Let $P$ allow for members shorter than $L$ other than ordinary
+members, with a saving $\gamma$ when the particular witnesses give
+a bound $P-\gamma$. In the first alternative all members shorter
+than $k$ contain $c,d$. Thus one may allow one pair, $n-2$ crooked
+members by \cite[Lemma 5.1]{long}, and the number of short grid
+intervals containing the two points. In the other alternatives it
+suffices to allow for the $k$-members alone. The precise allowances
+are in \cite[\S A.1]{long}.
+
+Put $D=(n+1)^2-4A$ and take $C=4(B(n)-P-R)-(n+1)^2$,
+optionally decreased by one on odd boards. From
+$\abs{\F}\le A+R-\Delta+P-\gamma+\abs{\mathcal G}$, a counterexample
+requires
+\begin{equation}\label{middle:strict}
+ Y:=\abs{\mathcal G}-\gamma-\Delta>
+                 \floor{\frac{C+D}{4}} .
+\end{equation}
+The saving from a short member and the loss of a longer progression
+therefore enter with exactly the same coefficient.
+
+\subsection{Forcing losses on every grid}
+
+\begin{lemma}\label{middle:loss}
+Fix $b\ge2$ with at least one progression member of step $b$ and
+length at least $L$. Suppose the common intersection of these
+members has $j\le L$ terms. For each member of $\mathcal G$ missing
+the intersection, record the distances $x,y$ in grid steps from
+its two ends to the nearest hits strictly to its left and right.
+If $m$ different ordered pairs occur, the contribution to $\Delta$
+at this step is at least
+\[
+ \sum_{i=L}^{g_b}
+ \left(A_i(g_b)-\pp{\min(i-j+1,g_b-i+1)}\right)
+       +\pp{m-\binom{L-j+1}{2}} .
+\]
+\end{lemma}
+
+\begin{proof}
+Some progression ends at the right end of the intersection and
+some progression begins at the left end. A member missing the intersection
+must hit both outside it, so the distances exist. The second term
+inside the sum bounds the number of starts covering the entire
+intersection. For each recorded pair extend the intersection by
+$x-1$ grid terms to the left and $y-1$ to the right. The resulting
+interval fits the grid and misses the corresponding member, so it
+cannot occur. These intervals are distinct. At most
+$\binom{L-j+1}{2}$ positive pairs have $x+y\le L-j+1$, the only
+ones producing intervals too short to count.
+\end{proof}
+
+For example, a class with fixed $(x,y)$ has two prescribed hits
+and forbids the $x+y+j-2$ intervening grid points. Lemma 5.1 of
+\cite{long} bounds its size by $n-x-y-j$. Thus after bounding the
+members hitting the intersection, one can force a minimum number of
+classes by summing the largest available class bounds first.
+
+The calculation also prices $X\in\mathcal G$ by $\min(t,f(X))$, where
+$f(X)$ counts terms outside a longest progression in $X$ and $t=1,2$.
+At $t=2$ the shortfall from twice the count is exactly the number
+with $f(X)=1$. The bounds on this shortfall and on classes assigned
+to their first hit give the two tests of
+\cite[Lemma A.2 and \S A.7]{long}. The same lower demand for crooked
+members applies separately at every step. Minimize the loss over
+$1\le j\le k$ and one further case. If the intersection has at
+least $k+1$ terms, count starts covering any $k+1$ consecutive
+ones. This gives the sum alone at $j=k+1$, valid also for an
+empty collection. Add only the resulting losses across steps.
+
+\subsection{A direct comparison at height ten}
+
+Take $n=61$, $k=6$, $h=10$. We use \cite[Proposition B.9]{long},
+which works for all three alternatives. Here a member of size at
+most five is short. There are at most $96$ short members, as follows.
+Send the common anchors $c,d$ of these members affinely to $0,6$.
+A third point shared by two distinct short members belongs to a
+three- or four-term progression through the anchors. The possible
+pairs completing four terms are the edges of the paths
+\[
+ (-12,-6,12,18),\qquad (-3,3,9),\qquad (2,4).
+\]
+The three-term extensions are also vertices. If $s$ vertices lie
+on the transformed board, at most $61-2-s$ short members use a
+point off the vertices and anchors. Among the others at most
+$1+s$ have size at most three. Assign each four-set its two extra
+points and each five-set a nonedge among its three extra points,
+possible since the paths have no triangle. Repetition involving a
+five-set would force an intersection of size four, making the
+nonedge an edge. Thus the total is at most $60+\binom92=96$.
+
+Charge $144$ units per member. Let $v(X)$ count unspanned triples
+of $X$ and $r_c(X)$ those containing $c$. Write $N$ for the number
+of nonprogression triples on the board and $D_c$ for those through
+$c$. With $M$ counting progression members of length at least six,
+the grid inequality \cite[Lemma 6.3]{long} gives
+\[
+ 144M+4\sum_X v(X)+26\sum_X r_c(X)
+ \le 4(N+O)+26D_c+\sum_b G_b .
+\]
+Here $O$ allows for overlaps between prime steps through $31$.
+For each step $1\le b\le12$, $G_b$ maximizes the rounded grid
+reward over residues. An interval earns $144$ only if its hull
+contains $p$, its length is at least six, and at lengths six
+through nine it contains $c$ as a term. Marking an interval forces
+all subintervals to be marked. Thus the last marked right endpoint
+is nondecreasing with the left endpoint, taking equal endpoints
+for an empty row. The recurrence deducts covered triple charges
+with the overlap correction of that lemma.
+
+Pay the short members in full. The remaining positive costs on
+crooked members are bounded by
+\[
+ \pp{144-4v(X)}\quad(\abs{X}\ge10),\qquad
+ \pp{144-4v(X)-26r_c(X)}\quad(6\le\abs{X}\le9).
+\]
+In the second range $c\in X$, and $4\cdot10+26\cdot4=144$.
+Thus a positive cost there requires $v(X)<10$ or $r_c(X)\le3$.
+The enumeration in \cite[\S B.20]{long} gives $28$ shapes in the
+first range and $70$ rooted shapes in the second after normalization.
+At fixed dilation the actual large sets share a residue since they
+meet. On the compressed grid translate the least start to zero.
+All other starts are at most the largest primitive diameter since
+each set meets the first. At each dilation partition the candidates
+into classes of pairwise
+incompatible sets. At most one member per class can occur.
+Summing class maxima gives bounds $3168$ and $F(c)$ respectively.
+
+The program \texttt{ten.py} constructs these lists, performs the
+packing and evaluates the recurrence. Reflection permits
+$0\le c\le30$ in zero-based coordinates, with no further restriction
+on $p$. The minimum, attained at $(c,p)=(7,30)$, is
+\[
+ \min_{\substack{0\le c\le30\\0\le p\le60}}
+ \left(144\cdot1847-4(N+O)-26D_c-\sum_b G_b-3168-F(c)\right)
+ =24\,509 .
+\]
+Since $B(61)=1846$, a counterexample needs at least $1847$ members.
+Even after paying the short members the surplus is
+$24\,509-144\cdot96=10\,685>0$, a contradiction.
+
+\subsection{Closing the ranges}
+
+A box gives integer ranges for the exterior size $o$ and arm imbalance
+$a$ of the ordinary union. For endpoint pairs in this union straddling
+or touching $p$, let $z$ count those in no ordinary member and $e$
+those covered but absent from the ordinary subfamily, including
+covered intervals of length one or two. The box also bounds $z,e$.
+Counting the endpoint rectangle gives
+$D=o(2n+2-o)+a^2+4(z+e)$, with $(o,a,z,e)=(n,1,0,0)$ for an empty
+union \cite[equation (50)]{long}. Let $D_-$ be its
+lower bound on $D$ and $q=\floor{(C+D_-)/4}$. A test conditional
+on $Y>q'\ge q$ giving $Y\le U$ yields the unconditional bound
+$V=\max(q',U)$. Any integer bound $Y\le V$ closes the box if $V\le q$.
+Otherwise \eqref{middle:strict} requires $D\le4V-C-1$.
+One can tighten the box or split a range, retaining both parts.
+
+The full comparisons in \cite[Propositions A.1 and B.1,
+\S\S B.19--B.21]{long} report the following coverage.
+\begin{center}
+\begin{tabular}{llrr}
+\toprule
+$n$ & Witness alternatives & Choices & Boxes \\
+\midrule
+$80$--$149$ & All & $2\,310$ & $669\,882$\\
+$60$--$79$ & Second and third & $440$ & $1\,968\,893$\\
+$60$--$79$ & First, by subdivision & $219$ & $9\,102\,892$\\
+$61$ & First, direct & $1$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each board has eleven pairs $(k,h)$ and three alternatives per pair.
+At $(61,6)$ the first alternative at heights $6,7,8$ uses respectively
+$11,8,8$ parts covering every exterior size. The direct comparison
+accounts for height ten there. The full replays in \texttt{low80Kit} and
+\texttt{verify79.py} recompute the comparisons, including the grid
+losses and the special estimates on the smaller boards. Comparing
+saved totals alone checks only the accounting
+\cite[\S\S 9.3, A.10, B.21]{long}.
+With these finite bounds, every alternative excludes
+$\abs{\F}>B(n)$, proving Proposition~\ref{middle:claim}.

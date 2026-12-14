@@ -1,0 +1,136 @@
+\section{The construction and the common-point bound}\label{star:section}
+
+Call a family a \emph{star} if all its members contain a point $c$.
+We prove the following result of Szab\'o and Yang
+\cite{sz,yang} by counting the triples that larger members exclude
+\cite[\S2]{long}.
+
+\begin{proposition}\label{star:bound}
+For every $n\ge1$ the maximum size of an admissible star on $[n]$
+is $B(n)$. In particular $t(n)\ge B(n)$.
+\end{proposition}
+
+\paragraph{The construction.}
+Start with all subsets of size at most three containing
+$c=\ceil{n/2}$. There are $n+\binom{n-1}{2}=\binom n2+1$ of them.
+For each $1\le s\le\floor{(n-1)/4}$ the window
+$W_s=c+s\{-2,-1,0,1,2\}$ lies in $[n]$.
+Of its six triples through $c$, exactly two fail to be APs.
+Delete these two,
+\[
+ c+s\{-2,0,1\},\qquad c+s\{-1,0,2\},
+\]
+and insert $W_s$ and the two sets obtained from it by deleting
+one endpoint. The gcd of the nonzero distances from $c$ recovers
+$s$ in every deletion and insertion. The net gain is therefore
+$\floor{(n-1)/4}$, giving $B(n)$ members.
+
+Two distinct retained sets meet in one or two points. A retained
+set meeting an inserted one in three points is itself one of the
+four AP triples in that window. Two inserted sets meet along the
+grid through $c$ of step the least common multiple of their steps,
+restricted to the overlap of their spans. This verifies admissibility.
+
+\paragraph{The excluded triples.}
+Fix any admissible star $\F$ with centre $c$. A triple through $c$ that
+fails to be an AP cannot occur as a member if a larger member
+contains it. First we assign a distinct such exclusion to each
+non-AP member $E$ of size at least four.
+
+The \emph{hull} of $x<y<z$ is the AP from $x$ to $z$ of step
+$\gcd(y-x,z-y)$. Every AP containing the triple contains the hull,
+by divisibility of the two gaps. In $E$ choose $u\ne c$ nearest
+to $c$ and put $s=|u-c|$. If the hull of $\{c,u,v\}$ lies in $E$
+for every remaining $v\in E$, its step must always equal $s$.
+Indeed it divides $s$ and any smaller step inserts a nearer point.
+Then $E$ fills the step-$s$ grid between its extremes, a contradiction.
+Thus some such triple lacks its hull in $E$. It fails to be an AP,
+and no second member contains it since the intersection would contain
+its hull. This is Yang's private-pair argument.
+
+\paragraph{Primitive pairs on a grid.}
+For AP members we need a collective estimate
+\cite[Lemma~2.2]{long}.
+
+\begin{lemma}\label{star:grid}
+Take $A$ distinct integer intervals $[-i,j]$ with $i,j\ge0$ and
+$i+j\ge3$. Count once each unordered pair of distinct nonzero
+integers lying together in some interval, coprime in absolute value
+and failing to form an AP with zero. If $P$ is this count, then
+$A\le P+1$, and $A\le P$ unless some interval contains $[-2,2]$.
+\end{lemma}
+\begin{proof}
+If no interval contains $[-2,2]$, assign the two endpoints to
+each interval straddling zero. Its shorter arm has length one.
+For an interval ending or starting at zero take the far endpoint
+and its sign. These pairs are eligible and distinct.
+
+Otherwise let $l,r\ge2$ be the largest left and right arm lengths.
+Complete the family to all allowed intervals with $i\le l,j\le r$.
+The original extremes already cover every same-side pair. Map each new
+eligible pair $\{-i,j\}$ of opposite signs to $[-i,j]$. This interval
+qualifies since $i+j\ge3$ and was absent since the pair was uncovered.
+The map is injective, so $P-A$ can only decrease.
+In the completed family put $w=l+r$. We have $A=lr+w-5$ after
+omitting the six cells with $i+j<3$. All pairs in the span occur.
+Among coprime pairs the three exceptions are
+$\{-2,-1\},\{-1,1\},\{1,2\}$.
+
+Let $J$ consist of $2,3$ and all $6m\pm1$ for $m\ge1$.
+This covers the primes. Bounding $x^{-2}$ by
+$((x-3)^{-1}-(x+3)^{-1})/6$ for $x>3$ and telescoping the
+tails starting at $11,13$ gives
+\[
+ \sum_{a\in J}a^{-2}\le
+ \frac14+\frac19+\frac1{25}+\frac1{49}
+ +\frac16\left(\frac18+\frac1{10}\right)<\frac{23}{50}.
+\]
+There are at most $\floor{w/a}$ nonzero multiples of $a$.
+Thus fewer than $23w^2/50$ ordered pairs have a common divisor
+greater than one. Removing the two coprime diagonal entries,
+forgetting order and excluding the three exceptions gives
+$P\ge27w^2/100-4$. For $w\ge49$ this exceeds $w^2/4+w-5\ge A$.
+
+For smaller $w$, bounding noncoprime unordered pairs directly gives
+\[
+ P-A\ge q(w)=\binom w2+2-w-\floor{w^2/4}
+ -\sum_{\substack{a\in J\\2a\le w}}\binom{\floor{w/a}}2.
+\]
+Here are the small values and the minima on four successive blocks.
+They follow by starting at $q(4)=-1$ and adding
+$\ceil{w/2}-2-\sum_{a\in J,\,a\mid w,\,a<w}(w/a-1)$ at each step.
+\begingroup
+\setlength{\arraycolsep}{3pt}
+\[
+\begin{array}{c|rrrrrrrrr}
+w&4&5&6&7&8&9&10&11&12\\ \hline
+q(w)&-1&0&-2&0&-1&0&-2&2&-2
+\end{array}
+\qquad
+\begin{array}{c|rrrr}
+w&13\text{--}21&22\text{--}30&31\text{--}39&40\text{--}48\\ \hline
+\min q&0&4&17&28
+\end{array}
+\]
+\endgroup
+At $w=6,10,12$ unequal arms save at least one since $lr<w^2/4$.
+For equal arms of length three or five there is one fewer even
+position than $w/2$. For arms of length six the sum deducts
+$\{-6,6\}$ twice, for $2$ and $3$. Hence always $P-A\ge-1$.
+\end{proof}
+
+\begin{proof}[Conclusion of Proposition~\ref{star:bound}]
+Group the AP members of size at least four by step $s$. The map
+$x\mapsto(x-c)/s$ gives the intervals of Lemma~\ref{star:grid}.
+Each counted pair yields an excluded triple through $c$ with
+gcd of distances $s$. Different steps give disjoint exclusions,
+and the private triples above occur in no AP member.
+Thus each group costs at least its size in missing triples,
+apart from a possible saving of one when $c\pm 2s\in[n]$. Consequently
+\[
+ \abs{\F}\le n+\binom{n-1}{2}
+ +\floor{\frac{\min(c-1,n-c)}2}
+ \le \binom n2+1+\floor{\frac{n-1}4}=B(n).
+ \qedhere
+\]
+\end{proof}
