@@ -1,5 +1,8 @@
 module
 
+public import LeanNext.ADCoreDeficit
+public import LeanNext.AdaptiveBase
+public import LeanNext.AdaptiveStart
 public import LeanNext.AvoidanceHeight
 public import LeanNext.Compressed
 public import LeanNext.CompressionRank
@@ -18,7 +21,9 @@ public import LeanNext.IntervalCells
 public import LeanNext.MiddleBridge
 public import LeanNext.MissedGrids
 public import LeanNext.OpeningCharge
+public import LeanNext.OpeningPure
 public import LeanNext.OpeningRectangle
+public import LeanNext.OpeningStrip
 public import LeanNext.OrbitRoot
 public import LeanNext.PairAggregate
 public import LeanNext.PairBlockers
@@ -35,8 +40,19 @@ public import LeanNext.ProtectedPairs
 public import LeanNext.ReducedPairs
 public import LeanNext.SinglePair
 public import LeanNext.SpecialRoot
+public import LeanNext.StarEarly
+public import LeanNext.StarInterval
 public import LeanNext.StarLeaves
+public import LeanNext.StarMixed
+public import LeanNext.StarNegative
 public import LeanNext.StarNumerics
+public import LeanNext.StarPositive
+public import LeanNext.StarRanges
+public import LeanNext.StarSaturated
+public import LeanNext.StarSieve
+public import LeanNext.StarSix
+public import LeanNext.StarUniform
+public import LeanNext.StarWidths
 public import LeanNext.TriangleAbsent
 public import LeanNext.TriangleBridge
 public import LeanNext.TriangleCheck
@@ -47,8 +63,13 @@ public import LeanNext.TrianglePresent
 public import LeanNext.TripleCore
 public import LeanNext.TripleEnd
 public import LeanNext.Twelve
+public import LeanNext.UnequalAdaptive
+public import LeanNext.UnequalCentre
 public import LeanNext.UnequalEnd
 public import LeanNext.UnequalGap
 public import LeanNext.UnequalHigh
 public import LeanNext.UnequalOpenings
+public import LeanNext.UnequalSlope
+public import LeanNext.UnequalSmallStart
+public import LeanNext.UnequalStrip
 public import LeanNext.UnsplitRank

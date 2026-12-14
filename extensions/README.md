@@ -21,11 +21,15 @@ In particular, `HeightConclusion.height` proves $h\le 1+\lfloor n/2\rfloor$ in a
 
 Any two two-element sets in the family intersect. If the family contains two or more such sets, they either share a centre or include the three edges of a triangle. In the triangle case every member contains at least two of the three vertices. [`TriangleBridge.bound`](LeanNext/TriangleBridge.lean), applied with [`PairBridge.triangle_test`](LeanNext/PairBridge.lean), proves the upper bound for this case at every $n\ge22$. Up to 51 the proof subtracts a correction determined by the presence or absence of a long interval. The correction uses the checked inequalities in [`TriangleCheck`](LeanNext/TriangleCheck.lean). From 52 onwards the progression count suffices.
 
-For $22\le n\le299$, [`PairBridge.pairCase`](LeanNext/PairBridge.lean) reduces $k=2$ to a numerical condition on stars. This condition, `StarChecks`, is still a hypothesis. For $k=3$, [`UnequalGap.large_graph`](LeanNext/UnequalGap.lean) applies for $220\le n\le299$ and $5h\ge2n$ when the number of rows counted by `avoidRows` exceeds `UnequalHigh.lowBound n`. [`UnequalOpenings.Frame.broad`](LeanNext/UnequalOpenings.lean) covers the same range under the stated frame hypotheses and $25(p+b+h)\ge34n$.
+For $176\le n\le299$, [`StarUniform.pairCase`](LeanNext/StarUniform.lean) proves the full $k=2$ estimate, with the height cap supplied by `HeightConclusion.height`. In the star case the proof first handles small $h$ and then bounds the costs of progressions through the centre. A finite price table inside Lean covers each remaining $n$. The reflection argument gives both orientations. [`StarUniform.preliminary`](LeanNext/StarUniform.lean) puts these estimates together.
+
+For $22\le n\le175$, [`StarSix.indexed`](LeanNext/StarSix.lean) isolates the arithmetic still needed for stars in its `Residual` hypothesis. [`StarNegative`](LeanNext/StarNegative.lean) and [`StarWidths`](LeanNext/StarWidths.lean) develop the bounds for the two signs. The file [`StarInterval`](LeanNext/StarInterval.lean) proves the primitive-pair estimates for intervals.
+
+For $k=3$, [`UnequalSlope.bound`](LeanNext/UnequalSlope.lean) proves the upper bound when $260\le n\le299$, $5h\ge2n$, and the point $c$ attaining $h$ satisfies $5(c-1)\ge n$ and $5(n-c)\ge n$. [`UnequalGap.large_graph`](LeanNext/UnequalGap.lean) applies for $220\le n\le299$ and $5h\ge2n$ when the number of rows counted by `avoidRows` exceeds `UnequalHigh.lowBound n`. [`UnequalOpenings.Frame.broad`](LeanNext/UnequalOpenings.lean) covers the same range under the stated frame hypotheses and $25(p+b+h)\ge34n$.
 
 ### What remains in Lean
 
-[`PairBridge.indexed`](LeanNext/PairBridge.lean) states the indexed maximum for a fixed board in 22–299 given three inputs. These are the remaining arithmetic test for stars, [`MiddleBridge.Triples`](LeanNext/MiddleBridge.lean) for the remaining triple cases and [`MiddleBridge.Larger`](LeanNext/MiddleBridge.lean) for $k\ge4$. Verifying a case on a board does not by itself prove the maximum on that board. [`GridSpecial`](LeanNext/GridSpecial.lean) handles one subcase of root 166 on the 21-point board. The complete 21-point certificate still uses the [external checker](../docs/small.md).
+[`MiddleBridge.indexed`](LeanNext/MiddleBridge.lean) reduces the indexed maximum on a board in 22–299 to three estimates. The pair estimate is now available for 176–299. The other inputs are `MiddleBridge.Triples` for $k=3$ and `MiddleBridge.Larger` for $k\ge4$. Individual estimates can hold on a board while other cases on the same board still require proof. [`GridSpecial`](LeanNext/GridSpecial.lean) handles one subcase of root 166 on the 21-point board. The complete 21-point certificate still uses the [external checker](../docs/small.md).
 
 ## Replay
 
@@ -47,10 +51,10 @@ lake env lean -j1 -DautoImplicit=false -DwarningAsError=true AuditExtensions.lea
 lake env leanchecker --fresh --verbose LeanNext
 ```
 
-On 14 December 2026, the [axiom audit](AuditExtensions.lean) checked 1296 declarations in 52 modules. The only allowed dependencies on axioms were `propext`, `Classical.choice` and `Quot.sound`. The fresh kernel replay of `LeanNext` and its imports passed. Require exit status zero throughout and the following audit line.
+On 14 December 2026, the [axiom audit](AuditExtensions.lean) checked 1834 declarations in 73 modules. The only allowed dependencies on axioms were `propext`, `Classical.choice` and `Quot.sound`. The fresh kernel replay of `LeanNext` and its imports passed. Require exit status zero throughout and the following audit line.
 
 ```text
-Extensions passed. Checked 1296 declarations in 52 modules.
+Extensions passed. Checked 1834 declarations in 73 modules.
 ```
 
-The [source hashes](SHA256SUMS) correspond to the files used in that replay. The SHA-256 of the manifest itself is `bbd7243746a607ca981fa2f804acec480b5d36aff3c870ee2683f3178eaa0fda`.
+The [source hashes](SHA256SUMS) correspond to the files used in that replay. The SHA-256 of the manifest itself is `25dd9fe6deccc39e1af2f2206e4c27bd895cb48a80865606e0d17921687b20a9`.

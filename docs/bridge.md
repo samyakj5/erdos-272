@@ -19,4 +19,4 @@ All 49 supplementary modules compiled and imported together. The axiom audit pas
 
 ## Further reductions
 
-The [additional Lean results](../extensions/README.md) establish the height estimate and handle families containing a triangle of two-element sets. For a given board in 22–299, [`PairBridge.indexed`](../extensions/LeanNext/PairBridge.lean) gives the indexed statement conditional on the star arithmetic, the remaining triple cases and the tests for second minimum at least four.
+The [additional Lean results](../extensions/README.md) supply the pair input to [`MiddleBridge.indexed`](../extensions/LeanNext/MiddleBridge.lean) for 176–299 using [`StarUniform.pairCase`](../extensions/LeanNext/StarUniform.lean). On smaller boards in 22–175, [`StarSix.indexed`](../extensions/LeanNext/StarSix.lean) retains a residual star test. Both routes need the remaining triples and the cases with second minimum at least four.

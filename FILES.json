@@ -102432,8 +102432,8 @@
    null
   ],
   "docs/bridge.md": [
-   "ef276d544ad9d814a152185bf794091fa05ebb259b3f4ac0896213786f3ba3da",
-   2579,
+   "6a7b5f701eca0d5f958fc342be62807d9c858d44149a5b03f38dde01ff95b748",
+   2638,
    null
   ],
   "docs/endpoints.md": [
@@ -102507,8 +102507,8 @@
    null
   ],
   "docs/status.md": [
-   "21cc14c010eefddc9da3c576c3a631fbc337d8dd332e27694c70a26f7300d502",
-   3213,
+   "dac87f80f92be9f485f8af462fd1cc3e6dc81e3c660f5b309fe4c4095e169999",
+   3203,
    null
   ],
   "docs/upper-70-149.md": [
@@ -102542,13 +102542,28 @@
    null
   ],
   "extensions/AuditExtensions.lean": [
-   "5e921777ccd052391bef30e24493995d95687e72848b328c33441ab1eb69b216",
+   "555bef45487f18474626e89a45a1dfb887ea554e159b6d36a8f6b9ee06625237",
    1115,
    null
   ],
   "extensions/LeanNext.lean": [
-   "3c80abedf9a8f61fb3c0e553dcb0b4712759f349096633a7f5eba3ce4259ba31",
-   1859,
+   "d3c4c2217c9f66246a1cbda3b2a3c6353cc517189ea1b19aeb83176ce87ea854",
+   2607,
+   null
+  ],
+  "extensions/LeanNext/ADCoreDeficit.lean": [
+   "1e1150ec93a55de21c1901c7a8360dce8ee8b1fb7fbea6c922857cd7dfa6a97e",
+   7693,
+   null
+  ],
+  "extensions/LeanNext/AdaptiveBase.lean": [
+   "59051f18178cd12ec8252da581825cf6dbffbe779df9bcbdec1816199a5bb739",
+   3039,
+   null
+  ],
+  "extensions/LeanNext/AdaptiveStart.lean": [
+   "601988e0250f8f55b6565a08d194f5934181bdce583cd927a902c5710c9db6f1",
+   5271,
    null
   ],
   "extensions/LeanNext/AvoidanceHeight.lean": [
@@ -102641,9 +102656,19 @@
    16716,
    null
   ],
+  "extensions/LeanNext/OpeningPure.lean": [
+   "d82d1bcbec8ff16905823f3846a1309869381526ad5d68cd7ff07b927a4aa8ae",
+   6706,
+   null
+  ],
   "extensions/LeanNext/OpeningRectangle.lean": [
    "8b9e039f781a7f32c9fa08a709c7144cd4dc448e592f4eff09e04a787d5258e8",
    4059,
+   null
+  ],
+  "extensions/LeanNext/OpeningStrip.lean": [
+   "d4c2bd61204cc6ac34ce41cefde55e9c3af421cb2b26835bb3d1ac4bf15ad90e",
+   9889,
    null
   ],
   "extensions/LeanNext/OrbitRoot.lean": [
@@ -102726,14 +102751,69 @@
    10893,
    null
   ],
+  "extensions/LeanNext/StarEarly.lean": [
+   "b78a8b98746d1c5f1cdd8ed1afaf5a76733dba4b4751555e8a27b58ce736068f",
+   16330,
+   null
+  ],
+  "extensions/LeanNext/StarInterval.lean": [
+   "75d2942195cc04ac1e2ef60fb4b46f825eaad0a8af4194b1d279d56ef2bf5eaa",
+   11351,
+   null
+  ],
   "extensions/LeanNext/StarLeaves.lean": [
    "c0d84d48af231c9bae29d7ee70f4b399336bae596e96d63170be5b41b8d86f4f",
    13349,
    null
   ],
+  "extensions/LeanNext/StarMixed.lean": [
+   "fb2030ab28a42fec5c5a9ad687b6ed6e8ca6a04b2c16f9cfd33e197b2aa994a8",
+   11351,
+   null
+  ],
+  "extensions/LeanNext/StarNegative.lean": [
+   "08eddf031ba4dd69c58949c9733334d074363385091ca9cc156d286dfb2b4493",
+   18357,
+   null
+  ],
   "extensions/LeanNext/StarNumerics.lean": [
    "e5a464c7a8c8e04a2673c63540cbc360424d79d76a52a61384f7804ff645ba3c",
    5436,
+   null
+  ],
+  "extensions/LeanNext/StarPositive.lean": [
+   "668a64ad61e64c0f1aa4e499d61d6a009fe004887cbf8ce3527b496dbca3ad95",
+   9823,
+   null
+  ],
+  "extensions/LeanNext/StarRanges.lean": [
+   "ba63ada01513d9452fc70cba1981fb59f383075ad66ca1c76d4ee3afa5f6fc61",
+   7518,
+   null
+  ],
+  "extensions/LeanNext/StarSaturated.lean": [
+   "03a0c85999b8f73da6c9838ada17010f04513f40255579cea4a873d272310753",
+   6488,
+   null
+  ],
+  "extensions/LeanNext/StarSieve.lean": [
+   "5377e415631f871dbecfe9aa10b8824d38ce229e3a1401083c742faae0fc0c4f",
+   14757,
+   null
+  ],
+  "extensions/LeanNext/StarSix.lean": [
+   "ca84bae8371169a15871127057047858a8db853f1132cb4d176aeaf02fdef475",
+   11620,
+   null
+  ],
+  "extensions/LeanNext/StarUniform.lean": [
+   "6ceca293182a06ae4cadac7e0c82a1e909fb74ac16e1b41ff8d6c2de70818a43",
+   11228,
+   null
+  ],
+  "extensions/LeanNext/StarWidths.lean": [
+   "3c8b3bd9b0f8ab6aee15950d035d0f2fcb77ede3ad55c22832fed30493c19ada",
+   12249,
    null
   ],
   "extensions/LeanNext/TriangleAbsent.lean": [
@@ -102786,6 +102866,16 @@
    7065,
    null
   ],
+  "extensions/LeanNext/UnequalAdaptive.lean": [
+   "c5515540818cd879f0081d727afea706d8936fb8521c2ca3f901d379c4956933",
+   13735,
+   null
+  ],
+  "extensions/LeanNext/UnequalCentre.lean": [
+   "5933ecfa564fffaddc90bfbf92188f0d2407bb261387c2267cdd087902edd261",
+   11744,
+   null
+  ],
   "extensions/LeanNext/UnequalEnd.lean": [
    "9aea27b014b9771c20473c5e9ad05e8eececcc03e3147fc1fa0789de2480c787",
    11368,
@@ -102806,19 +102896,34 @@
    16641,
    null
   ],
+  "extensions/LeanNext/UnequalSlope.lean": [
+   "43cc0f3a471e064f38554670884219da89beef26fcbd5dcfd6e2f4aa7779aee3",
+   13396,
+   null
+  ],
+  "extensions/LeanNext/UnequalSmallStart.lean": [
+   "721b2b46e8e18bc5be37b8ded765d690a7aa5cb304923f95eba1c9da78cd5055",
+   6323,
+   null
+  ],
+  "extensions/LeanNext/UnequalStrip.lean": [
+   "8a4ec3a9e7c11b398c4a0057f7756ede630ee350bd796ec54cde844b20dcf762",
+   11835,
+   null
+  ],
   "extensions/LeanNext/UnsplitRank.lean": [
    "3e6fc87e01fc2a5f40cbf752eb3c3460d7735f3a8e2d645c3127328f25e47539",
    16905,
    null
   ],
   "extensions/README.md": [
-   "84ad5800791915b1fc4b8b759ae05aae65bb4919952bb551ada587ff086afc65",
-   4918,
+   "ba5c633216044eef815118f8ed0f1238cc542f3e2602778003d77a8c1b995bd7",
+   5732,
    null
   ],
   "extensions/SHA256SUMS": [
-   "bbd7243746a607ca981fa2f804acec480b5d36aff3c870ee2683f3178eaa0fda",
-   4982,
+   "25dd9fe6deccc39e1af2f2206e4c27bd895cb48a80865606e0d17921687b20a9",
+   6927,
    null
   ],
   "paper/Erdos-272.pdf": [
