@@ -1,0 +1,22 @@
+PASS 45 0 9 {'checks': 7, 'nominal': 3, 'raw': 1} None 0.002
+PASS 45 0 10 {'checks': 11, 'nominal': 3, 'raw': 3} None 0.004
+PASS 45 0 11 {'checks': 19, 'nominal': 4, 'raw': 6} None 0.008
+PASS 45 0 12 {'checks': 31, 'nominal': 6, 'raw': 10} None 0.014
+PASS 45 0 13 {'checks': 39, 'nominal': 4, 'raw': 16} None 0.023
+PASS 45 0 14 {'checks': 41, 'nominal': 4, 'raw': 17} None 0.027
+PASS 45 0 15 {'checks': 49, 'nominal': 6, 'angle': 1, 'raw': 17, 'root': 1} None 0.048
+PASS 45 0 16 {'checks': 71, 'nominal': 4, 'angle': 3, 'calls': 1, 'witness': 1, 'raw': 28} None 0.08
+part 45 0 17 100 (0, 33, 34, 67) {'checks': 100, 'nominal': 4, 'calls': 7, 'witness': 7, 'angle': 4, 'raw': 33, 'root': 1} 0.29
+PASS 45 0 17 {'checks': 101, 'nominal': 4, 'calls': 7, 'witness': 7, 'angle': 4, 'raw': 35, 'root': 1} None 0.287
+PASS 45 0 18 {'checks': 93, 'nominal': 5, 'calls': 9, 'witness': 9, 'angle': 2, 'raw': 30, 'root': 1} None 0.422
+part 45 0 19 100 (0, 72, 73, 145) {'checks': 100, 'calls': 19, 'witness': 19, 'angle': 6, 'root': 5, 'raw': 19} 1.03
+PASS 45 0 19 {'checks': 113, 'calls': 19, 'witness': 19, 'angle': 6, 'root': 6, 'raw': 26} None 1.039
+part 45 0 20 100 (75, 112, 0, 55) {'checks': 100, 'nominal': 5, 'calls': 18, 'witness': 18, 'angle': 7, 'raw': 18, 'root': 1} 1.36
+PASS 45 0 20 {'checks': 145, 'nominal': 5, 'calls': 18, 'witness': 18, 'angle': 7, 'raw': 39, 'root': 4} None 1.384
+part 45 0 21 100 (133, 151, 57, 75) {'checks': 100, 'calls': 24, 'witness': 24, 'angle': 5, 'raw': 17, 'root': 1} 1.81
+PASS 45 0 21 {'checks': 123, 'calls': 25, 'witness': 25, 'angle': 9, 'raw': 25, 'root': 3} None 2.09
+part 45 0 22 100 (145, 153, 29, 57) {'checks': 100, 'calls': 22, 'witness': 22, 'angle': 8, 'root': 2, 'raw': 15} 1.75
+PASS 45 0 22 {'checks': 159, 'calls': 23, 'witness': 23, 'angle': 12, 'root': 5, 'raw': 40} None 2.055
+part 45 0 23 100 (39, 76, 193, 230) {'checks': 100, 'calls': 28, 'witness': 28, 'angle': 6, 'raw': 13, 'root': 1} 2.15
+PASS 45 0 23 {'checks': 161, 'calls': 29, 'witness': 29, 'angle': 10, 'raw': 39, 'root': 3} None 2.467
+total 45 0 9 23 0 9.95

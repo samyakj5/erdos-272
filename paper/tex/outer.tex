@@ -1,0 +1,108 @@
+\section{The two formal ranges}\label{sec:outer}
+The outer ranges use a different form of evidence from the middle
+calculation. We give the exact interface so that the conventions used
+for families and progressions can be checked directly.
+
+\begin{proposition}\label{prop:outer}
+For $1\le n\le20$ and for $n\ge300$, the maximum is $B(n)$.
+\end{proposition}
+
+The three formal statements are
+\texttt{erdos\_272\_to\_19},\allowbreak{} \texttt{erdos\_272\_twenty} and\allowbreak{}
+\texttt{erdos\_272\_300}, in the namespace
+\texttt{Conjectures.Erdos272}. Their common mathematical content is that
+$B(n)$ is the greatest element of the set of natural numbers $t$ for
+which there is an injective map $A$ from the natural numbers below
+$t$ to finite sets of natural numbers satisfying
+\[
+\begin{aligned}
+ & A(i)\subseteq [n] &&(0\le i<t),\\
+ & A(i)\cap A(j)=\{a+ud:0\le u<r\}
+     &&(0\le i,j<t,\ i\ne j).
+\end{aligned}
+\]
+Here $u$ ranges over natural numbers and for each distinct pair
+of indices there must exist integers $a\ge0$, $d\ge1$ and $r\ge1$
+in the second line. Since $u=0$ occurs, containment forces $a\ge1$.
+Injectivity gives distinct sets, and enumerating any finite admissible
+family gives the reverse translation. There is no restriction on
+the intersection of a member with itself. In particular a family
+consisting only of the empty set is allowed in both formulations.
+The use of a greatest element includes attainment. Integer division
+in $(n+3)/4$ gives $\lceil n/4\rceil$. At $n=20$ the conclusion
+uses the numeral $195=B(20)$. These observations identify the
+three formal conclusions with the proposition.
+
+At $n=1$ the two possible subsets cannot occur together, so the
+maximum is one. The restriction $n\ge1$ matters. On an empty
+board the family $\{\varnothing\}$ would still give maximum
+one, whereas $\binom{0}{2}+\lceil 0/4\rceil=0$.
+
+\paragraph{Outline of the formal split.}
+The finite proofs use covers of candidate sets by classes of mutually
+incompatible sets. Section~\ref{sec:twentyone} explains the related
+external calculation at the next board size.
+For $n\ge300$, the final upper-bound proof first applies the previously
+proved estimate for $n\ge369$. In the remaining interval $300\le
+n\le368$ it disposes of families with a common point and families of
+size below two. For each point take the minimum size of a member
+avoiding it. Choose witnesses for the two largest minima $h\ge k$,
+using distinct points even in case of a tie. For $k\le7$ the proof
+tests $h\le2k$, and for $k=8$ it tests $h\le8$. For $k\ge9$ the formal
+proof first tightens the permitted values of $h$ under the counterexample
+hypothesis. The last split is
+\[
+ k=9,\qquad 10\le k\le15,\qquad 16\le k\le17,\qquad k\ge18 .
+\]
+The terminal inequalities for these ranges are assembled in
+\texttt{bound\_300} in \texttt{ThreeHundred.lean}. Combining the bound
+with the construction yields the greatest-element statement.
+
+\paragraph{Checking the formal evidence.}
+The three Lean files for these ranges are
+\texttt{FiniteNineteen.lean} for $1\le n\le19$,
+\texttt{Twenty.lean} for $n=20$ and \texttt{ThreeHundred.lean}
+for $n\ge300$. Their ranges cover the proposition by
+splitting $1\le n\le20$ into $1\le n\le19$ and $n=20$.
+In the combined source package \texttt{Outer.lean} joins these
+three conclusions to give \texttt{erdos\_272\_outer\_20\_300}.
+The sources use Lean 4.36.0 and Mathlib revision \texttt{fc4f59e5}.
+The file \texttt{Audit.lean} checks an explicit statement and
+tests the axiom dependencies of the individual conclusions,
+the combined result and the translation below against the list
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+
+The script \texttt{verify.sh} first compares the definitions and
+builds the Lean library \texttt{Conjectures}. It then invokes
+\texttt{verify\_bridge.sh} to compile the translation and check
+the statements. This second script also
+requests a fresh kernel replay of \texttt{OuterBridge} and its
+imports. A complete replay requires success of this last step.
+The source trees and finite certificates are distributed separately
+from the typesetting files.
+
+\paragraph{Comparison with Formal Conjectures.}
+Problem~272 in Formal Conjectures at revision \texttt{dafc97c4}
+asks for the value of \texttt{maxArithInterCard} at every positive
+integer. This quantity is the supremum of the sizes of finite
+families of subsets of $[n]$ with progression intersections of
+positive length for distinct members. The answer field is open.
+In the separate adaptation we supply $B$ as the proposed answer.
+
+The progression predicate allows infinite length but requires
+the length to equal the cardinality of the set. Thus for distinct
+members the required length is finite and their intersection
+is nonempty. A zero step can then give only a singleton, which
+also has a representation with step one. Conversely a positive
+step gives exactly $r$ distinct terms in the display above.
+By the indexing argument the attainable cardinalities coincide
+in both formulations. They form a finite set since there are only
+finitely many families, and the empty family attains zero.
+The supremum is therefore the greatest element.
+
+In the adaptation, \texttt{statement\_equiv} in \texttt{Bridge.lean}
+proves for any $n$ and proposed value $m$ that
+$\texttt{maxArithInterCard}(n)=m$ is equivalent to the indexed
+greatest-element statement at $m$. This equivalence also applies
+on $21\le n\le299$, where the three formal results above give
+no value.

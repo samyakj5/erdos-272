@@ -1,0 +1,102 @@
+\paragraph{One-label members avoiding the distinguished point.}
+For $n=61$, $k=6$, $h=7,8$ in the first alternative, the following
+table bounds the number of crooked members missing $c$ with just
+one point outside a progression.  It uses the actual losses $D'_b$
+at steps $b=2,\ldots,12$, measured on regular members of length
+at least six.  Thus the full allowance for a step is
+$M_b=\sum_{i\ge6}A_i(g_b)$ as in Section~\ref{lg:low-first}.
+Choose reference vectors
+\[
+ H_7=(9,6,5,4,4,2,1,0,0,0,0),\qquad
+ H_8=(15,9,7,6,5,2,1,0,0,0,0).
+\]
+These are parameters of the computation.  The vector we bound is
+$u_b=\max(D'_b,H_{h,b})$.  If $D'_b\ge f_b$ and
+$\sum_b D'_b\le s$, then
+\[
+   \sum_b u_b\le s+\sum_b(H_{h,b}-f_b)_+.
+\]
+In particular let $w$ bound the adjusted crooked count before
+the regular losses.  To test whether the count after losses
+can exceed $q$, take $s=w-q-1$.  Only the members avoiding
+$c$ use the new one-label bound.
+
+Take $L=h-1$.  Reflect the board if necessary to obtain
+$0\le c\le30$ in zero-based coordinates.  For each such $c$
+enumerate every progression $P$ of length at least $L$ and
+step $d$ and each label $y\notin P$
+for which $X=P\cup\{y\}$ is crooked and misses $c$.  Fix one
+representation for each actual such member.  For every step $b\ge2$
+and residue, form the grid intervals of length at least six which
+meet $X$ in a nonempty progression and which either contain $c$
+or have length at least $h$.  Count the intervals containing each
+given grid point and take the maximum $m_b(X)$ over the points and
+residues.  The actual regular members on this grid share a grid
+point if any are present, so $D'_b\ge M_b-m_b(X)$ whenever
+$X$ occurs.  The core steps $d$ and the regular steps $b$
+are at most twelve since the progressions have at least six
+terms.
+
+For each $d,y$ store the following two lists of vectors.
+The first consists of
+$\bigl(\max(H_{h,b},M_b-m_b(X))\bigr)_b$
+for the representations at $d,y$.  The second consists of the
+coordinatewise maxima for pairs of distinct such members meeting
+in a progression, with cores on the same residue modulo $d$.
+A pair needs at least $2L-2$ grid positions by the overlap bound
+of Section~\ref{lg:one}.  Drop dominated vectors, keeping the
+smaller, and drop sums exceeding $R$, where $R=63,80$ respectively.
+A smaller vector passes every coordinate and budget test passed
+by a larger one.  In forming the second list use all individual
+representations before removing dominated vectors from the
+first list.
+
+For any rectangular box $l\le u\le r$, a list may count one
+at budget $t\le R$ if some vector $x$ in it satisfies $x\le r$
+and $\sum_b\max(x_b,l_b)\le t$.  Indeed, for a retained copy
+the corresponding list contains some $x\le u$ even after
+the deletions above.  Then $\max(x,l)\le u$, so the test
+succeeds whenever $\sum_b u_b\le t$.  Thus these lists pay for
+the first and second retained copies in Section~\ref{lg:one}.
+At each $d$
+add the excess in \eqref{lg:extras}, or $C(j)$ for $d=1$, if any
+second copy is possible.  If only first copies are possible add
+zero at $d=1$ and $\max(3,\min(h,d-1))$ otherwise.  Indeed a given
+label now occurs at most once on each core residue.  The triangle
+of residue supports costs at most three excess copies.  With one
+common residue and one other core residue at most two labels need
+a second copy.  With two or more other core residues their one
+common label occurs on at most $\min(h,d-1)$ of them, using an
+avoider of that label.  Add nothing when neither copy is possible.
+
+The code \texttt{scalar61.cpp} starts with $l=H_h,r=M$.
+The vector of actual truncated losses lies in this box, since
+$H_{h,b}\le M_b$ and $D'_b\le M_b$.  Each split partitions the
+box into disjoint integer boxes.  After at most ten splits on
+each branch take maxima of the resulting bounds over the boxes
+and $c$.  Here are details to reproduce the choices.
+For each list admitted at $R$, take the coordinatewise minima of
+$\max(x,l)$ over the qualifying vectors.  For each $b$ and integer
+$l_b<i\le\min(r_b,R-\sum_j l_j+l_b)$ multiply $i-l_b$ by the
+number of these minima with coordinate $b$ at least $i$.
+Maximize the product, breaking ties by smaller $b$ then larger $i$.
+If positive, split into $u_b\ge i$ and $u_b<i$.  A box may also
+be skipped if its bounds at all budgets are already attained or
+exceeded by previous upper bounds.  This gives the tables in
+\texttt{scalar61.py}.
+The entry in column $i$ of the row starting at $t$ is the
+upper bound for budget $t+i$. A dash denotes a budget above
+the last tested value.
+\[
+\begin{array}{cc|rrrrrrrrr}
+h&t &0&1&2&3&4&5&6&7&8\\ \hline
+7&31&0&0&0&0&103&190&244&293&299\\
+7&40&316&335&353&399&428&437&447&453&476\\
+7&49&504&538&552&582&611&633&664&682&695\\
+7&58&702&740&784&853&928&964&-&-&-\\ \hline
+8&45&0&0&0&0&0&35&64&77&148\\
+8&54&156&156&170&229&229&237&249&271&284\\
+8&63&331&361&372&380&380&382&382&386&386\\
+8&72&388&402&442&453&473&509&551&617&672\\
+\end{array}
+\]

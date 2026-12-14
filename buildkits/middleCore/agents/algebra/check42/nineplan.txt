@@ -1,0 +1,296 @@
+1 91 9 91 structure beam80.py --boost --simple 91
+2 91 9 92,93 structure second80.py --boost --simple 91
+3 91 10 101,102,103 structure walk80.py --boost --simple 91
+4 91 9 101,102,103 vault tall80.py --simple --boost --gap 91 9 101 102 103
+5 92 9 91 structure beam80.py --boost --simple 92
+6 92 9 92,93 structure second80.py --boost --simple 92
+7 92 10 101,102,103 structure walk80.py --boost --simple 92
+8 92 9 101,102,103 vault tall80.py --simple --boost --gap 92 9 101 102 103
+9 93 9 91 structure beam80.py --boost --simple 93
+10 93 9 92,93 structure second80.py --boost --simple 93
+11 93 10 101,102,103 structure walk80.py --boost --simple 93
+12 93 9 101,102,103 vault tall80.py --simple --boost --gap 93 9 101 102 103
+13 94 9 91 structure beam80.py --boost --simple 94
+14 94 9 92,93 structure second80.py --boost --simple 94
+15 94 10 101,102,103 structure walk80.py --boost --simple 94
+16 94 9 101,102,103 vault tall80.py --simple --boost --gap 94 9 101 102 103
+17 95 9 91 structure beam80.py --boost --simple 95
+18 95 9 92,93 structure second80.py --boost --simple 95
+19 95 10 101,102,103 structure walk80.py --boost --simple 95
+20 95 9 101,102,103 vault tall80.py --simple --boost --gap 95 9 101 102 103
+21 96 9 91 structure beam80.py --boost --simple 96
+22 96 9 92,93 structure second80.py --boost --simple 96
+23 96 10 101,102,103 structure walk80.py --boost --simple 96
+24 96 9 101,102,103 vault tall80.py --simple --boost --gap 96 9 101 102 103
+25 97 9 91 structure arch2.py --boost --simple 97
+26 97 9 92,93 structure second80.py --boost --simple 97
+27 97 10 101,102,103 structure walk80.py --boost --simple 97
+28 97 9 101,102,103 vault tall80.py --simple --boost --gap 97 9 101 102 103
+29 98 9 91 structure beam80.py --boost --simple 98
+30 98 9 92,93 structure second80.py --boost --simple 98
+31 98 10 101,102,103 structure walk80.py --boost --simple 98
+32 98 9 101,102,103 vault tall80.py --simple --boost --gap 98 9 101 102 103
+33 99 9 91 structure arches.py --boost --simple 99
+34 99 9 92,93 structure second80.py --boost --simple 99
+35 99 10 101,102,103 structure walk80.py --boost --simple 99
+36 99 9 101,102,103 vault tall80.py --simple --boost --gap 99 9 101 102 103
+37 100 9 91 structure arch3.py --boost --simple 100
+38 100 9 92,93 structure second80.py --boost --simple 100
+39 100 10 101,102,103 structure walk80.py --boost --simple 100
+40 100 9 101,102,103 vault tall80.py --simple --boost --gap 100 9 101 102 103
+41 101 9 91 structure arch10.py --boost --simple 101
+42 101 9 92,93 structure second80.py --boost --simple 101
+43 101 10 101,102,103 structure walk80.py --boost --simple 101
+44 101 9 101,102,103 vault tall80.py --simple --boost --gap 101 9 101 102 103
+45 102 9 91 structure arch3.py --boost --simple 102
+46 102 9 92,93 structure second80.py --boost --simple 102
+47 102 10 101,102,103 structure walk80.py --boost --simple 102
+48 102 9 101,102,103 vault tall80.py --simple --boost --gap 102 9 101 102 103
+49 103 9 91 structure arch10.py --boost --simple 103
+50 103 9 92,93 structure second80.py --boost --simple 103
+51 103 10 101,102,103 structure walk80.py --boost --simple 103
+52 103 9 101,102,103 vault tall80.py --simple --boost --gap 103 9 101 102 103
+53 104 9 91 structure arches.py --boost --simple 104
+54 104 9 92,93 structure second80.py --boost --simple 104
+55 104 10 101,102,103 structure walk80.py --boost --simple 104
+56 104 9 101,102,103 vault tall80.py --simple --boost --gap 104 9 101 102 103
+57 105 9 91 structure arch4.py --boost --simple 105
+58 105 9 92,93 structure second80.py --boost --simple 105
+59 105 10 101,102,103 structure walk80.py --boost --simple 105
+60 105 9 101,102,103 vault tall80.py --simple --boost --gap 105 9 101 102 103
+61 106 9 91 structure arch10.py --boost --simple 106
+62 106 9 92,93 structure second80.py --boost --simple 106
+63 106 10 101,102,103 structure walk80.py --boost --simple 106
+64 106 9 101,102,103 vault tall80.py --simple --boost --gap 106 9 101 102 103
+65 107 9 91 structure arch4.py --boost --simple 107
+66 107 9 92,93 structure second80.py --boost --simple 107
+67 107 10 101,102,103 structure walk80.py --boost --simple 107
+68 107 9 101,102,103 vault tall80.py --simple --boost --gap 107 9 101 102 103
+69 108 9 91 structure arches.py --boost --simple 108
+70 108 9 92,93 structure second80.py --boost --simple 108
+71 108 10 101,102,103 structure walk80.py --boost --simple 108
+72 108 9 101,102,103 vault tall80.py --simple --boost --gap 108 9 101 102 103
+73 109 9 91 structure arch10.py --boost --simple 109
+74 109 9 92,93 structure second80.py --boost --simple 109
+75 109 10 101,102,103 structure walk80.py --boost --simple 109
+76 109 9 101,102,103 vault tall80.py --simple --boost --gap 109 9 101 102 103
+77 110 9 91 structure arches.py --boost --simple 110
+78 110 9 92,93 structure second80.py --boost --simple 110
+79 110 10 101,102,103 structure walk80.py --boost --simple 110
+80 110 9 101,102,103 vault tall80.py --simple --boost --gap 110 9 101 102 103
+81 111 9 91 structure arch2.py --boost --simple 111
+82 111 9 92,93 structure second80.py --boost --simple 111
+83 111 10 101,102,103 structure walk80.py --boost --simple 111
+84 111 9 101,102,103 vault tall80.py --simple --boost --gap 111 9 101 102 103
+85 112 9 91 structure arches.py --boost --simple 112
+86 112 9 92,93 structure second80.py --boost --simple 112
+87 112 10 101,102,103 structure walk80.py --boost --simple 112
+88 112 9 101,102,103 vault tall80.py --simple --boost --gap 112 9 101 102 103
+89 113 9 91 structure arch10.py --boost --simple 113
+90 113 9 92,93 structure second80.py --boost --simple 113
+91 113 10 101,102,103 structure walk80.py --boost --simple 113
+92 113 9 101,102,103 vault tall80.py --simple --boost --gap 113 9 101 102 103
+93 114 9 91 structure arches.py --boost --simple 114
+94 114 9 92,93 structure second80.py --boost --simple 114
+95 114 10 101,102,103 structure walk80.py --boost --simple 114
+96 114 9 101,102,103 vault tall80.py --simple --boost --gap 114 9 101 102 103
+97 115 9 91 structure arch10.py --boost --simple 115
+98 115 9 92,93 structure second80.py --boost --simple 115
+99 115 10 101,102,103 structure walk80.py --boost --simple 115
+100 115 9 101,102,103 vault tall80.py --simple --boost --gap 115 9 101 102 103
+101 116 9 91 structure arches.py --boost --simple 116
+102 116 9 92,93 structure second80.py --boost --simple 116
+103 116 10 101,102,103 structure walk80.py --boost --simple 116
+104 116 9 101,102,103 vault tall80.py --simple --boost --gap 116 9 101 102 103
+105 117 9 91 structure beam80.py --boost --simple 117
+106 117 9 92,93 structure second80.py --boost --simple 117
+107 117 10 101,102,103 structure walk80.py --boost --simple 117
+108 117 9 101,102,103 vault tall80.py --simple --boost --gap 117 9 101 102 103
+109 118 9 91 structure beam80.py --boost --simple 118
+110 118 9 92,93 structure second80.py --boost --simple 118
+111 118 10 101,102,103 structure walk80.py --boost --simple 118
+112 118 9 101,102,103 vault tall80.py --simple --boost --gap 118 9 101 102 103
+113 119 9 91 structure beam80.py --boost --simple 119
+114 119 9 92,93 structure second80.py --boost --simple 119
+115 119 10 101,102,103 structure walk80.py --boost --simple 119
+116 119 9 101,102,103 vault tall80.py --simple --boost --gap 119 9 101 102 103
+117 120 9 91 structure lodge9.py --boost 120
+118 120 9 92,93 structure b29.py --boost 120
+119 120 10 101,102,103 structure corridor.py --boost 120
+120 120 9 101 vault tower.py --simple --boost --gap 120
+121 120 9 102 vault crest.py --simple --boost --gap 120 120 2
+122 120 9 103 vault crest.py --simple --boost --gap 120 120 3
+123 121 9 91 structure beam2.py --boost 121
+124 121 9 92,93 structure b29.py --boost 121
+125 121 10 101,102,103 structure corridor.py --boost 121
+126 121 9 101 vault apex9.py --simple --boost --gap 121
+127 121 9 102 vault crest.py --simple --boost --gap 121 121 2
+128 121 9 103 vault crest.py --simple --boost --gap 121 121 3
+129 122 9 91 structure alpine9.py --boost 122
+130 122 9 92,93 structure b29.py --boost 122
+131 122 10 101,102,103 structure corridor.py --boost 122
+132 122 9 101 vault tower.py --simple --boost --gap 122
+133 122 9 102 vault crest.py --simple --boost --gap 122 122 2
+134 122 9 103 vault crest.py --simple --boost --gap 122 122 3
+135 123 9 91 structure crest9.py --boost 123
+136 123 9 92,93 structure b29.py --boost 123
+137 123 10 101,102,103 structure corridor.py --boost 123
+138 123 9 101 vault tower.py --simple --boost --gap 123
+139 123 9 102 vault crest.py --simple --boost --gap 123 123 2
+140 123 9 103 vault crest.py --simple --boost --gap 123 123 3
+141 124 9 91 structure ridge9.py --boost 124
+142 124 9 92,93 structure b29.py --boost 124
+143 124 10 101,102,103 structure corridor.py --boost 124
+144 124 9 101 vault tower.py --simple --boost --gap 124
+145 124 9 102 vault crest.py --simple --boost --gap 124 124 2
+146 124 9 103 vault crest.py --simple --boost --gap 124 124 3
+147 125 9 91 structure ridge9.py --boost 125
+148 125 9 92,93 structure b29.py --boost 125
+149 125 10 101,102,103 structure corridor.py --boost 125
+150 125 9 101 vault tower.py --simple --boost --gap 125
+151 125 9 102 vault crest.py --simple --boost --gap 125 125 2
+152 125 9 103 vault crest.py --simple --boost --gap 125 125 3
+153 126 9 91 structure lodge9.py --boost 126
+154 126 9 92,93 structure b29.py --boost 126
+155 126 10 101,102,103 structure corridor.py --boost 126
+156 126 9 101 vault tower.py --simple --boost --gap 126
+157 126 9 102 vault crest.py --simple --boost --gap 126 126 2
+158 126 9 103 vault crest.py --simple --boost --gap 126 126 3
+159 127 9 91 structure crest9.py --boost 127
+160 127 9 92,93 structure b29.py --boost 127
+161 127 10 101,102,103 structure corridor.py --boost 127
+162 127 9 101 vault tower.py --simple --boost --gap 127
+163 127 9 102 vault crest.py --simple --boost --gap 127 127 2
+164 127 9 103 vault crest.py --simple --boost --gap 127 127 3
+165 128 9 91 structure ridge9.py --boost 128
+166 128 9 92,93 structure b29.py --boost 128
+167 128 10 101,102,103 structure corridor.py --boost 128
+168 128 9 101 vault tower.py --simple --boost --gap 128
+169 128 9 102 vault crest.py --simple --boost --gap 128 128 2
+170 128 9 103 vault crest.py --simple --boost --gap 128 128 3
+171 129 9 91 structure bluff9.py --boost 129
+172 129 9 92,93 structure b29.py --boost 129
+173 129 10 101,102,103 structure corridor.py --boost 129
+174 129 9 101 vault tower.py --simple --boost --gap 129
+175 129 9 102 vault crest.py --simple --boost --gap 129 129 2
+176 129 9 103 vault crest.py --simple --boost --gap 129 129 3
+177 130 9 91 structure ridge9.py --boost 130
+178 130 9 92,93 structure b29.py --boost 130
+179 130 10 101,102,103 structure corridor.py --boost 130
+180 130 9 101 vault tower.py --simple --boost --gap 130
+181 130 9 102 vault crest.py --simple --boost --gap 130 130 2
+182 130 9 103 vault crest.py --simple --boost --gap 130 130 3
+183 131 9 91 structure bluff9.py --boost 131
+184 131 9 92,93 structure b29.py --boost 131
+185 131 10 101,102,103 structure corridor.py --boost 131
+186 131 9 101 vault tower.py --simple --boost --gap 131
+187 131 9 102 vault crest.py --simple --boost --gap 131 131 2
+188 131 9 103 vault crest.py --simple --boost --gap 131 131 3
+189 132 9 91 structure lodge9.py --boost 132
+190 132 9 92,93 structure b29.py --boost 132
+191 132 10 101,102,103 structure corridor.py --boost 132
+192 132 9 101 vault tower.py --simple --boost --gap 132
+193 132 9 102 vault crest.py --simple --boost --gap 132 132 2
+194 132 9 103 vault crest.py --simple --boost --gap 132 132 3
+195 133 9 91 structure crest9.py --boost 133
+196 133 9 92,93 structure b29.py --boost 133
+197 133 10 101,102,103 structure walk.py --boost 133
+198 133 9 101 vault tower.py --simple --boost --gap 133
+199 133 9 102 vault crest.py --simple --boost --gap 133 133 2
+200 133 9 103 vault crest.py --simple --boost --gap 133 133 3
+201 134 9 91 structure ridge9.py --boost 134
+202 134 9 92,93 structure b29.py --boost 134
+203 134 10 101,102,103 structure corridor.py --boost 134
+204 134 9 101 vault tower.py --simple --boost --gap 134
+205 134 9 102 vault crest.py --simple --boost --gap 134 134 2
+206 134 9 103 vault crest.py --simple --boost --gap 134 134 3
+207 135 9 91 structure ridge9.py --boost 135
+208 135 9 92,93 structure b29.py --boost 135
+209 135 10 101,102,103 structure corridor.py --boost 135
+210 135 9 101 vault tower.py --simple --boost --gap 135
+211 135 9 102 vault crest.py --simple --boost --gap 135 135 2
+212 135 9 103 vault crest.py --simple --boost --gap 135 135 3
+213 136 9 91 structure ridge9.py --boost 136
+214 136 9 92,93 structure b29.py --boost 136
+215 136 10 101,102,103 structure corridor.py --boost 136
+216 136 9 101 vault tower.py --simple --boost --gap 136
+217 136 9 102 vault crest.py --simple --boost --gap 136 136 2
+218 136 9 103 vault crest.py --simple --boost --gap 136 136 3
+219 137 9 91 structure ridge9.py --boost 137
+220 137 9 92,93 structure b29.py --boost 137
+221 137 10 101,102,103 structure walk.py --boost 137
+222 137 9 101 vault tower.py --simple --boost --gap 137
+223 137 9 102 vault crest.py --simple --boost --gap 137 137 2
+224 137 9 103 vault crest.py --simple --boost --gap 137 137 3
+225 138 9 91 structure lodge9.py --boost 138
+226 138 9 92,93 structure b29.py --boost 138
+227 138 10 101,102,103 structure walk.py --boost 138
+228 138 9 101 vault tower.py --simple --boost --gap 138
+229 138 9 102 vault crest.py --simple --boost --gap 138 138 2
+230 138 9 103 vault crest.py --simple --boost --gap 138 138 3
+231 139 9 91 structure ridge9.py --boost 139
+232 139 9 92,93 structure b29.py --boost 139
+233 139 10 101,102,103 structure walk.py --boost 139
+234 139 9 101 vault tower.py --simple --boost --gap 139
+235 139 9 102 vault crest.py --simple --boost --gap 139 139 2
+236 139 9 103 vault crest.py --simple --boost --gap 139 139 3
+237 140 9 91 structure lodge9.py --boost 140
+238 140 9 92,93 structure b29.py --boost 140
+239 140 10 101,102,103 structure walk.py --boost 140
+240 140 9 101 vault tower.py --simple --boost --gap 140
+241 140 9 102 vault crest.py --simple --boost --gap 140 140 2
+242 140 9 103 vault crest.py --simple --boost --gap 140 140 3
+243 141 9 91 structure ridge9.py --boost 141
+244 141 9 92,93 structure b29.py --boost 141
+245 141 10 101,102,103 structure walk.py --boost 141
+246 141 9 101 vault tower.py --simple --boost --gap 141
+247 141 9 102 vault crest.py --simple --boost --gap 141 141 2
+248 141 9 103 vault crest.py --simple --boost --gap 141 141 3
+249 142 9 91 structure lodge9.py --boost 142
+250 142 9 92,93 structure b29.py --boost 142
+251 142 10 101,102,103 structure walk.py --boost 142
+252 142 9 101 vault tower.py --simple --boost --gap 142
+253 142 9 102 vault crest.py --simple --boost --gap 142 142 2
+254 142 9 103 vault crest.py --simple --boost --gap 142 142 3
+255 143 9 91 structure lodge9.py --boost 143
+256 143 9 92,93 structure b29.py --boost 143
+257 143 10 101,102,103 structure walk.py --boost 143
+258 143 9 101 vault tower.py --simple --boost --gap 143
+259 143 9 102 vault crest.py --simple --boost --gap 143 143 2
+260 143 9 103 vault crest.py --simple --boost --gap 143 143 3
+261 144 9 91 structure lodge9.py --boost 144
+262 144 9 92,93 structure b29.py --boost 144
+263 144 10 101,102,103 structure corridor.py --boost 144
+264 144 9 101 vault tower.py --simple --boost --gap 144
+265 144 9 102 vault crest.py --simple --boost --gap 144 144 2
+266 144 9 103 vault crest.py --simple --boost --gap 144 144 3
+267 145 9 91 structure lodge9.py --boost 145
+268 145 9 92,93 structure b29.py --boost 145
+269 145 10 101,102,103 structure stride.py --boost 145
+270 145 9 101 vault tower.py --simple --boost --gap 145
+271 145 9 102 vault crest.py --simple --boost --gap 145 145 2
+272 145 9 103 vault crest.py --simple --boost --gap 145 145 3
+273 146 9 91 structure lodge9.py --boost 146
+274 146 9 92,93 structure b29.py --boost 146
+275 146 10 101,102,103 structure walk.py --boost 146
+276 146 9 101 vault tower.py --simple --boost --gap 146
+277 146 9 102 vault crest.py --simple --boost --gap 146 146 2
+278 146 9 103 vault crest.py --simple --boost --gap 146 146 3
+279 147 9 91 structure lodge9.py --boost 147
+280 147 9 92,93 structure b29.py --boost 147
+281 147 10 101,102,103 structure walk.py --boost 147
+282 147 9 101 vault tower.py --simple --boost --gap 147
+283 147 9 102 vault crest.py --simple --boost --gap 147 147 2
+284 147 9 103 vault crest.py --simple --boost --gap 147 147 3
+285 148 9 91 structure lodge9.py --boost 148
+286 148 9 92,93 structure b29.py --boost 148
+287 148 10 101,102,103 structure walk.py --boost 148
+288 148 9 101 vault tower.py --simple --boost --gap 148
+289 148 9 102 vault crest.py --simple --boost --gap 148 148 2
+290 148 9 103 vault crest.py --simple --boost --gap 148 148 3
+291 149 9 91 structure lodge9.py --boost 149
+292 149 9 92,93 structure b29.py --boost 149
+293 149 10 101,102,103 structure walk.py --boost 149
+294 149 9 101 vault tower.py --simple --boost --gap 149
+295 149 9 102 vault crest.py --simple --boost --gap 149 149 2
+296 149 9 103 vault crest.py --simple --boost --gap 149 149 3

@@ -1,0 +1,3 @@
+PASS 62 62 4 5 5 1 4855 29.453 {'boxes': 4855, 'descent': 985, 'split': 1935, 'field': 77, 'fern': 711, 'cloud56': 523, 'scarlet': 226, 'cloud45': 225, 'cloud': 18, 'peeled': 37, 'private': 16, 'parity': 93, 'loss': 8, 'hull': 1}
+FAIL 62 4 6 2 4124 (Geo(D=1457, lo=2, hi=2, lz=236, hz=236, le=46, he=46, la=9, ha=9), 1473, (747, 0, 'arcade'))
+Sweep 62 62 4 10 1 2 1 73.987

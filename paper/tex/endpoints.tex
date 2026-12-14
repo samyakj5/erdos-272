@@ -1,0 +1,38 @@
+These comparisons allow all minimum sizes, including two and three.
+At the next three endpoints repeat the calculation with the full
+reserve \(R'\). For every \(0\le c\le\lfloor(n-1)/2\rfloor\) and
+\(0\le p<n\) in zero-based coordinates, first use independent residues.
+Whenever the resulting margin is nonpositive also try the simultaneous
+residues of Section~\ref{mid:portico5}, retaining the larger margin.
+Reflection permits this restriction on \(c\) because all pivots
+are tested.
+
+Only \((n,H,c,p)=(48,8,10,25)\) still has a nonpositive margin,
+equal to \(-61\) quarters. Here every progression member of
+length \(2\le j\le5\) contains \(c,d\) and its hull contains \(p\).
+If \(i\) terms precede
+\(c\) and the step is \(u\), then \(iu\le10\) and
+\((j-1-i)u\ge15\), so \(25i\le10(j-1)\).
+Thus \(i=0\) or, only for \(j=4,5\), \(i=1\).
+For \(d>c\) there are at most
+\(1+2+3+4+2+3=15\) choices for its index in total, and for \(d<c\)
+there are at most two. The indices of \(c,d\) determine each
+progression. Replacing \(20\) by \(15\) in \(R'\) saves
+\(5(q-6)=75\) quarters, leaving \(14\).
+
+The calculation \texttt{endpoints.py} gives the following minima
+in quarters after this correction. The third column gives the
+reserve before the correction at the single pair above. The fifth
+column counts pairs tested with simultaneous residues.
+\[
+\begin{array}{c|c|r|r|r|r}
+ H & n & R' & \#(c,p)& \text{Simultaneous}&\text{Minimum}\\ \hline
+ 7&37&2\,424&703&56&1\\
+ 8&48&4\,095&1\,152&136&2\\
+ 9&59&6\,380&1\,770&44&38
+\end{array}
+\]
+Together with the preceding ranges this covers all minimum sizes
+through \(n=37,48,59\) for \(h\ge7,8,9\), respectively.
+For \(s=6\), Proposition~\ref{prop:penthouse5} itself also applies
+through \(n=39,49\) for \(h\ge7,8\), respectively.

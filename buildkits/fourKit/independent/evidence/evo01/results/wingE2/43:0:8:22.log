@@ -1,0 +1,23 @@
+PASS 43 0 8 {'checks': 9, 'nominal': 3, 'raw': 2} None 0.005
+PASS 43 0 9 {'checks': 17, 'nominal': 3, 'raw': 6} None 0.012
+PASS 43 0 10 {'checks': 29, 'nominal': 6, 'raw': 9} None 0.019
+PASS 43 0 11 {'checks': 37, 'nominal': 6, 'raw': 13} None 0.034
+PASS 43 0 12 {'checks': 35, 'nominal': 6, 'raw': 12} None 0.031
+PASS 43 0 13 {'checks': 69, 'nominal': 5, 'calls': 2, 'witness': 2, 'raw': 28} None 0.116
+PASS 43 0 14 {'checks': 77, 'nominal': 5, 'calls': 3, 'witness': 3, 'raw': 30, 'angle': 1} None 0.244
+PASS 43 0 15 {'checks': 91, 'nominal': 4, 'calls': 10, 'witness': 10, 'raw': 31, 'angle': 1} None 0.682
+part 43 0 16 100 (0, 36, 37, 73) {'checks': 100, 'nominal': 4, 'calls': 13, 'witness': 13, 'raw': 30, 'angle': 2} 0.94
+PASS 43 0 16 {'checks': 101, 'nominal': 4, 'calls': 13, 'witness': 13, 'raw': 32, 'angle': 2} None 0.942
+part 43 0 17 100 (39, 57, 210, 265) {'checks': 100, 'calls': 22, 'witness': 22, 'raw': 21, 'angle': 5} 1.82
+PASS 43 0 17 {'checks': 139, 'calls': 22, 'witness': 22, 'raw': 43, 'angle': 5} None 1.845
+part 43 0 18 100 (20, 39, 236, 293) {'checks': 100, 'nominal': 5, 'calls': 27, 'witness': 27, 'raw': 14, 'angle': 2} 2.67
+PASS 43 0 18 {'checks': 151, 'nominal': 5, 'calls': 27, 'witness': 27, 'raw': 40, 'angle': 4} None 2.718
+part 43 0 19 100 (81, 120, 0, 119) {'checks': 100, 'calls': 29, 'witness': 29, 'raw': 14, 'angle': 6} 3.56
+PASS 43 0 19 {'checks': 155, 'calls': 29, 'witness': 29, 'raw': 41, 'angle': 8} None 3.605
+part 43 0 20 100 (0, 81, 163, 325) {'checks': 100, 'calls': 33, 'witness': 33, 'angle': 6, 'raw': 10} 3.79
+PASS 43 0 20 {'checks': 167, 'calls': 34, 'witness': 34, 'angle': 10, 'raw': 40} None 4.168
+part 43 0 21 100 (124, 164, 123, 163) {'checks': 100, 'calls': 36, 'witness': 36, 'raw': 5, 'angle': 7} 4.23
+PASS 43 0 21 {'checks': 185, 'calls': 41, 'witness': 41, 'raw': 40, 'angle': 12} None 6.353
+part 43 0 22 100 (42, 82, 227, 287) {'checks': 100, 'calls': 38, 'witness': 38, 'angle': 3, 'raw': 7} 4.71
+PASS 43 0 22 {'checks': 165, 'calls': 39, 'witness': 39, 'angle': 7, 'raw': 37} None 5.102
+total 43 0 8 22 0 25.878

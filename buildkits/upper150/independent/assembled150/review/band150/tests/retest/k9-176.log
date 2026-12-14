@@ -1,0 +1,10 @@
+PASS 176 176 9 9 9 1 18523 15.11 {'boxes': 18523, 'descent': 11564, 'split': 3479, 'trio': 2381, 'field': 365, 'tielight': 18, 'farstrip': 435, 'bridge': 21, 'private': 256, 'raise': 1, 'bank': 2, 'hull': 1}
+PASS 176 176 9 9 9 2 2747 16.39 {'boxes': 2747, 'descent': 1560, 'split': 593, 'rung': 499, 'field': 19, 'farstrip': 24, 'sixty': 52}
+PASS 176 176 9 9 9 3 2755 17.25 {'boxes': 2755, 'descent': 1586, 'split': 584, 'rung': 491, 'field': 17, 'farstrip': 22, 'sixty': 55}
+PASS 176 176 9 10 10 1 45287 71.12 {'boxes': 45287, 'descent': 32266, 'split': 6510, 'trio': 4669, 'field': 678, 'bank': 252, 'tielight': 28, 'farstrip': 518, 'exact': 30, 'private': 317, 'bridge': 17, 'raise': 2}
+PASS 176 176 9 10 10 2 2644 72.98 {'boxes': 2644, 'descent': 1491, 'split': 576, 'rung': 498, 'sixty': 49, 'field': 17, 'farstrip': 13}
+PASS 176 176 9 10 10 3 979 73.54 {'boxes': 979, 'descent': 542, 'split': 218, 'rung': 182, 'field': 6, 'farstrip': 11, 'sixty': 20}
+PASS 176 176 9 11 11 1 8865 85.43 {'boxes': 8865, 'descent': 5642, 'split': 1611, 'trio': 518, 'field': 402, 'discount': 340, 'bank': 19, 'tielight': 1, 'farstrip': 50, 'exact': 282}
+PASS 176 176 9 11 11 2 389 85.76 {'boxes': 389, 'descent': 214, 'split': 87, 'rung': 69, 'sixty': 16, 'field': 3}
+PASS 176 176 9 11 11 3 225 85.92 {'boxes': 225, 'descent': 128, 'split': 48, 'rung': 39, 'sixty': 8, 'farstrip': 2}
+Sweep 176 176 9 11 9 9 0 82414 85.92

@@ -1,0 +1,95 @@
+\subsection{Two hits of the avoiding member}\label{lg:nearest}
+
+Keep the hypotheses and notation of Section~\ref{lg:track},
+with $h>k$ in the first alternative of Lemma~\ref{lg:witness}.
+There is a stronger bound at an individual distance $r$.
+Reflect the board to place $c=p-r$, and try both assignments
+of the arm lower bounds, now denoting the left one by $a$
+and the right one by $b$.  Use this refinement only for
+$a,b\ge1$.  No ordering of $a,b$ is assumed.  Keep the worse
+bound.  Write $s_0=3$, or use $s_0=k$ if the case excludes
+all members of size below $k$.  The variables $z,e$ may be
+upper bounds.
+
+In row $i$, $0\le i<a$, of the array of possible ordinary
+intervals $[p-i,p+j]$, put
+\[
+ q_i=\left(b-\left\lfloor\frac z{a-i}\right\rfloor\right)_+ ,
+ \qquad
+ f_i=\min\big(q_i,(s_i-1-i)_+\big),\qquad
+ s_i=\begin{cases}h&i<r,\\s_0&i\ge r.\end{cases}
+\]
+The first $q_i$ cells are covered, since $(a-i)(b-j)>z$.
+Of these the first $f_i$ are absent.  Indeed for $i<r$
+the interval avoids $c$, so has length at least $h$ if
+present.  Otherwise use its minimum possible length $s_0$.
+Thus $\sum_i f_i\le e$ is necessary, even when $r\ge a$.
+In that case we omit the following two-hit estimate.
+
+Suppose $r<a$ and take an $h$-member $Y$ avoiding $c$.
+If $p\in Y$, necessarily $r>0$.  Use the first partner $p$
+in the test through $c$.  All ordinary members through $c$
+contain $p$.  Each position in $J_0$ to the right
+of $p$ unseen from $c$ would cost at least $a-r$ uncovered
+pairs, giving the exterior bound
+$w'=o+\lfloor z/(a-r)\rfloor$ and gap
+$r$ in \eqref{lg:low-inflate} and its preceding bound.
+
+Otherwise $Y$ has nearest points $p-\ell,p+\rho$ on the
+two sides of $p$, since its hull contains $p$.  All ordinary
+cells with $i<\ell$ and $j<\rho$ miss $Y$.  Together with
+the cells excluded by length this gives
+\begin{equation}\label{lg:nearest-empty}
+       \sum_{0\le i<a}
+          \max\big(f_i,{\bf1}_{i<\ell}\min(q_i,\rho)\big)\le e .
+\end{equation}
+Clip $\ell,\rho$ at $a,b$ respectively, retaining an infinite
+individual cost for a clipped distance at its limit.
+This does not affect \eqref{lg:nearest-empty}.  Both distances
+are positive, and $\ell\ne r$.  For $\ell<a$, price the
+left partner at gap $|r-\ell|$ and
+$w'=o+\lfloor z/(a-\max(r,\ell))\rfloor$, by the one-sided
+argument of Section~\ref{lg:low-visible}.  For $\rho<b$ use
+the right partner at gap $r+\rho$ with individual depths
+$a-r,b-\rho$ in \eqref{lg:low-vis}.  As usual a failed
+visibility test gives infinite cost.
+
+Let the two resulting prices be $U,V$.  For either clipping
+threshold, put $F(j)=F_t(k,j)$.  The through cost is at most
+\[
+ \min\left\{
+ F(h),\
+ F(h-1)-(h-1)+\min(U,V),\
+ F(h-2)-2(h-2)+U+V
+ \right\}.
+\]
+These are the choices of zero, one or two partners to treat
+first.  Take the maximum over the possible distances and the
+case $p\in Y$.  For each $\ell$ it suffices to try the largest
+permitted $\rho$, as the right price is nondecreasing in
+$\rho$.  When $1\le\ell<r$ the price on the left is largest
+at $\ell=1$, and the permitted range on the right is then
+largest as well.  In fact the left depth $a-r$ stays fixed,
+the gap $r-\ell$ decreases, and increasing $\ell$ can only
+add exclusions in \eqref{lg:nearest-empty}.
+
+The two-hit bound is combined with the previous through
+bounds in the fixed orientation.  In the marked count of
+Section~\ref{lg:low-rays}, use depth $a-r$ if positive,
+since all points unseen from $c$ inside the ordinary union
+are on the opposite side.  The off-$c$ interval test of
+Section~\ref{lg:low-endpoints} uses $i<r$ on the left.
+Use only $p\in[a-1,n-b]\cap[r,n-1]$ in the grid calculation
+of Section~\ref{lg:track}.
+
+There is one optional refinement when $k\in\{5,6\}$, there
+are no smaller members and two $k$-members always meet in
+$1,2$ or $k-1$ terms.  These are the hypotheses of the
+third group for $h>k$ in Section~\ref{lg:low-third}.
+At $s=k$, if the range of admissible
+$j$ in that calculation has $v$ positions, replace $v$ by
+$\min(v,2+{\bf1}_{v=k})$.  Indeed all starts are in the same
+residue and their positive differences in grid units belong
+to $\{1,k-2,k-1\}$.  Three starts require span $k-1$,
+since the only sum of two allowed differences that is
+itself allowed is $1+(k-2)$ in either order.  Four starts are impossible.

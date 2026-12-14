@@ -1,0 +1,81 @@
+\paragraph{A third unit at a field position.}
+On boards of at most $62$ positions, for any fixed root and
+any class of crooked members of size at least six through
+that root, write $P$ for an upper bound on the number of
+available unspanned pairs. Then
+\[
+                 3\sum_X\min(2,f(X))\le P+66 .
+\]
+Here $f$ has no requirement on the positions belonging to
+the progression. In the preceding field calculation we may
+therefore use the lesser of the previous bound at each root
+and $\lfloor(P+66)/3\rfloor$, using the same $P$ as before.
+For unequal cutoffs take this minimum inside the maximization
+over $x$, before the deduction $Hx$.
+
+Translate the root to zero and let $r(X)$ count unspanned
+pairs of nonzero terms, as in Section~\ref{sec:pairs}. Their
+privacy reduces the problem to bounding the total weight
+$(3\min(2,f(X))-r(X))_+$. Only $r(X)\le5$ matters.
+If a nonzero term $x$ forms unspanned pairs with every
+other nonzero term, then $6\le|X|\le7$. No progression
+spanning a pair of other terms with zero can use $x$,
+so those pairs keep their status. When $|X|=6$,
+deletion of $x$ leaves five terms with at most one unspanned
+pair, hence a progression by Lemma~\ref{lem:pairs-one}.
+When $|X|=7$ the remaining terms have no unspanned pair,
+so they too form a progression. In either case $r(X)\ge4$
+makes the weight vanish.
+
+Divide offsets by their greatest common divisor. Reflect them
+so that a nearest nonzero term $d$ is positive and the maximal
+consecutive run $[-ad,ud]\cap d\mathbb Z$ through $0,d$ has
+$0\le a\le u$. Let $f\ge1$ count the other terms.
+Each forms an unspanned pair with $d$, and also with $-d$
+if present. Thus $f(1+\mathbf1_{a>0})\le5$ and $u\ge2$.
+Indeed $u=a=1$ gives at most five terms, and $u=1,a=0$
+puts $d$ in the excluded case.
+
+Try all $d,u,a,f$ as above with $(a+u)d\le61$ and
+$1+a+u+f\ge6$. Choose the $f$ other terms from
+$[ud-61,61-ad]$, excluding the run, its adjacent grid
+extensions and points of absolute value below $d$. At most
+$5-f(1+\mathbf1_{a>0})$ chosen terms may fall outside
+\[
+            [-(a+2f)d,(u+2f)d]\cap 2d\mathbb Z .
+\]
+Indeed a progression through $0,2d$ reaching a term outside
+the run has step $2d$.  Its step divides $2d$ and is at
+least $d$, while step $d$ cannot leave the run.  The
+intervening even multiples beyond the run are themselves
+outside terms.  Thus each term outside the displayed range
+uses a further unspanned pair with $2d$. Discard sets
+of diameter above $61$ or common divisor above one.
+For each pair $x,y$ of distinct nonzero terms, test the
+multiples of $\gcd(x,y)$ between the extremes of $0,x,y$
+for membership.  These multiples form a spanning progression
+if present, and any spanning progression must contain them
+since its step divides both $x$ and $y$.
+Discard sets with more than five unspanned pairs and the
+excluded case above. Restore both orientations and remove
+duplicates. The counts for $r=1,\ldots,5$ are
+$2,12,44,100,154$.  The clipped cost is one if deleting
+some term, possibly zero, gives a progression, and two
+otherwise.  This leaves $104$ patterns of positive weight.
+
+Embed the board in $[0,61]$. For each root $c'$ and each
+scale $1\le g\le61$, keep those patterns $X$ with
+$c'+gX\subseteq[0,61]$. Their maximum compatible weight
+is given by
+\[
+ H(\varnothing)=0,\qquad
+ H(S)=\max\{H(S\setminus\{X\}),w(X)+H(S_X)\},
+\]
+where $X\in S$, $w$ is the displayed positive weight and
+$S_X$ consists of the other patterns in $S$ intersecting
+$X$ in a progression. Any family using $X$ at this scale
+can use only such other patterns.  Each member has a unique
+scale, the greatest common divisor of its offsets.  Ignoring
+conflicts between scales gives an upper bound.  Summing over $g$ and
+maximizing over $c'$ gives $66$, as computed by
+\texttt{fieldshapes.cpp} and \texttt{certify.py}.

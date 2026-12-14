@@ -1,0 +1,56 @@
+\begin{lemma}[Charging all excess to one endpoint]\label{lg:spike}
+In the first alternative with $h=k=L=6$ and $t=2$, use the
+same graph, disjointness test and truncation by side as in
+the rational weight calculation following
+\eqref{lg:low-cross}.  Suppose one of the two lists in
+$D(x,y,i)$ is a singleton. For each vertex $v$, compute
+$L_v^*$ and $R_v^*$ as the maximum sums of \emph{full}
+positive excesses on the left and right, respectively, using
+disjoint step sets within each side.  Include the empty
+selection.  For this placement the excess in $D(x,y,i)$
+is at most
+\[
+                 \max_v(L_v^*+R_v^*).
+\]
+\end{lemma}
+\begin{proof}
+Every edge used has the singleton as one endpoint,
+so at that vertex these two sums count every possible positive
+charge.
+\end{proof}
+Take the maximum over the placements and add $C_*$
+as before.  Use the minimum with the other prices for $D$.
+
+Apply this also to every simple common hit after $i$ exclusions,
+writing its cost as $D(1,6,i)$.  Use the hit itself and a
+minimum avoiding member as lists.  Remove earlier excluded
+positions from the second list and pad it back to six with
+distinct positions outside the singleton and the exclusions.
+Every member under consideration still meets both lists.
+In particular the initial price $R_2$ is now $D(1,6,0)$
+and the first two terms in \eqref{lg:low-three} become
+$\sum_{i=1}^{b-1}D(1,6,i)$.
+
+For the central saving use the mandatory edge of
+Section~\ref{lg:low-rays}.  If a point among the first $b$
+simple hits is central, put it first, as $h=k$.  Its avoiding
+member meets the central interval, giving a central partner.
+If all $b$ are outside and a point of $P'$ is central, then
+$b<j$ and $Y\setminus P'$ also has a central point.  Use the
+edge between these points in $D(j-b,k-b,b)$.  If $P'$ has
+no central point, use two central points from the disjoint
+differences in $D(u-j,v-j,j)$.  In the chosen comparison
+put the mandatory edge first and assign it its central cost.
+The remaining edges retain the relative order by gap, and
+every later edge incident to an endpoint of the mandatory
+edge still receives the corresponding exclusion. Thus $C_*$
+has its usual marginal $n-L+t-i$ while the bound on positive
+excesses remains valid.  Use the same minimum of marginals
+as in Section~\ref{lg:low-quotient}, with $D(1,6,0)$ using
+$\min\{F_2(6,6)-F_2(6,5)+5,n-L+t\}$.
+
+Indeed the order with a single row has marginal
+$F_2(6,6)-F_2(6,5)+5$, and the reverse order has marginal
+$F_2(6,1)\ge n-L+t$ by the basic term in the price for one
+partner.  Thus this minimum also covers the reverse order.
+Only one central saving is taken.

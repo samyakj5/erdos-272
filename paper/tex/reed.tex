@@ -1,0 +1,345 @@
+\subsection{Weighted triples on boards of length at most thirty}
+\label{sec:weighted-triples}
+
+We give the calculation for $25\le n\le30$, $k\ge5$, $h\ge6$.
+The same estimates will also be used with a prescribed small member.
+Work on $0,\ldots,n-1$ and fix a pivot $p$ in the interval hull of
+every member. Here a member is short if its size is less than five.
+The following notation is local to the weighted calculation.
+
+Choose a set $H$ of points and a positive integer $t$. Give each
+nonprogression triple $T$ weight $w(T)=3+t|T\cap H|$. The total
+weight on the board, with $N(n)=\binom n3-\floor{(n-1)^2/4}$, is
+\[
+ U=3N(n)+t\sum_{x\in H}D_n(x),\qquad
+ D_n(x)=\binom{n-1}{2}-\floor{x/2}-\floor{(n-1-x)/2}
+                       -\min(x,n-1-x).
+\]
+Recall that a triple is unspanned in $X$ when the progression between
+its extreme points, with step the gcd of its gaps, is not contained
+in $X$. Write $v(X)$ for the number of such triples in $X$ and
+$r_x(X)$ for the number containing $x$. Put
+\[
+ f(X)=\max\Bigl\{0,\ 42-3v(X)-t\sum_{x\in H}r_x(X)\Bigr\}.
+\]
+Let $S$ sum $f$ over all short members, including progressions,
+and $W$ sum $f$ over crooked members of size at least five.
+Write $\mathcal P$ for the progression members of size at least five
+and $\mathcal T$ for the union of their sets of nonprogression triples.
+Then
+\begin{equation}\label{eq:weighted-triples}
+ 42|\F|\le U+S+W+R,\qquad
+ R=42|\mathcal P|-\sum_{T\in\mathcal T} w(T).
+\end{equation}
+Indeed an unspanned triple of a member occurs in no other member,
+since a progression intersection containing it would span it.
+Thus the total weight used to supplement $S+W$ is at most
+$U-\sum_{T\in\mathcal T}w(T)$.
+
+\paragraph{Allocating triple weights.}
+Use integer units of $1/16$. For each nonprogression triple
+$T=\{x,y,z\}$, $x<y<z$, distribute $16w(T)$ nonnegative integral units among
+steps $g$ dividing both gaps for which the residue of $x$ modulo
+$g$ has at least five points on the board. Step one always qualifies.
+Write $a_g(x,z)$ for the total units allocated to $g$ over triples
+with extremes $x,z$.
+
+For each $1\le g\le\floor{(n-1)/4}$ consider one residue modulo $g$,
+with points $u_0<\dots<u_{s-1}$. A cell $(i,j)$, $0\le i<j<s$,
+represents $\{u_i,\ldots,u_j\}$. Fix a list $L$ of crooked members
+of size at least five on which to condition. A cell is eligible if
+it has at least five terms, $u_i\le p\le u_j$, and it meets each
+member of $L$ in a nonempty progression. We may impose any further
+necessary conditions on members of $\mathcal P$ in the case at hand.
+Give the cell value
+\[
+ b_{ij}=16\cdot42\,\mathbf 1_{\rm eligible}-a_g(u_i,u_j).
+\]
+Maximize the sum over a collection of cells closed under taking
+subintervals of two or more terms. Let $G_g(L)$ be the largest such
+maximum over the residues. Empty collections are allowed.
+
+\begin{lemma}\label{lem:weighted-grid}
+Whenever the members of $L$ occur,
+\[
+ R\le G(L):=\floor{\frac{1}{16}\sum_g G_g(L)}.
+\]
+\end{lemma}
+\begin{proof}
+For each step, all members of $\mathcal P$ with that step occupy a
+single residue by pairwise intersection. Mark the cells contained in
+any of those members. Their sum includes the reward of every such
+member. Each deduction comes from a triple covered by one of these
+members, since the middle term lies on its grid between the marked
+endpoints. The total deduction for any one triple, even over all
+steps, is at most its allocated total. This gives the bound after
+division by sixteen, since $R$ is integral.
+\end{proof}
+
+In row $i$ the marked endpoints are $i+1,\ldots,y_i$, with $y_i=i$
+for an empty row. Closure is equivalent to $i\le y_i<s$ and
+$y_i\le y_{i+1}$ for successive rows. Thus, for a prescribed $y_i=b$,
+the best sum from row $i$ onward is
+\[
+ F_i(b)=\sum_{j=i+1}^b b_{ij}
+       +\max_{\max(i+1,b)\le a<s}F_{i+1}(a),\qquad
+ F_{s-1}(s-1)=0,
+\]
+where the recurrence applies for $i<s-1$. Maximize $F_0$ to obtain
+the value for this residue.
+
+Initially put half the units of each triple on step one and half on
+its next smallest eligible step, or all on step one if there is no
+other. Solve the recurrence with $L=\varnothing$ and keep an attaining
+collection for each step. For ties use the smallest residue, then
+the smallest $y_0$ and the largest successive maximizing endpoints.
+For each triple distinguish those eligible steps whose chosen
+collection marks its endpoints in the triple's own residue. If any
+such steps exist, take the smaller of sixteen and the current share
+from \emph{each} other eligible step. Divide the sum equally among
+the distinguished steps, giving the remaining units one apiece in
+increasing step order.
+Use twenty evaluations for $25\le n\le30$ and eight for the smaller
+boards. Retain the first allocation minimizing the unrounded sum
+among those tried. Keep this allocation fixed when conditioning on
+members. Every allocation gives a valid bound.
+
+\paragraph{A joint bound on $W+R$.}
+List all candidate crooked sets of size at least five with $f>0$
+that satisfy the required tests, including the pivot test. Join two
+distinct candidates if they meet in a nonempty progression. The
+actual candidates form a clique. For any list $A$ of vertices, bound
+the weight of a clique in $A$ by $C(A)$ as follows. In nonincreasing
+order of $f$ form an independent class greedily, taking each vertex
+having no neighbour already in the class. Remove this class and
+repeat. Add the first weight in each class to obtain $C(A)$. Each
+class can contribute at most this much. In particular, $G(\varnothing)$
+plus this bound on the full list suffices if it meets the target.
+
+For vertices $X,Y$ write $G(X)$ and $G(X,Y)$ for conditioning on
+the indicated vertices. The fixed allocation gives
+\[
+ G(X,Y)\le M(X,Y):=
+ \floor{\frac1{16}\sum_g\min\{G_g(X),G_g(Y)\}}.
+\]
+Indeed each step maximum can only decrease with further conditions.
+We can replace any number of the minima by $G_g(X,Y)$, using the
+same recurrence with both intersection tests. In particular the
+calculation can process the steps in increasing order and stop as
+soon as the bound is small enough.
+
+Maintain an upper bound $b$ for the alternatives already considered,
+starting with $G(\varnothing)$ for the empty clique. We may raise it
+initially to a requested upper bound. Whenever a branch has upper
+bound at most $b$, pass over it. Otherwise include its upper bound
+in the running maximum, using the following refinements before doing so.
+\begin{enumerate}
+\item Order the vertices by nonincreasing $G(X)$ and fix the
+last selected vertex $X$. All others are in its earlier neighbourhood
+$A$. Put $e=f(X)+C(A)$. The branch costs at most $G(X)+e$.
+For $Y\in A$ with $M(X,Y)+e\le b$, all choices using $Y$ are
+already accounted for. Delete these vertices and replace $e$ by
+the smaller of its old value and $f(X)+C(A)$ on the reduced list.
+Retaining the old estimate is valid since the new list is a
+subset of the old one, even if a fresh greedy colouring uses
+more weight. Repeat while both the list and the bound improve.
+At level zero use $G(X)+e$ for what remains.
+\item At level one also account for $X$ alone by $G(X)+f(X)$.
+Order the remaining $A$ by nonincreasing $M(X,Y)$ and choose
+its last selected vertex $Y$. If $A_Y$ is the set of earlier
+neighbours of $Y$ within this list, use
+\[
+       f(X)+f(Y)+C(A_Y)+G(X,Y).
+\]
+The pair calculation can start with $M(X,Y)$ as above.
+\item At level two account for the pair alone by
+$f(X)+f(Y)+G(X,Y)$. For larger cliques choose the last selected
+vertex $Z$ of $A_Y$ in the same order.
+Let $A_{Y,Z}$ consist of its earlier neighbours in $A_Y$. Use
+\[
+ f(X)+f(Y)+f(Z)+C(A_{Y,Z})
+       +\min\{G(X,Y),G(X,Z),G(Y,Z)\}.
+\]
+Each pair bound applies to the entire clique. In particular,
+if $f(X)+f(Y)+f(Z)+C(A_{Y,Z})+G(X,Y)\le b$, both remaining
+pair calculations can be omitted. In a scan of the possible
+last vertices $Z$, such a $Z$ is still available as an earlier
+neighbour for later choices. The direct bound from the preceding
+level remains available for each branch.
+\end{enumerate}
+These choices exhaust the cliques. If the running maximum reaches
+or exceeds a direct bound for a branch, one may skip the remaining
+subcases of that branch. At every stage $b$ still
+covers all previously discarded choices. Thus the final $b$ bounds
+$W+R$ even when the initial request is too low.
+
+\begin{lemma}\label{lem:weighted-window}
+A finite crooked set of integers with at least seven points has
+$v\ge11$. At eight or more points it has $v\ge14$.
+\end{lemma}
+\begin{proof}
+By the consecutive-window observation after Lemma~\ref{lg:denominator}
+it suffices to treat $m=7,8$ points. Write $L$ for the greatest
+length of a progression in the set. If $L\le m-3$, the last three
+summands in Lemma~\ref{lg:denominator} give at least $16$ for
+$m=7$ and $22$ for $m=8$.
+
+For $m=7$, $L=5$, two five-term progressions share at least three
+terms. Their intersection is a progression whose step is the least
+common multiple of the two steps. Since the intersection has at least
+three terms, this is one or two steps of each progression.
+Equal steps would give a longer progression in the union.
+Hence one step must be twice the other.
+At most two five-term progressions can occur, since three distinct
+steps cannot have this property pairwise. The terms with $j=4,5,6$
+in Lemma~\ref{lg:denominator} give at least
+$2(3-2)+4\cdot2+2=12$.
+For $m=8$, $L=6$, two six-term progressions would share at least
+four terms, including a consecutive pair of each. Their steps would
+then coincide, again giving a longer progression. The terms with
+$j=5,6,7$ therefore give at least $4(3-1)+2\cdot2+6=18$.
+
+It remains to consider $L=m-1$. Normalize the progression to the
+core $0,\ldots,L-1$ and denote the extra point by $y$. If $y$ is
+nonintegral, a progression of length at least four containing $y$
+would have two consecutive integral terms. Its step, and hence
+$y$, would then be integral.
+A spanned triple through $y$ must therefore have $y$ as its
+midpoint. There are at most $\floor{L/2}$ such triples.
+
+For integral $y$ reflect if necessary to put $y=-a$, where $a\ge2$.
+In any progression spanning a triple through $y$, the next two terms
+after $y$ belong to the core. Its step $d$ therefore satisfies
+$a\le d\le\floor{(a+L-1)/2}$, and for this $d$ there are at most
+$\binom{\floor{(a+L-1)/d}}2$ choices for the other two terms.
+For $L=6$ and $a=2,3,4,5$ the sums over $d$ are $4,2,1,1$.
+For $L=7$ and $a=2,3,4,5,6$ they are $8,4,2,1,1$.
+When $L=7$ and $a=2$, the terms $2,6$ counted at step four
+are already counted at step two. For $a>L-1$ there is no such step.
+Thus the number of unspanned triples through $y$ is at least
+$\binom62-4=11$ or $\binom72-7=14$, respectively.
+\end{proof}
+
+\paragraph{Enumeration and order.}
+Only sets with $v<14$ can contribute to $W$. For each $m=5,6,7,8$
+try all $\binom{n-1}{m-1}$ sets of size $m$ with minimum zero,
+omitting progressions. Count triples by testing containment of the
+gcd progression and restore all translations fitting on the board.
+By Lemma~\ref{lem:weighted-window} the eight-point test is redundant
+and no larger size is needed.
+
+Here are the tie conventions for reproducing the colouring. Within
+equal $f$, sort increasingly by the key $(g,q\bmod g,q,a)$ for
+a set of size $m=5,6$ consisting of an $(m-1)$-term progression
+starting at $a$ with step $g$, and an extra point $q$ outside it
+which does not extend it. If needed use the last representation in
+increasing order of $(g,a,q)$. Give all other sets key $(n+1,0,0,0)$.
+Break remaining ties lexicographically by the increasing tuple,
+except that on boards of length at most 24 the six- and seven-sets
+together precede the five-sets in this last comparison. Use the
+resulting order to break ties also in the two sorts choosing last
+vertices.
+
+\begin{proposition}\label{prop:weighted-25}
+For $25\le n\le30$, $k\ge5$ and $h\ge6$ imply $|\F|\le B(n)$.
+\end{proposition}
+\begin{proof}
+Take $H=\{c\}$ and $t=4$. Since $h\ge6$, every five-member
+contains $c$. Require this of both five-term eligible cells and
+five-set candidates. No five-member or short member is required
+to exist.
+
+For $d\ne c$ suppose every short member contains $c,d$. Call a point
+outside this pair a mark if adjoining it does not give a three-term
+progression. Each mark lies in at most one short member, since two
+distinct short members have intersection of size at most three.
+List all sets of sizes two through four containing the pair and
+having $p$ in their interval hull. Here $f$ can be evaluated without
+the truncation at zero, since $3v+4r_c\le3\cdot4+4\cdot3<42$.
+Sum $f$ over the unmarked sets
+and add, for each mark $x$, the larger of 21 and the greatest $f$
+of a set with sole mark $x$ (zero for an empty list).
+Indeed two marks together pay at least 42, enough for any set.
+Maximize the result over $d\ne c$ to get $\widehat S\ge S$,
+since $k\ge5$ supplies such a $d$.
+
+By reflection take $0\le 2c<n$, retaining every $0\le p<n$.
+This gives $n\ceil{n/2}$ tests on each board.
+Run the joint bound with initial request
+\[
+       42(B(n)+1)-U-\widehat S-1 .
+\]
+Use level one except at $(n,c,p)=(30,13,13)$, where we use level two.
+The table gives the numbers of translated crooked sets with $v<14$
+before restrictions, the largest resulting vertex count over $(c,p)$,
+and the numbers of tests and of bounds exceeding the request.
+\[
+\begin{array}{c|rrr|r|rr}
+ n&m=5&m=6&m=7&\text{vertices}&\text{tests}&\text{exceedances}\\ \hline
+ 25& 53\,064&1\,619&180&1\,885&325&0\\
+ 26& 65\,708&1\,843&198&2\,081&338&0\\
+ 27& 80\,652&2\,079&216&2\,321&378&0\\
+ 28& 98\,196&2\,332&234&2\,572&392&0\\
+ 29&118\,664&2\,623&254&2\,919&435&0\\
+ 30&142\,408&2\,928&274&3\,182&450&0
+\end{array}
+\]
+For example, the level two case has $3\,113$ vertices,
+$42(B(30)+1)-U=5\,582$, $\widehat S=1\,177$ and $W+R\le4\,404$.
+Here $N(30)=3\,850$ and $D_{30}(13)=379$, so $U=13\,066$.
+The returned bound equals the request, giving
+$13\,066+1\,177+4\,404=42\cdot444-1$.
+
+We can check the short allowance in this last case directly.
+Since $p=c$, every set containing the prescribed pair passes the
+pivot test. Write the pair as $a<b$ and put $D=b-a$. The only
+possible unmarked extra points are $a-D$, $a+D/2$ and $b+D$.
+Let $r$ of these be integer points on the board. A marked triple
+has deficit $35$. A four-set with this sole mark can have a higher
+deficit only if the marked triple is spanned, so the four-set must
+itself be a progression. Its step is $D$, $D/2$ or $D/3$. In the
+first case the pair must occupy the first two or last two places
+for there to be a mark. The second case also gives at most two
+placements, and the third has two marks. Hence at most four marks
+improve on $35$, each by at most seven. If $r\le2$ this gives
+\[
+ 42\left(1+r+\binom r2\right)+35(28-r)+28\le1\,106 .
+\]
+For $r=3$ normalize the pair to $0,2$, making the unmarked extras
+$-2,1,4$. The pair and its three unmarked one-point extensions
+each have deficit $42$. The extensions by two unmarked points
+have deficits $32,42,32$ for $(-2,1),(-2,4),(1,4)$, respectively.
+Thus the allowance is at most
+\[
+ 4\cdot42+32+42+32+25\cdot35+28=1\,177 .
+\]
+Equality holds for $d=9$, with unmarked extras $5,11,17$ and
+improving marks $1,7,15,21$.
+
+Thus in every case \eqref{eq:weighted-triples} gives
+$42|\F|\le42(B(n)+1)-1$, proving the assertion.
+\end{proof}
+
+\paragraph{Checking the calculation.}
+For this proposition the \texttt{--replay} option of
+\texttt{replay.py} takes a new output directory, builds
+\texttt{ledger.cpp} and runs all six boards. The routine
+\texttt{cost} calls \texttt{pricedreg}, which computes the grid
+bounds and invokes \texttt{seek}. The second and third vertex
+choices are in \texttt{twice}. Require one successful comparison
+at $t=4$ for every reflected choice of $(n,c,p)$, with exactly
+$2\,317$ tests at level one and the single test at level two.
+An upper bound equal to the request already excludes a counterexample
+by one unit. Since the running maximum starts at least at the
+request, this equality need not mean that the bound is attained.
+The arithmetic check alone compares the recorded candidate
+counts, short allowances and requests with a separate computation.
+For the level two test the full replay also uses
+\texttt{check\_level.py} with \texttt{--refine} to examine all
+$3\,113$ first choices, refining by pairs and triples as needed.
+This check uses a forward recurrence for the grids and constructs
+the graph by partitioning vertices according to their exact
+intersections. It tests the nonempty cliques against $4\,404$.
+For the empty clique the unrestricted grid sum in sixteenths is
+$43\,200$, giving $2\,700<4\,404$. The primary calculation
+includes this empty case in the initial maximum of \texttt{seek}.

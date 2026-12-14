@@ -1,0 +1,9 @@
+done 27 3 6 3 PASS {'native': 7, 'miss-21': 1, 'miss-4': 1, 'pass': 4, 'miss0': 1} () 0.805
+done 27 3 6 2 PASS {'native': 7, 'miss-21': 1, 'miss0': 2, 'pass': 4} () 0.521
+done 27 3 6 1 PASS {'native': 3, 'miss-3': 1, 'pass': 2} () 0.52
+done 27 3 6 0 PASS {'native': 3, 'miss-4': 1, 'pass': 2} () 0.237
+done 27 3 5 3 PASS {'native': 3, 'miss-4': 1, 'pass': 2} () 0.247
+done 27 3 5 2 PASS {'native': 3, 'miss-4': 1, 'pass': 2} () 0.235
+done 27 3 5 1 PASS {'native': 3, 'miss0': 1, 'pass': 2} () 0.147
+done 27 3 5 0 PASS {'native': 1, 'pass': 1} () 0.126
+total 27 3 5 6 PASS 8 0 2.84

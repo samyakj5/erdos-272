@@ -1,0 +1,14 @@
+check42/ledger.py Covered 81 remaining 0
+check60/ledger.py Covered 210 remaining 0
+check70/ledger.py Covered 210 remaining 0
+check80/ledger.py Covered 840 remaining 0
+check120/ledger.py Covered 630 remaining 0 []
+-c Verified 80..119 k9,10 and high
+-c Verified 120..149 k9,10
+-c Verified 70..79 high
+check42/affirm150.py Checked structural companions 1914 pairs 43713 contact boxes, geometric complement 9414
+review/band150/recheck.py Complementary report coverage confirmed. This audits records. It does not recompute their inequalities.
+review/cover.py Passed 258 269 1296 board/k/h/branch choices 2195210 boxes 24 trials
+review/cover.py Passed 270 279 1080 board/k/h/branch choices 1336042 boxes 10 trials
+review/audit280.py All required cases occur exactly once. 1840 choices and 2478228 boxes.
+Covered 1073990 triples (n,k,h), no missing. Coverage of retained outputs only.

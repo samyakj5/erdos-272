@@ -1,0 +1,2 @@
+PASS 58 58 4 5 5 3 2619 58.393 {'boxes': 2619, 'descent': 1316, 'split': 651, 'field': 75, 'fern': 327, 'center': 34, 'radius': 4, 'cloud': 15, 'cloud45': 6, 'parity': 14, 'cloud56': 63, 'railing103': 93, 'loss': 1, 'private': 3, 'bridge': 4, 'peeled': 13}
+FAIL 58 4 5 2 1012 (Geo(D=1349, lo=0, hi=0, lz=232, hz=232, le=49, he=49, la=15, ha=15), 1361, (672, 0, 'arcade'))

@@ -1,0 +1,184 @@
+\subsection{Testing the partners against each short progression}
+\label{lg:tide}
+
+Fix an orientation and a distance $r$ as in
+Section~\ref{lg:nearest}.  Let $Y$ be an $h$-member missing
+$c$.  Write $\mathcal G_c$ and $\mathcal G_o$ for the parts
+of $\mathcal G$ containing and missing $c$, respectively.
+Let $U,V$ be integer upper bounds on $|\mathcal G_o|-\gamma$
+and $|\mathcal G|-\gamma$, respectively, before the regular losses.
+Let $\lambda$ be an integer lower bound on those losses at this
+orientation and distance.  Failure at level $q'$ requires
+$|\mathcal G|-\gamma\ge q'+\lambda+1$, so $|\mathcal G_c|$
+must exceed
+\[
+                       R_1=q'+\lambda-U.
+\]
+For any ordering of $Y$, charge $X\in\mathcal G_c$ at its
+first hit $y$ with $\min(2,f_{cy}(X))$.  Write $B_c$ for
+the sum of these charges and put
+$B_o=\sum_{X\in\mathcal G_o}\min(2,f(X))$.  Let $O$ be an
+integer upper bound on $B_o-2\gamma$.  The integer allowances
+$Z$ for both parts together and $W^{\,c}$ through $c$ from
+Section~\ref{lg:low-window} give
+\[
+ 2|\mathcal G|\le B_c+B_o+Z,\qquad
+ 2|\mathcal G_c|\le B_c+W^{\,c}.
+\]
+Since $|\mathcal G_c|\ge R_1+1$ and
+$|\mathcal G|-\gamma\ge q'+\lambda+1$,
+for \emph{every} ordering the sum $B_c$ must exceed
+\[
+  R_2=\max\{2(q'+\lambda)+1-Z-O,\ 2R_1+1-W^{\,c}\}.
+\]
+Neither strict lower bound requires positive depth at $c$.
+For $n=61$, $k=6$ and $7\le h\le10$, the two tests with
+no special partners in Section~\ref{lg:sixtyone-pairs}
+therefore apply even when $r\ge a$, using $P=1740$.
+
+For the rest of this subsection assume $r<a$.
+For a common partner test put
+\[
+ R=\max\left\{R_1,\;
+    R_2+\min_{i\in\{h-2,h-1\}}\{F_1(k,i)-F_2(k,i)\}\right\}.
+\]
+Using only $R_1$ is also valid.
+For the upper estimates below, after putting one or two
+chosen partners first, order the others by increasing distance
+on each side as in Section~\ref{lg:low-window}.
+
+For every displacement $w$ with $|w|<n$, $w\ne-r$, compute
+the upper bound $C_w$ for the class through $c$ and $p+w$
+as in Section~\ref{lg:nearest}.  Use the same-side estimate
+when both lie weakly on the same side of $p$, with the depth
+of the farther point measured from that end.  Otherwise use
+\eqref{lg:low-vis} with depths $a-r,b-w$.  Use an infinite
+cost outside the guaranteed arms or when the visibility test
+does not apply.  Retaining displacements that miss the board
+only enlarges the possibilities.
+
+Set $F(i)=F_1(k,i)$ and define
+\[
+       u=R-F(h-1)+h-1,\qquad v=R-F(h-2)+2(h-2).
+\]
+Choose $p+w_0\in Y$ minimizing $C_w$ among the terms of $Y$
+and put $t=C_{w_0}$.  Then $t>u$, and each other term
+$p+w\in Y$ satisfies
+\[
+                   C_w\ge\max\{t,v-t+1\}.
+\]
+Indeed, put the chosen partner first, or put the chosen
+partner and this second term first.  The first-hit bound on
+the remaining partners is respectively $F(h-1)-(h-1)$ or
+$F(h-2)-2(h-2)$.  At threshold two replace $F(i)$ by $F_2(k,i)$ in
+these remaining costs, without changing the individual
+partner prices.  If either inequality fails, the resulting
+bound at threshold one is at most $R$.  If $R>R_1$, then
+$R+F_2(k,i)-F_1(k,i)\le R_2$ for both possible remaining
+lengths $i$, so the bound at threshold two is at most $R_2$.
+In either case we have a contradiction.  If $t$ is infinite,
+keep only infinite costs.
+
+Enumerate the possible $w_0$ and form the set $S$ of allowed
+displacements, including $w_0$ itself.  Reject sets of size
+less than $h$.  If $0\notin S$, both signs must occur.  Test
+\eqref{lg:nearest-empty} with the nearest possible distances
+from $S$ on the two sides, which cannot exceed the actual
+distances in $Y$.  When one remaining set is contained in
+another, the smaller may be dropped.
+
+For each still possible $p$ and $S$ use the count of
+Section~\ref{lg:track}, now discarding each candidate progression
+of length $k\le s<h$ that misses $p+S$.  It could not meet
+$Y$.  Under the extra hypotheses at the end of
+Section~\ref{lg:nearest}, retain at most two starts at length
+$k$ unless the extreme surviving starts differ by $k-1$ grid
+positions, when at most three suffice.  At lengths at least
+$h$ keep the previous upper bounds.  These calculations give
+a lower loss for each step.  Take the maximum with its
+current lower loss, sum and then minimize over $p,S$.
+A position already sufficient without restricting $S$ need
+not be examined further.  One may also skip a position when
+its unrestricted lower loss is at least the least trial value
+found so far, since restricting starts cannot lower the loss.
+
+If no choice remains or $q'+\lambda\ge V$, the test succeeds.
+Whenever the resulting lower loss strictly raises $\lambda$,
+repeat with this larger value.  A trial which does not raise
+it gives no new conclusion.  The procedure terminates since
+the increases are integral and only values below $V-q'$ need
+be tested.
+
+\paragraph{Fixed-position visibility.}
+For a surviving $p$ and $S$, restrict the displacements to the
+actual board.  The same partner test can be repeated there
+using the following costs.  All coordinates in this test are
+zero-based.  Write $c=p-r$ and set
+\[
+        A=a-\max(r,-w),\qquad D=b-\max(0,w).
+\]
+If $A,D>0$, the union of ordinary intervals through $c,p+w$
+contains the interval with the following endpoints whenever
+the corresponding row applies.  Write $L_0=p-a+1$ and
+$T_0=p+b-1$.
+\[
+ \begin{array}{c|cc}
+ \text{condition}&\text{left endpoint}&\text{right endpoint}\\ \hline
+ w\le0 &L_0 &
+         T_0-\min\{b-1,\lfloor z/A\rfloor\}\\
+ w>0,\ r=0&L_0+\min\{a-1,\lfloor z/D\rfloor\} &T_0\\
+ w>0,\ r>0,\ AD>z&L_0+\lfloor z/D\rfloor&
+                             T_0-\lfloor z/A\rfloor
+ \end{array}
+\]
+For example, in the first line the farthest left ordinary
+interval contains both positions.  Missing the last $s$
+positions of the guaranteed right arm would cost at least
+$As$ uncovered cells.  The second line is its reflection.
+In the third, $AD>z$ forces coverage and the same argument
+on each side gives the two endpoints.
+Use Lemma~\ref{lg:low-antichain} directly on the complement
+of this interval with $g=|r+w|$ and anchor $c$.  If none
+of the tests applies use infinite cost.  Form allowed
+displacement sets within $S$ as before.  Taking their union
+before pricing the regulars gives a valid relaxation.
+
+\paragraph{The steps $d$ and $2d$.}
+In the case without shorter members or overlaps in
+$[3,k-2]$ among the $k$-members, the loss can also be
+computed jointly along the chains of steps obtained by
+successive doublings.  At step $d$ list the indices $j$ of
+starts $c-jd$ at length $k$ which are still possible.  Form
+the list $\mathcal A_d$ of subsets with all positive
+differences in $\{1,k-2,k-1\}$.  Include the empty set.
+Subsets of size greater than three do not occur, by
+Section~\ref{lg:nearest}.  The length-$k$ regulars through
+$c$ determine some $A\in\mathcal A_d$.  Let $\ell_d(A)$
+be the resulting lower loss at this step, computed by
+replacing the number at length $k$ by $|A|$ in the
+short-progression sum and taking the maximum with the
+earlier lower loss.  The alternative allowing only lengths
+at least $h$ can still be included.
+
+For $A\in\mathcal A_d$ and $B\in\mathcal A_{2d}$ test
+compatibility by requiring
+\[
+ \big|([-i,k-1-i]\cap\mathbb Z)
+       \cap 2([-j,k-1-j]\cap\mathbb Z)\big|
+                   \in\{1,2,k-1\}
+ \qquad(i\in A,\ j\in B).
+\]
+These are the two progressions translated by $-c$ and
+scaled by $1/d$.  Process the steps in decreasing order
+by the recurrence
+\[
+ L_d(A)=\ell_d(A)+
+       \min_{\substack{B\in\mathcal A_{2d}\\B\text{ compatible with }A}}
+                 L_{2d}(B).
+\]
+Omit the second term if $2d>(n-1)/(k-1)$.  Sum
+$\min_{A\in\mathcal A_d}L_d(A)$ over $d=2$ and the eligible
+odd steps $d\ge3$.  Every step occurs once.  The resulting
+lower bound on the sum of the losses follows by induction
+up each chain.  This calculation uses no assumption that
+compatibility across different chains is sufficient.

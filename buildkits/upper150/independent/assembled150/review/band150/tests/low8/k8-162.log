@@ -1,0 +1,10 @@
+FAIL Thin(N=162, M=162, K=8, U=8, H=8, V=8, through=False, branch=1, pair=False) 3091 (Geo(D=6377, lo=7, hi=7, lz=696, hz=696, le=331, he=331, la=6, ha=6), 6773, (4223, 5, 'trio'))
+PASS 162 162 8 8 8 2 4726 6.33 {'boxes': 4726, 'descent': 2725, 'split': 1000, 'rung': 603, 'field': 129, 'tielight': 8, 'private': 77, 'farstrip': 177, 'exact': 1, 'bridge': 6}
+PASS 162 162 8 8 8 3 4260 7.8 {'boxes': 4260, 'descent': 2603, 'split': 828, 'field': 94, 'rung': 500, 'tielight': 4, 'private': 38, 'farstrip': 182, 'bridge': 10, 'exact': 1}
+FAIL Thin(N=162, M=162, K=8, U=8, H=9, V=9, through=False, branch=1, pair=False) 1448 (Geo(D=6480, lo=8, hi=8, lz=653, hz=653, le=327, he=327, la=4, ha=4), 6833, (4238, 0, 'trio'))
+PASS 162 162 8 9 9 2 5500 13.73 {'boxes': 5500, 'descent': 3212, 'split': 1145, 'field': 148, 'rung': 712, 'tielight': 9, 'private': 81, 'farstrip': 187, 'exact': 1, 'bridge': 5}
+PASS 162 162 8 9 9 3 1295 14.57 {'boxes': 1295, 'descent': 734, 'split': 280, 'field': 29, 'rung': 119, 'farstrip': 117, 'bridge': 3, 'private': 11, 'hull': 1, 'exact': 1}
+PASS 162 162 8 10 10 1 6258 23.53 {'boxes': 6258, 'descent': 3829, 'split': 1215, 'field': 376, 'trio': 179, 'tielight': 7, 'discount': 155, 'farstrip': 282, 'away': 197, 'exact': 15, 'raise': 1, 'private': 1, 'bridge': 1}
+PASS 162 162 8 10 10 2 11001 36.15 {'boxes': 11001, 'descent': 6950, 'split': 2025, 'field': 269, 'rung': 1287, 'tielight': 17, 'bank': 4, 'private': 160, 'farstrip': 261, 'exact': 19, 'bridge': 9}
+PASS 162 162 8 10 10 3 1989 38.02 {'boxes': 1989, 'descent': 1128, 'split': 430, 'rung': 213, 'field': 51, 'tielight': 1, 'farstrip': 132, 'private': 24, 'exact': 7, 'bridge': 3}
+Sweep 162 162 8 10 7 9 2 39568 38.03

@@ -1,0 +1,21 @@
+module
+
+public import Conjectures.Erdos272.DescentArmExcess
+
+/-! The sum of fees above 16 for clipping level 2 on boards of at most 1319. -/
+
+@[expose] public section
+namespace Conjectures.Erdos272
+open Finset
+noncomputable section
+open scoped BigOperators
+
+namespace PairRay.DescentArm
+
+set_option maxRecDepth 35000 in
+set_option maxHeartbeats 80000000 in
+theorem price1319_2 : 2*excess 1319 2 16 0 1319 ≤ 36 := by decide +kernel
+
+end PairRay.DescentArm
+end
+end Conjectures.Erdos272

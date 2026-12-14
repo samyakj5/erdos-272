@@ -1,0 +1,16 @@
+FAIL 65 4 4 1 223 (Geo(D=1044, lo=0, hi=0, lz=173, hz=173, le=87, he=87, la=2, ha=2), 1049, (550, 0, 'arcade'))
+FAIL 65 4 5 1 2405 (Geo(D=924, lo=3, hi=3, lz=32, hz=32, le=102, he=102, la=1, ha=1), 957, (527, 0, 'arcade'))
+PASS 65 65 4 6 6 1 9863 28.457 {'boxes': 9863, 'descent': 3421, 'split': 3221, 'dice': 2073, 'scarlet': 274, 'field': 52, 'parity': 13, 'lilac': 62, 'cloud45': 213, 'cloud': 467, 'loss': 16, 'peeled': 50, 'hull': 1}
+FAIL 65 4 6 2 2304 (Geo(D=1568, lo=0, hi=0, lz=318, hz=318, le=58, he=58, la=8, ha=8), 1569, (796, 0, 'arcade'))
+FAIL 65 4 6 3 562 (Geo(D=1496, lo=0, hi=0, lz=305, hz=305, le=53, he=53, la=8, ha=8), 1497, (719, 0, 'arcade'))
+PASS 65 65 4 7 7 2 9842 88.112 {'boxes': 9842, 'descent': 6229, 'split': 1807, 'field': 268, 'dice': 70, 'radius': 167, 'lilac': 549, 'parity': 89, 'mix1': 2, 'cloud': 369, 'cloud45': 223, 'loss': 41, 'center': 11, 'away': 14, 'peeled': 3}
+FAIL 65 4 7 3 1095 (Geo(D=1356, lo=0, hi=0, lz=255, hz=255, le=59, he=59, la=10, ha=10), 1373, (688, 0, 'arcade'))
+FAIL 65 4 8 2 5494 (Geo(D=1364, lo=0, hi=0, lz=267, hz=267, le=58, he=58, la=8, ha=8), 1417, (756, 0, 'arcade'))
+FAIL 65 4 8 3 5915 (Geo(D=1264, lo=0, hi=0, lz=226, hz=226, le=65, he=65, la=10, ha=10), 1329, (677, 0, 'arcade'))
+PASS 65 65 4 9 9 1 6060 134.353 {'boxes': 6060, 'descent': 1315, 'split': 2374, 'dice': 1826, 'lilac': 178, 'field': 11, 'cloud': 101, 'parity': 14, 'cloud45': 232, 'tether': 4, 'peeled': 5}
+FAIL 65 4 9 2 5639 (Geo(D=1456, lo=4, hi=4, lz=176, hz=176, le=44, he=44, la=8, ha=8), 1473, (769, 0, 'arcade'))
+FAIL 65 4 9 3 6071 (Geo(D=1404, lo=3, hi=3, lz=200, hz=200, le=42, he=42, la=7, ha=7), 1493, (718, 0, 'arcade'))
+FAIL 65 4 10 1 2488 (Geo(D=1112, lo=6, hi=6, lz=26, hz=26, le=59, he=59, la=4, ha=4), 1329, (620, 0, 'arcade'))
+FAIL 65 4 10 2 4339 (Geo(D=1636, lo=7, hi=7, lz=139, hz=139, le=45, he=45, la=5, ha=5), 1789, (847, 0, 'arcade'))
+FAIL 65 4 10 3 7183 (Geo(D=1504, lo=4, hi=4, lz=163, hz=163, le=49, he=49, la=12, ha=12), 1625, (751, 0, 'arcade'))
+Sweep 65 65 4 10 3 15 12 185.263

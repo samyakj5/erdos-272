@@ -1,0 +1,10 @@
+Joint(N=264, M=265, K=11, U=11, H=11, V=11, through=False, branch=1) 7068 None 14.5
+Joint(N=264, M=265, K=11, U=11, H=12, V=13, through=False, branch=1) 8191 None 30.31
+Joint(N=264, M=265, K=11, U=11, H=14, V=15, through=False, branch=1) 4561 None 42.5
+Joint(N=264, M=265, K=11, U=11, H=11, V=15, through=False, branch=2) 14237 None 47.97
+Joint(N=264, M=265, K=12, U=12, H=12, V=12, through=False, branch=1) 14747 None 59.19
+Joint(N=264, M=265, K=12, U=12, H=13, V=14, through=False, branch=1) 18061 None 73.98
+Joint(N=264, M=265, K=12, U=12, H=15, V=15, through=False, branch=1) 1067 None 74.96
+Joint(N=264, M=265, K=12, U=12, H=12, V=15, through=False, branch=2) 51752 None 91.65
+Trial 264 265 119684 0 failures 91.65
+Checked narrow 264 265 11 12 15 119684

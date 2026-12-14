@@ -1,0 +1,2 @@
+PASS 61 5 5 1 cover 117691 216.196 {'boxes': 117691, 'descent': 97084, 'split': 10303, 'field': 1213, 'reserve': 3228, 'deficit': 3888, 'parity': 1871, 'step2': 28, 'holes': 76, 'checked4': 1143}
+Sweep 61 cover 1 1 117691 []

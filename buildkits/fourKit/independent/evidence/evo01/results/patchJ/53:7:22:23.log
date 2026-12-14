@@ -1,0 +1,4 @@
+part 53 7 22 100 (11, 20, 0, 20) {'checks': 100, 'calls': 358, 'witness': 47, 'proj': 2} 34.19
+PASS 53 7 22 {'checks': 103, 'calls': 382, 'witness': 50, 'proj': 2} None 40.42
+PASS 53 7 23 {'checks': 95, 'calls': 356, 'witness': 48} None 43.881
+total 53 7 22 23 0 84.301

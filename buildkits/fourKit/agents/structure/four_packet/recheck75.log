@@ -1,0 +1,23 @@
+PASS 75 75 4 4 4 1 862 0.664 {'boxes': 862, 'descent': 241, 'split': 310, 'field': 43, 'cloud': 179, 'peeled': 82, 'loss': 1, 'private': 2, 'parity': 4}
+PASS 75 75 4 4 4 2 72 0.809 {'boxes': 72, 'descent': 55, 'split': 8, 'field': 7, 'center': 2}
+PASS 75 75 4 4 4 3 91 0.893 {'boxes': 91, 'descent': 70, 'split': 10, 'field': 9, 'center': 2}
+PASS 75 75 4 5 5 1 536 1.767 {'boxes': 536, 'descent': 266, 'split': 135, 'field': 20, 'cloud': 68, 'peeled': 44, 'loss': 1, 'parity': 2}
+PASS 75 75 4 5 5 2 163 2.014 {'boxes': 163, 'descent': 122, 'split': 20, 'field': 13, 'center': 8}
+PASS 75 75 4 5 5 3 113 2.147 {'boxes': 113, 'descent': 84, 'split': 14, 'field': 9, 'center': 4, 'peeled': 2}
+PASS 75 75 4 6 6 1 620 3.499 {'boxes': 620, 'descent': 245, 'split': 187, 'dice': 147, 'field': 28, 'cloud': 1, 'peeled': 10, 'loss': 1, 'parity': 1}
+PASS 75 75 4 6 6 2 450 4.459 {'boxes': 450, 'descent': 339, 'split': 55, 'field': 35, 'center': 16, 'radius': 1, 'cloud': 1, 'dice': 2, 'clip': 1}
+PASS 75 75 4 6 6 3 283 5.123 {'boxes': 283, 'descent': 208, 'split': 37, 'field': 22, 'center': 10, 'cloud': 1, 'radius': 1, 'parity': 2, 'dice': 1, 'peeled': 1}
+PASS 75 75 4 7 7 1 460 6.387 {'boxes': 460, 'descent': 189, 'split': 135, 'dice': 128, 'field': 3, 'peeled': 5}
+PASS 75 75 4 7 7 2 463 7.428 {'boxes': 463, 'descent': 346, 'split': 58, 'radius': 4, 'field': 38, 'dice': 14, 'center': 1, 'away': 1, 'clip': 1}
+PASS 75 75 4 7 7 3 526 8.279 {'boxes': 526, 'descent': 383, 'split': 71, 'field': 42, 'dice': 13, 'radius': 9, 'center': 7, 'away': 1}
+PASS 75 75 4 8 8 1 498 9.985 {'boxes': 498, 'descent': 169, 'split': 164, 'dice': 162, 'field': 1, 'peeled': 2}
+PASS 75 75 4 8 8 2 641 11.71 {'boxes': 641, 'descent': 445, 'split': 98, 'field': 37, 'dice': 52, 'radius': 6, 'away': 2, 'parity': 1}
+PASS 75 75 4 8 8 3 724 13.003 {'boxes': 724, 'descent': 477, 'split': 123, 'dice': 86, 'field': 25, 'radius': 12, 'peeled': 1}
+PASS 75 75 4 9 9 1 533 14.073 {'boxes': 533, 'descent': 154, 'split': 189, 'dice': 187, 'field': 1, 'parity': 1, 'peeled': 1}
+PASS 75 75 4 9 9 2 709 15.404 {'boxes': 709, 'descent': 378, 'split': 165, 'dice': 147, 'field': 12, 'radius': 4, 'away': 3}
+PASS 75 75 4 9 9 3 706 16.559 {'boxes': 706, 'descent': 343, 'split': 181, 'field': 5, 'dice': 163, 'radius': 12, 'away': 2}
+PASS 75 75 4 10 10 1 619 17.726 {'boxes': 619, 'descent': 199, 'split': 210, 'field': 2, 'dice': 203, 'cloud': 3, 'peeled': 2}
+PASS 75 75 4 10 10 2 954 19.319 {'boxes': 954, 'descent': 416, 'split': 270, 'dice': 245, 'field': 7, 'discount': 1, 'parity': 3, 'away': 7, 'cloud': 3, 'radius': 2}
+PASS 75 75 4 10 10 3 867 20.675 {'boxes': 867, 'descent': 360, 'split': 253, 'dice': 237, 'radius': 7, 'field': 5, 'away': 4, 'parity': 1}
+common 75 10 0 10890 20.675
+imports accel_corr accel_sharp apex9 arc atlas beacon blade bridge cavity cellfight center certplus cloud44 clusters corr corrtest coupling crevice dart dart2 deep detailed dice26 duels economy field flank fleet focused gappair gate hull hunt inside14 joint290 lantern launch lens lensgrid lower march maskgrid mixed mosaic narrow narrowed nested newprice oriented oriented2 peel28 pivot plus plusfleet portal press prism private probe44 probe_lower ranker rates2 reach24 reactor reservoir resonance ribbon rods rungs seated sep80 sharp sharper shield sixty slices slim slotted small_center spectrum spindle step16 stride18 structured sweep tariff terrain tether tether9 tide28 tight tilt tiny toll trio turn twin veil verify_lower witnesses witnesshub fringe hcap highpaired shortboard strong strong_box tworoot crosscuts slotgraph

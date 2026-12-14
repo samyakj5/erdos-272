@@ -1,0 +1,22 @@
+PASS 47 0 10 {'checks': 7, 'nominal': 3, 'raw': 1} None 0.002
+PASS 47 0 11 {'checks': 11, 'nominal': 3, 'raw': 3} None 0.004
+PASS 47 0 12 {'checks': 17, 'nominal': 3, 'raw': 6} None 0.007
+PASS 47 0 13 {'checks': 31, 'nominal': 4, 'raw': 12} None 0.016
+PASS 47 0 14 {'checks': 37, 'nominal': 6, 'raw': 13} None 0.019
+PASS 47 0 15 {'checks': 39, 'nominal': 4, 'raw': 16} None 0.024
+PASS 47 0 16 {'checks': 65, 'nominal': 4, 'angle': 1, 'raw': 28} None 0.054
+PASS 47 0 17 {'checks': 87, 'nominal': 4, 'calls': 3, 'witness': 3, 'raw': 36, 'angle': 1} None 0.132
+PASS 47 0 18 {'checks': 75, 'nominal': 6, 'angle': 1, 'calls': 2, 'witness': 2, 'raw': 28, 'root': 1} None 0.15
+part 47 0 19 100 (37, 72, 0, 36) {'checks': 100, 'calls': 13, 'witness': 13, 'angle': 7, 'raw': 27, 'root': 2} 0.55
+PASS 47 0 19 {'checks': 103, 'calls': 13, 'witness': 13, 'angle': 7, 'raw': 30, 'root': 2} None 0.554
+part 47 0 20 100 (38, 75, 207, 262) {'checks': 100, 'nominal': 5, 'calls': 12, 'witness': 12, 'angle': 6, 'raw': 23, 'root': 2} 0.61
+PASS 47 0 20 {'checks': 141, 'nominal': 5, 'calls': 12, 'witness': 12, 'angle': 6, 'raw': 46, 'root': 2} None 0.631
+part 47 0 21 100 (77, 153, 0, 153) {'checks': 100, 'calls': 22, 'witness': 22, 'angle': 7, 'raw': 19, 'root': 1} 1.13
+PASS 47 0 21 {'checks': 147, 'calls': 22, 'witness': 22, 'angle': 8, 'raw': 40, 'root': 4} None 1.177
+part 47 0 22 100 (138, 156, 0, 58) {'checks': 100, 'calls': 23, 'witness': 23, 'angle': 10, 'root': 1, 'raw': 14} 1.4
+PASS 47 0 22 {'checks': 161, 'calls': 23, 'witness': 23, 'angle': 12, 'root': 5, 'raw': 41} None 1.447
+part 47 0 23 100 (20, 39, 237, 295) {'checks': 100, 'calls': 29, 'witness': 29, 'angle': 7, 'raw': 12} 2.03
+PASS 47 0 23 {'checks': 167, 'calls': 30, 'witness': 30, 'angle': 11, 'raw': 41, 'root': 2} None 2.344
+part 47 0 24 100 (100, 119, 60, 118) {'checks': 100, 'nominal': 5, 'calls': 15, 'witness': 15, 'angle': 8, 'root': 4, 'raw': 16} 1.04
+PASS 47 0 24 {'checks': 149, 'nominal': 5, 'calls': 15, 'witness': 15, 'angle': 8, 'root': 7, 'raw': 40} None 1.069
+total 47 0 10 24 0 7.629

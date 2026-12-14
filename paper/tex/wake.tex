@@ -1,0 +1,76 @@
+\paragraph{Two simultaneous restrictions on the tails.}
+The version \texttt{wake6} makes two further estimates at
+threshold seven. In the last case with two disjoint tails
+of size five off \(x\), fix one score of the table for
+\((e,u,v)=(1,5,5)\). First use the earlier sum of ten row
+maxima, divided by two before applying the addition and divisor.
+For every required set missing \(x\), at least two of the ten
+rows must lie in that set. Clip the last two entries of the
+decreasing list by the largest and second largest available
+row bounds in the required set, respectively. To see this,
+order the ten selected row bounds nonincreasingly. Each is at
+most the unrestricted bound of the same rank. Of any two
+selected hits, the larger bound is at least the ninth selected
+bound and the smaller is at least the tenth. They in turn
+are at most the largest and second largest available hit
+bounds, respectively. This proves the two simultaneous
+inequalities, including ties. If there are fewer than two
+distinct hits the case is impossible. Take the least bound
+over the separate requirements.
+
+For another estimate split the board into a set \(E_0\) and
+its complement. Use for \(E_0\) the exterior of
+\([L+\delta,R-\delta]\) for each \(\delta=0,1,2\) giving a
+nonempty interval. Suppose the two tails contain \(r,s\)
+positions in \(E_0\), with \(0\le r\le s\le5\) by symmetry.
+Require room for \(r+s\) positions in \(E_0\) and
+\(10-r-s\) outside it, with \(x\) excluded. At each row \(y\)
+write \(g_i(y)\) for the sum of the \(i\) largest scores to
+distinct other positions in \(E_0\) and the \(5-i\) largest to
+distinct other positions outside \(E_0\). One can pad a list
+with zeroes, since an actual opposite tail always fits.
+Maximize
+\[
+             \sum_{y\in U}g_s(y)+\sum_{y\in V}g_r(y)
+\]
+over disjoint lists \(U,V\) with the indicated cardinalities
+inside and outside \(E_0\), now allowing \(x\) in the lists
+as a relaxation. To compute the maximum in either part of the
+board, scan its positions keeping the largest sum for each
+pair of counts so far. For each position one can skip it or
+add its value for one of the two lists. Update the counts in
+decreasing order so that each position is used at most once.
+Add the two maxima
+for the required counts. The true cross score occurs twice
+in this estimate. Divide by two and apply the table addition
+and divisor. Maximize over \(r,s\), then minimize over the
+partitions, scores and the earlier estimates.
+
+\paragraph{Reusing colour classes.}
+In \texttt{wake6} use the parity split on the first test of
+each rectangle. For each of the three alternatives separately
+one may retain classes from its previous parity colouring.
+Match identical current and old vertices one to one, counting
+both copies of every progression. Keep the matched vertices
+in their old classes when the old class size exceeded ten.
+Remove empty classes, then assign all remaining vertices in
+the usual order by first fit. A retained class is a subset
+of a previously certified class, and every further insertion
+passes the same compatibility tests as before. Thus the
+calculation does not require successive rectangles to be
+nested. In matching, use exact equality of the entire position
+set, even if a hash is used to find possible matches. Break
+ties by increasing old class index and relabel surviving
+classes by the order of their first retained vertex in the
+current list. The optional check \texttt{CHECK\_CLASSES}
+recounts each multiplicity and tests every pair in each
+resulting parity class.
+
+When \(Z-z_0>8\) and \(h=8\), for the pairs after the
+first star one may use the ordinary size-seven matrix
+minimized with the linear bound \eqref{eq:upper5raw} at
+size eight. The two calculations at \(h=6,7\) can share
+the same pair and tail tables. A fresh parity colouring on
+exact arms is tried in the previous schedule only when
+\(Z-z_0\le8\). All the other stopping and subdivision tests
+are unchanged.

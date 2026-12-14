@@ -1,0 +1,10 @@
+PASS 170 170 9 9 9 1 24317 53.24 {'boxes': 24317, 'descent': 19000, 'split': 2662, 'field': 739, 'trio': 696, 'bank': 335, 'tielight': 43, 'farstrip': 301, 'exact': 4, 'raise': 2, 'private': 495, 'bridge': 38, 'hull': 2}
+PASS 170 170 9 9 9 2 1606 55.75 {'boxes': 1606, 'descent': 1066, 'split': 270, 'field': 33, 'rung': 188, 'tariff': 12, 'sixty': 33, 'farstrip': 4}
+PASS 170 170 9 9 9 3 1691 57.64 {'boxes': 1691, 'descent': 1142, 'split': 274, 'rung': 180, 'field': 41, 'sixty': 40, 'tariff': 9, 'farstrip': 5}
+PASS 170 170 9 10 10 1 24834 138.25 {'boxes': 24834, 'descent': 19792, 'split': 2523, 'field': 813, 'trio': 275, 'bank': 351, 'branch': 149, 'tielight': 45, 'farstrip': 264, 'exact': 95, 'private': 500, 'bridge': 27}
+PASS 170 170 9 10 10 2 1506 141.69 {'boxes': 1506, 'descent': 997, 'split': 254, 'field': 45, 'rung': 163, 'tariff': 9, 'sixty': 32, 'farstrip': 6}
+PASS 170 170 9 10 10 3 620 143.24 {'boxes': 620, 'descent': 407, 'split': 106, 'rung': 82, 'field': 12, 'sixty': 12, 'farstrip': 1}
+FAIL Thin(N=170, M=170, K=9, U=9, H=11, V=11, through=False, branch=1, pair=False) 8775 (Geo(D=9469, lo=21, hi=21, lz=351, hz=351, le=327, he=327, la=4, ha=4), 9477, (5234, 9, 'branch'))
+PASS 170 170 9 11 11 2 64 166.48 {'boxes': 64, 'descent': 47, 'split': 8, 'field': 1, 'rung': 3, 'sixty': 4, 'farstrip': 1}
+PASS 170 170 9 11 11 3 39 166.54 {'boxes': 39, 'descent': 30, 'split': 4, 'rung': 2, 'sixty': 3}
+Sweep 170 170 9 11 8 9 1 63452 166.54

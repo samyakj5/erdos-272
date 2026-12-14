@@ -1,0 +1,2 @@
+PASS 57 57 4 5 5 1 11706 876.859 {'boxes': 11706, 'descent': 1677, 'split': 5014, 'field': 48, 'fern': 1484, 'scarlet': 52, 'cloud56': 40, 'railing113': 974, 'cloud': 32, 'mason': 2152, 'cloud45': 145, 'parity': 44, 'hull': 1, 'private': 10, 'peeled': 32, 'loss': 1}
+PASS 57 57 4 5 5 2 8029 1415.182 {'boxes': 8029, 'descent': 4708, 'split': 1660, 'field': 94, 'fern': 463, 'railing103': 421, 'center': 92, 'parity': 25, 'cloud56': 108, 'mason': 383, 'radius': 31, 'cloud': 25, 'cloud45': 8, 'loss': 1, 'bridge': 5, 'hull': 1, 'private': 1, 'peeled': 3}

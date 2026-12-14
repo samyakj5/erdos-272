@@ -1,0 +1,179 @@
+\paragraph{Returning a deficit bound to the count test.}
+In these tests a bound $D\le d$ in a counterexample can enter
+the same comparison as a bound on the adjusted count.
+With $b$ as after \eqref{lg:box}, return the integer
+$g=\lfloor(b+d)/4\rfloor+1$.  Then
+$4(g-1)\le b+d\le4g-1$, even if $b+d$ is negative.
+Thus $D\le4g-b-1$, exactly the implication needed for
+the comparison.  One may take a minimum with other such bounds
+and a maximum over alternatives.  The returned integer in
+this use need not bound the actual number of crooked members.
+For instance $D_1\le j-1$ from a private-triple price gives
+$d=4(j-1)+13$ since $D-4D_1\le13$ on both parities.
+When the calculation is conditional on an
+adjusted count exceeding $p$, use $\max(p,g)$ to include the
+alternative in which that count is at most $p$.
+
+\paragraph{The triple supply on a band.}
+We return to general $k,h$.  For $n_-\le n\le n_+$ write
+$D_+$ for the current upper bound in \eqref{lg:geometry}
+and set
+\[
+ \begin{aligned}
+ A_-&=\max\{0,m_0(n_-)+3-\lfloor D_+/4\rfloor\},\\
+ D^*&=m_0(n_+)-A_- .
+ \end{aligned}
+\]
+Indeed $A=m_0(n)+3-\lfloor D/4\rfloor$ on either parity.
+If $D^*<0$ discard the box.  Otherwise use all integer widths
+\[
+ \max(0,n_- -o_+)\le w\le n_+-o_-,
+ \qquad
+ w\ge\lfloor\sqrt{4A_-+11}\rfloor\quad\text{if }A_->0 .
+\]
+The last condition is equivalent to $m_0(w)\ge A_-$ for
+positive $A_-$.  An empty range excludes the box.  At $A_-=0$
+one may keep widths one and two with zero ordinary coverage.
+
+In Lemma~\ref{lg:coverage-bound} take all primes through $31$.
+Use $K$ at its minimum on the band, and $\binom{n_+}3$ for
+the initial triple supply.  In $B_*$ use
+\[
+                 T\bigl(w,\min(z_+,m_0(w)-A_-)\bigr)
+\]
+for the missing triples.  Both arguments of the minimum
+bound the actual number of uncovered pairs.  Retain the
+prime-only estimate as well.  The version in
+\texttt{focused.coverage} uses the deduction with
+$\min\{H(w),\lfloor7B_*/40\rfloor\}$, while
+\texttt{strong\_box} and \texttt{hcap} may use $H(w)$ alone.
+Write $V$ for an upper bound on the resulting right side of
+\eqref{lg:capacity} without $\sum_{d\ge2}V_d$, taking a
+maximum over widths.  For the label charges on $n_+$ one may
+pad the board at one end, keeping the same ordinary members,
+so their ordinary deficit is at most $D^*$.
+
+\paragraph{Prices on the final bands.}
+For $258\le n\le299$ put
+\[
+ Y=B(n)-1,\qquad J_k=Y-M(n)-(n-2).
+\]
+Write $\rho_q(n,k)$ for the lower bound on
+$\sum_{d\ge2}(qD_d-V_d)$ from Lemma~\ref{lg:tariff}
+with the two prescribed points below $k$, using a single
+common gap as in Section~\ref{lg:high-method}.
+Here the nonordinary regular members below $k$ are retained.
+Take prices $q\ge p\ge0$, $q>0$, for crooked members of size
+at least $j$ and from $k$ to $j-1$ respectively, with $j\ge k$.
+Let $E$ cover the shortfalls from these prices.
+If $x$ crooked members have size below $k$ and $y$ have size
+between $k$ and $j-1$, take $Z$ such that
+\[
+             qx+(q-p)y\le q(n-2)+(q-p)Z .
+\]
+A counterexample has at least $Y+1-M(n)+\sum_dD_d$
+crooked members, allowing for the possible pair.
+Combining the price bound with \eqref{lg:capacity} gives
+\[
+              q(J_k+1+D_1)+\rho_q(n,k)
+                    \le V+E+(q-p)Z .
+\]
+The following choices are used.
+\begin{itemize}
+\item If $j=k$ take $Z=0$, since $x\le n-2$ by
+Lemma~\ref{lem:pairs-fixed}.
+\item For $k<j\le h$ take $Z=L(n,h)-(n-2)$ as in the
+uniform-price comparison of Section~\ref{lg:local}.
+Indeed $x+y\le L(n,h)$ and $x\le n-2$.  Use the upper
+endpoints of $n,h$ in this nondecreasing difference.
+\item In \texttt{clusters.second\_price}, for $j=k+1$ use
+the independent bound on crooked $k$-members in the absence
+of the three configurations of Section~\ref{lg:structured}.
+To $R'$ for the nonsingleton classes add
+$\lfloor(n_+-2)/(k-2)\rfloor$ times the number of covering
+pairs.  The latter is at most $h_+$ if $h_->k$ and otherwise
+at most $\max\{k^2,h_++(k-1)^2\}$, which covers both possible
+relations between $h$ and $k$.
+\item In the last two alternatives of Lemma~\ref{lg:witness}
+there are no smaller members and at most $n$ members of size
+$k$.  At $j=k+1$ this gives $x=0$, $y\le n$.  Thus
+$p=0$, $Z=2$ suffice, even at $h=k$.  This accounts for the
+extra $2q$ when the measured sizes start at $k+1$.
+\end{itemize}
+
+For a band let $F$ be the minimum of
+$qJ_k+\rho_q(n,k)$ and let $G$ bound $V+E+(q-p)Z$ from above.
+The required deficit cap is
+\[
+ D_1\le\left\lfloor\frac{G-F}{q}\right\rfloor-1,\qquad
+ D\le4\left\lfloor\frac{G-F}{q}\right\rfloor+9 .
+\]
+The reserve in $b$ is used when returning this last bound
+to the count comparison.  No regular deficit already charged
+in $\rho_q$ is added to the price inequality a second time.
+
+\paragraph{Combining the charges.}
+The thresholds $12,13,14,15$ in \texttt{strong\_box},
+\texttt{hcap}, \texttt{focused} and \texttt{clusters} use rates
+$78,100,120,150$ respectively.  Write
+$\eta_i=\binom{i-1}2-\lfloor(i-1)/2\rfloor$.
+Let $W_1(i)$ bound the number of crooked members of size at
+least $i$ with one extra point.  In combining two of these
+rates $p,q$ at $k,j$, the one-label payment before integral
+corrections is at most
+\[
+ (p-\eta_k)W_1(k)
+  +\bigl(q-\eta_j-(p-\eta_k)\bigr)_+W_1(j),
+\]
+since the first count includes the second.
+For \texttt{hcap} one may instead use $p=T_1(k)$ at $k<12$
+or $p=\min\{q,T_2(k),\eta_k\}$ at $k\ge12$, including the
+separate one-label integral correction at $k$ in the latter
+case.  At $j$ use $(q-\eta_j)W_1(j)$ and the integral
+corrections for that threshold.
+
+In \texttt{highpaired.mixed\_charges} take coordinatewise
+maxima separately for the single label, common residue and
+mixed residue lists, taking the smaller guaranteed core
+length $l$ for each pair of lists.  Thus $l=k-1$ for the
+first and $l=k-2$ for the other two.  The lists vanish
+from gap $l-1$ on, a condition checked also for the higher
+threshold before truncating its list.  Two positive requests
+in the same direction on one residue at the same label
+would require starts differing by at least $l-1$ by the
+integral-charge argument of Section~\ref{lg:local}.
+The possible gaps $1,\ldots,l-2$ preclude this.
+Hence the cumulative charge bounds apply to the pooled lists.
+
+\paragraph{The additional comparison on $265$ positions.}
+For $k=13,14$ the calculation in \texttt{bridge} also uses
+\eqref{lg:low-points}--\eqref{lg:low-charge} with $L=k$ or
+$k+1$ according to the alternative and with $2\le t\le6$.
+Here $L-1-t>0$.  Use the same integer multipliers
+$2\le y\le L+3$, $1\le z'\le3$, $z'<y$, $\gcd(y,z')=1$
+and take successive minima from the last class backwards.
+For the exterior sum use
+\[
+ E\le o_+ C_t(k)+\mathbf1_{o_+>0}
+                    \bigl(C_t(h_+)-C_t(k)\bigr),
+\]
+since at most the point $c$ needs the larger allowance.
+For $Q$ use zero when $z_+=0$.  Otherwise in \eqref{lg:holes}
+put
+\[
+ \begin{aligned}
+ D'&=\max\left\{\left\lfloor
+       \frac{n-o_- -1+a_+}{2}\right\rfloor,
+                  1+\lfloor\sqrt{z_+}\rfloor\right\},\\
+ m&=\max\{1,n-o_+-d_0-D'\}.
+ \end{aligned}
+\]
+Here $D'$ bounds both strict arms and is at least two.
+Thus $(D'+o_+-2)z+\lfloor z^2/D'\rfloor$ is nondecreasing
+in $z$ and one may use $z_+$ throughout.
+For each diagonal price $2,\ldots,2t+11$ maximize the
+prefix correction over widths from $\max(2,n-o_+)$ through
+$n-o_-$ before minimizing over prices.  A width below two
+has no broken pair.  The sharpening for $m^2>z_+$ preceding
+Lemma~\ref{lg:low-private} also applies.  Take the smaller
+of this bound and $z_+C_t(1)$.

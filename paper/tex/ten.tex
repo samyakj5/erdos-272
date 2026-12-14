@@ -1,0 +1,129 @@
+\subsection{A separate estimate at first minimum ten}
+\label{lg:ten-method}
+The following bound applies to all three witness alternatives.
+Its finite checks are independent of the subdivisions used for
+the other first-alternative cases.
+
+\begin{proposition}\label{lg:ten-six}
+If $60\le n\le62$, $k\ge6$ and $h\ge10$, then
+$|\mathcal F|\le B(n)$.
+\end{proposition}
+\begin{proof}
+Call members of size at most five short. All contain $c,d$,
+and all members of size below ten contain $c$.
+Normalize $c,d$ to $0,6$. A third point in the intersection
+of two distinct short members must occur in a three- or four-term
+progression through $0,6$, since the intersection has size at most
+four. The possibilities are the nine vertices of the paths
+\[
+ (-12,-6,12,18),\qquad (-3,3,9),\qquad (2,4).
+\]
+Indeed the three-term extensions are $-6,3,12$, and the pairs
+completing four-term progressions are exactly the path edges.
+If $j\le9$ of the vertices are on the board, at most $n-2-j$ short
+members can use any other point outside the anchors. Among the
+remaining short members, at most $1+j$ have size at most three.
+Assign each four-set its pair of additional points. Assign each
+five-set a pair of additional points that is not a path edge, which
+exists because the graph has no triangle. If a second short
+member contained both points of this pair, its intersection
+with the five-set would be a four-term progression through
+the anchors, making the pair a path edge. Thus none of the
+chosen pairs for five-sets is repeated or assigned to a four-set.
+This injection bounds the total number of short members by
+\[
+ n-2-j+1+j+\binom j2\le n+35.
+\]
+
+Use Lemma~\ref{lg:grid} with $(Q,V,T)=(144,4,26)$ and the primes
+through $31$. Count progression members of length at least six
+whose hull contains $p$ and which either contain $c$ or have
+length at least ten.  The common hull point $p$ need not lie
+on the grid.  For each step $b\le\lfloor(n-1)/5\rfloor$ and
+residue $j$ use the grid $j,j+b,\ldots$ in zero-based
+coordinates.  The indicator for endpoints $l,r$ on this grid
+requires $j+bl\le p\le j+br$ and $r-l\ge5$.  If $r-l<9$ it
+also requires $c\equiv j\bmod b$ and $j+bl\le c\le j+br$.
+Maximize the rounded recurrence value over these residues.
+Charge every short member the full $144$. The remaining costs
+are bounded by the positive parts of
+$144-4v$ on crooked sets of size at least ten and
+$144-4v-26r_c$ on crooked sets of sizes six to nine.
+Here we have simply omitted a nonnegative payment $26r_c$
+on the larger sets.
+
+Here are the details of the two finite lists. For primitive crooked
+sets of sizes $6,7,10,11,12,13$ retain $v<10$ at the first two
+sizes and $v<36$ at the other four. The respective counts, including
+reflections and translating the minimum to zero, are
+$10,0,22,4,2,0$. The window argument after Lemma~\ref{lg:denominator}
+therefore applies from size seven at the first threshold and from
+size thirteen at the second.
+
+To reproduce the lists take each possible longest progression length
+$L$, discarding it if Lemma~\ref{lg:denominator} suffices. With one
+point outside use the shapes $\mathcal E_L$ in the proof of
+Proposition~\ref{lg:castle}. With two or more outside, the same
+per-point test there, with $69$ in place of $89$, gives
+\[
+\begin{array}{c|rrrrr}
+(m,L)&(10,8)&(11,8)&(11,9)&(12,10)&(13,11)\\ \hline
+\text{minimum}&19&13&22&31&34
+\end{array}
+\]
+and in each column the minimum times $m-L$ suffices.
+For $(10,7)$ any two seven-term progressions share at least four
+points. If their steps are $a,b$, then
+$3\operatorname{lcm}(a,b)\le6\min(a,b)$, so the larger step
+equals the smaller or twice the smaller. Distinct progressions of
+equal step would give a longer progression. Hence there are at most
+two seven-term progressions, with possible steps $a_0,2a_0$ where
+$a_0$ is the least step. Since $A(10,6)=4$, the lower bound
+increases to $32+2\varphi(6)=36$.
+For $(6,4)$ the lower bound is $8$, and a single four-term
+progression instead of $A(6,3)=3$ would increase it by
+$2\varphi(3)$. Two such progressions must overlap in exactly two
+terms, since a larger overlap again forces a longer progression.
+Use $\{0,6,12,18\}$ as the first, try every pair of its points at
+every pair of indices of the second, and test the union directly.
+
+For sizes six to nine, take all rootings of the ten retained
+six-sets and all primitive crooked sets through zero with
+$r_0\le3$ from the run enumeration in
+Section~\ref{mid:portico5}.  That run enumeration uses only
+the size of the member, so no restriction to boards of size
+at most $59$ is needed here.  The lists suffice since
+$4\cdot10+26\cdot4=144$.
+Discard nonpositive costs, leaving $70$ rooted shapes.
+
+At each dilation use the packing rule of Proposition~\ref{lg:castle}
+on the $28$ large shapes, and separately on the rooted shapes
+fitting about $c$. In both applications order the candidate tuples by
+decreasing cost, breaking ties in increasing lexicographic order,
+and put each in the first class incompatible with every earlier
+member of that class.  Here incompatible means that the
+intersection is empty or is not a progression.  Each class
+contains at most one actual member, whose cost is at most
+the first cost in the class.  In the large case use the translates
+on the compressed grid with starts from zero through the largest
+primitive diameter.  Indeed, at fixed dilation all actual sets
+share a residue, and after moving the first start to zero every
+other set must meet that first set. Let $E,F$ be the two sums
+of first costs over all classes and dilations.  If the family
+had at least $B(n)+1$ members, Lemma~\ref{lg:grid} would give
+\[
+ 144(B(n)+1)-4(N(n)+O_n)-26D_n(c)-\sum_b G_b
+       -144(n+35)-E-F\le0 .
+\]
+Reflection permits $0\le2c\le n-1$.  The minima of the left
+side over these $c$ and all $0\le p<n$, computed in
+\texttt{ten.py}, are positive.
+\[
+\begin{array}{c|rrr}
+ n&60&61&62\\ \hline
+ E&2888&3168&3168\\
+ \text{minimum}&13345&10685&9821\\
+ (c,p)&(8,31)&(7,30)&(10,33)
+\end{array}\qedhere
+\]
+\end{proof}

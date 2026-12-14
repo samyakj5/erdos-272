@@ -1,0 +1,949 @@
+\subsection{Many short members when both minima are eight}
+\label{lg:dense8}
+
+We give the additional estimates used in the first alternative of
+Lemma~\ref{lg:witness} when $k=h=8$.  Call the $m$ members of size
+below eight short.  The calculation through the enumeration
+of the support concerns $m>8$ and
+either of the following conditions.
+\begin{enumerate}
+\item A six-member is contained in every short member.
+\item All short members have size seven and any two have at least
+five terms in common.
+\end{enumerate}
+The other possibilities with $m>8$ are a member of size at most
+five, a six-member missed in part by another short member, and two
+seven-members meeting in at most four terms when there are no smaller
+members.  We treat these possibilities and $m\le8$ separately
+at the end of this section.
+
+\paragraph{The common progression.}
+In the first case the six-member is a progression by intersection
+with any other short member.  If all short members have size seven
+and pairwise overlap six, they extend a common six-term progression
+by Section~\ref{lg:structured}, since only eight seven-sets fit
+in an eight-set.  Otherwise fix two short members $E,F$ meeting
+in a five-term progression $P$.  Each further short member $Y$
+has $b=|Y\cap P|\ge3$.  For $b=4$, the two intersections with
+$E,F$ have sizes five or six, and both have the step of $P$.
+Indeed two progressions of different steps, each of length at most
+six, share at most three terms, by considering the common terms
+in the finer grid.  Hence the four terms are consecutive in $P$,
+and to avoid the fifth both intersections must include the same
+next term beyond the other end.  This contradicts $E\cap F=P$.
+For $b=3$, $Y$ contains all four terms of the symmetric difference.
+There are at most $\binom53=10$ such $Y$.  In the presence of even
+one, every short member containing $P$ uses two of those four terms,
+giving at most six more members.
+
+Thus for $m>16$ all short members extend a single progression $P$
+of length $j=5$ or $6$, allowing $P$ itself at length six.
+At length five form the simple graph whose edges are the two added
+terms of each extension.  Only the two immediate end extensions
+of $P$ can be repeated vertices, since repetition gives a progression
+intersection of size six.  The graph is a forest, as a cycle would
+require three repeated vertices.  If $v$ counts its used vertices,
+then $m\le v-1$.  If $D_1,D_2\ge1$ bound the degrees at the two
+possible repeated vertices, then $2m\le v-2+D_1+D_2$ by summing
+degrees.  At length six each external label occurs just once.
+In particular $m\le n-5$ on the boards considered here.
+
+In both displayed cases, even for $m\le16$, at most three short
+members are regular.  Two seven-term progressions sharing five
+terms have the same step and residue, and their starts differ by
+at most two steps.  When the six-member occurs they share six
+terms, leaving at most two starts besides the six-member.
+All short crooked members therefore have size seven, and at least
+$m-3$ of them occur.
+
+\paragraph{Clipped costs.}
+Write $C(r)$ for a bound as in \eqref{lg:Ct} on the cost at one
+anchor with $r$ partners and clipping threshold $t$.  Deduct $r$
+per earlier excluded term.  For an actual member $W$ of size at
+most eight meeting a $j$-term support $P$ in $0<b<j$ terms, put
+\[
+ H_j(b)=bC(8)-8\binom b2+(j-b)C(8-b)
+       -(8-b)\left(\binom j2-\binom b2\right).
+\]
+Take first hits on $P\cap W$ using minimum avoiders, then first hits
+on $P\setminus W$ using the remaining terms of $W$.  This gives
+$H_j(b)$ for the members hitting $P$.  Write $H_j(j)$ for the
+first two terms alone, using just minimum avoiders.
+
+For a common six-term support, a minimum avoider of one of its terms
+meets the support partially.  Indeed it must meet the six-member
+if present, and otherwise cannot contain all $m>8$ labels.
+Members missing the support contain any two specified extension
+labels, so an upper bound for the total cost is
+\[
+          \max_{1\le b\le5}H_6(b)+C(1)-6 .
+\]
+For $P=E\cap F$ of size five, a partial hit as above gives
+$H_5(b)+2C(2)-22$ by \eqref{lg:tails}.  Without a partial hit all
+short members contain $P$ since they meet it in at least three
+terms.  Some member of size at most eight misses $P$, so the
+$m>8$ edges cannot be pairwise disjoint.  Two are disjoint by the
+choice of $E,F$.  There exist two disjoint edges and a third
+meeting one of them in exactly one point.  Otherwise each edge
+in a disjoint pair would be isolated, and pairing one of these
+isolated edges with any other forces every edge to be isolated.
+For the class missing $P$ take the shared point first with the
+disjoint edge as partner list.  Rows missing this point must contain
+both remaining endpoints of the two incident edges.  This gives
+\[
+              H_5(5)+C(2)-10+C(1)-6 .
+\]
+The weaker bound $H_5(5)+2C(2)-22$ always follows from $E,F$.
+
+If $G$ is the original reserve for short members and $D_t$ bounds
+the cost including the short crooked members, the measured cost
+adjusted for the unused reserve is at most
+\begin{equation}\label{lg:dense8-cost}
+             D_t+(t-1)m-tG+3 .
+\end{equation}
+Indeed remove at least $m-3$ units and subtract $t(G-m)$.
+For a uniform bound $m\le s$ one can use $s$ in place of $m$.
+A grid loss derived from the necessary measured count may use
+$G-s$ as its extra requirement, with no second deduction of that
+amount from \eqref{lg:dense8-cost}.
+
+\paragraph{Minimum sizes and the central saving.}
+At $t=2$ let $C_K$ use the ordered prices of
+Lemma~\ref{lem:pairs-clipped} with minimum size $K$.  One may use
+$C_7$ throughout.  Where all short members contain $P$, all first
+hits on $P$ after the first exclude the short members and admit
+$C_8$.  For example, for six terms this gives
+\[
+ C_7(8)+(b-1)C_8(8)-8\binom b2
+ +(6-b)C_8(8-b)-(8-b)\left(15-\binom b2\right).
+\]
+Let $A_b$ denote the bound using $C_7$ throughout and put
+$\delta(r)=C_7(r)-C_8(r)$.  At fixed $b$ the later hits save
+\[
+ d_b=(b-1)\delta(8)+(j-b)\delta(8-b),
+\]
+with the last term zero at $b=j$.  One may also use the
+possibly weaker bound
+\[
+ \max_b(A_b-d_b)\le \max_b A_b-\min_b d_b
+\]
+over the same admissible choices of $b$.  For five terms the
+common containment is automatic when $m>16$.
+
+There is a stronger option even without common containment.
+Assign just one unit to every short crooked member.  Its charge
+less its size is $1-7=2-8$, so $C_8$ is valid on every list.
+In fact the proof of Lemma~\ref{lem:pairs-clipped} needs only a
+charge at most the clipped cost and at most $|X|-K+t$.  If all
+rows are removed the final row leaves at least $K-t$ unpaid
+positions.  Otherwise, after paying private positions, the
+remaining charge $b_X$ satisfies $|A_X|\ge K-t+b_X$ and
+$|A_X\setminus Q|\ge b_X$ for each progression $Q$ there through
+the pair.  The rest of the proof, including reservation of a row
+in the divisibility chain, uses precisely these inequalities.
+The short deduction in \eqref{lg:dense8-cost} is unchanged.
+One may retain $C_7(1)-6$ on the class missing six terms to
+combine it with separate reductions below.
+
+Choose an actual ordinary interval $I$ within radius $q$ of the
+pivot when available.  Suppose the clipped cost of the members
+through any distinct pair in $I$ is at most $D$.  Every witness
+meets $I$.  Removing one partner from a list of size $r$ with
+$l$ earlier exclusions saves at least $n-1-r-l$ before paying
+$D$, by monotonicity of the excess in \eqref{lg:Ct}.  For $C_K$
+the analogous lower bound is smaller by $K-4$, since the base
+at threshold two is $m_0-K+2$ on $m_0$ available positions.
+All these bounds admit padding on $n\ge60$.
+
+If $P\cap W$ hits $I$, use such a point first.  If only
+$P\setminus W$ hits $I$, take its first central hit immediately
+after $P\cap W$, with at most $8-b$ partners in $W$.  In a
+full ordering take any central term of $P$ first.  When $P$
+misses $I$ the two defining extensions hit $I$ outside $P$,
+giving the central pair in the class missing $P$.  In the
+three-edge calculation either the shared point is central or
+both other endpoints of its incident edges are central.
+In every case $r+l\le8$ for this choice.  Thus if the original
+saving $\rho=n-16-D$ is positive one can use $\rho+7$ for
+ordinary costs, $\rho+4$ for $C_7$ and $\rho+3$ for $C_8$.
+If $\rho\le0$ it suffices to omit the saving.
+
+\paragraph{Pairs within an ordinary interval.}
+Use lower bounds $a,b$ for the two inclusive arm lengths in
+\eqref{lg:geometry}, upper bounds $o,z,e$ for the exterior and
+two missing counts there, and put $a_0=\min(a,b)$.  When no
+ordinary member is guaranteed, omit estimates needing one.
+For $x\le y$ positive and $xy>z$ put
+\[
+ R_z(x,y)=
+ \begin{cases}
+ \lfloor z/x\rfloor,&z\le x(y-x),\\
+ x+y-\lceil2\sqrt{xy-z}\rceil,&\text{otherwise}.
+ \end{cases}
+\]
+For a cell with residual arm lengths at least $x,y$ in either
+order, the cell is covered.  The ordinary intervals covering it
+miss two end segments of total length at most $R_z(x,y)$ inside
+the union $J_0$.  Write $r$ for the omitted length opposite
+the residual arm bounded below by $x$, and $s$ for the omission
+opposite the other arm.  They force uncovered rectangles with
+$xr+ys-rs\le z$, $xr\le z$ and $ys\le z$.  Maximize
+$r+(z-xr)/(y-r)$ on $[0,z/x]$.  Its maximum is at the right
+endpoint or at $y-\sqrt{xy-z}$, giving the formula.
+This bound remains valid if only the smaller residual length is at
+least $x$ and their sum is at least $x+y$.  In minimizing the
+area expression for given omissions, pair the greater omission
+with the smaller length and decrease that length to $x$,
+transferring the difference to the other one.  The resulting
+other length is at least $y$.  This gives $xr+ys-rs\le z$
+with $r\ge s$, and also $xr\le z$ since the smaller original
+length is at least $x$.  Hence $r\le z/x<y$ and the same
+maximization applies.
+For a pair on one side use the cell joining the farther point
+to the pivot, with only one missing end segment.
+
+For a covered pair $u<v$, put $g=v-u$.  In each crooked member
+through it, the trace on the union of covering intervals is a
+progression.  All the traces on these individual intervals have
+the same step, determined between $u$ and $v$, and overlap there.
+Extend the progression maximally in the member.  A term $w$
+outside this extension used to pay the clipped cost lies outside
+the union.
+Let $d_X$ be the step of the trace of $X$ and $u_X=g/d_X$.
+If $u_X\mid u_Y$, the progression $X\cap Y$ has exactly order
+$u_X$ between the anchors and cannot contain a point charged
+by $X$.  In general its order is $\gcd(u_X,u_Y)$.  If $w$
+also belongs to $Y$, the intersection step divides $|w-u|$.
+In particular, if two or more members pay at $w$,
+\emph{each} of their steps divides $|w-u|$.  Thus the
+steps form an antichain of divisors of $\gcd(g,|w-u|)$.
+For just one payment the same width bound holds.  The divisor
+width is the largest rank size, rank counting prime factors
+with multiplicity.  Indeed a product of chains has a partition
+into saturated chains symmetric about the middle rank.  Induct
+by taking the product of each chain with a further chain,
+successively removing a first row and the last column of the
+remaining rectangle.  All chains cross a common middle rank.
+
+Consequently for at most $d$ omitted board positions pay $d$
+plus the following extra amount.  For offsets $i=1,\ldots,n-1-g$
+list the width of the divisors of $\gcd(g,i)$ less one.  Take
+the greatest sum on two intervals of this list whose lengths
+sum to $\min(d,n-1-g)$, allowing overlap and empty intervals.
+The two omitted end segments give just such offset intervals
+after padding, measured from their nearer anchors.
+Maximize over allowed gaps.  For a pair in $I$ one may use
+$d=o+R_z(a-q,b-q)$ with the arguments sorted and $g\le2q$.
+Use $R_z$ only when both arguments are positive and their product
+exceeds $z$, sorting the arguments throughout.
+For a specific candidate $[p-i,p+j]$ use residual arms
+$a-i,b-j$ and $g\le i+j$.  Among covered candidates in the
+square $0\le i,j\le q$ at most $e$ are absent, so the
+$(e+1)$-st least bound, if available, is valid for some actual
+$I$.  An empty gap list may use zero extra amount.
+A radius $q<a_0$ is also certified if
+\[
+ m'=(q+1)^2-e>0,\qquad
+ m'+u+\lceil2\sqrt{m'u}\rceil>z,\qquad
+ u=(a-q-1)(b-q-1).
+\]
+Indeed if all cells were absent at least $m'$ would be uncovered.
+If these occupy $r$ rows and $s$ columns, extending the uncovered
+rectangles outwards costs at least
+$m'+u+r(b-q-1)+s(a-q-1)$, with $rs\ge m'$.
+
+\paragraph{Compulsory positions.}
+In any class avoiding $j$ fixed terms and containing $M\ge2$
+further prescribed terms, put $G_0=\lfloor(n-1)/(M-1)\rfloor$.
+In \eqref{lg:fee} write
+$F(g,D)=tb(D)+\sum_{\nu_i>0}\nu_i z_i$,
+$S(D)=\sum_{i>1,\ i\in D}\varphi(i)$.
+The clipped cost is at most
+\[
+ \max\left(t,\ n-j-M+
+ \max_{1\le g\le G_0,\ D}\{F(g,D)-(M-1)S(D)\}\right).
+\]
+For two or more members their common intersection is a progression
+as it is an intersection of progressions and contains at least
+two terms.  Use two consecutive terms of this intersection as
+anchors.  In Lemma~\ref{lg:fixed} use for each member the union
+of its intersections with the others in the class.  Terms outside
+are private.  The traces on the segment and the exterior assignments
+obey the same proof, since the pairwise intersections are unchanged.
+Every order in the resulting ideal forces its subdivisions in
+every gap of the common progression.  Indeed the subdivision points
+in a member's union are nonprivate, and an intersection containing
+a point of exact denominator $i$ must contain the $i$-subdivision
+in every gap.  Thus at least $(M-1)S(D)$ further nonprivate
+positions are unavailable.  Dropping the exterior rebates gives
+the displayed bound.  The earlier bound omitting the entire
+deduction is valid too.  An intermediate version bounds the extra
+amount by
+$\max(t\max_{g\le G_0}\omega(g),\max_{g,D}F(g,D)-(M-1))$,
+where $\omega$ counts distinct prime factors.  Indeed if the
+ideal contains any order above one then $S(D)\ge1$, and otherwise
+$F(g,D)=0$.
+
+For a common six-term support the class missing it is empty if
+the support is a member, and otherwise one may use $M=m$.
+If $I$ hits the support, the central saving on earlier hits
+and the improvement on the missing class are independent.
+Otherwise $m\le2q+1$, and take the better of those improvements
+without adding them.  Also, within any radius $r\le q$ there
+are at least $M'=m-2(q-r)$ compulsory labels.  When $M'\ge2$
+two of these have gap at most $\lfloor2r/(M'-1)\rfloor$,
+giving the preceding covered-pair bound with radius $r$.
+For five terms and $m>16$, some label has degree at least
+$M=m-\lfloor(n-5)/2\rfloor+1$ by the degree sum.  If $M\ge2$,
+take this label first after the five common hits.  There is a
+nonincident edge, since the defining pair has disjoint extensions.
+This costs at most $C(2)-10$.  Members missing both the support
+and this label contain $M$ neighbors.  Apply the compulsory bound
+with $j=6$.  When $M>2q+1$, $I$ hits the support or the label,
+so the central saving belongs to the preceding classes.
+In each calculation maximize \eqref{lg:dense8-cost} over the
+allowed $m$ after the deductions depending on $m$.
+
+\paragraph{A further credit for private triples.}
+A crooked seven-member contributes at least eleven unspanned
+triples.  For longest length at most four use
+Lemma~\ref{lg:denominator}, and at length five use
+$2S(5)=12$ in Lemma~\ref{lg:shift}.  At length six an off-grid
+label leaves at least $\binom62-3$ by the midpoint bound.
+With $g\ge1$ empty places before an integral label, count offset
+pairs among $g+1,\ldots,g+6$ with gcd at most $g$.
+For $g=1,2,3,4$ the counts are $11,13,14,14$, and for
+$g\ge5$ all fifteen qualify.  Hence the measured clipped cost at
+two admits $T=D_2-m+3$, and the private-triple budget admits the
+simultaneous deduction $11(m-3)$.  Use these with the reserve
+$m$ in the price calculations at $32,42$.  Replacing $m$ by an
+upper bound $s$ in the combined allowance is valid.  Each added
+unit raises the reserve payment by at least $32$, raises the
+private deduction by eleven and lowers the clipped surcharge
+by at most five, since the coefficient of $T$ is at most
+$(42-32)/2$.  In the price-$48$ calculation the applicable
+coefficient is $17/2$ and no private deduction is needed.
+These substitutions concern the combined allowance only.
+
+\paragraph{Labels in ordinary intervals.}
+The remaining estimates bound the short count $m$ itself.  Keep
+$16$ as an alternative unless the common support is already known.
+For consecutive terms of $P$ of step $d$, the union of all ordinary
+intervals through both permits at most nine label positions if
+$j=5$, and three if $j=6$.  In each interval the trace is a
+progression, including the case when the interval itself is the
+short member.  With two labels available, step $d$ gives at most
+two extensions at either end.  Step $d/2$ allows the midpoint
+and its two adjacent half-step positions beyond the pair, and
+$d/3$ the two trisection points.  With one label only the nearest
+end extensions and the midpoint remain.  These lists depend on
+the same fixed pair throughout the union.
+
+Thus an extreme interval seeing two terms gives $m\le n-a_0+9$.
+In fact $n-a_0+6$ suffices.  For five terms let $w$ count the
+positions outside the interval, call the two possible repeated
+labels special and let $U,V,W$ count edges with zero, one and two
+special ends.  If $b'$ special vertices occur, then
+$2U+V\le w+9-b'$ and $2W\le b'$.  In an edge counted by $V$
+the nonspecial end in the interval is either a second outward
+extension on one of the two sides or the midpoint of the seen
+pair, by applying the one-label argument to the enlarged six-term
+progression.  Hence $V\le w+3$, giving $m\le w+6$.
+For six terms use $w+4$, allowing the unextended support.
+
+If $P$ meets $I$, choose a term there and a neighbor towards the
+pivot when possible.  Their distances are bounded by $q$ and
+\[
+ L=\max\left(q,\left\lfloor\frac{n-1}{j-1}\right\rfloor,
+            \left\lfloor\frac{n-a_0+(j-2)q}{j-1}\right\rfloor\right).
+\]
+Indeed at an endpoint forced to step away, its distance $u$
+satisfies $u+(j-1)d\le n-a_0$.  Thus
+$o+R_z(a_0-L,a_0-q)$ plus nine or four bounds $m$ whenever
+the arguments are positive and their product exceeds $z$.
+For points on the same side a lower depth is also
+\[
+ \min\left(a_0-q,\left\lceil
+       \frac{(j-2)(a_0-q)+1-o}{j-1}\right\rceil\right)
+\]
+by using the actual arm length plus the exterior in the endpoint
+argument.  A positive depth $x$ permits $\lfloor z/x\rfloor$
+missing positions.  On opposite sides the distances sum to $d$,
+so one may use $R_z(a_0-\lfloor(n-1)/(j-1)\rfloor,\max(a,b))$.
+Take the worse of the two placements.  A simpler bound for six
+terms with step at most $d_0$, using any neighbor, is
+\[
+ o+4+\max\left(\left\lfloor\frac z{a_0-q-d_0}\right\rfloor,
+   \left\lfloor\frac z{a_0-q}\right\rfloor+
+   \left\lfloor\frac z{a_0-d_0}\right\rfloor\right)
+\]
+if $a_0>q+d_0$ and $(a_0-q)(a_0-d_0)>z$.
+Here the same side uses one end segment and opposite sides use
+the two separate missing rectangles.
+
+If $P$ misses $I$, at most $2q+1$ extensions hit $I$ at
+nonrepeated labels.  All remaining extensions require five terms
+and an immediate end extension in $I$, unique since $I$ is an
+interval missing $P$.  Apply the six-term estimate to the
+enlarged support.  Also, reflecting if necessary, write $u$ for
+the signed displacement of this extra position, with $P$ at
+displacements $u+d,\ldots,u+5d$.  If the actual right arm
+has length $B$, then $u+5d\le B-1+o$.  Thus the second term
+has depth at least
+$r=\lceil(3(a_0-q)+2-2o)/5\rceil$.  If positive, the first
+two terms give $m\le o+9+\lfloor z/r\rfloor$.
+
+\paragraph{Two extreme intervals.}
+Here are further tests that do not require fixing the step.
+When at most two terms lie in $J_0$ at least three are exterior.
+Exterior terms on both sides force $d\le o-2$, and the nearest
+such terms are at most three steps apart and at distance at
+least $n-o+1$.  This is impossible if
+$n-o+1>3\min(o-2,\lfloor(n-1)/4\rfloor)$.
+With exterior terms on one side only, $d\le\lfloor(o-1)/2\rfloor$.
+Thus if $a_0>q+3\lfloor(o-1)/2\rfloor$, the support and
+its immediate end extensions miss $I$, giving $m\le2q+1$.
+With only $a_0>q+2\lfloor(o-1)/2\rfloor$ the support still
+misses $I$ and the preceding enlarged-support estimate applies.
+If neither extreme sees two terms, two interior terms must lie
+on opposite strict sides of the pivot.  Then the nearest exterior
+term is within two steps of the pivot.  With at most one interior
+term at least four are exterior, so a hit of $I$ by the support
+or an immediate extension puts the nearest exterior term within
+$q+2\lfloor(o-1)/3\rfloor$.  This proves the extreme-interval
+test also when $a_0$ exceeds both these distance bounds.
+
+In particular suppose $o<3$, or
+\[
+ a_0>q+3\lfloor(o-1)/2\rfloor,\qquad
+ a_0\ge2(o-1),\qquad n-o+1>3(o-2).
+\]
+For $o\ge3$ the alternative guard $2a_0>5(o-2)$ may replace
+the last two conditions.  Indeed $2a_0$ also bounds the distance
+between opposite exterior terms from below, and for $o\ge4$
+this guard implies $a_0\ge2(o-1)$.  For $o=3$ we use that
+last inequality only under $a_0>o$.
+Set
+\[
+ r=\min\left(\left\lceil\frac{a_0-o+2}{2}\right\rceil,
+              \left\lceil\frac{3(a_0-q)-2o+2}{5}\right\rceil\right).
+\]
+If $r>0$, we claim
+\[
+ m\le\max(16,2q+1,o+18,o+9+\lfloor z/r\rfloor).
+\]
+Assume the first two bounds fail.  At least three terms then
+lie in $J_0$.  If both extremes see a pair, pay for at most nine
+labels in each and $o$ exterior labels, or for six terms allow
+three in each, the exterior labels and the support itself.
+Otherwise reflect so that the left extreme sees at most one term.
+Write $u<v$ for the first two terms at or right of $p$, put
+$w=\max J_0$ and $r_0=w-v+1$.  If $r_0\ge r$, the union through
+$v$ misses an initial segment of length at most $\lfloor z/r\rfloor$
+and contains $u,v$ in each contributing interval, as required.
+
+Suppose $r_0<r$, so $r>1$ and $a_0>o$.  With one term before $p$,
+$v\le p-1+2d$ and $v+2d$ lies on the board.  Hence
+$r_0\ge a_0+1-2d$ and $r_0\ge2d+1-o$, a contradiction on
+adding.  With none, $I$ must see $P$ or an immediate extension,
+so $v\le p+q+2d$ and $v+3d$ lies on the board.  Combining
+$r_0\ge a_0-q-2d$ and $r_0\ge3d+1-o$ with weights three
+and two gives the other contradiction.
+
+Thus there are at least two terms before $p$.  The last left
+exterior term has second successor strictly after $p$, so
+$2d\ge a_0+1$.  We have $a_0\ge2(o-1)$, using $a_0>o$
+for $o\le3$.  Hence $d\ge o$ and exactly one term is left
+exterior.  The first four terms are $x,y,u,v$ with $y$ in
+$J_0$ left of $p$.  Write $X,Y$ for the lengths of the prefixes
+omitted by the unions through $v,u$ respectively, with $Y\le X$.
+Let $\ell$ be the left exterior length and $b'$ the position of
+$y$ in $J_0$, starting at one.  If $Y\ge b'$ then
+$z\ge Xr_0+b'd$ by the columns from $v$ on and from $u$ to
+$v-1$.  Now $b'\ge d+1-\ell$, $X<2d$ and
+$r_0\ge d+1-o+\ell$ since $v+d$ is on the board.  Thus
+$r-r_0\le o/2-\ell$ and $b'd\ge X(r-r_0)$, as needed.
+Otherwise an interval attaining $Y$ contains $y,u$ and the right
+extreme contains $u,v$.  Together they miss only the prefix of
+length $Y\le z/(r_0+d)\le z/r$.  No label on the support grid
+lies in this union, since $x$ is already exterior and
+$v+2d>w$ by $r_0<r\le d+1$.  The two pairs allow in total
+four midpoints and four trisection positions, leaving room
+also for the optional support itself.
+
+\paragraph{Enumeration of the support.}
+For a more precise bound translate $p$ to zero.  List every
+five-term progression of step $d\le\lfloor(n-1)/4\rfloor$
+contained in $[b-n,n-a]$.  This includes every possible prefix
+of length five.  Check the six-term progression starting there
+and the two possible extensions of the five-term progression.
+For six terms use one plus the number of possible labels.
+A hypothetical special vertex whose six-term support does not
+fit the board may be given degree bound one.  If both extensions
+cannot fit together, use one and the greater individual bound.
+A six-term progression missing the central band has at most
+$2q+1$ extension labels.  A five-term progression whose seven-term
+enlargement misses that band permits at most $2q+1$ edges.
+
+For either support length $j$, use the prescribed left arm
+$[1-a,0]$ and its right counterpart.  If the arm contains terms
+of indices $i$ through $i'$ with $i<i'$, put $h'=7-j$.
+Allow the first $h'$ end extensions on either end.  If
+$i'-i\le h'$ allow all midpoints of these successive gaps
+and, with strict inequality, the half-steps just before and
+after the listed terms.  If $2(i'-i)\le h'$ allow the two
+trisection points of the unique gap.  Use only integral points.
+These are all possibilities by the trace argument above.
+The available count is at most
+$n-j-a+(i'-i+1)$ plus the number of such positions in the
+arm.  With fewer than two terms use $n-j$.  Use also the
+reflected arm and the covered-pair bound for every consecutive
+pair having sufficient residual depths.  This bounds $v$ at
+length five and $D_1,D_2$ at length six.
+
+For the final refinement it suffices that $a,b$ be lower bounds
+and $o=n+1-a-b$ an upper bound.  Rounding $z,e$ upwards to
+multiples of twelve and four respectively is harmless.
+For $r\le a$, $s\le b$ the central rectangle of intervals
+$[-i,j']$, $0\le i<r$, $0\le j'<s$, contains at least
+\[
+     \sum_{i=0}^{r-1}\max\bigl(0,\min(s,b-\lfloor z/(a-i)\rfloor)\bigr)
+\]
+covered cells by the uncovered rectangles.  If this exceeds
+$e$ an actual interval occurs.  For a rectangle avoiding a
+six-term support this bounds its labels by $r+s-1$.
+
+For five terms try every subset of special vertices as the
+ones actually repeated, using one as the degree bound on each
+other possible special vertex.  For a repeated vertex $y$,
+choose a rectangle avoiding the support and also the other
+repeated vertex if present.  Make $s$ as large as possible and
+take the least $r$ giving an actual interval by the displayed
+test, if one exists.  Map each edge incident to $y$ to its
+other end, and each remaining edge to an end in this interval.
+The images are distinct, since a collision would repeat an
+additional vertex in the interval.  Images of incident edges
+are available labels for the six terms including $y$.  The
+left-arm estimate for these six terms counts all points
+outside that arm except the six terms themselves.  It therefore
+also counts all remaining images outside the arm.  At most $r$
+remaining images lie on the arm inside the chosen interval.
+This gives the six-term arm bound plus $r$ for the edge count.
+Try both orientations and each repeated vertex, and maximize
+over the possible repeated sets and progressions.  All refinements
+retain the earlier bound whenever a hypothesis fails.
+
+\paragraph{Other short-member cases.}
+Continue with the first alternative and $k=h=8$.  For clarity,
+if two witnesses of sizes at most $u,v\le8$ meet in a set $P$
+of size $j$, and a member of size at most $w\le8$ meets $P$
+in $b<j$ terms, put $r=u-j$, $s=v-j$.  The partial-hit bound
+is
+\[
+\begin{split}
+ &bC(8)-8\binom b2+(j-b)C(w-b)
+            -(w-b)\left(\binom j2-\binom b2\right)\\
+ &\quad+\min\left\{rC(s)-s\left(rj+\binom r2\right),
+                   sC(r)-r\left(sj+\binom s2\right)\right\}.
+\end{split}
+\]
+Indeed the first $b$ hits use minimum avoiders, the next
+$j-b$ use the third member outside $P$, and the last line
+uses \eqref{lg:tails}.  This also allows $b=0$.  If a
+difference is empty no member can miss $P$.  Use $C_K$ at
+$t=2$ only when all charged crooked members have size at least
+$K$ or satisfy the charge condition above.
+
+\paragraph{At most eight shorter members.}
+For $m\le8$ restrict the charges to measured crooked
+members of size at least eight and use the minimum-eight prices
+at $t=2$.  Use a reserve of zero, one or eight according as
+the short count is zero, one, or two through eight.  With no
+short member the first alternative gives a pair of eight-members
+meeting in two through six positions.  For two through eight
+short members fix any two of them.  Their intersection has size
+$j=2,\ldots,6$ since both contain the distinguished pair.
+For $j\le5$ use the two-witness bound with sizes padded to seven.
+For $j=6$ use the partial-hit estimate for six terms
+whenever a member of size at most eight hits this intersection
+partially.  If one defining member is the six-term intersection
+itself, a smallest avoider of a point of it necessarily gives
+this case, since it hits that member and has size at most eight.
+In the absence of a partial hit every eight-member
+contains the six terms or contains both extension labels.  The
+fixed-pair lemma gives at most $2(n-2)$ crooked eight-members,
+so one may use this for the count in the price calculation.
+
+Suppose instead there is just one short member $S$.  In the
+separate two-label representative calculation let $P=A\cap B$
+have size $j=4,5$, where $A,B$ are eight-members and a partial
+witness for $P$ exists.  If $S$ does not contain $P$, take
+$b=|P\cap S|$, possibly zero, and $u=v=8,w=7$.
+The first $b$ common hits use avoiders and all other common hits
+use $S\setminus P$.  If $S$ contains $P$, take the smaller
+intersection of $S$ with $A$ or $B$ as the new common part.
+Its size $j'$ satisfies $j\le j'\le j+\lfloor(7-j)/2\rfloor\le6$
+since the original differences are disjoint.
+The original partial witness contains a term of $P$ and
+misses a term of $P$, so its intersection with the new common
+part has size $1\le b<j'$.  Use the partial-hit formula at
+$j'$ with this range of $b$ and with $u=7,v=w=8$.
+Include the alternative of two repeated six-term cores
+from Section~\ref{lg:reps} when applicable.  In these estimates
+the central pair can again be chosen with at most eight partners
+and earlier exclusions combined.
+
+\paragraph{The remaining cases with more than eight short members.}
+If a member has size at most five, pair it with a minimum avoider of
+one of its terms, using sizes five and eight and overlaps one
+through four.  Otherwise suppose a six-member is not contained
+in some other short member.  Use sizes six and seven.  Overlaps
+two through four need just the two-witness count.
+For an intersection $P$ of size five use a partial witness
+of size at most seven if possible.  Its overlap with $P$ is two
+through four by the distinguished pair.  Otherwise all short
+members contain $P$.  At most five of them are regular, by two
+possible starts at size six and three at size seven on the grid
+of $P$.  One may still use any partial witness of size eight,
+allowing one through four hits.  If none exists, every eight-member
+contains $P$, or contains the one label of the six-member and
+a label of the other defining member.  This gives at most
+$3(n-2)$ crooked eight-members by the fixed-pair lemma.
+
+In this last case let $u\le n-2$ count crooked short members.
+Use $u+5$ as their combined reserve with the short regular members,
+deduct $u$ from a raw clipped bound including them, and deduct
+$6u$ from the private-triple budget.  At size six this private
+payment follows from Lemma~\ref{lg:denominator} for longest
+progression length at most four.  At length five an off-grid
+label permits at most two midpoint pairs.  With $g\ge1$ empty
+places preceding an integral label, the pairs of offsets from
+$g+1$ to $g+5$ with gcd at most $g$ number $6,9,9,10$ for
+$g=1,2,3,4$ respectively, and all ten qualify for $g\ge4$.
+At size seven use the stronger eleven-triple bound proved above.
+Replacing $u$ by $n-2$ increases the combined allowance, since
+at price $32$ or $42$ each extra reserved member costs at least
+$32$ while saving six private units and at most five clipped units.
+
+Finally suppose all short members have size seven and two meet
+in at most four terms.  If two short members meet in $j=3,\ldots,6$
+positions and a third hits that intersection in $b$ positions
+with $2\le b<j$ and $b\le4$, use this partial witness, of size
+seven, allowing minimum-seven prices.  Otherwise every
+intersection of size three through five
+is contained in every short member.  No intersection $P$ has
+size six.  Indeed, if two extensions of such a $P$ existed,
+some short member would miss part of $P$ and so meet it in five
+positions.  It must contain both extension labels, since omitting
+one would give a five-term intersection common to every short
+member, contradicting the assumed overlap of at most four.
+In particular this short member forces every extension label
+to be among its two terms outside $P$.  There are at most two
+extensions and six choices missing a term of $P$, impossible.
+All intersections in the remaining case are therefore the
+common set of $j=2,3,4$ terms, including
+the distinguished pair.  The differences are disjoint and the
+short count is at most $\lfloor(n-j)/(7-j)\rfloor$.
+A minimum avoider of a common term has size at most eight.
+It meets this set partially, since otherwise it would hit more than eight
+disjoint differences.  Use it as the partial witness on the
+two seven-members, with $1\le b<j$, now charging only measured
+members at minimum size eight and using the displayed short
+count as reserve.
+
+\paragraph{The short reserve in these cases.}
+Suppose a raw bound $D_t$ includes all short crooked members.
+Let $G$ be the original short allowance reserving $n-2$ places
+for the crooked members separately.  Write $s$ for the actual
+count, omitting ordinary members of size at least three, and
+$u$ for its crooked part.  By construction $G-s\ge n-2-u$.  If also
+$G-s\ge d\ge0$, the adjusted cost is at most
+\[
+     D_t-u-t(G-s)\le D_t-(n-2)-(t-1)d .
+\]
+For $d$ one may use the positive part of the excess of $G$
+over the matching bound $s_*$ in the proof of
+Lemma~\ref{lg:threshold}, calculated on the present board.
+That matching argument is independent of the board cutoffs
+in the lemma.  If all short members have size at least
+$\ell\ge3$, delete the regular candidates of size below $\ell$
+before matching and omit the allowance of one for a pair.
+Indeed none of these candidates can contribute, and the
+bounds on the crooked members are unchanged.
+When at most $r$ members besides the $u$ crooked ones require
+payment, one may
+instead deduct $(n-2)+t(G-(n-2)-r)$, by $s\le u+r$ and
+$u\le n-2$.  This applies with $r=5$ in the common five-term
+case, or with the count of short nonordinary regular members
+through the distinguished pair when all short members have
+size seven.
+
+Alternatively compute the raw cost $D'_2$ at minimum size
+eight, charging only measured members.  The adjusted cost
+is then at most $D'_2-2d$ for any of the applicable lower
+bounds $d$ on $G-s$.  No further subtraction of $n-2$ is
+made from this cost.  Take the lesser of the two adjusted
+bounds in each alternative before maximizing.  As in
+\eqref{lg:dense8-cost}, the same unused reserve may raise the
+necessary measured count in a grid-loss test, without another
+deduction from the adjusted cost.
+
+\paragraph{Independent check for a common five-set.}
+For the first alternative at $k=h=8$ and
+\[
+             n\in\mathcal N=\{66,\ldots,103\}\cup\{105,106,109\}
+\]
+split the families before restricting any geometric parameters.
+Put in $\mathcal H$ the families with $m>8$ short members, all
+of size six or seven, admitting two short members $E,F$ such that
+$|E|=6$, $P=E\cap F$ has size five, and no member of size at
+most eight meets $P$ partially. This includes $|F|=6$.
+Use the original size-eight computation on the complement of
+$\mathcal H$ and the following separate computation on
+$\mathcal H$, each starting at the full initial box.
+
+Here is the scope of this split in the programs.
+The relevant selector in \texttt{check42/coreplan.txt} is
+$k=8$ with token $81$ in the list of cases. This denotes $h=8$
+and alternative one, even when the command lists other cases.
+The commands instantiate individual boards with the lower and
+upper endpoints for $h$ both eight. In \texttt{hazel.credit}
+the return of the preliminary value before the extra test is
+possible only after the guard requiring these parameters,
+$L=8$ and the ordinary first alternative. Among the size-eight
+commands the corresponding imports occur at $66$--$69$ in
+\texttt{check60}, $70$--$79$ in \texttt{check70}, and
+$80$--$103$, $105,106,109$ in \texttt{check80}.
+For clarity, the remaining \texttt{check80} commands at this
+selector use \texttt{linden} at $104,107,110,111,113$,
+\texttt{frigid} at $108$, \texttt{vine} at $112$,
+\texttt{crochet} at $115$ and \texttt{stitch} at $114,116$--$119$.
+Their import chains stop short of the replacement by
+\texttt{hazel}. The \texttt{check120} drivers use
+\texttt{birch}, \texttt{willow}, \texttt{ash8}, \texttt{oak}
+or \texttt{certlow}, also without that replacement.
+Each command has its own process. This accounting includes
+both bindings installed by \texttt{hazel}, namely
+\texttt{walnut.separated} and \texttt{gum121.short\_split},
+and their replacement by the profile routine calling the same
+credit. The new driver checks that its selected command loads
+\texttt{hazel} and that the verifier is the original module.
+
+On the complement of $\mathcal H$, once the smaller-member and
+smaller-overlap cases have been set aside, any defining pair
+as above must admit a partial witness of size at most eight.
+This suffices for the preliminary list in \texttt{linden.permit}
+under the replacement by \texttt{hazel.shortrows}, including
+the refinements in \texttt{redbud}, \texttt{quay} and
+\texttt{backflow}. Thus one can return the preliminary comparison
+even above the trial level, or enlarge it by taking a maximum
+with the extra comparison. An empty ordinary projection excludes
+the whole box. The same argument works in each restricted
+profile in \texttt{poppy.profile\_sep}. The two profiles are
+combined by a maximum before taking a minimum with the unsplit
+comparison. In particular, if the fallback through
+\texttt{gum121.refined}, \texttt{cedar.improve} and
+\texttt{lantern.powerful} passes an above-trial value through
+\texttt{cedar.run}, any resulting descent is justified on the
+complement only. No such descent is used in the new calculation.
+
+\paragraph{The additional short and eight-member bounds.}
+In $\mathcal H$ every short member contains $P$, by the
+distinguished pair and the absence of a partial hit. A smallest
+avoider of a term of $P$ misses all of $P$ and contains the
+outside point of every six-member. Hence there are at most
+eight six-members. Represent the differences from $P$ by
+singletons and edges. Any vertex occurring twice gives a
+six-term progression extending $P$ by intersection, so at most
+two vertices can repeat. The graph of edges is a forest.
+If it uses $v>0$ vertices, there are at most $v-1$ edges, at
+most two singletons on them and at most $n-5-v$ other
+singletons. The case $v=0$ is already impossible. Hence
+\[
+             m\le s=\min\{n-4,\ 8+\max(8,s_7)\}.
+\]
+Here $s_7$ is the geometric bound \texttt{walnut.short\_limit}
+with its active refinements for the all-seven case. Apply it
+to the seven-members alone if they number more than eight.
+They share the five-set, and every original ordinary interval
+meets each of them in a progression. Retain the original
+intervals and their geometry. No deletion of ordinary
+six-members is made in obtaining this bound.
+
+At most five of the $m$ short members are regular as proved
+above. Write $c_m=m-5$. Since at most eight of the crooked
+ones have size six, the private deduction can be taken as
+\[
+               J(m)=\max\{6c_m,11c_m-40\}.
+\]
+Through a fixed pair of $P$ there are at most $n-2$ crooked
+members including these $c_m$ or more short ones. Any
+eight-member missing $P$ must contain the outside point of
+$E$ and hit $F\setminus P$. This costs at most
+$C_1(2)-10=2(n-2)-11$ at threshold one, with the five
+exclusions and padding to two partners if necessary. Thus
+the total number of crooked eight-members is at most
+\[
+                       M_8(m)=3(n-2)-11-c_m .
+\]
+
+
+\paragraph{Accounting on the full box.}
+Let $C$ count crooked members of size at least eight, and
+$\sigma$ count the short members other than ordinary intervals.
+Put $P_d=\sum_{3\le i<8}a_i(b_d)$, $P_*=\sum_{d\ge2}P_d$ and
+let $\Delta_d$ be the loss on step $d\ge2$ from the retained
+lengths $i\ge8$ alone. Thus the regular count after setting
+aside the short nonordinary rows is
+$M-D_1-P_*-\sum_{d\ge2}\Delta_d$. The original reserve in
+\texttt{corrtest.gain} and the comparison constant in
+\texttt{budget4} are exactly
+\[
+ G=n-1+\max_g H_g,\qquad b=4(B(n)-M+P_*-G)-13 .
+\]
+Indeed at this singleton board \texttt{lower.regloss} is
+$P_*-\max_g H_g$, with the length cutoff eight as in
+\eqref{lg:box}. For $u=g/d$ and $d\mid g$, the sum over
+$i=3,\ldots,\min(7,b_d)$ in $H_g$ uses $(i-u)_+$ through
+$\lfloor(b_d+1+u)/2\rfloor$ and $b_d-i+1$ thereafter,
+as in \texttt{bound\_short}. The pair allowance is one and the original
+short crooked allowance is $n-2$. Here even $G\ge n-1>s$
+suffices. With $\gamma=G-\sigma$, $g_*=G-s$ and
+\[
+                      Y=C-\gamma-\sum_{d\ge2}\Delta_d
+\]
+a counterexample satisfies $D<4Y-b$. This follows by adding
+$\sigma+C$ to the displayed regular count and using
+$D\le4D_1+13$. In particular $\gamma\ge G-m\ge g_*$.
+
+Let $A_t^*$ be the two-witness bound with size bounds six and
+seven, overlap five and the central saving when available, as
+computed by \texttt{rawcover} less \texttt{lantern.bounty}.
+It includes the crooked short members. Let $U_i$ be the
+\texttt{inner\_near} bound on measured members with $f(X)\le i$,
+$W_t=\sum_{1\le i<t}U_i$, and $U=U_1$.
+Writing $B_t=\sum_{X\ {\rm measured}}\min(t,f(X))$, we have
+$B_t\le A_t^*-c_m$ and $tC\le B_t+W_t$.
+With $R$ the measured count bound from \texttt{blade.skyline},
+a bound for $C-\gamma$ is therefore
+\[
+ U_0=\min\left(R-g_*,\
+     \min_{t=1,2,3}\left\lfloor
+             \frac{A_t^*-c_s+W_t}{t}\right\rfloor-g_*\right).
+\]
+Indeed $A_t^*-c_m-t(G-m)$ increases by $t-1$ per unit of $m$.
+
+For the prices $q=32,42$ use the nominal rates for sizes
+eight and above. At size eight these are $21,32$, and at the
+larger sizes at least $28,42$, for one and for at least two
+labels respectively. With $T(m)=A_2^*-c_m$, the extra charges
+before the aggregate exceptions can be taken as
+\[
+ E_{32}(m)=11U,\qquad
+ E_{42}(m)=\min\{5T(m)+16U,\ 10M_8(m)+21U\}.
+\]
+At price $42$ a one-label member receives $5+16$ in the
+first option and a two-or-more-label member receives ten.
+In the second option only size eight requires the latter
+payment. The combined allowance $qm+E_q(m)-J(m)$ is
+nondecreasing, since its increase per unit is at least
+$q-10-11$. Thus substitute $s$ in this combined expression.
+No separate claim that $T(s)$ bounds $B_2$, or that $M_8(s)$
+bounds the actual count, is needed.
+
+Let $\mathcal B$ denote the projected supply from
+\eqref{lg:capacity} before adding $\sum V_d$, and $F_8$ the
+aggregate exception allowance \texttt{stitch.fee} or the
+smaller applicable \texttt{woodbine.profile8} at mode $42$.
+These apply to the measured members at both prices. In
+\texttt{tariff.projected} one uses
+$A\ge\max(0,m_0(n)+3-\lfloor D_{\max}/4\rfloor)$ and ranges
+over possible ordinary widths, using also the upper bound on
+$z$. The missing endpoint pairs are bounded by both $z$ and
+$m_0(w)-A$ as in Lemma~\ref{lg:coverage-bound}.
+On the prime grids only retained lengths are used. The
+private triples of the crooked short members and those of
+the measured members are disjoint, and both avoid all
+retained regular coverage. Consequently
+\[
+ qC + J(m) \le \mathcal B+\sum_{d\ge2}V_d+F_8+E_q(m).
+\]
+This is the simultaneous use of $U$, the short deduction and
+the projected supply. The measured count in a counterexample is
+at least $B(n)+1-M+D_1+\sum_{d\ge2}(P_d+\Delta_d)-\sigma$.
+
+
+\paragraph{Conditional losses and descent.}
+Let $p_*$ be the integer trial comparison. Initially put
+$l_d=0$ for $d\ge2$. Under the supposition $Y>p_*$ and
+given $l_d\le\Delta_d$, necessarily
+\[
+ C\ge p_*+g_*+\sum l_d+1,\qquad
+ B_t>t\left(p_*+g_*+\sum l_d+1\right)-W_t-1 .
+\]
+The integers on the right in the latter comparisons are the
+inputs to \texttt{stepcosts}. Thus the per-step lower bounds
+on the retained losses can be combined with the earlier
+ones by coordinatewise maxima. This induction applies at
+every finite stopping point. The deduction $g_*$ has already
+been included in $U_0$ and is not subtracted from it again.
+
+For each price let $L_q$ be \texttt{tariff.baseline} for these
+held losses. Since \texttt{shortboard.goal} equals $B(n)-1$,
+it satisfies
+\[
+ L_q\le q(B(n)-1-M)+
+       \sum_{d\ge2}\bigl(q(P_d+\Delta_d)-V_d\bigr).
+\]
+At unselected steps the contribution is $q(P_d+l_d)$.
+At a selected prime use Lemma~\ref{lg:tariff} with all
+short lengths removed. At trial width $w$ the number of
+additional absent retained lengths, counted with multiplicity,
+is at least
+\[
+ \left(\sum_{i\ge8}(a_i(w)-a_i(b_d))+l_d\right)_+ .
+\]
+Assign these omissions first to the largest lengths, up to
+their capacities $a_i(w)$, minimizing their nonnegative
+charges $(q-i+2)_+$. This is \texttt{primegrid}. On these
+steps the baseline replaces the old contribution by the
+recalculated one, so the held loss is used only once.
+
+Combining with the private comparison and $\sigma\le m$ gives
+\[
+ D_1+2\le
+ Z_q=\left\lfloor\frac{\mathcal B+F_8+qs+E_q(s)-J(s)-L_q}{q}
+           \right\rfloor .
+\]
+In particular $D\le4Z_q+5$, so the implemented upper bound
+$4(Z_q+2)+1$ is conservative. Writing
+$v_q=\lfloor(b+4(Z_q+2)+1)/4\rfloor+1$, the comparison
+\[
+       v=\max\{p_*,\ \min(U_0-\sum l_d,v_{32},v_{42})\}
+\]
+always gives $D<4v-b$ for a counterexample in this class.
+If $Y\le p_*$ the first term suffices. Otherwise the conditional
+bounds just proved apply. A bound available before the
+supposition, such as $R-g_*$ or $U_0$, can also be returned
+directly.
+
+Finally, \texttt{common5.py} loads the selected driver with
+its main routine disabled and installs just this comparison in
+\texttt{verify\_lower.prove}. Its initial threshold-one test
+can only close the board by bounding $C$ directly, since
+$Y\le C$. Otherwise it starts with $D_{\max}=(n+1)^2$.
+On a coarse request it defers. When $o<n$ and $o,a$ are fixed,
+the parity rejection follows from
+$\alpha+\beta=n-o+1$ and $|\beta-\alpha|=a$.
+It is disabled for the empty ordinary union. An impossible
+width projection also needs no comparison. For a valid
+comparison the box is excluded if $4v-b\le D_{\min}$,
+and any surviving cap may be restricted to $4v-b-1$,
+including in both children of a subdivision. This rule does
+not require $v\le p_*$. The additional check requires a
+separate successful exit and \texttt{COMMON5 PASS} for each
+of the 41 boards in $\mathcal N$, with parameters $8,8,1$
+and the corresponding plan line, using the \texttt{--plain}
+option. All $41$ checks passed, covering $20\,599$ boxes in the
+separate calculation. The two calculations together then cover the first
+alternative on these boards.

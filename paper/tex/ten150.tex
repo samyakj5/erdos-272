@@ -1,0 +1,280 @@
+\subsection{Intersections of ten-element members}\label{lg:ten150}
+
+The checks at $k=h=10$ on $91\le n\le158$ may combine all
+three alternatives of Lemma~\ref{lg:witness}.  Fix $n$ and use
+the reserve $P$ of Section~\ref{lg:rank150}.  Let $m$ count short
+crooked members and $s$ short nonordinary progressions together
+with the possible pair.  Then $m\le n-2$ and $s\le P-(n-2)$,
+since at a single board size no truncation of $H_{g,d}$ is
+needed.  Write $Z$ for the number of crooked members of size
+at least ten and $\lambda$ for the total unused regular allowance
+at lengths at least ten on steps $d\ge2$.  The adjusted count is
+\[
+ U=Z-(P-m-s)-\lambda .
+\]
+Let $W_i(10)$ bound the number among $Z$ with at most $i$
+labels. If $U>p$ for an integer $p$, then
+$Z\ge p+P-m-s+\lambda+1$. The necessary clipped cost at
+$t=1,2,3$ is therefore at least
+\begin{equation}\label{lg:cost150}
+ t(p+x+\lambda+1)-\sum_{i=1}^{t-1}W_i(10)+y .
+\end{equation}
+To price the members counted by $Z$, use $x=P-r$, $y=0$
+when $m+s\le r$ for an integer $r$.  To price \emph{all}
+crooked members, use $y=n-2$ and any integer
+$0\le x\le P-s-(n-2)$.  This follows from
+\eqref{lg:two-sums}, since the short crooked members contribute
+at least $m$ and $t(n-2-m)+m\ge n-2$.  Thus an upper bound
+$T$ for the corresponding clipped cost gives
+\[
+ U\le\left\lfloor
+   \frac{T+\sum_{i=1}^{t-1}W_i(10)-y}{t}
+ \right\rfloor-x-\lambda .
+\]
+These same costs can be used in the grid tests of
+Lemma~\ref{lg:low-loss} and its refinements.  The threshold ten
+there limits the regular allowances, while the measured crooked
+members only have to
+hit the indicated intervals.  For a fixed hypothesis $U>p$
+take the maximum of successive necessary losses separately
+at each step and use their sum as a new lower bound on
+$\lambda$.  A resulting conditional upper bound must be
+increased to at least $p$ before dropping the hypothesis.
+
+This calculation can use the first reserve and measure from
+size ten in all three alternatives.  Every short member
+contains both distinguished points, even when nothing is
+assumed about the overlaps at size ten.  With no short
+members the same reserve is still available.  No witness
+specific to the first alternative is required.
+For $n\ge91$ the first $2n$ entries in Lemma~\ref{lg:low-loss}
+are nonnegative also for $j\le10$, since
+$i\le2+\lceil2\sqrt n\rceil$.  In the witness estimates
+there are at most ten partners after at most nine previous
+exclusions.  The core estimates for $W_1,W_2$ satisfy the
+size requirement $10\ge3\cdot2+2$.
+
+\paragraph{Intersection witnesses.}
+Let $A$ of size $u$ be the intersection of two members of
+sizes at most $l$.  For crooked members missing $A$, take hits
+in the two disjoint differences after the $u$ exclusions.
+With $a=l-u$ this costs at most
+\[
+             a C_t(a)-a^2(2u+a-1)/2.
+\]
+For two such intersections $A,B$, pay this cost for each
+and use the two-witness bound on the members meeting both.
+If they are disjoint use \eqref{lg:tails} with $j=0$.
+Only the hitting property of $A,B$ is needed in that bound,
+since each common hit has an avoider of size at most ten.
+A member missing both may be counted twice in this upper bound.
+
+Take $(b,e)=(6,8),(6,9)$ or $(5,9)$ and form the collection
+$\mathcal H$ of intersections of two distinct $10$-members
+whose intersection sizes lie in $[b,e]$.  If two of these
+intersections meet in at most three points, use the preceding
+witness estimate with $l=10$ on both sides, maximizing over
+the indicated sizes and overlaps.  Otherwise, if nonempty,
+$\mathcal H$ has a common pair.  Indeed the intersections are
+progressions.  For two steps $d,d'$ with gcd $g$, four common
+points imply $3\max(d/g,d'/g)\le8$.  Hence the steps are all
+equal or are $d,2d$ for the smallest step $d$.  In the latter
+case project onto the residue of the coarser intervals by
+retaining just the points on it.  The projections are intervals
+and two finer intervals still share at least two points there,
+since four consecutive common fine terms include two of either
+parity.  Other pairs retain their four common terms.  In either
+case the greatest left endpoint and the least right endpoint
+now give a common interval of at least two terms.
+
+\paragraph{Paying for larger fringes.}
+Use \eqref{lg:advance} with $S=qr$, deleting the short
+nonordinary progressions and retaining the ordinary family.
+The reserve pays $m+s$ and no private triples of short members
+need be used.  Include any necessary losses at lengths at
+least ten as after Lemma~\ref{lg:tariff}.  At rate $q=63$
+allow $27W_1(10)$ plus the local allowances for that rate.
+At rate $80$ pool the local allowances for rate $63$ at size
+ten and $80$ above it as in the table following
+Lemma~\ref{lg:ten}.  Above ten the single-label deficiency is
+at most $35$ after the local allowances.  At ten the remaining
+deficiencies for $f=1,2,3,4$ are at most $44,17,17,12$,
+respectively, with none at larger fringe.
+
+In the common-pair case, at most $n-2$ crooked $10$-members
+contain an element of $\mathcal H$ by Lemma~\ref{lem:pairs-fixed}.
+If $\mathcal H$ is empty the same bound holds trivially.
+For each remaining crooked $10$-member choose a longest
+progression of length $10-f$.
+Consider $2\le f\le4$ when $e=8$ and $1\le f\le4$ when $e=9$.
+Each consecutive $b$-term window is private among the considered
+members.  Indeed a repetition gives an intersection of size at
+least $b$ and at most $e$, as the intersection is itself a
+progression.  The available number of windows is
+$N_b=\sum_{d\ge1}(n-(b-1)d)_+$ and a member uses $11-f-b$.
+The following allowances therefore suffice in addition to the
+pooled local payments.
+\[
+\begin{array}{c|l}
+(b,e)&\text{allowance}\\\hline
+(6,8)&44W_1(10)+17(n-2)+12N_6\\
+(6,9)&35W_1(10)+17(n-2)+12N_6\\
+(5,9)&35W_1(10)+17(n-2)+6N_5
+\end{array}
+\]
+In the first line $44W_1(10)$ pays for every one-label
+deficiency.  In the other two it suffices to start with
+$35W_1(10)$ and retain a cost of nine at size ten and $f=1$.
+In all three lines the remaining cost of each discarded member
+is at most $17$.  For example in the last line the costs
+$9,17,17,12$ on the other members are covered by $6$ times
+$5,4,3,2$ windows respectively.  Use
+the larger bound over the intersection-witness and window
+cases for each $(b,e)$ before minimizing.  The rate $63$
+is independent of that split.
+
+\paragraph{Short members.}
+The following three cases specify the reserves and supplementary
+witness costs.
+\begin{enumerate}
+\item With at most ten short members take $r=10$ and price $Z$.
+\item With more than ten, suppose one has size at most seven
+or two meet in at most six positions.  Price all crooked members
+with $x=0$ and use $r=P$.  A witness of size at most seven gives
+$7C_t(10)-10\binom72$.  For the other possibility use sizes
+at most nine and overlaps $2,\ldots,6$, since all short
+members contain the fixed pair.
+\item Otherwise more than ten short members have sizes eight
+or nine and pairwise overlaps at least seven.  All regular ones
+have the same step and residue, since two different steps
+would require a span of at least twelve grid units in one.
+Their starts range over at most two positions at length eight
+and three at length nine.  Thus $s\le5$.  Price all crooked
+members with $x=(P-(n-2)-5)_+$ and $r=P-x$.
+Pair an eight-element member, if present, with a smallest
+avoider of one of its points, using size bounds $8,10$ and
+overlaps $1,\ldots,7$.
+Otherwise use two nine-element members meeting in seven points
+if they exist.  In the remaining case all short members extend
+a common eight-element set, since the alternative of inclusion
+in one ten-element set allows only ten members. A smallest
+avoider of a point of the common set has size at most ten.
+It must meet the set partially, since otherwise it contains
+all the extension labels.  Use \eqref{lg:part150} with $j=8,u=1$.
+\end{enumerate}
+
+An independent split uses the following three cases instead.
+With a member of size at most seven use it and a smallest
+avoider of one of its points, with size bounds $7,10$,
+overlaps $1,\ldots,6$ and the all-crooked price at $x=0$.
+Otherwise suppose a pair
+of short members meet in $A$ of size $a\ge4$.  Here $4\le a\le8$.
+Bound $s$ by $s_0$ from the formula for $\max_g H_g$ restricted
+to lengths eight and nine.  There is no two-element member
+in this case.  Use the all-crooked price with
+$x=(P-(n-2)-s_0)_+$ and $r=P-x$.  For $a=4,5,6,7,8$
+take $u=2,3,4,4,4$, respectively.  If some $B\in\mathcal H$
+at $(b,e)=(6,8)$ meets $A$ in fewer than $u$ points use the
+intersection witnesses with $l=9$ for $A$ and $l=10$ for $B$.
+Otherwise every crooked $10$-member containing such a $B$
+contains at least $u$ terms of $A$.  Summing the fixed-pair
+bound over pairs of $A$ bounds their number by
+$\binom a2(n-2)/\binom u2\le6(n-2)$.  Use this in place
+of $n-2$ in the first window allowance.
+
+Finally if the shorter sizes are eight or nine and all their
+overlaps are at most three, any repeated position outside the
+fixed pair completes it to a three-term progression.  At most
+three positions can do so.  At most three short members contain
+two or more such positions, since no pair of them can be used
+twice.  Every other short member uses at least five private
+positions outside the fixed pair.  Thus one may take
+$r=3+\lfloor(n-2)/5\rfloor$ and price $Z$.
+
+\paragraph{The comparisons on $91$ through $158$ positions.}
+On $91$--$149$ use the first split on each board.  The second
+split is available on $91$--$119$, $133$, $137$--$143$ and
+$145$--$149$.  For each split take a maximum over its cases
+before minimizing over complete comparisons.  The single
+calculation on each board accounts for three choices, giving
+$177$ in all.  The recorded subdivisions are
+\[
+\begin{array}{l|r|r}
+ \text{calculation}&\text{boards}&\text{boxes}\\ \hline
+ \texttt{walk80}&29&677\\
+ \texttt{corridor}&17&31\,030\\
+ \texttt{walk}&12&36\,785\\
+ \texttt{stride}&1&3\,845\\ \hline
+ \text{total}&59&72\,337
+\end{array}
+\]
+Here \texttt{walk80} treats $91$--$119$, and \texttt{stride}
+treats $145$.  Of the others \texttt{walk} uses both splits
+and \texttt{corridor} uses the first.
+
+On $150$--$158$ the index assigns the first alternative to
+\texttt{corridor} on $150,156,158$ and to \texttt{walk} on
+the other six boards.  Both use \texttt{Full}, which disables
+the initial witness estimate in \texttt{verify\_lower.prove}.
+The reserve $P$ and the counts $W_i(10)$ apply to all three
+alternatives.  With no shorter members the first split uses
+$r=10$ and the second split, if used, takes
+$r=3+\lfloor(n-2)/5\rfloor$.  Thus the same comparisons
+also suffice for the last two alternatives on these boards.
+The archived index counts those two separately.
+
+On these nine boards the two-label allowance admits two
+implementations.  At each step $d\le\lfloor(n-1)/7\rfloor$
+let $F_d$ be the two-label bound from
+Section~\ref{lg:oriented}, and $G_d$ the minimum of the
+residue bound and the general bound with the improved $E$ in
+Section~\ref{lg:nested}.  Both bound the same rows, including
+the one-label rows.  Thus the sum of $F_d$ and the sum of
+$\min(F_d,G_d)$ are both valid choices of $W_2(10)$.
+The Python calculation takes this minimum on the refined boxes.
+The accelerated versions of \texttt{corridor} and \texttt{walk}
+omit this refinement.  Only $t=3$ in \eqref{lg:cost150}
+uses $W_2(10)$, with coefficient $-1$.  Either choice gives
+a necessary condition and hence permits the same inference
+from exhaustion of the initial range.  The box counts in the
+index describe the archived subdivision and need not agree
+with those in a new verification.
+
+At $n=145$ use \eqref{lg:low-bonus} once in the
+intersection-witness estimate of the second split.
+Let $I$ be the central ordinary member.  If it misses either
+$A$ or $B$, it meets both disjoint differences of the two
+members defining that intersection.  Use the central pair
+in the corresponding cost for a miss.  If $I$ meets both
+intersections and contains a common term, a minimum avoider
+of that term meets $I$.  If $I$ meets both but contains no
+common term, use its hits in $A\setminus B$ and $B\setminus A$.
+In each case the indicated
+list permits the saving, with at most nine previous exclusions
+and ten partners.  The separate window allowance is unchanged.
+The one-label refinements of Section~\ref{lg:low-label} apply
+with core length at least nine.
+
+Return to $A$ for the ordinary count and write
+$M=\sum_{d\ge1}m_0(b_d)$.  Put
+\[
+ b=4\left(B(n)-M+\sum_{d\ge2}S_d-P\right)-13 .
+\]
+The actual family size is
+$M-\sum_{d\ge2}S_d+P+U-D_1$, so a counterexample requires
+$D<4U-b$.  For the private-triple comparison at rate $q$
+let $V$ be the supply $\mathcal B$ and let $E$ include $qr$
+and all supplementary allowances.  With the shorter nonordinary
+progressions removed, \texttt{tariff.baseline} takes
+$T=q(B(n)-1-M)+\rho$, including the necessary grid losses in
+$\rho$.  Thus \eqref{lg:advance} gives
+\[
+ q(D_1+2)\le V+E-T .
+\]
+In particular, with $j=\lfloor(V+E-T)/q\rfloor$,
+$D\le4(j-2)+13$.  The calculation uses the weaker cap
+$D\le D^*=4(j+2)+1$.  Returning
+$g=\lfloor(D^*+b)/4\rfloor+1$ gives $D<4g-b$, as required
+in Section~\ref{lg:second}.  If the cap used losses conditional
+on $U>p$, return at least $p$, since $U\le p$ already implies
+$D<4p-b$ in a counterexample.

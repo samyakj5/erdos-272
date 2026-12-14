@@ -1,0 +1,756 @@
+\subsection{Long avoiders on 80 through 119 positions}\label{lg:attic-lanes}
+
+We give the extra estimates in the \texttt{attic119} and
+\texttt{lanes119} calculations of Section~\ref{lg:high-method}.
+Here $4\le k\le6$, $11\le h\le1+\lfloor n/2\rfloor$.
+Use zero-based positions, write $c'$ for the point with minimum
+$k$, and use $A_0=m_0(n)-D$ on $d_0\le D_1\le D$.
+The following estimates may be used separately, keeping the
+strongest applicable bound.  In particular we never require
+the same choice of scale at different placements.
+
+\paragraph{The position of the root.}
+In \eqref{lg:boost} try $110\le u\le125$.  If there are aligned
+regular avoiders, orient them to the right as in
+\eqref{eq:pairs-window}, requiring $N-c\ge h$.  Consider separately
+the case of no alignment.  At step $d$ maximize the through
+contribution preceding \eqref{eq:pairs-window} with left and right
+extents at most $\lfloor c/d\rfloor$ and $r=\lfloor(N-c)/d\rfloor$.
+Use reach one in the aligned case, zero otherwise, and include the
+empty choice.  On an unblocked step where an aligned avoider is
+possible ($r\ge h$ in the aligned case), take the maximum of this
+bound and the lesser of
+\begin{itemize}
+\item the maximum of \eqref{eq:pairs-window} with the full extent
+budget $\lfloor N/d\rfloor$ and reach $i$,
+\item the through bound plus $u f(h,r)$, where
+$f(a,b)=\sum_{j\ge a}a_j(b)$.
+\end{itemize}
+In the first entry require $j-\alpha,\beta-i\ge h-1$, using the
+endpoint notation there.  For $e=(h-j+i-1)_+$ the short cells of
+the avoiding rectangle form a triangle of size $\binom{e+1}2$.
+Each can still pay for one missing-cell assignment, so the
+general deduction is only $(u-100)\binom{e+1}2$.
+For each blocker list in \eqref{eq:pairs-budget} replace the
+contributions at its blocked steps $d\le\lfloor N/(h-1)\rfloor$
+by $u f(h,b_d)$ and include $100(H-D)$ in that equation's
+notation.  Beyond this step limit regular avoiders are impossible
+and a blocked step has no regular members.  The old nonnegative
+upper bound there can be left in place.  Maximize the expense over
+lists.  A list whose entire replacement bill plus $100(H-D)$ is
+nonpositive cannot improve on the empty list.  Take the largest
+lower bound on $U$ over scales, then the least over $c$ and the two
+alignment cases.
+
+In the first entry put $w=\lfloor N/d\rfloor$.  The tabulation
+keeps $\beta\le w$ in \eqref{eq:pairs-window}.  When computing
+$Z_y$ it allows $x+y\le w'$ with $w'\ge w$, as in
+Section~\ref{lg:universal-high}.  For fixed $y$ the overlap
+$P(X\cap[1,y])$ is independent of $x$, so this enlargement
+of the maximum preserves an upper bound.
+In \texttt{boost119} take the first $w'\ge w$ in
+\[
+ \begin{gathered}
+ 16,20,24,28,32,36,40,44,49,55,\\
+ 60,78,83,88,93,98,103,108,113,118 .
+ \end{gathered}
+\]
+For the scales above $125$ used after separating step one,
+\texttt{tail119} takes the first such entry in
+\[
+ 16,20,24,28,32,36,40,44,49,52,55,57,59 .
+\]
+Here only steps $d\ge2$ occur, so $w\le59$.
+
+\paragraph{A bound for very long cores.}
+If $L=h-1$ and $3L\ge n+5$, then
+\[
+                         U_1\le 2n-2L+1 .
+\]
+Fix one decomposition of each such member into a progression and
+one label.  Only steps one and two fit.  An ordinary core and
+the span of a step-two core overlap in at least $3L-1-n\ge4$
+positions.  Thus there are at least two consecutive step-two
+terms in common.  A common label must either be a midpoint, inside
+the ordinary core, or extend the common progression by two,
+making the step-two member regular.  Both are impossible.
+
+On one residue modulo two, step-two cores overlap in at least
+$2L-\lceil n/2\rceil\ge3$ terms.  A common off-grid label would
+require more than one filler.  A common on-grid label, or a label
+in another such core, would force the missing adjacent grid term.
+At most two labels occur on both residues.  Indeed, given two such
+distinct labels of the same parity, take the first with a core
+of that parity and the second with a core of the opposite parity.
+The two members would be disjoint.
+
+Two ordinary cores with the same label have at most one position
+in common, since otherwise the missing adjacent term is forced
+again.  Three would cover at least $3L-2>n$ positions.  For every
+duplicate distinguish its left and right cores.  The starts of
+all the left cores differ by at most $n-2L+1$, so any two left
+cores overlap in at least two terms.  Likewise for the right
+cores.  No duplicate can lie in any of these cores, by comparing
+with its own core on the same side.  A single pair covers at
+least $2L-1$ positions and omits $c$ and all the duplicates.
+Thus ordinary duplicates number at most $n-2L$.  Adding the
+two possible duplicates at step two to this and the $n-1$
+possible distinct labels proves the claim.
+
+For the integral charges at $h\ge14$ use core length lower bounds
+$L=h-1,h-2$ for one and two labels respectively.  The block
+argument of Section~\ref{lg:local} applies with block size
+$B=L-1,L-2$ respectively.  With $m=(b_d-L-1)_+$, at gaps
+$1$ through $j\le L-2$ it gives the cumulative bound
+$2\min(m,(j+1)\lceil m/B\rceil)$ per residue.  Indeed two starts
+in one block give two consecutive common terms, forcing each
+left label strictly before the earliest start in the block.
+For one given label the starts differ by at most $L-3$, so it
+cannot be charged twice in this direction.  Reflect for the
+other direction and sum by parts, retaining the residue and
+midpoint restrictions.
+
+\paragraph{An additional bound in a pair class.}
+Use the removal in Lemma~\ref{lem:pairs-clipped} at $K=h,t=2$
+on $m$ available positions.  With no survivors a nonempty class
+costs at most $m-h+t$.  Otherwise let $V'$ count the union of
+the surviving original rows, including their private points.
+Use $g,D,I,\partial D,A_X$ as in that lemma and put
+$b=|\partial D|$.  We have
+\[
+ V'\ge \max\{I,h+\lfloor(h+1)/3\rfloor\}.
+\]
+Indeed two defining intersections in $A_X$ with different steps
+have sizes at least $|X|+h-V'$.  At least half the finer
+progression, rounded down, is absent from the other.  Apply the
+calculation of \eqref{eq:pairs-volume} to $|X|,h,V'$.
+
+Enumerate the set $S$ of steps of pure traces among the $A_X$.
+Each $e\in S$ divides $g$, satisfies $g/e\in D$, and obeys
+$e(h-t)\le N$ by the size of $A_X$.  For distinct $e,j\in S$
+also use
+\[
+ V'\ge 2h-1-\lfloor N/\operatorname{lcm}(e,j)\rfloor ,
+\]
+since the two original rows meet on the common grid.  For a pure
+trace of step $e$, select one term beyond the maximal consecutive
+section in $A_X$ through the pair.  Some defining intersection
+containing that term has step $f$, a proper multiple of $e$
+dividing $g$.  For a pure partner of step $j$ the two traces
+on the anchor interval intersect in the grid of step
+$\operatorname{lcm}(e,j)$.  This is strictly larger than $e$
+exactly when $j\nmid e$.  For each fixed nonpure partner
+the step is likewise determined by the traces on that interval.
+Thus $f$ has at most
+\[
+ c_e=\min\bigl(\#\{f:f\mid g,\ e\mid f,\ f>e\},
+ \ b+\#\{\operatorname{lcm}(e,j): j\in S,\ j\nmid e\}\bigr)
+\]
+choices.  For fixed $e,f$ and side there is at most one such
+row.  Two would both contain the nearer selected term by the
+defining intersections of step $f$.  Their mutual intersection,
+of step $e$, would extend the nearer row's consecutive section
+to that term.  Discard $S$ if any $c_e=0$.  Thus the number of
+survivors is at most $r=b+2\sum_{e\in S}c_e$.
+Discard $r<2$.  Removed rows pay from disjoint positions outside
+the surviving union, so the total cost is at most $m-V'+tr$.
+Let $\delta(n,h)$ be the minimum of $h-t$ and all values
+$V'_{\rm lower}-tr$ over $g,D,S$, using the largest of the
+displayed lower bounds on $V'$.  This is the uniform saving
+computed by \texttt{residual.discount}.
+
+\paragraph{Ordered lists.}
+At $K=h$ and $t=1,2$ one can also use the ordered prices with a
+minimum size.  To specify the slightly different order of
+maximization in \texttt{chainpair}, take the notation of
+Lemma~\ref{lem:pairs-clipped} with $n_0=n$ and use excess over
+$m-K+t$.  For each fixed ideal take the least of these bounds.
+\begin{enumerate}
+\item the expression $J_t(g,D\cup\{1\})$ from \eqref{lg:fee}, with
+the deduction for downward closed groups and the change of base
+$K-t-2$,
+\item $\max_V(J+K-t-V+E_*(P(V)))$, with the same $V$ and
+initial $P(V)$ as for \eqref{eq:pairs-coarse},
+\item the following chain calculation.  Start with all pure
+orders passing the grid length test.  While this list $P$ is
+nonempty choose $v\in P$ and a chain $C'$ ending at $v$
+minimizing $J+E_*(P\setminus C')-I_v$, breaking ties by the
+least $v$.  Record the value and delete $v$.  Take the maximum
+of all recorded values and $J+K-t-\max(I,s+\lfloor(s+1)/3\rfloor)$.
+\end{enumerate}
+The last bound drops the nonnegative exterior deductions of the
+chain test in that lemma and splits on the first order actually
+present.  It also covers the case of no pure orders.  Truncate
+the resulting excess below at zero and use the disjoint-step
+recursion on the ordered list.  Here even after padding there
+remain at least $n-1-2(k-1)\ge n-11\ge h$ positions per class.
+
+For a list of $i$ partners write $m_j$ for the available
+positions at partner $j$ after earlier exclusions.  Express
+the list bound as $\sum_{j=1}^i(m_j-2)+E$, changing the base
+from $m_j-h+t$ by subtracting $i(h-t-2)$ from the excess
+when necessary.  At $t=1$ the fixed-pair estimate permits
+replacing $E$ by $\min(E,0)$.  At $t=2$ put
+$d=(\delta(n,h)-2)_+$.  If $d>0$ replace $E$ by
+$\min(E,-id)$, since every class costs at most
+$m_j-\delta(n,h)=m_j-2-d$.  This also holds for an empty
+class because $m_j\ge h$ and $\delta(n,h)\le h-2$.
+If $d=0$ retain $E$ unchanged.  These list improvements
+apply only on the side missing $c$.
+
+When $k=4$ the finer alternative uses minimum size at least three.
+Two triples share $c,c'$ and give witnesses of sizes $3,3$
+and intersection two.  Otherwise let $b\le1$ count the triples.
+Two four-members meeting in two positions give the corresponding
+witnesses of sizes $4,4$.  In the remaining case the four-members
+meet in one or three positions, so number at most $n$ by the Gram
+argument of Lemma~\ref{lg:witness}.  At a single step there are
+at most two regular ones, since distinct starts differ by one or
+three grid steps.  Use threshold five with at most $n+b$ smaller
+members and at most $2\lfloor N/3\rfloor$ nonordinary regular
+four-members.  Retain the original smallest-member estimate in
+every case, including minimum size two.
+
+\paragraph{Orientation and ordinary width.}
+For $11\le h\le22$ refine the bounds as follows.  Set $p=0$
+if every ordinary member contains $c$, including the empty
+case.  Otherwise orient the ordinary avoiders to the right
+and let $p$ be their greatest start relative to $c$.
+All ordinary members contain $c+p$, and every regular member
+through $c$ reaches at least $c+p$.  Use the seven consecutive
+ranges of $p$ starting at $0,1,4,8,12,16,24$, with lower end $P$.
+For $P=0$ we can reflect to $c\le\lfloor N/2\rfloor$ in
+the contact test and require $(c+1)(n-c)-1\ge A_0$.  For
+$P>0$ we have $c\le n-h-P$ from the last starting avoider.
+Restrict the pivot for $a(c,x)$ before \eqref{lg:contact-points}
+accordingly.  At a nonordinary step $d$ having a short regular
+member, the grid pivot in the same test can be chosen at index
+at least $\lceil P/d\rceil$ when $P>0$.  Indeed every regular
+member at that step reaches the ordinary avoider starting at $c+p$.
+
+Step one is never blocked.  Compute its contribution to
+$E(100)/100$ at union width $w$ from the following alternatives,
+writing $Z$ for the cell count and $K$ for the primitive-pair
+count.  The expense is at most $Z-K$.
+\begin{itemize}
+\item If $p=0$ and the union has offsets $[-l,b]$, then
+$w=l+b+1$, $Z=(l+1)(b+1)-1-\mathbf1_{l>0}-\mathbf1_{b>0}$,
+and $K$ counts primitive pairs inside the union.  Require
+$A_0\le Z$.  The empty union at $A_0=0$ gives expense zero.
+\item If $p>0$, let $\alpha,p$ and $j,\beta$ be the extreme
+avoiding starts and ends.  Require $1\le\alpha\le p\le j\le\beta$
+and $j-\alpha,\beta-p\ge10$.  Without a through interval use
+$b=\beta$, $w=b-\alpha+1$.  With through union $[-l,v]$, use
+$v\ge p$, $b=\max(\beta,v)$ and $w=l+b+1$.  Begin with
+$Z=(p-\alpha+1)(b-j+1)$ and count primitive pairs inside
+$[\alpha,p)\cup(j,b]$.  If through intervals occur, add
+$(l+1)(v-p+1)-\mathbf1_{p=1}$ to $Z$ and include also primitive
+pairs in $[-l,v]$, counting duplicates just once.
+This is \eqref{eq:pairs-window} at $u=100$.  Require
+$A_0\le\min(m_0(w),Z-\binom{(10-j+p)_++1}2)$ by the forbidden
+cells at length below eleven.
+\end{itemize}
+Maximize $Z-K$ over these choices and the allowed widths to obtain
+$F$.  At scale $u$ the ordinary contribution is at most
+$100F+(u-100)(m_0(n)-d_0)$.  Empty ranges are infeasible.
+
+\paragraph{Nonordinary through intervals.}
+For $P=0$ use the preceding position bound on steps $d\ge2$,
+maximized over positions and both orientations of alignment.
+For $P>0$ the through reach must be at least $g=\lceil P/d\rceil$.
+Maximize the through bound with this reach over extents
+$[-l,r]$ satisfying $l+r\le\lfloor N/d\rfloor$, allowing zero
+for no through interval.  When aligned avoiders are possible
+take the maximum also with the lesser of the full active bound
+and this through bound plus $u f(h,\lfloor N/d\rfloor)$.
+
+A further bound uses minimum length $k$ for through intervals
+at steps not dividing $|c-c'|$, since shorter members contain
+both points.  For $P=0$ maximize separately over absence of
+alignment ($g=0$) and presence of alignment ($g=1$), orienting
+the latter to the right.  For $P>0$ use $g$ as above.
+If the through union $[-l,r]$ is nonempty require $r\ge g$,
+$l+r+1\ge k$.  When no through interval crosses zero strictly,
+count the intervals on either closed side containing zero,
+reaching $g$ and of length at least $k$.  Subtract $100$ times
+the same-side primitive-pair count from $u$ times this number.
+Here $l=0$ if $g>0$.
+
+With a strict crossing, count all cells
+$0\le a\le l$, $g\le b\le r$, $a+b\ge k-1$.
+Subtract $100$ per primitive pair in $[-l,r]$ except possibly
+the pairs $-a,b$ with $a,b\ge1$, $b\ge g$ and $a+b\le k-2$.
+Indeed, pairs with $b<g$ are protected by the leftmost through
+interval, and all other unprotected pairs outside these exceptions
+have their own missing cells.  For $g\le1$ at least $k-3$
+of the exceptions are protected as well.  A crossing subinterval
+of length $k$ has extents $x,y\ge1$, $x+y=k-1$.  The pairs with
+a coordinate one in absolute value give
+$\min(x,k-3)+\min(y,k-3)-1\ge k-3$ such exceptions.
+
+Combine with the active alternative and the blocker replacements
+as before.  To allow the exceptional steps add the maximum,
+over $1\le z\le N$, of the sum over $d\ge2$ dividing $z$
+of the positive increases in the unblocked bounds when the
+minimum is relaxed to three.  Including blocked steps in this
+addition is harmless.  Keep the lesser of the two nonordinary
+expense bounds.
+
+\paragraph{Using the lower bound on $U$.}
+After separating step one, the orientation calculation here
+and in Section~\ref{lg:long79} can use the scales
+\[
+ u\in\left\{\begin{array}{l}
+ 110,113,116,118,120,122,124,125,127,130,\\
+ 132,134,136,140,145,150,160,170,180,200
+ \end{array}\right\}.
+\]
+For each scaled estimate in \eqref{lg:boost} round the lower
+bound at $C=0$ up and subtract one.  Let $L_*$ be the maximum
+over available scales, taking the least over possible placements
+and alignment choices if these have been separated.  In the
+calculations using the following slope, these scaled estimates
+already give $L_*\ge n-1$.  Since $(u-100)/u\ge1/11$ for all
+these scales, $U\ge L_*+C/11$ as well as $U\ge L_*+1$.
+Thus at $t=q-s$ the term $-t(L_*+1)$ in the
+upper lines can alternatively be replaced by
+$-tL_*-\lfloor t/11\rfloor C$.  At exact width and deficit put
+$i=n+\lfloor N/4\rfloor$ and $Z_u=E(u)-(u-100)\binom{N-h}2$.
+For an upper bound $U\le H'$ we have
+\[
+ C\le\left\lfloor\frac{Z_u+u(H'-i)}{u-100}\right\rfloor .
+\]
+Another replacement for the term in the lines is
+\[
+ -ti+\lfloor tZ_u/u\rfloor-\lfloor t(u-100)/u\rfloor C .
+\]
+The weakened coefficient makes the rest integral, permitting the
+rounding down of the intercept.  A negative total slope of an
+upper line can be increased to zero before applying the
+one-dimensional test of Section~\ref{lg:high-method}.
+For an interval $[d_0,D]$ of deficits use $m_0(n)-d_0$ for
+the factor multiplying $u-100$ in the ordinary expense and
+$A_0=m_0(n)-D$ for the lower bound on the interval count.
+One may select the extra lines at zero, half the current
+upper bound on $C$ rounded down, and that upper bound.
+Every selected line is valid throughout the range.
+
+\paragraph{Charges at fixed width.}
+In \eqref{lg:capacity} at each $3\le i<h$ the ordinary members
+have at most $\max(0,\min(i-\max(P,\mathbf1_{i<k}),w-i+1))$
+slots, since they contain $c,c+p$ and for $i<k$ also $c'$.
+Let $d_i$ be the difference from $a_i(w)$ and put
+$z'=m_0(w)-A_0-\sum d_i$.  Discard $z'<0$.  Replace the upper
+bound on uncovered triples inside the ordinary union by
+\[
+                 \sum_{3\le i<h}(i-2)d_i+T(w,z').
+\]
+Indeed pad the cells through the pivot at each length $i$ to
+$a_i(w)$ by unused slots.  Each missing slot accounts for at
+most $i-2$ uncovered triples.  After setting aside the forced
+shortages one may still use the original full list of weights
+for the other missing slots.
+
+For $h=11,12,13$ and $A_0>0$ restrict also the nonintegral
+payments in Section~\ref{lg:local}.  The two lengths from the
+pivot to the ends, counting the pivot, have sum $w+1$ and
+product at least $A_0$.  Put
+\[
+ a=\left\lceil\frac{w+1-\sqrt{(w+1)^2-4A_0}}2\right\rceil,
+ \qquad z=\lfloor(w+1)^2/4\rfloor-A_0 .
+\]
+Here $a$ bounds both lengths below and $z$ bounds the number
+of uncovered pairs above.  For step $d$ use spacing $s'$,
+distance $m$ and number of available labels $b$ as follows,
+only for integral spacings.
+\[
+\begin{array}{l|ccc}
+ &s'&m&b\\ \hline
+ \text{internal midpoint}&d/2&5d/2&2\\
+ \text{internal third}&d/3&3d&2\\
+ \text{middle of three consecutive midpoints at } h=11&d/2&7d/2&3
+\end{array}
+\]
+A label $y$ of the indicated type has $b+1$ consecutive core
+terms on one side within distance $m$, since the core has at
+least $2b+1$ terms.  No ordinary interval contains both these
+terms and $y$.  Refining the grid step in their intersection
+would require at least $b$ further labels between the core terms.
+
+If $y$ is inside the ordinary union on or to the left of its
+pivot, the interval reaching the left end covers the entire
+left side.  Thus for terms on the left, $y$ must be among
+the first $m$ positions.  For terms on the right, $y$ has
+at least $a-m$ uncovered partners on the right.  So does
+every earlier position with those partners.  Reflect on the
+other side.  If $u'=a-m>0$, eligible positions inside the
+union lie in two end strips each of width at most
+$b_0=\max(m,\lfloor z/u'\rfloor)$.  When $(u')^2>z$ and
+both widths $i,j$ exceed $m$, they are less than $u'$ and
+their missing rectangles give $z\ge u'(i+j)-ij$.  Hence a
+bound for their combined width is $2b_0$, reduced when
+$(u')^2>z$ to the lesser of this and
+\[
+        \max\{b_0+m,2u'-\lceil2\sqrt{(u')^2-z}\rceil\}.
+\]
+Add $n-w$ to get $E$ including exterior positions.
+A residue of spacing $s'$ then contains at most
+$\min(b_{s'},E,2+\lfloor(E-2)_+/s'\rfloor)$ eligible positions.
+For the three consecutive midpoints, intersecting each strip
+with the two parities of grid indices leaves at most four
+runs.  If the preceding bound gives $m'$ positions, grouping
+each run by threes takes at most $\lfloor(m'+8)/3\rfloor$
+blocks.  Take the lesser of this and the unrestricted block
+bound.  Use the reduced cardinalities before maximizing the
+charge over widths, retaining the original prices.  For $u'\le0$
+or $A_0=0$ retain the unrestricted counts.
+
+\paragraph{Contacts at an exact placement.}
+At $A>0$ fix width $w$ and write the ordinary union in offsets
+as $[-l,r]$.  For a given $c$ enumerate $p$ within its range and
+$c+w-n\le l\le c$, including negative values, with $r=w-1-l$.
+The start and end counts $l+p+1,r-p+1$ through the pivot are
+positive, and
+\[
+                Z=(l+p+1)(r-p+1)-A\ge0 .
+\]
+For a given $x\ne c$ restrict this rectangle to cells reaching
+both $c$ and $x$.  If its two sides in increasing order are
+$u,v>0$ and $uv>Z$, the ordinary union $I$ through the pair
+is nonempty.  By the rectangle argument of \eqref{lg:low-vis},
+\[
+ w-|I|\le
+ \begin{cases}
+ \lfloor Z/u\rfloor,& Z\le u(v-u),\\
+ u+v-\lceil2\sqrt{uv-Z}\rceil,& Z>u(v-u).
+ \end{cases}
+\]
+In fact the loss of $i$ outer starts and $j$ outer ends costs
+$vi+uj-ij$ missing cells.  Minimizing this at fixed $i+j$
+gives the two bounds.  They remain valid if the actual sides
+are both at least $u$ with sum at least $u+v$.  Decreasing a
+side only decreases the cost of the cuts, and at fixed sum
+the least cost is smallest at the most unequal split, putting
+the larger cut on the longer side.  Thus before fixing the
+placement, with $a,z$ as in the preceding calculation at $A_0=A$
+and an upper bound $t$ on the diameter of $\{c,x,c+p\}$, use
+$u=a-t$, $v=w+1-t-u$, $Z=z$ when $u>0$ and $uv>Z$.
+Indeed the two sides lose in total precisely that diameter.
+
+When $l\ge0$ the leftmost interval alone gives $|I|\ge l+p+1$
+if $c-l\le x\le c+p$.  At $p=0$ the rightmost gives
+$|I|\ge r+1$ for $c<x\le c+r$.  With at most $m$ positions
+outside $I$, the excess $e_{\rm int}(g)$ of
+Lemma~\ref{lg:ordinary-saving}, $g=|x-c|$, can always be
+reduced to the lesser of its old value and
+\[
+                    \sum_{v\mid g}e_v
+                      \left\lfloor\frac{m+2v-2}{v}\right\rfloor
+\]
+by Lemma~\ref{lg:low-antichain} and \eqref{lg:low-inflate}
+at this particular gap.
+
+There is a further contact condition of intrinsic cost zero for
+step one if $l\ge0$.  Write $i,j$ for the nearest distances to
+$B$ on the left and right of $c$, respectively, using $c+1,n-c$
+if absent.  All cells through $c,c+p$ missing $B$ are absent, so
+\[
+       \min(i,l+1)\max(0,\min(j,r+1)-p)\le Z .
+\]
+For every possible $i$ require the left point when present.  If
+$p+\lfloor Z/\min(i,l+1)\rfloor<r+1$ require also a right point
+within this distance, discarding the choice if impossible.
+Minimize the multiplier sum over these possibilities as in
+Lemma~\ref{lg:contacts}.  The actual contacts are still a subset
+of $B$.
+
+Finally, order the points of $B$ with positive $W_x$ first.
+If there are $b$ such points, the total saving after earlier
+exclusions is at least $\sum_{x\in B}W_x-\binom b2$.
+One may recover the least $W_x$ giving the stored price $P_x$
+in \eqref{lg:contact-points}, which weakens the individual
+saving bounds.  In the last minimum of Lemma~\ref{lg:contacts}
+try every $b$, selecting the $b$ cheapest positive and $h-b$
+cheapest zero candidates according to $sW_x$ less their
+multipliers, then subtract $s\binom b2$.  For the separate
+comparison with an upper bound on $C$, the sum of the $h$
+least $W_x$ less $\binom h2$ suffices as a lower bound.
+Reusing any nonnegative multipliers is legitimate by the same
+lemma.
+
+\paragraph{A direct check on four ranges.}
+The following small calculation also accounts for all cells
+removed between the exact-width contact tests and their final
+refinement.  Here $k=4$.  The last three columns bound the
+maximum of $|\mathcal F|-B(n)$ by the three cases below.
+\[
+\begin{array}{rrrrc|rrr}
+ n&h&P&w&D_1&\mathrm{I}&\mathrm{II}&\mathrm{III}\\ \hline
+ 82&11&4&80&403\text{--}444&-74&-99&-14\\
+ 82&11&4&81&410\text{--}438&-73&-96&-12\\
+ 82&12&0&82&389\text{--}408&-170&-224&-160\\
+ 85&11&0&84&335\text{--}442&-119&-175&-107
+\end{array}
+\]
+In every row $A>0$.  For $P=4$ we have $4\le p\le7$ and
+$A>7w$, so $c$ belongs to the ordinary union.  Otherwise there
+would be at most $p$ starts and $w$ ends.  For $P=0$ use $p=0$.
+Loop over the indicated $D_1,p$, then
+$0\le l\le w-1-p$, $r=w-1-l$, $l\le c\le l+n-w$.  Use
+\[
+ M'=Z-\sum_{i=1}^p\min(r-p+1,(h-1-p+i)_+)
+\]
+and discard $M'<0$.  The sum counts forbidden short cells
+starting to the right of $c$.  The farthest right end of a
+rooted ordinary member reaches at least offset
+$y=\max(p,r-\lfloor M'/(l+1)\rfloor)$, since every farther end
+requires $l+1$ missing cells disjoint from those deducted in
+the sum.  Use $y=r$ if $p=0$.
+
+The private unspanned pairs off $c$ in rooted crooked members
+number at most
+\[
+ F'=\binom N2-\binom{w-1}2+M'+\binom r2-\binom y2 .
+\]
+The leftmost ordinary member protects the entire left side
+and all mixed pairs reaching at most $p$ on the right.  Each
+remaining unprotected mixed pair in the union has its own missing
+cell counted within $M'$.  The right side through $y$ is protected
+by a rooted interval.  With $T$ bounding the crooked triples,
+Lemma~\ref{lem:pairs-one} now gives
+$R\le\lfloor(F'+E_1+T)/2\rfloor$.
+
+Put $m=n-h+1$.  By Lemma~\ref{lem:pairs-clipped} at
+$n_0=299$, $K=h$, $t=1$, the part of $U$ through a fixed
+pair with $j$ earlier exclusions besides $c$ is at most $m-j$.
+Thus the part through any single $x\ne c$ is at most $3m$,
+by hitting an avoider of $x$ of size at most four, which
+contains $c$.  Let $L$ be the cutoff for counting nonordinary
+regular members and $b$ a separate allowance.
+\begin{enumerate}[leftmargin=2.8em]
+\item[(I)] For minimum at most three, hit a smallest member
+off $c$ in one of at most two points.  Use $U\le6m$, $T=n-2$
+since all triples contain $c,c'$, $L=3$, $b=1$ for a possible pair.
+\item[(II)] For minimum four with two four-members meeting
+in $t=1$ or $2$ points off $c$, hit a common point or both
+differences.  Use $U\le(3t+(3-t)^2)m=7m$, $T=b=0$, $L=4$.
+\item[(III)] Otherwise the minimum is four and the four-members
+meet only at $c$.  There are at least two, since each other
+point of one has a four-member avoiding it, and at most $h$
+by intersection with $B$.  Take first hits on two disjoint
+triples off $c$.  Their nine choices have $i+j$ earlier exclusions
+for $0\le i,j\le2$.  Use $U\le9m-18$, $T=0$, $L=5$, $b=h$.
+\end{enumerate}
+At each $2\le d\le\lfloor N/2\rfloor$ begin with $f(L,b_d)$.
+For $p>0$ put $a=\lfloor c/d\rfloor$, $b'=\lfloor(N-c)/d\rfloor$,
+$g=\lceil p/d\rceil$, and take the lesser of the initial bound
+and
+\[
+ \max\left\{ f(h,b_d),\quad f(h,b')+
+        \sum_{x=0}^{a}(b'-\max(g,L-1-x)+1)_+\right\}.
+\]
+The first entry allows a residue different from that of $c$.
+On its residue avoiders are on the right, while the sum counts
+rooted intervals starting at offset $-dx$.  Add these step
+bounds to $A$, $b$, and the bounds on $R,U$.  Subtract $B(n)$
+and maximize to obtain the table.
+
+\paragraph{Sizes of the refinements.}
+For $h\ge23$ there are $1140$ pairs $(n,h)$, six requiring
+contacts, with $102$ boxes and no residuals.  For $11\le h\le22$
+there are $480$ pairs.  The initial $28468$ boxes leave $9984$.
+Refining on $n\ge100$ gives $12401$ boxes and $1305$ residuals.
+The seven orientation ranges are then applied, using the first
+pass for $n<100$ and the refinement above it.  The counts below
+are of boxes, each with its indicated range of centres.  A
+residual passes its entire range on to the next calculation.
+\[
+\begin{array}{l|r|r}
+\text{test and board range}&\text{boxes}&\text{residuals}\\ \hline
+\text{orientation, }100\text{--}112&8392&0\\
+\text{orientation, }113&21&0\\
+\text{orientation, }96\text{--}99&7535&22\\
+\text{orientation, }90\text{--}95&19727&210\\
+\text{orientation, }80\text{--}89&54180&3948\\
+\text{width, }90\text{--}99&9845&0\\
+\text{width, }80,89&25633&1138\\
+\text{width, }81\text{--}83&88151&17542\\
+\text{width, }84\text{--}88&52486&4971
+\end{array}
+\]
+Of the $6109$ residuals for $80$ and $84$ through $89$ the four-range
+table accounts for the $106$ omitted at the next pass.  Of the
+$17542$ for $81$ through $83$ it accounts for the $63$ omitted.
+The first group gives $6003$ tests at exact width with the extra
+upper bound on $C$ and the step-one contacts, leaving $2641$.
+The ordered positive savings leave one of these and $16$ of
+the second group's $17479$ tests.  Further multiplier trials
+at those $17$ inputs leave zero.
+
+\subsection{Long avoiders on 70 through 79 positions}\label{lg:long79}
+
+For $70\le n\le79$ the remaining range of
+Proposition~\ref{lg:high} is
+$4\le k\le6$, $11\le h\le1+\lfloor n/2\rfloor$.
+Apply Section~\ref{lg:attic-lanes} on these boards, using
+its orientation argument also for $h\ge23$.  Write $A_0=m_0(n)-D$
+for the lower bound on the number of ordinary intervals.
+Translate $c$ to zero and let $p$ be the largest start of an
+ordinary interval avoiding zero, after orienting such intervals
+to the right.  Set $p=0$ if none occurs.
+The padding bound $n-11\ge h$ still holds, the padded widths
+$b_d$ are at least three at all primes through $31$, and
+$b_2-2\ge33$.  Thus the estimates using minimum length eleven
+remain valid throughout.
+The calculations include redundant tests at $k=3$ which are
+unnecessary by Corollary~\ref{cor:pairs-finished}.
+
+\paragraph{A saving when all ordinary intervals are rooted.}
+Take $p=0$ and $A_0>0$.  Write $l,r$ for the arm lengths
+including zero, with $l\le r$ by reflection and $w=l+r-1$.
+Then $Z=lr-A_0$ is an upper bound on the number of missing
+cells in the rectangle of starts and ends.  Require
+$Z\ge1+\mathbf1_{l>1}+\mathbf1_{r>1}$.  Let $i,j$ be the
+nearest distances in the two arms to terms of a shortest
+avoider $B$ of zero, using $l,r$ for absent sides.  At least
+one side is present and $ij\le Z$ by the rectangle missing
+$B$.  If $i<l$, an interval reaching the left end contains
+the left contact and zero.  The union of
+all ordinary intervals through the pair has size at least
+\[
+ T=\max(l,w-\lfloor Z/(l-i)\rfloor),
+\]
+since each missed position on the right loses $l-i$ cells.  If
+$j=r$, take $T=w$, since all intervals must hit this contact.
+Use $a=(T-2-e_{\rm int}(i))_+$ or zero for an absent side,
+and define $b$ by reflection.  By Lemma~\ref{lg:ordinary-saving}
+we have $C\ge\max(a,b,a+b-1)$, putting these contacts first.
+Minimize over the possible arms and distances.
+
+\paragraph{Using the rooted traces.}
+Assume $A_0>0$, since at $A_0=0$ we may use $C\ge0$ alone.
+Now measure $l,r$ from the ordinary pivot $p$, still including
+the pivot, and again put $Z=lr-A_0$.  Here $l,r$ are ordered
+by position, with no condition on which is smaller.  For
+$p>0$ require $r\ge h$ since an avoider starts at $p$.
+For $1\le t\le\min(l,p,h-1)$ each start $p-j$ with
+$0\le j<t$ is positive.  It excludes $h-1-j$ cells ending
+at or beyond $p$ with length below $h$.  Hence these $t$
+starts give $D(t)=t(h-1)-\binom t2$ compulsory missing cells.
+If zero is in the union, the through intervals omit some
+$u$ positions at the right end.
+Set
+\[
+ e=\begin{cases}
+ 1+\mathbf1_{l>1}+\mathbf1_{r>1},&p=0,\\
+ D(\min(p,h-1))+\mathbf1_{p=1},&p>0 .
+ \end{cases}
+\]
+Here the extra unit for $p=1$ is the two-term interval from
+zero.  Try $u=0$ for $p=0$ and $0\le u\le r-1$ otherwise.
+Require $z=Z-e-u(l-p)\ge0$.  The omitted strip uses $l-p$
+starts per position, disjoint from the compulsory cells.
+An uncovered pair inside the through union must strictly
+straddle both zero and $p$, since the intervals reaching
+the two extremes contain both positions.  Its start is thus
+negative and its end cannot be in the omitted strip.
+Thus $z$ bounds the number of such pairs.  Apply the first
+trace of Section~\ref{lg:marks} with
+$o=n-w+u$ and this $z$, using the raw bound and
+\eqref{lg:marks-bound} at $t=2$, also $t=3$ for $k\ge5$.
+For $k\ge5$ we have $2K_3+K_4\le n-2+K_3$ by the two
+common points below $k$.  Let $E$ bound $K_3$.  Use $E=0$
+when the minimum is at least four and $E=1$ in the $k=4$
+alternatives at minimum three with at most one triple.
+Otherwise use $E=n-2$, since all triples contain $c,c'$
+for $k\ge4$.  Each upper bound on $R$ gives a lower bound on
+$C=R_0-R$.  Minimize this lower bound over the allowed choices
+of $l,r,u$ and placements.
+
+For a preliminary test with $p=0$ maximize the total exterior
+fee at $t=2$ over the split of $o$ between the ends.  For a positive
+range $P\le p\le P'$ one may first allow $C\ge0$ alone if
+$l\le P'$ and $Z\ge D(\min(l,h-1))$, since this includes
+the case of zero outside the union.  Otherwise require
+$P<l$ and $Z\ge D(\min(P,h-1))+\mathbf1_{P=1}$.  Replace
+$l-p$ by $d'=l-\min(P',l-1)$ and $e$ by
+$e'=h-1+\min(h-2,P-1)+\mathbf1_{P=1}$, counting compulsory
+cells starting or ending at the pivot.  When $P=1<p$ the
+two-term cell ending there supplies the extra unit.
+Discard $Z<e'$.  In the raw bound put
+$u=u_0=\min(r-1,\lfloor(Z-e')/d'\rfloor)$.  Indeed increasing
+$u$ by one changes $Z-e'-ud'+L(n,n-w+u)$ by
+$n-2-(n-w+u)-d'\ge r-2-u\ge0$ for $u<u_0$.
+At $t=2$ take the $n-w+u_0$ largest fees from two copies
+of the gap list with $\tau(g/2)$ at even $g$ and zero at odd
+$g$.  In its remaining linear part maximize at $u_0$ or zero
+according to the sign of $n-2-2d'$.
+
+At exact placements apply also the positive-part estimate of
+Section~\ref{lg:marks}.  Write $V'$ for the rightmost position
+of the union.  If zero lies outside the union, all its positions
+are positive.  Require $Z\ge D(t)$ with $t=\min(l,h-1)$.
+Of these cells $t+h-2$ start or end at the pivot and
+are covered by the extreme intervals.  Use at most $Z-t-h+2$
+uncovered pairs.  If $l\ge h$ and $(l-h+2)(r-h+2)>Z$, all
+cells through the pivot of length below $h$ are covered.
+Indeed a cell with endpoints $p-i,p+j$ and $i+j+1<h$ lies in
+$(l-i)(r-j)\ge(l-h+2)(r-h+2)>Z$ candidate intervals.
+Use $Z-D(t)$ instead.  Under the same product and
+length conditions, for $0<p<l$ one may also apply the estimate
+to $[1,V']$, with at most $z$ uncovered pairs.  Their starts
+are positive, so none belong to the omitted strip.  This test
+may be skipped when $N-V'\ge h$.  Each lower bound on $C$ can
+be used alone or multiplied by the rate and added to the sum of
+the minimum nonordinary costs at zero multipliers in
+Lemma~\ref{lg:contacts}.  Within each $n,h,k$, orientation
+range and deficit block, group the alternatives with a common
+width and $E$.  Keep the largest upper bound on $C$ and the
+largest target at each rate separately.  A placement excluded
+by these relaxed bounds is excluded for every alternative in
+the group.
+
+\paragraph{Finite checks.}
+Start with the whole interval $0\le D_1\le m_0(n)$ in
+consecutive blocks of at most $112$ values.  The entries
+below specify the maximum number of values in a retained block
+after bisection, and the number of consecutive widths in a
+width block.  At $A_0=0$ allow all widths together and omit
+tests requiring an exact placement.  In each refinement
+retain the entire unresolved deficit interval for its $k$ and
+orientation range and reconsider every centre.  The first
+calculation for $h\ge23$ uses the position bound, followed
+by the seven orientation ranges.  For $11\le h\le22$ begin
+directly with those ranges.
+\[
+\begin{array}{c|l|rr|rr}
+ h&\text{calculation}&D_1&\text{widths}&\text{boxes}&
+     \text{remaining}\\ \hline
+ 23\text{--}H_n&\texttt{orbit79},\ \texttt{pivot79}
+      &7&3&6\,086&5\,246\\
+ &\texttt{garden79},\ \texttt{lanes79}&6&2&2\,058&1\,828\\
+ &\texttt{dry79}&1&1&0&0\\ \hline
+ 11\text{--}22&\texttt{canal79},\ \texttt{lanes79}
+      &8&3&51\,454&10\,336\\
+ &\texttt{summit79},\ \texttt{cliff79}&4&1&59\,754&2
+\end{array}
+\]
+Here $H_n=1+\lfloor n/2\rfloor$ and the last two columns
+count boxes sent to the contact test and those still open
+after it, including the auxiliary calculations at $k=3$.
+Restricting to $k\ge4$ gives $(2\,863,2\,425)$ in the first
+row, $(0,0)$ in the next two and $(51\,387,10\,292)$ in
+the fourth.  Thus for $h\ge23$ none of the relevant cases
+needs the last refinement by \texttt{dry79}.
+
+In the fourth row all remaining cases at $k\ge4$ have
+$h\le20$.  In particular the optional restriction on $U_1$
+in \texttt{arm79} is inactive for these cases.  Indeed
+$m=\lfloor N/(h-2)\rfloor\ge3$ and the restriction requires
+$m\le3$, with $4(h-1)-2-n\ge6$ for $m=3$.  The left side
+is at most four.  All boxes in the last row have $k\ge4$.
+The two final boxes both have $(n,k,h)=(73,4,11)$,
+$16\le p\le23$ and $E=0$.  Their deficit intervals and widths are
+$[326,328]$ at $w=70$ and $[340,342]$ at $w=69$.
+Both pass when the contact calculation is restarted with
+zero multipliers in \texttt{summit79a}.

@@ -1,0 +1,3302 @@
+{
+ "-34": [
+  "evidence/small21tailsB/batch.31.gz",
+  "cf5c3de7d9ea011f83af201b604b43df0c4be2615c8125a709219c8edd64cb42"
+ ],
+ "-33": [
+  "evidence/small21tailsB/batch.30.gz",
+  "b5e29206c4a6d32a6c2573670abcc835a320d7c2bb484b56e11c191fe5cfab4d"
+ ],
+ "-32": [
+  "evidence/small21tailsB/batch.29.gz",
+  "214ab041b085c1a63709ac70330cddabffd1baffc1e57bf43cbed82f82a3bec1"
+ ],
+ "-31": [
+  "evidence/small21tailsB/batch.28.gz",
+  "1106c31d41e7a9ddb0772976c04f75d8ae5b9b9432b23fcc7ade9ac085fa974a"
+ ],
+ "-30": [
+  "evidence/small21tailsB/batch.27.gz",
+  "9cdcc7b52ac653f128219e32ab77b04b6c233d688a4295fa287b2118e14146bb"
+ ],
+ "-29": [
+  "evidence/small21tailsB/batch.26.gz",
+  "306a91f9c6ea00810b7fdb1e59686ccc30bc5980abc2b1dd3010bdca02159a25"
+ ],
+ "-28": [
+  "evidence/small21tailsB/batch.25.gz",
+  "513e36630fcf4cffab4893a67eac23414ff09390e2489ce0b276e7a979c8e31c"
+ ],
+ "-27": [
+  "evidence/small21tailsB/batch.24.gz",
+  "ceb1421ffa383e6a31ce01a08f8dacd188b64506197c915110fc6ed5a5d78412"
+ ],
+ "-26": [
+  "evidence/small21tailsB/batch.23.gz",
+  "b4309f6c3f3a577bc225e097584210f3f1120382eaf37007f3fe773a45df1a25"
+ ],
+ "-25": [
+  "evidence/small21tailsB/batch.22.gz",
+  "93f58c8ac42344529a65f6c1ca12558a0789c59a5c60c59c3fc5481f95ef318d"
+ ],
+ "-24": [
+  "evidence/small21tailsB/batch.21.gz",
+  "dd6a2b9f3f6867ba10255cb272a321485f6477c451495b80cad2aefe70fc855d"
+ ],
+ "-23": [
+  "evidence/small21tailsB/batch.20.gz",
+  "e553b4f4efcbdbb8311c440331093ac2180723a4e36a7f162d41b6b077547372"
+ ],
+ "-22": [
+  "evidence/small21tailsB/batch.19.gz",
+  "5f89d179aca76f4f06a2611fbc06218bc07a0cffcfb90e86625cf86aa22b9875"
+ ],
+ "-21": [
+  "evidence/small21tailsB/batch.18.gz",
+  "d019d052853784505e69c4ee79e15ef4507712785bc03b06a6de7ed9ff549cb2"
+ ],
+ "-20": [
+  "evidence/small21tailsB/batch.17.gz",
+  "cc5d092be88786039cf803487f1b7e787f4fb4b0304640ea702ff425731baa90"
+ ],
+ "-19": [
+  "evidence/small21tailsB/batch.16.gz",
+  "29cb1ce2448a7876834347c6e86a7529f1184da7f7e5fdc0f9e2db7821dfa1f0"
+ ],
+ "-18": [
+  "evidence/small21tailsB/batch.15.gz",
+  "7a79de313c12c8455ff3907a1413fc82d356c1bb8275824da7958f874b5a8805"
+ ],
+ "-17": [
+  "evidence/small21tailsB/batch.14.gz",
+  "7775418f0ab62a6b226c3709a06e9d04928558310b91317a498cd81fe27e56da"
+ ],
+ "-16": [
+  "evidence/small21tailsB/batch.13.gz",
+  "973b8a7de1ed6e35132ba02def515f8c1f8965b7548ee3a5e26aaf93040eb4b1"
+ ],
+ "-15": [
+  "evidence/small21tailsB/batch.12.gz",
+  "07c5b710cb426a1f728d292d10654fc5bd05d96afb98782dfdacf73413fe6b47"
+ ],
+ "-14": [
+  "evidence/small21tailsB/batch.11.gz",
+  "570ab5117c4154eda6ab44a2b8590099e6a1fb85db2a4577236385d4bcf0abde"
+ ],
+ "-13": [
+  "evidence/small21tailsB/batch.10.gz",
+  "5df12063944dc3cfca214751ce80b148e6b1b5cbc66b9462fae03927c80f3360"
+ ],
+ "-12": [
+  "evidence/small21tailsB/batch.9.gz",
+  "2a0f7bae1546dea6393436c92ec0603324c14acc35f96e426c52644fe3d81c7b"
+ ],
+ "-11": [
+  "evidence/small21tailsB/batch.8.gz",
+  "7f84302757f265d73bfd4c8ed564ffa1cd99c1e382c24691cb6bbe266b813789"
+ ],
+ "-10": [
+  "evidence/small21tailsB/batch.7.gz",
+  "cf42d89773a55849182ab83c5e6551077b329fcf5b49cf5208d78a9e066a8119"
+ ],
+ "-9": [
+  "evidence/small21tailsB/batch.6.gz",
+  "c1ae35fb01ddce4aaa0e04f5e7fd889bf693a477fe1d2944178440af6460f5b4"
+ ],
+ "-8": [
+  "evidence/small21tailsB/batch.5.gz",
+  "aeeea7c1d97600214c7a876f78fcea09e0dcccf07d513a3d19d6a7a2253865ee"
+ ],
+ "-7": [
+  "evidence/small21tailsB/batch.4.gz",
+  "a9b886b49c42a4ec0f1cbd279ca556f3427b81f856b140ce480ce05faeb96a7f"
+ ],
+ "-6": [
+  "evidence/small21tailsB/batch.3.gz",
+  "ac1586362ef71561402fadaa140cdd20a152030616fe775c08a84a43c01fda85"
+ ],
+ "-5": [
+  "evidence/small21tailsB/batch.2.gz",
+  "e5e943670334de83a1c58e585085c87626fc12f5db801856051cb48da630f2f1"
+ ],
+ "-4": [
+  "evidence/small21tailsB/batch.1.gz",
+  "73001c5cad098d3e6e02f3e7430a69fae178767071a914d317eecab9b577c6c3"
+ ],
+ "-3": [
+  "evidence/small21tailsB/batch.0.gz",
+  "d8ec262ab7b4d6fbe532a3c50a8ac592b9cb74fa2fedfb134a4adf70e606b435"
+ ],
+ "-2": [
+  "evidence/small21tailsA/test3015.txt",
+  "fc4657228498822e5b4ca5acc6ed781af096912c08faec49d2889501eac0fa31"
+ ],
+ "-1": [
+  "evidence/small21tailsA/test0.txt",
+  "7155083cf568edccf10bc5dd3db19322ce5d13fb353b726a96095a9f59a9b4d3"
+ ],
+ "0": [
+  "evidence/small21a/pairs21.0.gz",
+  "4266a91867d799e762803c05ea640fab0afe4b1f2773e92c9567194bec751383"
+ ],
+ "1": [
+  "evidence/small21d/pairs21.1.gz",
+  "0e6c4ef7bddd4305c799310b87056d166557325264690d660be55c88e8d361e4"
+ ],
+ "2": [
+  "evidence/small21c/pairs21.2.gz",
+  "a0dcab75c617d116a8a023519d46c3458970e14e916a1d1a12d446e1d5443dc1"
+ ],
+ "3": [
+  "evidence/small21b/pairs21.3.gz",
+  "91dd6f100db5b7934231fe327fc5c5489560dec6edb93c79940ca79f7263d3b4"
+ ],
+ "4": [
+  "evidence/small21a/pairs21.4.gz",
+  "8c51145c8b560c5f60c0e08cbf2c883911679057759961a0d4ec826871e78531"
+ ],
+ "5": [
+  "evidence/small21c/pairs21.5.gz",
+  "02228d41eb45e6735651f5abd29d23ce8043d584ddb94536ece68e6d22e19019"
+ ],
+ "6": [
+  "evidence/small21a/pairs21.6.gz",
+  "f962280e6bf0177361ad9e49cfab92b25c00ed887ca2c52314f1ebdfb1a83637"
+ ],
+ "7": [
+  "evidence/small21a/pairs21.7.gz",
+  "47387ef74598d9523d2b8dd8a6617e2c0ba13f98f359d2e207ffe845037b309e"
+ ],
+ "8": [
+  "evidence/small21a/pairs21.8.gz",
+  "2258d7d55c0763cce3409fb922250d2fdb6ac9c1f73080c6be31e0f6dff96d5d"
+ ],
+ "9": [
+  "evidence/small21a/pairs21.9.gz",
+  "8b1aed8232183b394d8d726ef9c981bf129606f5ebf756eac379ee9d11a63108"
+ ],
+ "10": [
+  "evidence/small21a/pairs21.10.gz",
+  "39f204c8cbd6665c33b7dabb2d84e77dc8f8eab90dfa4d9f61cbe705a94905b9"
+ ],
+ "11": [
+  "evidence/small21a/pairs21.11.gz",
+  "65d21f575661e6ec6479b9d0e43218159cd7dc44e7359a8e33c3803b016c77b1"
+ ],
+ "12": [
+  "evidence/small21a/pairs21.12.gz",
+  "95ca1c03d51a1c2dfe62dc6f447cb5deaa8931b8f69ad6ddc5471cb818ad1ba9"
+ ],
+ "13": [
+  "evidence/small21b/pairs21.13.gz",
+  "b021d2ef23c140367361c1a6a46a5e164423863b24ce3a8d036f5bd4f80bccdd"
+ ],
+ "14": [
+  "evidence/small21a/pairs21.14.gz",
+  "5584cffec6d9548f684cd7b4fa87432f81d1c7bd3857150c46a35991ab5fe1bb"
+ ],
+ "15": [
+  "evidence/small21a/pairs21.15.gz",
+  "3d01a141f49ecab24fdf0260e83f23a8577c7e8707fb94502e76ada6be58f5c8"
+ ],
+ "16": [
+  "evidence/small21pairsB/pairs21.16.gz",
+  "8d6880050d77beb749fc1fc36b820f231b97570a30bf24a755e6a1e5d3f8567a"
+ ],
+ "17": [
+  "evidence/small21a/pairs21.17.gz",
+  "69c23f615e75780e304047a6205052e41fcbb116930a37a7661d05154922d249"
+ ],
+ "18": [
+  "evidence/small21e/pairs21.18.gz",
+  "88a54e03fa4ca7365a497d142f22f2c1f502826fa9c1668d3c1b59dfed342e5e"
+ ],
+ "19": [
+  "evidence/small21a/pairs21.19.gz",
+  "85b38f8709b9f3b148837e18a7d33f7b4a71975843563a90a9d8c91aa1a15c33"
+ ],
+ "20": [
+  "evidence/small21c/pairs21.20.gz",
+  "fcf8bef0be1d9c48711b2d0924732352ca28bbba2345646f736581bff7af8f4a"
+ ],
+ "21": [
+  "evidence/small21a/pairs21.21.gz",
+  "0586e1c869dacb8a4dc9973a492b3cceaf1234f87b57c1b77622d851d59e2cb2"
+ ],
+ "22": [
+  "evidence/small21e/pairs21.22.gz",
+  "4bfc2be621db4166eceaba246f107323e8afd1fe373f48fce5290f6ced1817ec"
+ ],
+ "23": [
+  "evidence/small21b/pairs21.23.gz",
+  "9c461f78a5ad10684615e8e37bee0cfc36e04cc0cbb819ba2f6960616a9db323"
+ ],
+ "24": [
+  "evidence/small21e/pairs21.24.gz",
+  "054683ca55bb50a70ac8eab95dd561bee32878657eb78cca58a086c03f2def0c"
+ ],
+ "25": [
+  "evidence/small21b/pairs21.25.gz",
+  "15706c14d1135826b690782b86393d3b78fd635136dc81bd1e6a591d77555d10"
+ ],
+ "26": [
+  "evidence/small21e/pairs21.26.gz",
+  "d56f3c45f3c1921e97dbefa45070f58d6689b15ed0846aa97d43dea1295188ae"
+ ],
+ "27": [
+  "evidence/small21a/pairs21.27.gz",
+  "cf679dbb07111449cbae9a260202233ea2a03234b0f8b6048011ab798eac6abc"
+ ],
+ "28": [
+  "evidence/small21a/pairs21.28.gz",
+  "486718760fbf0430c3f8f10168657a24059d17cb9626b3f72b3fcc21718eb547"
+ ],
+ "29": [
+  "evidence/small21e/pairs21.29.gz",
+  "425ee650da43066873c6adefa6b6eefdebbcb0f527cbac4d42950cc2bcc788c9"
+ ],
+ "30": [
+  "evidence/small21a/pairs21.30.gz",
+  "127d148ec7a16b4a3f5347f074c27e8fbab37de3e299ff07f8c4d6d731c7f2ce"
+ ],
+ "31": [
+  "evidence/small21a/pairs21.31.gz",
+  "3070dd8bcbcaa90035ad28ce8cda05d7683564d4f8a274504945e4f0eff987d2"
+ ],
+ "32": [
+  "evidence/small21a/pairs21.32.gz",
+  "dba4dcb951048cb8415a86b0be013bf1fb8a5d1f1c027eeee127a55bcfa0f0a2"
+ ],
+ "33": [
+  "evidence/small21deepB/pairs21.33.gz",
+  "ca6f67ee1c42b2d2bd237f43786c1f0d86ef2a7170e2c608e24e5606875033b4"
+ ],
+ "34": [
+  "evidence/small21e/pairs21.34.gz",
+  "0f976986d488dd4e62b22206e2b5cbe164bb6d4c60d23502b5970630711604b5"
+ ],
+ "35": [
+  "evidence/small21pairsC/pairs21.35.gz",
+  "1f23d1991cfad53283459ee1e6a0855789f04a6cd24da723d54a55c8cb39017a"
+ ],
+ "36": [
+  "evidence/small21b/pairs21.36.gz",
+  "0e48120622f10405a901cb4aa0d3e01ce0bbb5ccd66a99ad2bb283c305649c74"
+ ],
+ "37": [
+  "evidence/small21a/pairs21.37.gz",
+  "49fd2f0f112f5eb2d38fb51a22e181573a7113f2280b651b4abc3b27c56df31d"
+ ],
+ "38": [
+  "evidence/small21a/pairs21.38.gz",
+  "2cf0fcadcd5e163914f8e9f7a739593c0064e37eca3025ed19421962a0a56387"
+ ],
+ "39": [
+  "evidence/small21a/pairs21.39.gz",
+  "606f107af4d380696ed455ee8be560ea442ef464f2497c4acc7206cf6aa3ef2a"
+ ],
+ "40": [
+  "evidence/small21a/pairs21.40.gz",
+  "7fa509393c71e0b474d3bd0940953776cc2bcb786cffe90628260748bcc7122e"
+ ],
+ "41": [
+  "evidence/small21b/pairs21.41.gz",
+  "aaed35534ac7bd508e25c71c9001811e5bcd6f51b1cd46d1ee93005f1e96b13d"
+ ],
+ "42": [
+  "evidence/small21d/pairs21.42.gz",
+  "eb8f2097e98cc4e30e05e55ae12d5d91e36541843e79cb19632061eae94267a7"
+ ],
+ "43": [
+  "evidence/small21a/pairs21.43.gz",
+  "df84deea544e2b78489d9e05242e02cd36152ede8c41db32c23747d02798cb4a"
+ ],
+ "44": [
+  "evidence/small21d/pairs21.44.gz",
+  "69091489bb4cc4dab14c1e96d83a18ba48e4752e82431bb9bb3b70d96210b02d"
+ ],
+ "45": [
+  "evidence/small21b/pairs21.45.gz",
+  "94abdce01f9cbb632c56227e87ea40340ab5d626bdfd994a4058bc75727404d6"
+ ],
+ "46": [
+  "evidence/small21deepE/pairs21.46.gz",
+  "6fb5c94d0fa255d4083d7540dccce8f7dd2d05a731962b913eb01914c8f9844b"
+ ],
+ "47": [
+  "evidence/small21b/pairs21.47.gz",
+  "d518bf8c6ed725f8f2629655d4eb3cf39e9fe75c4b2ce800a7251ccf61d3a14c"
+ ],
+ "48": [
+  "evidence/small21a/pairs21.48.gz",
+  "17f3c9de36c2c910e16fac17248a3b36bddf81678b238d11457c3890aedf7459"
+ ],
+ "49": [
+  "evidence/small21deepC/pairs21.49.gz",
+  "8337291a954d5404a5914cabfaae0dd1fea08eeb1881a8c7710759ff8c23497b"
+ ],
+ "50": [
+  "evidence/small21b/pairs21.50.gz",
+  "9e1f1470b0cac5edb30d57bc2f08cbfe9317edfae8adfd8d69c4d6d2810c0064"
+ ],
+ "51": [
+  "evidence/small21pairsI/pairs21.51.gz",
+  "b146e909bd1a30d8ecf5a1caff1dfc4af945e1daeae33bbe5b64c0068d736d84"
+ ],
+ "52": [
+  "evidence/small21a/pairs21.52.gz",
+  "6cb78350a34efe7a425ffb60f9b653f8b2a73c025db71182938cbbac1cc13532"
+ ],
+ "53": [
+  "evidence/small21d/pairs21.53.gz",
+  "a1f6ad12900830d877d222cb8849ea53dc8e71d6edda48ab74b87481770244f4"
+ ],
+ "54": [
+  "evidence/small21pairsH/pairs21.54.gz",
+  "87b9acc34204f4336abccb562d9ec4c5611433ccb6eb3240b4573f31627a6b52"
+ ],
+ "55": [
+  "evidence/small21pairsJ/pairs21.55.gz",
+  "77916c3981ba1247b905c36904905255463603ad8a0b243626c55408082c1a14"
+ ],
+ "56": [
+  "evidence/small21a/pairs21.56.gz",
+  "78f5fbb07493285862e4ac3eb55a25e32f83a63cb5a74695030a8dfd61716c9b"
+ ],
+ "57": [
+  "evidence/small21deepE/pairs21.57.gz",
+  "808b076f4c5270b4759423c6afaffaac7a2880348f48e60e0a388581c27552c5"
+ ],
+ "58": [
+  "evidence/small21a/pairs21.58.gz",
+  "8e39e8f75cc321481648828e52810b33e11e3ed7f77946ae550244225a34157b"
+ ],
+ "59": [
+  "evidence/small21a/pairs21.59.gz",
+  "035ea6348a4be9dfab33cf0ba987b94b4e3fa00189663f664232c40ef0d732a2"
+ ],
+ "60": [
+  "evidence/small21a/pairs21.60.gz",
+  "8c1c1d5af1048ceb2d02972b0ce88769827a501cd02e0ca80288e5adc23c1407"
+ ],
+ "61": [
+  "evidence/small21a/pairs21.61.gz",
+  "391186aee193d94c124f87b5a09a6f61d4550589efab7e3a0d79f62c8dad9c8a"
+ ],
+ "62": [
+  "evidence/small21pairsC/pairs21.62.gz",
+  "4f7f7efdb5eff705d2f54b6b7edbc5c1fd4f4f39644f5c949d1f8eec8eabd6a7"
+ ],
+ "63": [
+  "evidence/small21a/pairs21.63.gz",
+  "f10ac7367bac555297786cd50a3ea6d55910a45a2b07a8781d0fcb89bc37a02c"
+ ],
+ "64": [
+  "evidence/small21a/pairs21.64.gz",
+  "1878bc453a186fef39307d365f9841ec5c3c1d5d5b68adf1df17843286fc22bc"
+ ],
+ "65": [
+  "evidence/small21pairsB/pairs21.65.gz",
+  "87f7540ee6ef3b763df8da4194d2e5678f22b3c34bc63c32202587fe680afc62"
+ ],
+ "66": [
+  "evidence/small21e/pairs21.66.gz",
+  "9522773e9da950db226cd3d1de3cdfef534b75dd2b33da05e9b3919e29b95951"
+ ],
+ "67": [
+  "evidence/small21e/pairs21.67.gz",
+  "33e249c64084200fe4c1175daf96cd51713bbcfd017e0978cc273194ca962641"
+ ],
+ "68": [
+  "evidence/small21a/pairs21.68.gz",
+  "81eb7d3af6cd8c233ab8ba742f75a0f30ff5d93090f4d4acb6cf480407b319fc"
+ ],
+ "69": [
+  "evidence/small21c/pairs21.69.gz",
+  "6e2b574459e2ac993f4f2722fb8f95f9b7cb682c7fa5ab182d20e32f8a990665"
+ ],
+ "70": [
+  "evidence/small21a/pairs21.70.gz",
+  "4bb9a455d82985cc4d3f3a7666c30a1c499febbe6008cd3780db82bdfae22fe3"
+ ],
+ "71": [
+  "evidence/small21b/pairs21.71.gz",
+  "ff7b36e21e051133581d73370d69e5d1009e4567cd25bf0281b2dcc1ddf6d470"
+ ],
+ "72": [
+  "evidence/small21d/pairs21.72.gz",
+  "a456ea4d8d02b7391dbc62371fcadce539188d937bb1d9bc386dc2119a587d88"
+ ],
+ "73": [
+  "evidence/small21c/pairs21.73.gz",
+  "c603cf40b18048e5d4c3528b2c5037c3f4be4426b4890de4340a547b516e6055"
+ ],
+ "74": [
+  "evidence/small21deepD/pairs21.74.gz",
+  "b047f01a11e6ba9208bfd9a355e3d45cd61121d1bdebc21776c675a3da50cd3d"
+ ],
+ "75": [
+  "evidence/small21c/pairs21.75.gz",
+  "ad53c3a62704ab068014a3b8348c70a08360c4f83f01b8304115a93b632d2225"
+ ],
+ "76": [
+  "evidence/small21pairsD/pairs21.76.gz",
+  "3398843e7039935631c0c6d557dac293484148f944b99a3ff9d5600b5c9b9886"
+ ],
+ "77": [
+  "evidence/small21a/pairs21.77.gz",
+  "68f8889f3527386caab2e39e6810ff5bc7a3af055e0846bfdb85021be1533c19"
+ ],
+ "78": [
+  "evidence/small21b/pairs21.78.gz",
+  "262150f207c7e61b3525b45a9f8227b08c4f7b0f3f6b37398099684b9ac5fe05"
+ ],
+ "79": [
+  "evidence/small21pairsK/pairs21.79.gz",
+  "9934d12ad48cd8438ab7901995a0cf105f673876afb5ffee8ef1187e656496c7"
+ ],
+ "80": [
+  "evidence/small21a/pairs21.80.gz",
+  "f361343140e210f0dc1866303448b29af4a0f18f57949d04eba4479dffb1623a"
+ ],
+ "81": [
+  "evidence/small21a/pairs21.81.gz",
+  "1d5894c5d80e55a504bb24a7c4e0ef13298065ef862aced6c71127332c9287aa"
+ ],
+ "82": [
+  "evidence/small21e/pairs21.82.gz",
+  "525b60acd938a879a7e18db82f103fd4c373a53dae122086a04d004a6559bb45"
+ ],
+ "83": [
+  "evidence/small21b/pairs21.83.gz",
+  "638891c6ec28ffa86910f7fd6cd8437cde9d6cd57dff489071cf23f959302356"
+ ],
+ "84": [
+  "evidence/small21b/pairs21.84.gz",
+  "6d1b7472efada627bb0c5803fa65d89574311d31db6b9f65341ccfefc1fa12ce"
+ ],
+ "85": [
+  "evidence/small21a/pairs21.85.gz",
+  "814173359ba85abc6de14198017015d0eb069979a571a6eee10f6ac128c00c95"
+ ],
+ "86": [
+  "evidence/small21a/pairs21.86.gz",
+  "7f919bd03603ed6ed6d47c501edbd3caca2da4c534b2564ba96f83b69c927f4b"
+ ],
+ "87": [
+  "evidence/small21pairsC/pairs21.87.gz",
+  "22e42a1c419c5078f4881f8c7354a0af1585d219dbbe358fc512d14395b73248"
+ ],
+ "88": [
+  "evidence/small21c/pairs21.88.gz",
+  "13b120ab67cedc00370f8e2a0e4e2142e035b0668acdfc220d6584163967caea"
+ ],
+ "89": [
+  "evidence/small21a/pairs21.89.gz",
+  "b4b9340d6e02741f2b91eb93a189f00310d5b9cf67b1bc61ba666b226abb5c22"
+ ],
+ "90": [
+  "evidence/small21a/pairs21.90.gz",
+  "b8358f2325babaf52a065ad2f37d2a139b668f7a716d27fe599db3c3d975c2f6"
+ ],
+ "91": [
+  "evidence/small21a/pairs21.91.gz",
+  "8b525030314f53326dbdca89fcc50148655bf5e2523c8cdcda7a1cf3d9996e02"
+ ],
+ "92": [
+  "evidence/small21c/pairs21.92.gz",
+  "b65581db9a7b5c8bd5d76911c6c35a349031b394e45749894827ef23b507774e"
+ ],
+ "93": [
+  "evidence/small21b/pairs21.93.gz",
+  "60f2876903f02e7e7ba692fe58fbd15d3a7e614ea847cc68bf54dfa5fc9f9637"
+ ],
+ "94": [
+  "evidence/small21pairsL/pairs21.94.gz",
+  "e4be72a5eb203293108bbdd383c40980c4f307cfb6264a3b0a1c2428b3642845"
+ ],
+ "95": [
+  "evidence/small21a/pairs21.95.gz",
+  "3ebb4445debe0b6c32a83e6a1dae7a1376556c0c172b44b0930d7103d22009d9"
+ ],
+ "96": [
+  "evidence/small21e/pairs21.96.gz",
+  "1b0f9aa8cfa67da1d37d13b710356359a6709c06593ed19074506681b85a3d63"
+ ],
+ "97": [
+  "evidence/small21pairsG/pairs21.97.gz",
+  "a8478fa8c052946f98b908bc4c95981644d03608c38eb861e71dc3ccd7f77a55"
+ ],
+ "98": [
+  "evidence/small21b/pairs21.98.gz",
+  "72993eb4e19c43907f3c37692e82f86508c054c494e63324545158dc154d2096"
+ ],
+ "99": [
+  "evidence/small21a/pairs21.99.gz",
+  "5be0f0a4da7e842005a4d8b8c1a030b9ad457710aa57af8f6cd41dd3bcb7679e"
+ ],
+ "100": [
+  "evidence/small21d/pairs21.100.gz",
+  "d4641369d673de21147c5dca9748d8d51e0f56869bb80ac324c2702881db5f41"
+ ],
+ "101": [
+  "evidence/small21pairsF/pairs21.101.gz",
+  "edb31ab722828c359da10f4d852e471ebef1eb72dbe4fd0825bbb8815c953521"
+ ],
+ "102": [
+  "evidence/small21pairsI/pairs21.102.gz",
+  "c4c0a8cbd2634a5fa032f3cea49b131d787c3c07fa9c5f6b2d31293dd843e64e"
+ ],
+ "103": [
+  "evidence/small21a/pairs21.103.gz",
+  "994e3bd2d3d7cf04e115ce3e02ea276c966fc7588b4323ff59eb6bb9a01ae1d5"
+ ],
+ "104": [
+  "evidence/small21a/pairs21.104.gz",
+  "e41880c153e17c0ddfdf719d3ca20e4120c42f2eae5244b768b433aa03306112"
+ ],
+ "105": [
+  "evidence/small21a/pairs21.105.gz",
+  "92ae4a1f23db0b94275da88e920edea1e592df72d4fd40e79f03e4dc23a3cc22"
+ ],
+ "106": [
+  "evidence/small21deepA/pairs21.106.gz",
+  "32ef201d276491bec71d9db6c2a60632898bdd58824707790212553b0ece813e"
+ ],
+ "107": [
+  "evidence/small21a/pairs21.107.gz",
+  "d61f8b2cf0cd4b5c2f02696d4d157f9848db0ad2728b15846517c7675f27c6a8"
+ ],
+ "108": [
+  "evidence/small21a/pairs21.108.gz",
+  "8d256411b47d0cf72f54a4b0266aa81894f1ca53977b1e1cf4179346287d79a8"
+ ],
+ "109": [
+  "evidence/small21c/pairs21.109.gz",
+  "12597fb47236552a9b8e897ffc29d6db6a9a846166ce1ebc098577c6b7e94a1c"
+ ],
+ "110": [
+  "evidence/small21a/pairs21.110.gz",
+  "4c6f30e1a0d537eb56e748019083ebe378e62fecb077799e0e234674dfd9586a"
+ ],
+ "111": [
+  "evidence/small21c/pairs21.111.gz",
+  "459a5a29d3f6f3a1035a896e9b36826ad1d4b89c2766650cfa63cdb678079272"
+ ],
+ "112": [
+  "evidence/small21a/pairs21.112.gz",
+  "a91069758a44735b860a93e2f77ff9bd6813928069be3e6f85d684bf6cc04e7f"
+ ],
+ "113": [
+  "evidence/small21a/pairs21.113.gz",
+  "9c45f52f4d4788e525c4a42650131f4fa1011434bf81e034a7848657a925f908"
+ ],
+ "114": [
+  "evidence/small21c/pairs21.114.gz",
+  "45cc68eca46ff841258017d2201687a0f4a75869dcbfe62b095b9ea417b4fc8e"
+ ],
+ "115": [
+  "evidence/small21a/pairs21.115.gz",
+  "a2d79b7c83752ea5d198e3937f72f924b6da9cfdd8a06212bce47de8bfb13755"
+ ],
+ "116": [
+  "evidence/small21pairsD/pairs21.116.gz",
+  "1a555d0e557f6bc0a512df56afb2e94781ab4297143b72d1fd71e1b647706f0f"
+ ],
+ "117": [
+  "evidence/small21a/pairs21.117.gz",
+  "a073aa679d6659576709839af829d2947370375513ec1657bfc9faf007121c7f"
+ ],
+ "118": [
+  "evidence/small21d/pairs21.118.gz",
+  "7e2aba8a6c340f5cf574959bae3731b89e434f5f7c4ba02e1cce72d22ed11b23"
+ ],
+ "119": [
+  "evidence/small21b/pairs21.119.gz",
+  "d183728930fc8e0bce500e7d6d171f07dd9d632b8a23eb0e17fdc5081e20e727"
+ ],
+ "120": [
+  "evidence/small21a/pairs21.120.gz",
+  "f7b330a990037cc3cfb50c987dde5dbd21a2a2f04c185391bcccb83b201085c6"
+ ],
+ "121": [
+  "evidence/small21a/pairs21.121.gz",
+  "4bceb4724bf2165682739513695eed1f90c663dc3ed3a164b0bedbc25304321a"
+ ],
+ "122": [
+  "evidence/small21a/triples21.122.gz",
+  "610f00c8099ab42b4b2b9f2e613c1ad408e24929f4821aebda07e20fe46d9ea3"
+ ],
+ "123": [
+  "evidence/small21d/triples21.123.gz",
+  "6c1ad0e355d208d1ad58ad88c47ef401c78fa5d2e776a54700c723411450eb75"
+ ],
+ "124": [
+  "evidence/small21d/triples21.124.gz",
+  "053ff8cb6efa290bd68e4720fda233959b7558b9715ae8e020c884dcd1cede02"
+ ],
+ "125": [
+  "evidence/small21e/triples21.125.gz",
+  "fe8da32b5c6d4be5d38de7adc8255bbd84282652ac9c889d1c345f7ff3eae71e"
+ ],
+ "126": [
+  "evidence/small21b/triples21.126.gz",
+  "61edef1cff0b067f7da48e1ed05c0ace8af76ccfb0a2cebbcc7fe6fdb640c337"
+ ],
+ "127": [
+  "evidence/small21a/triples21.127.gz",
+  "bb6059dfd8b2aacd02b82cf77a4c1ae1e32e990d7107d1aa6685eed8d7cde991"
+ ],
+ "128": [
+  "evidence/small21c/triples21.128.gz",
+  "50f6e576245ed13f08a63592e0ccc9f6121f671673265fcd986b80197b2eb772"
+ ],
+ "129": [
+  "evidence/small21b/triples21.129.gz",
+  "3f817281efc054f451fb4407f61a39498d886b77a53d3fe47d7fae5257fd2dcc"
+ ],
+ "130": [
+  "evidence/small21a/triples21.130.gz",
+  "fc2497bcb505f8e0e6eaa1277cfec402bf56a60d63a77f12476a4cc0e5cba3b0"
+ ],
+ "131": [
+  "evidence/small21laurel/triples21.131.gz",
+  "e9ea58b3536bd230543b0c73c0683fbe7b231bb3cc23fda9a402b6bb3def281d"
+ ],
+ "132": [
+  "evidence/small21e/triples21.132.gz",
+  "d4254a4d45056f1cfd2d0e1b5a61bb8e61e76f4127037062fb62492e98ad227f"
+ ],
+ "133": [
+  "evidence/small21a/triples21.133.gz",
+  "dd368da5c7df17760bedde44398a4779445bec9db622a2fbe6f86e59a7e75fb8"
+ ],
+ "134": [
+  "evidence/small21a/triples21.134.gz",
+  "b74051699d6fd122203f4d71ad7836ff1480ef6b6b2752bfb3cb06da5a50484c"
+ ],
+ "135": [
+  "evidence/small21e/triples21.135.gz",
+  "74694a8d5b5dee1f6da43741870defcfed72d63fb73a7ecc7fb799d19fc58d29"
+ ],
+ "136": [
+  "evidence/small21a/triples21.136.gz",
+  "beba195e8c7149291acca5af73a7c331a8dad7ab23568c424b898505b57d4f0b"
+ ],
+ "137": [
+  "evidence/small21d/triples21.137.gz",
+  "40bd694a6b8a117b5c77b22f3c4d1649719507b5eeac14f87856060947eaa9a6"
+ ],
+ "138": [
+  "evidence/small21a/triples21.138.gz",
+  "d7cd3b25268ba74b5f58ed6170298328803d3bc31ef7b44faf79443db1e5d948"
+ ],
+ "139": [
+  "evidence/small21b/triples21.139.gz",
+  "3e33fbf11da74dd29e6ddc1b14a0888933c877dd4909feabc21ea4c4cac7ca96"
+ ],
+ "140": [
+  "evidence/small21d/triples21.140.gz",
+  "0f7a093b9f82bc8b2c9253d8d4df416b99c2e245299733db1dfcb0b770227a40"
+ ],
+ "141": [
+  "evidence/small21a/triples21.141.gz",
+  "ed0f57fde6afbd52671bd107b3f541794845531eb64079f3783039d7d4540285"
+ ],
+ "142": [
+  "evidence/small21e/triples21.142.gz",
+  "f4d9ac497619c7f0ffbc2077271260977b88ffb1dce1a3b2c9e56c9ea4434322"
+ ],
+ "143": [
+  "evidence/small21c/triples21.143.gz",
+  "9814dcdd3729e7860202d54b5fc6acded4d7583b96cd2ff0d8625efe75eeb074"
+ ],
+ "144": [
+  "evidence/small21d/triples21.144.gz",
+  "7d487762eb859e052e9acf6194a1652a1737a57d2e40ee844e708705e0421bdd"
+ ],
+ "145": [
+  "evidence/small21e/triples21.145.gz",
+  "66e765401af74a6fe27370612741fe20b4f7dac0cfab27d6666c8af3220f69e4"
+ ],
+ "146": [
+  "evidence/small21a/triples21.146.gz",
+  "08ec670586b6cd146dc4c636178b0ffd797bb4ba70e199cdd96de30d73b434c6"
+ ],
+ "147": [
+  "evidence/small21b/triples21.147.gz",
+  "723c1f0179777ecc60664f891566781d9f42d765b63f0906df9053b5eaec0211"
+ ],
+ "148": [
+  "evidence/small21b/triples21.148.gz",
+  "f1a2a35f9e89fd65c205fe948583404b1d6f8b4f47e533fefec0681f6706bb95"
+ ],
+ "149": [
+  "evidence/small21d/triples21.149.gz",
+  "dcd6380ffdf1050d8269e2e35b4162629bad723736b49bebb86d45e7addd9314"
+ ],
+ "150": [
+  "evidence/small21a/triples21.150.gz",
+  "48606b93bd5b9a241e690e041152dafc7d7fbe0005c50314eaf7bf0eaaa252f0"
+ ],
+ "151": [
+  "evidence/small21a/triples21.151.gz",
+  "1abae12fa9692bbb5fe6677718eeb9755abdd7f53fc4c6376f6f0817e672a18c"
+ ],
+ "152": [
+  "evidence/small21a/triples21.152.gz",
+  "b793ed26293eef9b1c0feee7c9fc86bd373839ae42165dca6956c66b3eda4bfa"
+ ],
+ "153": [
+  "evidence/small21e/triples21.153.gz",
+  "e47f2bd940500c4ec99dd7b75621466a2e7556b967032e66daca98b4064035a4"
+ ],
+ "154": [
+  "evidence/small21a/triples21.154.gz",
+  "081e65bb60620232895708a40ec5d127d95cb6842cc6d735e3164186fbd9873e"
+ ],
+ "155": [
+  "evidence/small21deepI/triples21.155.gz",
+  "b2215d024a05dc1c1db03719bb2688226bd37dacf715eb6701991d3a32818257"
+ ],
+ "156": [
+  "evidence/small21e/triples21.156.gz",
+  "a9ee57f4aca9e48e434eb1be3d16a787f3d263ef71f8add215bcfe3f143b7bab"
+ ],
+ "157": [
+  "evidence/small21a/triples21.157.gz",
+  "ba1f1cf072c33536b1a407c60a51dca845ac55be9e05675a7e8ec93258fac88d"
+ ],
+ "158": [
+  "evidence/small21b/triples21.158.gz",
+  "504db4ef3ef2d814aedb9cdf85e7077cdf7055e8089844db62cf91ab7742bf50"
+ ],
+ "159": [
+  "evidence/small21deepB/triples21.159.gz",
+  "7f5153593da00af5073e505f819489089951102fd6bb31b177a5116a972b4e54"
+ ],
+ "160": [
+  "evidence/small21e/triples21.160.gz",
+  "36205e90ab84009d02f6254b56e8ede9b5b8ade7dafc1405db7423566ef83f26"
+ ],
+ "161": [
+  "evidence/small21cedarB/triples21.161.gz",
+  "23c469ed701b2163457fa32fca8220110e61b7eccc5b647294def280bab7c6c7"
+ ],
+ "162": [
+  "evidence/small21e/triples21.162.gz",
+  "efac140e03378e29607b0f2143dda979878cdeaf94f7a7da667827b530a43157"
+ ],
+ "163": [
+  "evidence/small21a/triples21.163.gz",
+  "08d366598665f6c9cb8b5dc20babbd1df24d3e9e5c368b48500f36b74190a7b4"
+ ],
+ "164": [
+  "evidence/small21a/triples21.164.gz",
+  "84363026c1447433c040183e9e62c683dfab21dbbba1509d53b9d60d04cc1563"
+ ],
+ "165": [
+  "evidence/small21cedarB/triples21.165.gz",
+  "830ca7c0a2213c2a7ef217208a5147f4f261cea16517d3e33e6753ab9da96f8e"
+ ],
+ "167": [
+  "evidence/small21c/triples21.167.gz",
+  "2c35b6b34331fdc4e5fe8ac74e57dc4947fd5a3a28b2b8d24f0c571ed0b86027"
+ ],
+ "168": [
+  "evidence/small21a/triples21.168.gz",
+  "1d5c9aea552304d3761cd1763f07e1544745004bda046c9321059d39721e2a7c"
+ ],
+ "169": [
+  "evidence/small21a/triples21.169.gz",
+  "527cb5ca301924169abbaedb276974b4576d100194703584d6e105d2fda239ac"
+ ],
+ "170": [
+  "evidence/small21b/triples21.170.gz",
+  "8252c959e86c9bb2ed77516b5d703735ef0770666358784866dcc5aa8295e72a"
+ ],
+ "171": [
+  "evidence/small21b/triples21.171.gz",
+  "202d9eabad674e9a99f90f2e1cd7e406bbd2d9ef54ccd758b0e2a32fcf09e84f"
+ ],
+ "172": [
+  "evidence/small21a/triples21.172.gz",
+  "0d6cb8406e414526b08c4903ae093508a2ddad806ae2e4a7f6916e786fc52129"
+ ],
+ "173": [
+  "evidence/small21b/triples21.173.gz",
+  "fab9ee9b12c6088232fcbaf164dc6913c6fc36b74b3c2c519985a9724dc52b1c"
+ ],
+ "174": [
+  "evidence/small21b/triples21.174.gz",
+  "f826ea5f8fd356d624aa7e1fab7cbdee2e5f315315631679a1a9d2bdf467705a"
+ ],
+ "175": [
+  "evidence/small21a/triples21.175.gz",
+  "51e9dfd0fe7ff8f9899224af6a5eedabf3397c4cd41c005c787194629fddc6f0"
+ ],
+ "176": [
+  "evidence/small21e/triples21.176.gz",
+  "a46101675705937a66f6bcbd38e7adc6e606f94be44199c68c6428ff74190c1b"
+ ],
+ "177": [
+  "evidence/small21b/triples21.177.gz",
+  "2cc5c82ec6dd24b5af994f288a15fe95a31dc148adb5ce2f5a4ef94f6487ad90"
+ ],
+ "178": [
+  "evidence/small21a/triples21.178.gz",
+  "7c3e81e84cca74c33dc1514dde2fc845fea3782db81824a1ca0c8ffa7e4c69c7"
+ ],
+ "179": [
+  "evidence/small21a/triples21.179.gz",
+  "795117a2edf3f6dfa8b74f4ed6ab447990bbf59334424da0d2a16b0b0f1817e8"
+ ],
+ "180": [
+  "evidence/small21b/triples21.180.gz",
+  "58b2fa67d789b932ccf491f803de1ebb355ac9fc65472b9d10aa61669ab1fe4b"
+ ],
+ "181": [
+  "evidence/small21a/triples21.181.gz",
+  "f9934126f3e3b4dcf252d728a10c36ba8d5d60504d463d916204fb45600f06d1"
+ ],
+ "182": [
+  "evidence/small21a/triples21.182.gz",
+  "de223f8693c07f05fd2ca8056b6be37f9c7546d679f243a454072b574c695de6"
+ ],
+ "183": [
+  "evidence/small21d/triples21.183.gz",
+  "2f47cd1b31902777406238eb7d6d538734228a5c0beb52b45d35be779606fe01"
+ ],
+ "184": [
+  "evidence/small21a/triples21.184.gz",
+  "86effecc4cfcaf31894dfc460a63fa6e3a6179d907a1f73a39154dfce07c189a"
+ ],
+ "185": [
+  "evidence/small21b/triples21.185.gz",
+  "56b6adbdc1bd419db8b30affdbc9b6be3e479c1acf3cad54cc1cd22bb2b83c7c"
+ ],
+ "186": [
+  "evidence/small21c/triples21.186.gz",
+  "a73be6838af4830cb9b70723c57f2479a9dad1f07da6d5e9fb02ca2bbaf27980"
+ ],
+ "187": [
+  "evidence/small21b/triples21.187.gz",
+  "86669efdef913651887a59c4d8664598cb97bbd816766d5698faef99fbd28fd7"
+ ],
+ "188": [
+  "evidence/small21e/triples21.188.gz",
+  "e58723ff14bff74a917885fbd53341cfbd2e6c9c4f4c215e761a48924de879c0"
+ ],
+ "189": [
+  "evidence/small21a/triples21.189.gz",
+  "d8cb15b0a3059e362cb80ec119d6e677173a431ff540e912f7dfbba8f822624f"
+ ],
+ "190": [
+  "evidence/small21b/triples21.190.gz",
+  "c23a2ef00cef0440388fe3aea3eb3108a9be9b5ac7190bf79217845a1c312fd2"
+ ],
+ "191": [
+  "evidence/small21a/triples21.191.gz",
+  "eecb45471356f61254010e692505f873b713cf8a37aa9b73f5f7edf8a9e59ef1"
+ ],
+ "192": [
+  "evidence/small21c/triples21.192.gz",
+  "d308939de2437a32d449a2bcbf53b90fe0ccee9a0831e7968da1ef47bb6fe1a7"
+ ],
+ "193": [
+  "evidence/small21a/triples21.193.gz",
+  "981f48fcbe23abda3ea5a3d59159736d2dca6e940e7b08a6f54a35699d8f8cbe"
+ ],
+ "194": [
+  "evidence/small21e/triples21.194.gz",
+  "8778135d942d344dc8c678a8f59b9c8b9bc5e06e386ed4d32836bf40ee922978"
+ ],
+ "195": [
+  "evidence/small21a/triples21.195.gz",
+  "63dac8f12cc4ee708a6ee1a4f9bed9165e0eba4c1cc3216a916a1ab37f73b588"
+ ],
+ "196": [
+  "evidence/small21e/triples21.196.gz",
+  "ea738f28ccfc85d9a60a1132367f20a34a407eeff25e9b8bd0e8f5d9d3af18d8"
+ ],
+ "197": [
+  "evidence/small21a/triples21.197.gz",
+  "7213f84df804347e22ded692f50acb2cadbaa44be47fab06c41c5fb1fbaf943f"
+ ],
+ "198": [
+  "evidence/small21e/triples21.198.gz",
+  "fa7c69aa7f549db516cc1f3710594abd7442f39e36abb70bb217a59d7455042d"
+ ],
+ "199": [
+  "evidence/small21b/triples21.199.gz",
+  "c6ccc91a706b3a429d392b8af58526b78d02a04caf9eed7e56aeec3bca905d7d"
+ ],
+ "200": [
+  "evidence/small21d/triples21.200.gz",
+  "04418d677054cff0d416eb946a07b32bea3e18ce931cd6e60ca6d1e89e9cc80c"
+ ],
+ "201": [
+  "evidence/small21a/triples21.201.gz",
+  "6eac054ddf5ca5b95778a445bfe99767304ef641211d27f9204d9383724d7c07"
+ ],
+ "202": [
+  "evidence/small21a/triples21.202.gz",
+  "a81fc7d96fb90eba46a349b2a633900042dbb6df0c7fd3dd2fa064d2bb988661"
+ ],
+ "203": [
+  "evidence/small21a/triples21.203.gz",
+  "e67bd586a59ec6c417305589f8d77987c9da70295b0d06254b8fa092a9e77ca9"
+ ],
+ "204": [
+  "evidence/small21e/triples21.204.gz",
+  "94e9650d515f93f9ab060bc0d52b69c375db614210d85e8ae85abd94b7ac69c7"
+ ],
+ "205": [
+  "evidence/small21a/triples21.205.gz",
+  "e8d2a67f7a7ee7c40be61f1dd77355383b7b72bdcce86cc5167885519676f008"
+ ],
+ "206": [
+  "evidence/small21b/triples21.206.gz",
+  "7c805f374a1203d3ae4c75e466ee38e9b90da89747fbce8f192679f8f96af35a"
+ ],
+ "207": [
+  "evidence/small21a/triples21.207.gz",
+  "86338c0c8af0a1fd712efc599cc8488dde5feb783304ad8184b4788a59fc2915"
+ ],
+ "208": [
+  "evidence/small21d/triples21.208.gz",
+  "a4a88ea8cc6efe02c317418d3b7b17afee7a1ce9879e882a33485c675ac2be2e"
+ ],
+ "209": [
+  "evidence/small21a/triples21.209.gz",
+  "80412c60a7ca097253aa165381d06bb8fddd96216c935e93bb0f19eb6b708577"
+ ],
+ "210": [
+  "evidence/small21e/triples21.210.gz",
+  "25f514d37d5667ae8742763a8a27990a9c32badf9c4613f5a20eb6ea379aa92e"
+ ],
+ "211": [
+  "evidence/small21d/triples21.211.gz",
+  "a7d0955e2b652ef88aa3a1ef5c19669be2a70e830e1a38675d3cf92c802a52cb"
+ ],
+ "212": [
+  "evidence/small21d/triples21.212.gz",
+  "ab0b01ca553034f15cc8106a632e393c48388f34c12fb2b0f9c0631e0f498dc7"
+ ],
+ "213": [
+  "evidence/small21b/triples21.213.gz",
+  "aa6b5dc93a8d7ea3bbf3ac16f6ee1116c2bfd745728de183dadefdf092c1db63"
+ ],
+ "214": [
+  "evidence/small21a/triples21.214.gz",
+  "dad2f8bcac93bc1453282c5c8ba316f3dd5ecbab88bb8eaaa3ef56b1cf22949d"
+ ],
+ "215": [
+  "evidence/small21a/triples21.215.gz",
+  "0eb2496b7a60a00620fd1e8533f0f06834ad2fc394f30fd7db1df71a76e4049b"
+ ],
+ "216": [
+  "evidence/small21d/triples21.216.gz",
+  "083c11b0e58bb7d09c820035d46abd51a2fca00ab4bf125f0b503b23f5d14dfc"
+ ],
+ "217": [
+  "evidence/small21a/triples21.217.gz",
+  "82ef54d85f5a5675125790ae6a60904ac8488357d6db99d6e353ceb9804681e2"
+ ],
+ "218": [
+  "evidence/small21a/triples21.218.gz",
+  "04d9d8bc321c88a87e735da3504087035c4be2d4f873acdfcafe4f3c3c0d8128"
+ ],
+ "219": [
+  "evidence/small21e/triples21.219.gz",
+  "00be9a174a34b1577f19e59af4912159e8f331482614dffd604f03024f4c713a"
+ ],
+ "220": [
+  "evidence/small21b/triples21.220.gz",
+  "415e43f760704ca95a1f68fef69606934b73c9f67186f990c4248596f0bf9f13"
+ ],
+ "221": [
+  "evidence/small21d/triples21.221.gz",
+  "85c9bce6a8cd3ceab955948ccc68afc1b8f248444a17ba54f009041b2b301587"
+ ],
+ "222": [
+  "evidence/small21a/triples21.222.gz",
+  "e4230021622d4011e89863c020354dbddca2ad17cd16fec15047835e6cf55af9"
+ ],
+ "223": [
+  "evidence/small21b/triples21.223.gz",
+  "5053de6732ac42edf2fa7ea8bc488d879535923219a7db6c5a1b32d0fb9ce326"
+ ],
+ "224": [
+  "evidence/small21a/triples21.224.gz",
+  "f053e12b50978906be1d7dc5e6e853a67cdd653f0692153555187ac266f12642"
+ ],
+ "225": [
+  "evidence/small21a/triples21.225.gz",
+  "bf88652b71fb9102c076be26cb761fceda45077ca963ad8f42abe0831667c499"
+ ],
+ "226": [
+  "evidence/small21a/triples21.226.gz",
+  "e71e3834a4d4af8f8a62ec9595b783f8f19ab339bbf36facfa2b3c911bc0964d"
+ ],
+ "227": [
+  "evidence/small21b/triples21.227.gz",
+  "4020f2404adaa3840fa4cc07d078cce95a198c73648bae01dc3766cd96690dab"
+ ],
+ "228": [
+  "evidence/small21e/triples21.228.gz",
+  "fb379dc7bc407a88e054ec6446ea0bb862140788805db0917f4e56552f457802"
+ ],
+ "229": [
+  "evidence/small21e/triples21.229.gz",
+  "d35558353101826bbc4c0be015fc6e1538ee952b78331bf096e0f2fc3d0e6460"
+ ],
+ "230": [
+  "evidence/small21b/triples21.230.gz",
+  "0873db648ae86dd7b43c52e48ccd4311d3dd8c394d0270a07c0e9282aa14bd51"
+ ],
+ "231": [
+  "evidence/small21d/triples21.231.gz",
+  "25672489eb40fb8bc16f4c0e5b860fb4510ecc77d6f47833e6a5f494e0f50d7a"
+ ],
+ "232": [
+  "evidence/small21a/triples21.232.gz",
+  "50fb9afc8d60c6fc6a10373718d41bde1881f921e189fd812af6235025237620"
+ ],
+ "233": [
+  "evidence/small21e/triples21.233.gz",
+  "5df9d6a104d7637e483d95028028fd1a1042827bbdfcd2002e257798ebf2db76"
+ ],
+ "234": [
+  "evidence/small21a/triples21.234.gz",
+  "0c22d08f4d3d9cf4ba2e21d5acd68df0ee606ec8790e4845ba60ee6e960d4fe1"
+ ],
+ "235": [
+  "evidence/small21a/triples21.235.gz",
+  "02521a076b477a3c2c033d411b559a95f8d06fbe031566cce9bcfe35f7e2e2fa"
+ ],
+ "236": [
+  "evidence/small21a/triples21.236.gz",
+  "c132a1341840e5c5aea5045b82149d5c9c8f47457c172c08be5422123fb060ce"
+ ],
+ "237": [
+  "evidence/small21a/triples21.237.gz",
+  "702812cdb38992fd534ce1a50fcd9ad362d9a2e22df354c6aaea7d612fe1ea9e"
+ ],
+ "238": [
+  "evidence/small21a/triples21.238.gz",
+  "a909af0204452fed2ce7e408d5caf89778b53ef23959d98a94ea429cc65264ca"
+ ],
+ "239": [
+  "evidence/small21e/triples21.239.gz",
+  "f1b7847d8fe62018a137599e9a7c2169b2109e15be2abc833622cb98ac3e6841"
+ ],
+ "240": [
+  "evidence/small21a/triples21.240.gz",
+  "1a57cc629241a665e67341fe8d087dc3e281709f480b874abd05e7051903e882"
+ ],
+ "241": [
+  "evidence/small21a/triples21.241.gz",
+  "7e3147c701cccaa7df4e1ccfc2ea3d0b454a31f52d2122867e7ab4dff2efbb51"
+ ],
+ "242": [
+  "evidence/small21a/triples21.242.gz",
+  "19d4baa520edbb5c716163c32932af503c5d0a6295a82e30f3e38251f376cc03"
+ ],
+ "243": [
+  "evidence/small21a/triples21.243.gz",
+  "018309779fb2a9092dd4488245eab85d3becb6be0cbc60311525979cee5801c6"
+ ],
+ "244": [
+  "evidence/small21b/triples21.244.gz",
+  "16533ffc7ab8270c25fe6bd6c66d64189e49d648c2411acbe195642e975bab08"
+ ],
+ "245": [
+  "evidence/small21c/triples21.245.gz",
+  "b9ac1f504bedf80446c5512f2a903ef99d3c138119ab691d7be935c7964af1a4"
+ ],
+ "246": [
+  "evidence/small21a/triples21.246.gz",
+  "4e9ec9b791805f490ee75e6210b2bc67fbf77b7dbcfd43bb3584500f6310433f"
+ ],
+ "247": [
+  "evidence/small21e/triples21.247.gz",
+  "3a91b01b7f985b48c95b0be4e133f6ebb520eeef679ecb8f9f1fdd1d575ca79d"
+ ],
+ "248": [
+  "evidence/small21b/triples21.248.gz",
+  "b5802673ae98ba73bd51443a12a5d0a2bd04c9afed724f9e650421023a1218db"
+ ],
+ "249": [
+  "evidence/small21b/triples21.249.gz",
+  "690cfa3ee75d96c70a0d34cb7c0bae7ba66b5fd77a91f8902e069884cd8b3fdd"
+ ],
+ "250": [
+  "evidence/small21a/triples21.250.gz",
+  "587a001a958c13cbba39c17dbab917e80c4e85b8319fd458eaca87d7de21d1e3"
+ ],
+ "251": [
+  "evidence/small21d/triples21.251.gz",
+  "c58ec82692b0bca73ca82a35efff10611e42c9ea23e65771386fab77ae3eda62"
+ ],
+ "252": [
+  "evidence/small21b/triples21.252.gz",
+  "d90698ff15bea49ad7231bca9d0eb32ab17d9b99b1f15d65f34c87fd35600592"
+ ],
+ "253": [
+  "evidence/small21d/triples21.253.gz",
+  "8f9f2e89387581f66080b76fb8ed1cd47faadaac689dab6a958814e508923ee4"
+ ],
+ "254": [
+  "evidence/small21a/triples21.254.gz",
+  "4f194346f37b31b28caf5c6c4044df6d307c0734469d4f44ae15f3851860424a"
+ ],
+ "255": [
+  "evidence/small21e/triples21.255.gz",
+  "53c7e9f8b01704efd5f9c97d544d74131962fc6dad6330eda72742e1bb1fbaf5"
+ ],
+ "256": [
+  "evidence/small21a/triples21.256.gz",
+  "ab7540840e49fbabb8578c6d940885533e15c03cd7103ed89bd02c90d0ead66e"
+ ],
+ "257": [
+  "evidence/small21b/triples21.257.gz",
+  "4339773dc848c170e1c671e839b92fa5e367eeb2b66334390aec0ac81c7632a2"
+ ],
+ "258": [
+  "evidence/small21b/triples21.258.gz",
+  "be04d08a38b1db181c46fdb2bdbc0fbf3e6e049be98c264e0fb2c250f3aed7ff"
+ ],
+ "259": [
+  "evidence/small21d/triples21.259.gz",
+  "c697e913105ed72fe64a0c69e0e11cba81df4ca818134b5c1d354fba5f62298c"
+ ],
+ "260": [
+  "evidence/small21a/triples21.260.gz",
+  "9202bd0414014e290d00dc83946ad8badc2da20320fb39743f51924fe2abccf2"
+ ],
+ "261": [
+  "evidence/small21b/triples21.261.gz",
+  "6852a6caaebf6c2aba174853fc640639991fa06ef7bace426c4fe96bf7b37d63"
+ ],
+ "262": [
+  "evidence/small21a/triples21.262.gz",
+  "b0a2db7fc1bdf07649a9b5502c505b87218b5fcde96fa7aaa750c1709dc7b3c3"
+ ],
+ "263": [
+  "evidence/small21a/triples21.263.gz",
+  "108d6af0609e61bb65b065f0f367673b31a5adff6bd8ba915cd7e55541e382ce"
+ ],
+ "264": [
+  "evidence/small21a/triples21.264.gz",
+  "ea28ef570f005eda8f302b18a91d0431346e87a434957c498d8816be2514bb29"
+ ],
+ "265": [
+  "evidence/small21a/triples21.265.gz",
+  "e431e2e138fff84dad13956e00aef5d0874e23c5b4c3831c21f86f734a15ccac"
+ ],
+ "266": [
+  "evidence/small21a/triples21.266.gz",
+  "df31e6557fa02f87481e0bb8bb839e697ecccf5e68d57e832d6126058255544c"
+ ],
+ "267": [
+  "evidence/small21a/triples21.267.gz",
+  "11b1e9b3336d7d90621f8dd0ab55ff423108e0697d59cf75ca58fb5abbc9845f"
+ ],
+ "268": [
+  "evidence/small21a/triples21.268.gz",
+  "c46c28aa71b17c96ca0e7529b2550393b260b5b0cee54eaf0948f5be3b32324a"
+ ],
+ "269": [
+  "evidence/small21b/triples21.269.gz",
+  "70ff7f4c62f1127c65d9588710a3f94e492771b1aae3c209280fa29688230759"
+ ],
+ "270": [
+  "evidence/small21e/triples21.270.gz",
+  "950b049b164b44ebc7882b12f642ad3a43cb5a3b677f1440c2f07f3cdb6fc95d"
+ ],
+ "271": [
+  "evidence/small21e/triples21.271.gz",
+  "d171bb669b74bf170bdddfd5001bf7a941e2f25cafb52d94144a0476ea4ec514"
+ ],
+ "272": [
+  "evidence/small21c/triples21.272.gz",
+  "cbd7ed9b55feed0ffd16345d47e699f633b7290c58b8fa891f0bc5973935d29d"
+ ],
+ "273": [
+  "evidence/small21a/triples21.273.gz",
+  "a224120152f815e88f5e2a34205ccfe0a3107ba1093ac9106cfe4f96143b2d36"
+ ],
+ "274": [
+  "evidence/small21a/triples21.274.gz",
+  "f260a91128a8bee2be7f919df37db174a31bcb83d47770903bc617ce29223d85"
+ ],
+ "275": [
+  "evidence/small21a/triples21.275.gz",
+  "08c0c8858147805293629faab03dc3ff6b27e0ccf9f4b71de025a99328046080"
+ ],
+ "276": [
+  "evidence/small21a/triples21.276.gz",
+  "a447ef7e0d6b5f61a2034725a4b5f3d5681e804baae3b5d082c5a108e4b92cc5"
+ ],
+ "277": [
+  "evidence/small21d/triples21.277.gz",
+  "fa55e18316cce8dc58f5c1dd8fd8e4ceb3f4066b50f57fe39b65d851030604a1"
+ ],
+ "278": [
+  "evidence/small21b/triples21.278.gz",
+  "06b754551b73dc07d813724e6f510eb3aadf31b83069c51cface10a6a9659cb6"
+ ],
+ "279": [
+  "evidence/small21a/triples21.279.gz",
+  "a7f922b5c071817bf35545076466a3a0b27216f17626d2e5f8a40207ee2e81bd"
+ ],
+ "280": [
+  "evidence/small21d/triples21.280.gz",
+  "736e8fffc831881cbaaeb857689b91215b94260ae4a383e0dfcf911ca03d2025"
+ ],
+ "281": [
+  "evidence/small21a/triples21.281.gz",
+  "6c1cc0e2d727181104546425d7b9fc47fe247877ea2fc8c8718b3e4d87432695"
+ ],
+ "282": [
+  "evidence/small21a/triples21.282.gz",
+  "0f061b252dbccfa6a42908a0332683b694cd8bd886ac42d3ecb2fd4e221faad4"
+ ],
+ "283": [
+  "evidence/small21a/triples21.283.gz",
+  "2d2c026b4fd00afb03bac82d16d74125ce2dd79fad4bbff30b646d8f00ee4c26"
+ ],
+ "284": [
+  "evidence/small21e/triples21.284.gz",
+  "5146bf459fb028269073884cefaa9dd6474ad437af0d2691c10edd86971a1aa6"
+ ],
+ "285": [
+  "evidence/small21c/triples21.285.gz",
+  "4fea907c59a011a371dbdf5eb5147fa3c49b362d919a27c6c5594ee9977d9f9e"
+ ],
+ "286": [
+  "evidence/small21b/triples21.286.gz",
+  "eb0a28091e3e6fd58e6591788fbbf94e6deb6d333bd32fd480e4e58d8542f7ac"
+ ],
+ "287": [
+  "evidence/small21d/triples21.287.gz",
+  "d27381f38338d5da964f227af494f4f5f178889f623b6f1aba693d05ccc65042"
+ ],
+ "288": [
+  "evidence/small21e/triples21.288.gz",
+  "239cdf73c8d01866f923991f4da7b4433a38ccc0698a49dc609b3a1035585369"
+ ],
+ "289": [
+  "evidence/small21a/triples21.289.gz",
+  "2217044a1d4bdfd640a60915de1f8a04bd67b1f8d5388cd1eb98ebfeb64c226b"
+ ],
+ "290": [
+  "evidence/small21a/triples21.290.gz",
+  "fdd5abb6cbb9481262a35676a7d2efd7d7970397f5f051fd3dbcba610d042cf1"
+ ],
+ "291": [
+  "evidence/small21a/triples21.291.gz",
+  "bff2820b2416c26b00d7b20cc02a36eda75f106373a89297cd2f360b329f353a"
+ ],
+ "292": [
+  "evidence/small21e/triples21.292.gz",
+  "b031b79e9eae5aff2db353114d6b901e5e910ce0644995257e3392dc47b96233"
+ ],
+ "293": [
+  "evidence/small21b/triples21.293.gz",
+  "da321c7faeedcb22170da630a3df9608e26664cd8063d4f3afc7fe41bde0750a"
+ ],
+ "294": [
+  "evidence/small21b/triples21.294.gz",
+  "f3dfbea54996a606998dd047221d1148a17e6ad24054d6c4ca28208a98a36aea"
+ ],
+ "295": [
+  "evidence/small21a/triples21.295.gz",
+  "e1d46c5679306165075da79023b1844a9a82711296c49d8f74c96d3401197e44"
+ ],
+ "296": [
+  "evidence/small21e/triples21.296.gz",
+  "12336aaa834dc20bfed9859997396bfac9c83f91b880926e1cb2ab6d4aee6edc"
+ ],
+ "297": [
+  "evidence/small21a/triples21.297.gz",
+  "caee4c68a2c903adcaf0f185bed17ef212e7d9bf19d023ca6b606e85ff61dcaf"
+ ],
+ "298": [
+  "evidence/small21b/triples21.298.gz",
+  "6b1369b6253a09360f574ba0ea5b4dc03bc82d74b956a12a084b281858f9a97a"
+ ],
+ "299": [
+  "evidence/small21d/triples21.299.gz",
+  "8c0fcc5d3004ecd3da5a2e8bc61c3e7479ca1c7a430ae673f52e52fb1336c886"
+ ],
+ "300": [
+  "evidence/small21a/triples21.300.gz",
+  "390494271019976d02b516f615fb3e29608c519feae55f5ccd484a96bd44aeae"
+ ],
+ "301": [
+  "evidence/small21e/triples21.301.gz",
+  "dbf99ec5d17aad99663dc7c1809075bd0c9c1314229e87aace7b053e9f03ceac"
+ ],
+ "302": [
+  "evidence/small21a/triples21.302.gz",
+  "d98be9c94860add6aba8c955fa31e607f5983d148c05fadb9d3446989182ef70"
+ ],
+ "303": [
+  "evidence/small21b/triples21.303.gz",
+  "e7098c20010234d43869bfc684c4b00a23b382b4f999e05ab4ea98a70593814f"
+ ],
+ "304": [
+  "evidence/small21d/triples21.304.gz",
+  "dd5209e6943358d6dff4917a6324e564a41dafd049707614ad6cb8078784e311"
+ ],
+ "305": [
+  "evidence/small21a/triples21.305.gz",
+  "d0ada21cb8ab6e03fe25f4dd1e6b306bf92e0ea79f5acf84e4a667c2e811fd69"
+ ],
+ "306": [
+  "evidence/small21a/triples21.306.gz",
+  "a310783e278b3c541cd15dba16456f9430bbc958ef7cd952f6d04ff38a0b3a81"
+ ],
+ "307": [
+  "evidence/small21b/triples21.307.gz",
+  "becc638804989181a5e27419eb5e3491dbb86e8b99eb2613bebe27ec0078d8f6"
+ ],
+ "308": [
+  "evidence/small21a/triples21.308.gz",
+  "7f72daf76e88920673fc5270923ffc166d378d18c8ffe96669b31c13e454ff0c"
+ ],
+ "309": [
+  "evidence/small21a/triples21.309.gz",
+  "b1273fca7fb2a455cacdc8a3def0d12acba7690526e17bb8d1eead383f5e9c45"
+ ],
+ "310": [
+  "evidence/small21a/triples21.310.gz",
+  "3cd0f9918a4cd5d4a37b3693a7a0d76403b6545b6701d11e399928b9c3dec939"
+ ],
+ "311": [
+  "evidence/small21d/triples21.311.gz",
+  "859c50652953379be23766e6e43b405bdc6b5eb9f29d91ee74a9eaea454e2436"
+ ],
+ "312": [
+  "evidence/small21c/triples21.312.gz",
+  "11ce472bebd1c0ba3d72236306deed9d0083574c4ecf2e881fd0a18d4884046c"
+ ],
+ "313": [
+  "evidence/small21c/triples21.313.gz",
+  "e5622f3d4fb93746c959e28b2313896f4f74fa0521b38143a26545e0c076e275"
+ ],
+ "314": [
+  "evidence/small21b/triples21.314.gz",
+  "f9500089660df44db60ee1b461e6f5c196cdbad6a615e4ae8b2a9080a2e66e25"
+ ],
+ "315": [
+  "evidence/small21a/triples21.315.gz",
+  "6a0cf0f50590a7b8f972ac33c5c0f30bd7240dd001f7696748c2bd2fb786cd8c"
+ ],
+ "316": [
+  "evidence/small21d/triples21.316.gz",
+  "f06d8d7d650c8e8381a8bb874425410a9c91a3ae85527034f06f78e368d568de"
+ ],
+ "317": [
+  "evidence/small21e/triples21.317.gz",
+  "4c0dac6d537206372dd41199bb58fa843407cc259e3412e6adec5b564dee0c1e"
+ ],
+ "318": [
+  "evidence/small21a/triples21.318.gz",
+  "fb8359588fcb675ba2cbca55ad31e5e1d5028a300cf251e7fd876036da83c457"
+ ],
+ "319": [
+  "evidence/small21a/triples21.319.gz",
+  "8aa8afa2946688b30b962b092930cfa7d4df649c701555e7d6e3881c6ed19158"
+ ],
+ "320": [
+  "evidence/small21a/triples21.320.gz",
+  "5176143a55d16b15a159426b700b5d9d67c87c6a781b58c75943abcce26ed39a"
+ ],
+ "321": [
+  "evidence/small21c/triples21.321.gz",
+  "5ac9f2750cdaf9d8e725bebb79c8292c3e877e8540e250d9fe15472412a20f5b"
+ ],
+ "322": [
+  "evidence/small21c/triples21.322.gz",
+  "d059a71267dddad5cccbe69584ca44ee4986dece9cf98cd7e60881e2abc93c76"
+ ],
+ "323": [
+  "evidence/small21b/triples21.323.gz",
+  "f1a4571f362a346bc32d19da117afdeb136babda46cdf694dde1c200f9d1b2f9"
+ ],
+ "324": [
+  "evidence/small21c/triples21.324.gz",
+  "1ca7768ac7f99839e5789cd656ecb2cb931d60ddb65c0fdbd275de213062e25f"
+ ],
+ "325": [
+  "evidence/small21a/triples21.325.gz",
+  "fd2dcc56d13b0c8150047992ced67e5981ec4aaa9154e2c18cee4938ef480abc"
+ ],
+ "326": [
+  "evidence/small21a/triples21.326.gz",
+  "328d2c17ba9db9776778fb20442e55d307474be41c0d2e7952b97a2b6302b234"
+ ],
+ "327": [
+  "evidence/small21a/triples21.327.gz",
+  "b511a534558c1b902ac6d2f36ead86ce4bbda15d6aaccd5e29778d83946c4e20"
+ ],
+ "328": [
+  "evidence/small21e/triples21.328.gz",
+  "c2f3b8ff303b80ec84bad8e759b1d0b611709d99000ecbdcacdcf4b665d3cc21"
+ ],
+ "329": [
+  "evidence/small21c/triples21.329.gz",
+  "6562f647d24bba4066075267c0a14e1b5e5cee916208c30fc3221856e2a8ff08"
+ ],
+ "330": [
+  "evidence/small21b/triples21.330.gz",
+  "d85095986df47130405344707551b0192d07e9df09627efcc512c733d3b9a3de"
+ ],
+ "331": [
+  "evidence/small21b/triples21.331.gz",
+  "8b1598014e9408cea32f71c8b8d3432f95c98d1ada97bf5bd251098c485c8c4f"
+ ],
+ "332": [
+  "evidence/small21a/triples21.332.gz",
+  "52d1c50026ea4dd11b4ae8de2dfa2cf6c59d96a00c55535477cadcaa763a04fa"
+ ],
+ "333": [
+  "evidence/small21c/triples21.333.gz",
+  "2ac4e477a52303d1b7bf3ea140c06a6fe6558df951fb52f2a7a3d6c81768fbac"
+ ],
+ "334": [
+  "evidence/small21a/triples21.334.gz",
+  "bb4220e2000c516bdc9ff77cf026eb14325c85dafba9cc48074e3c3eec0e5edd"
+ ],
+ "335": [
+  "evidence/small21d/triples21.335.gz",
+  "866f15a1105f00ec892ffab15dc6c6b22da4074ad436f2921fb39c7a477513d6"
+ ],
+ "336": [
+  "evidence/small21d/triples21.336.gz",
+  "4d47d245c037b6f4da303b1e685fd2ca61019615e6407c2d50df577bac57667f"
+ ],
+ "337": [
+  "evidence/small21a/triples21.337.gz",
+  "6d8b8372e2298f026804ad083f7dce5baa7cfae786f08011d725409bb53c0b2c"
+ ],
+ "338": [
+  "evidence/small21a/triples21.338.gz",
+  "7145407fb1a4eef1c2a2cdee5640ee333a4c146d905a4e52bf8cf585d4299cf2"
+ ],
+ "339": [
+  "evidence/small21a/triples21.339.gz",
+  "8be14fbbbba6e12273bda61522a525e85d32c0143e0e2165bfcfe2d56c1aaf31"
+ ],
+ "340": [
+  "evidence/small21a/triples21.340.gz",
+  "98734c6d408bd5ab9067d9750a503779fc661495f0a1d1ef0fb7ec36e08994d5"
+ ],
+ "341": [
+  "evidence/small21b/triples21.341.gz",
+  "f13511344760b29361dfe7feaef23470f03d5fd468385182b4847a6dd1405f26"
+ ],
+ "342": [
+  "evidence/small21e/triples21.342.gz",
+  "31490ebb24297153842d397ff1f799164accda3979b180286abc3702b8a76c6c"
+ ],
+ "343": [
+  "evidence/small21a/triples21.343.gz",
+  "7a2f4fa9e1f4075dc5107845d586e9d9409a3b95b7820f9147cf9bed6e869c98"
+ ],
+ "344": [
+  "evidence/small21e/triples21.344.gz",
+  "7a2d121c81d9de2763680dd84408893ce52c50c5fb572b5966e241a41385bef8"
+ ],
+ "345": [
+  "evidence/small21e/triples21.345.gz",
+  "797e3a5cef2b8dbdc6c3a9f4667cc24a6462473bb0e3f2bf10b28ddbe7c40e58"
+ ],
+ "346": [
+  "evidence/small21a/triples21.346.gz",
+  "daca04c55015f243f94817447a618dec5fc9fcf0d20626bdcd7b643d0264ce59"
+ ],
+ "347": [
+  "evidence/small21a/triples21.347.gz",
+  "0e05b8f2d448310a1def5999609165029fa9ee2c19a587904dac39d6e6f0915b"
+ ],
+ "348": [
+  "evidence/small21c/triples21.348.gz",
+  "4202803fdffefc6fda1fe3b67ee0cd6faa54b188faef4e930aa4edbce5046da6"
+ ],
+ "349": [
+  "evidence/small21d/triples21.349.gz",
+  "005bcfdf70fd5c46182b22f696b727818b85c1ddc7c368da8646df4f3c892b31"
+ ],
+ "350": [
+  "evidence/small21b/triples21.350.gz",
+  "d92fd3de928ffd54f2686b8e1b96965a0cf8325e8f6a2ddb95013dfec995b9cd"
+ ],
+ "351": [
+  "evidence/small21a/triples21.351.gz",
+  "d6a2bed982d282a94af8f4f21d4974cf5e0c2a8fcb2e58e0c59ed7d2fe2a1220"
+ ],
+ "352": [
+  "evidence/small21e/triples21.352.gz",
+  "78674a26894afa4a28630faf885823ad7e680d1b241d0051f69160ff9d583dc3"
+ ],
+ "353": [
+  "evidence/small21e/triples21.353.gz",
+  "f9cf05337c9e082aac8b2f1831bed084670bb0d0bd434a8a9daf8beb5dcc710a"
+ ],
+ "354": [
+  "evidence/small21d/triples21.354.gz",
+  "2aa21857dc70ec19a76c9ddb9cedcc754990ec1ac5b5047861813e9900f38f78"
+ ],
+ "355": [
+  "evidence/small21b/triples21.355.gz",
+  "5fea713a262e8f6a685b4004732a315dc6ccafaec54b35072be81d800249aeb8"
+ ],
+ "356": [
+  "evidence/small21e/triples21.356.gz",
+  "ef4d4c07ec26b09dbb0e26652195aed904c414c8c802714ae18162dadc8e2fa9"
+ ],
+ "357": [
+  "evidence/small21a/triples21.357.gz",
+  "57cbe4bf36e76d737449d5d398e140b648aeacfbd5a3c70a59dad782c8c7b0f8"
+ ],
+ "358": [
+  "evidence/small21a/triples21.358.gz",
+  "8fbf7854dc04d29e91a0ac972f14112ebc1517562142656c59374f17feef3558"
+ ],
+ "359": [
+  "evidence/small21a/triples21.359.gz",
+  "c6a5f7248235ac00f4d49d3659f49566a1be0249da8f5e790a311d07d149bc4f"
+ ],
+ "360": [
+  "evidence/small21d/triples21.360.gz",
+  "856d2124b825200eec71edc8d4fbb651ba5b19c300a64b3a30c3d7e645511348"
+ ],
+ "361": [
+  "evidence/small21a/triples21.361.gz",
+  "59c09f05dd36ee8bb3a29706f48fed8270119a6b2b77c274094dcf979c609529"
+ ],
+ "362": [
+  "evidence/small21a/triples21.362.gz",
+  "fffabeec9985e40a3dc4711da2e6f04ac9c54e4bf6d74db7a891a753bd5b4b8c"
+ ],
+ "363": [
+  "evidence/small21b/triples21.363.gz",
+  "0a7e47a979db624c76da0f60770646ec37a05d0f697cba4240ec9bed0afd8d63"
+ ],
+ "364": [
+  "evidence/small21d/triples21.364.gz",
+  "14c338d9ee223308e68ec87f77afbc18d15a729bcf542e1221d512677a2f7d98"
+ ],
+ "365": [
+  "evidence/small21a/triples21.365.gz",
+  "89927a692cc121a8f9facfb0f972c4cadfad260d73d58f9a7f660e2ff7c28153"
+ ],
+ "366": [
+  "evidence/small21a/triples21.366.gz",
+  "adf893b6f90e3e2fae03a3c78cdda338c91527c54e38b0a7c12d8024b4806804"
+ ],
+ "367": [
+  "evidence/small21b/triples21.367.gz",
+  "7e319e3a330680f568b2dd922113896f8c37692d37c0284bb79a6fc07d5b1f53"
+ ],
+ "368": [
+  "evidence/small21b/triples21.368.gz",
+  "1229fb8d9499783fa8f40d0bb752600ca709ac3e06c73f51b73d7d35b5daa067"
+ ],
+ "369": [
+  "evidence/small21e/triples21.369.gz",
+  "dc718c25e040ee60234eb45aacd781125a0bf626de88deb8ce9d4997652bd24a"
+ ],
+ "370": [
+  "evidence/small21a/triples21.370.gz",
+  "2676404c8a3e9df6cbcc5b624df01dbd0001b481e422408bcc8db77dd7121dc4"
+ ],
+ "371": [
+  "evidence/small21a/triples21.371.gz",
+  "b75a29e199795e92eef079e578b4ff912b6124b8ea12859fff797afc12917863"
+ ],
+ "372": [
+  "evidence/small21e/triples21.372.gz",
+  "53791dadcb1751fdd4a4d3da23789f4cd9038bcafe85afb13cef00bfb46ca2b7"
+ ],
+ "373": [
+  "evidence/small21a/triples21.373.gz",
+  "28e6ac2cf0d5f7fc175838ad511f00d1f215aa89de2505f5f92f14bf5724b874"
+ ],
+ "374": [
+  "evidence/small21d/triples21.374.gz",
+  "c2fb3d4a40c56651f9cbcccefb5a2a7d706d74e0e4b303b6b6129bc02b32a687"
+ ],
+ "375": [
+  "evidence/small21c/triples21.375.gz",
+  "be45c7ad5a566938ece45ba90372b05dd9a601d877038e21f4eb63e5de0834a3"
+ ],
+ "376": [
+  "evidence/small21b/triples21.376.gz",
+  "2c27a75cdd4231b75ea7e668c222217939b4d600e3280d6ca2d664519580f933"
+ ],
+ "377": [
+  "evidence/small21a/triples21.377.gz",
+  "f6d7e87a91906bda3c04ae967c2b544971801db868446b19d64e545690f0cd22"
+ ],
+ "378": [
+  "evidence/small21a/triples21.378.gz",
+  "2d82f566d0580da3589d1a2c7823c56ecb299fceedebddb8240a177a9cb50379"
+ ],
+ "379": [
+  "evidence/small21b/triples21.379.gz",
+  "cee4b5526c814f0b9200de4a41c50fbfb603248c5c92461aae8712a082432c34"
+ ],
+ "380": [
+  "evidence/small21a/triples21.380.gz",
+  "540713dde29defa957925a25387fb61c25254e94d692aff055a5314c4c06805b"
+ ],
+ "381": [
+  "evidence/small21e/triples21.381.gz",
+  "4f8ccfb905a19bfee7264bd426609dc63273d8900755894fff2b6297d9c9bfb5"
+ ],
+ "382": [
+  "evidence/small21b/triples21.382.gz",
+  "42b72a975ee50512bb3e798bc0f2f82fc09ec69ed49f54f878931cb04c405c6a"
+ ],
+ "383": [
+  "evidence/small21a/triples21.383.gz",
+  "6e3e8d6fa95637f7da92ee81ce8ea046e7299237481df6b8d9f6e010357d05dc"
+ ],
+ "384": [
+  "evidence/small21b/triples21.384.gz",
+  "96e2de4d63218415bce908b556b18f3e791855ae2c5ca55df92228142a0cf52f"
+ ],
+ "385": [
+  "evidence/small21a/triples21.385.gz",
+  "bffa0da59affa85958b624fdcd56dbce582a24b39e467082c29c0ffaa1960d2a"
+ ],
+ "386": [
+  "evidence/small21a/triples21.386.gz",
+  "cb23b8e09aec609c87e34befc2f664cc25176f79b96a3469d5c4e3665e7141d3"
+ ],
+ "387": [
+  "evidence/small21b/triples21.387.gz",
+  "03fa387880e04cc8dab2dfadd26ee45173c769628483dd68c1b711a251c379ce"
+ ],
+ "388": [
+  "evidence/small21d/triples21.388.gz",
+  "eb27c1c408d7337f0ccd9911d3e803144bd9e13f70a4f3e335c4cc442dcc02de"
+ ],
+ "389": [
+  "evidence/small21a/triples21.389.gz",
+  "8f89bf1fa0632276cda06152aa978b98da7b57e0d5dae3c83e2ec06609193aef"
+ ],
+ "390": [
+  "evidence/small21a/triples21.390.gz",
+  "5d0a9b1637921ac8ca405a11a8bb45ab5804f51f135826aaa12f063a86ea370e"
+ ],
+ "391": [
+  "evidence/small21a/triples21.391.gz",
+  "e29c17d53250ddae07bca300dfdbbb3b96d0f9f3b06513e8e9440b939eb8f324"
+ ],
+ "392": [
+  "evidence/small21c/triples21.392.gz",
+  "d6f360571ce72952eaa92f9a2240af73de8b7c32fb0e4b17931a1fab599113b1"
+ ],
+ "393": [
+  "evidence/small21c/triples21.393.gz",
+  "3a502860aea0105576c8b1bf8bb5ab7c427847b64a7634d622285c497e5229d2"
+ ],
+ "394": [
+  "evidence/small21c/triples21.394.gz",
+  "277499c47eb7bcecc5ea592e7b29a0aca572167438a6160603bf01531bd7fc4b"
+ ],
+ "395": [
+  "evidence/small21a/triples21.395.gz",
+  "8c5e10c9b192b8c38ec79854a579f84676f3bfbc1196f7b35d3c970f6a23be09"
+ ],
+ "396": [
+  "evidence/small21a/triples21.396.gz",
+  "46e3289dc25d6b980241f488f6e0d293c413cf907c32ce930f3ff65161c9fd7f"
+ ],
+ "397": [
+  "evidence/small21a/triples21.397.gz",
+  "e85b1c64c3492e3e122f95d8dc697ea5e8ca683dd5ab38c7ea51df583e40534f"
+ ],
+ "398": [
+  "evidence/small21c/triples21.398.gz",
+  "c5c837cd8bca5059cdb124f7e724a3e952e3ddaf4d9ac1811bd7636d24f7b380"
+ ],
+ "399": [
+  "evidence/small21e/triples21.399.gz",
+  "e8a7bd732f11c37f06daa1b6eb29677e098e57cb0b0f6a5054d5f5354eafa9a0"
+ ],
+ "400": [
+  "evidence/small21a/triples21.400.gz",
+  "e88a376a6d891f04ed0e7077c8ce0160aafc63e72b4aa102026a9ee9f58fa434"
+ ],
+ "401": [
+  "evidence/small21a/triples21.401.gz",
+  "4c663a6105774a5cfdc822047103aace976da5946c19c20b172e9278962eec84"
+ ],
+ "402": [
+  "evidence/small21a/triples21.402.gz",
+  "75ba971d4bfefe58272004db509c5cdf36e48b4d215bfea7d28d78fc2688f2c9"
+ ],
+ "403": [
+  "evidence/small21b/triples21.403.gz",
+  "151a80531d7706b1d20518856f8c22fddab91fbd24bc057b2ee37e20c9e81284"
+ ],
+ "404": [
+  "evidence/small21a/triples21.404.gz",
+  "6fd480a8be279c831cf385949fd3d0f504fb56d257c631145c88b7491b3f33f3"
+ ],
+ "405": [
+  "evidence/small21c/triples21.405.gz",
+  "769ed0992c08b0f852657d6ecb70e1f967752193022e7ec1a1dd0fa17284c45a"
+ ],
+ "406": [
+  "evidence/small21b/triples21.406.gz",
+  "6ae83282fe7e25986cf93dc8eff4be0717f5e2c052a064d149959de0987b770c"
+ ],
+ "407": [
+  "evidence/small21d/triples21.407.gz",
+  "7bb5df06e0c3624215a9ca4fda6f878fad42a8e26dcf0f298d16d572d1893870"
+ ],
+ "408": [
+  "evidence/small21a/triples21.408.gz",
+  "5c085fefb180aeecfbb484993d3cbc7e81787968bf3dd5f93430dfc4ad5ec4b3"
+ ],
+ "409": [
+  "evidence/small21a/triples21.409.gz",
+  "078f022d70ed47b51b8b05d662580be6513a8488c10a4e47591b0f9cb8ee0adb"
+ ],
+ "410": [
+  "evidence/small21a/triples21.410.gz",
+  "4e285aa60857a274da5415670e3cc94138e5500c1be550990e905777f8c7519e"
+ ],
+ "411": [
+  "evidence/small21e/triples21.411.gz",
+  "354291401d59a192c9cb0d50bf5956c2c8a4b5ddd9c244980fe827ec57c65fdf"
+ ],
+ "412": [
+  "evidence/small21a/triples21.412.gz",
+  "f4a6a33848197eceb99c4876fedfc4dc6395a8e1d240c7cd2bf8bae91f050bb9"
+ ],
+ "413": [
+  "evidence/small21b/triples21.413.gz",
+  "fb1213eca49d0ccd2ad432a96b192ad3c76a0121cfba01cda8fb4db669e07b62"
+ ],
+ "414": [
+  "evidence/small21b/triples21.414.gz",
+  "316a02015019a3495b3042a318e828730298ec7dc7003710abe34b41ece4eeb8"
+ ],
+ "415": [
+  "evidence/small21a/triples21.415.gz",
+  "a9866f4c4af8509129680a54b845875e5aefa731b32957d0b1cc6c77586e6c17"
+ ],
+ "416": [
+  "evidence/small21a/triples21.416.gz",
+  "64425614d40e1583e118e0b29853e1c385502e3ad9b7e7e6190a721cbd6b225e"
+ ],
+ "417": [
+  "evidence/small21a/triples21.417.gz",
+  "4b49a2db64810279854fa9b60b97e26bec760b6967c89391704ae1446a359d78"
+ ],
+ "418": [
+  "evidence/small21b/triples21.418.gz",
+  "4f980ce2bd4d2d9bb9e34c982f47a76bcd97a6fc8cb7ebbb254247625398332d"
+ ],
+ "419": [
+  "evidence/small21e/triples21.419.gz",
+  "dc8e2c7e84854218d76ac8aae523f489f934749359bc3bddfc567420d0d9bbc1"
+ ],
+ "420": [
+  "evidence/small21a/triples21.420.gz",
+  "9bcfd929fd61c172d2db2943dd9520e1eb20ea2c0bbfe1b05a6177902419d279"
+ ],
+ "421": [
+  "evidence/small21a/triples21.421.gz",
+  "dc9c212123a3ababf9f1a32279d611765cc0ff1de52955b8b219e4fbd70ad6da"
+ ],
+ "422": [
+  "evidence/small21d/triples21.422.gz",
+  "cf551c477ca555be356318c2c70f1667ce306a0d8d7a07e8e1731f9fb76248ec"
+ ],
+ "423": [
+  "evidence/small21c/triples21.423.gz",
+  "0eeb515fbd634039ca1e3dc6b35bbe9e711120c8f27b4e2320a3b7983fd7fa73"
+ ],
+ "424": [
+  "evidence/small21c/triples21.424.gz",
+  "c5f0711f4613eacbe1c1b40ebbbf0e716f87ea9a9cd224cc06d5eab0abf10a79"
+ ],
+ "425": [
+  "evidence/small21e/triples21.425.gz",
+  "523d2f7b3d79fdd6d631ea8434f69b0522c9a5c3ab41236538135d8f780c125b"
+ ],
+ "426": [
+  "evidence/small21e/triples21.426.gz",
+  "8d59ecd20e26980074fb7b59e7a9fbacb63b57783f2dcd18e32771c50ec7ce15"
+ ],
+ "427": [
+  "evidence/small21d/triples21.427.gz",
+  "b3ffae7f8038cc177da414b28c3b7dadc631bfa9bc32f1e50e0d74eb3275976f"
+ ],
+ "428": [
+  "evidence/small21e/triples21.428.gz",
+  "e1aa0c157cb9b9311ad8b9481914811d8d9ecff03f46f98071a1a1efc74e3e41"
+ ],
+ "429": [
+  "evidence/small21a/triples21.429.gz",
+  "62a5b3961121bf6848f6b19bb6d106d112bc23347a9e47639a7acdc706e855f4"
+ ],
+ "430": [
+  "evidence/small21a/triples21.430.gz",
+  "5a5fd2c1f2ed80afa4dd20f5d484dffb31ea722b8e99040192dabc58862125e2"
+ ],
+ "431": [
+  "evidence/small21b/triples21.431.gz",
+  "8ccd9898ff730e727b07f6ebc3defbbc297339aaeba1fef61a345eaabd827b57"
+ ],
+ "432": [
+  "evidence/small21a/triples21.432.gz",
+  "21b7c597ef3f93be8e7eb3082b0173db922f5af37300718976b00e5d5b0b952e"
+ ],
+ "433": [
+  "evidence/small21d/triples21.433.gz",
+  "ea4aa54607bad90bc30e1cbc2bd0f794383e19de0b5c8206e7bf27e838ec77e3"
+ ],
+ "434": [
+  "evidence/small21d/triples21.434.gz",
+  "6c0b6d6013fcbc74bb91cd6ae6d42f2fc6a3d1523f3d68bc87349d8404191d84"
+ ],
+ "435": [
+  "evidence/small21b/triples21.435.gz",
+  "aab4e702042fb858238d089dd1ccc55b33c06935b7c882a8a3394628e19cba00"
+ ],
+ "436": [
+  "evidence/small21a/triples21.436.gz",
+  "97dae66bf83d69c588866306e1a2ead456220a19ee426cd28ab0ee242d7da5c4"
+ ],
+ "437": [
+  "evidence/small21d/triples21.437.gz",
+  "571d38d69cae45837f5ac2add6b7eccf16a9717ae87c2e2e966f081153a06342"
+ ],
+ "438": [
+  "evidence/small21a/triples21.438.gz",
+  "aa83e8249640f63224d3eff953fca67e796b41d9d8c6fe36176cde6faf87bf50"
+ ],
+ "439": [
+  "evidence/small21e/triples21.439.gz",
+  "9bce2af0ac4d4357836943daad3234f081931499b19c8b81b4f934674306fa90"
+ ],
+ "440": [
+  "evidence/small21b/triples21.440.gz",
+  "9e74aca340359c44d03cec3e1bc188292719012f72fe3b0cf8c2944b1af23533"
+ ],
+ "441": [
+  "evidence/small21a/triples21.441.gz",
+  "968111ac817f1fafd28a112c35b80c01f218f020b14f51fc7f6b4396456ff437"
+ ],
+ "442": [
+  "evidence/small21b/triples21.442.gz",
+  "097b0dc9954c46c78f66f12e202293100c85111a64bf17062cfcbd2f2560e643"
+ ],
+ "443": [
+  "evidence/small21c/triples21.443.gz",
+  "78cc405fe8dccb923096d0fee608c8073d904f4c32954f87d789681e8a35ef0f"
+ ],
+ "444": [
+  "evidence/small21a/triples21.444.gz",
+  "47bda5065a95ea49a42291ef38bff383263cd349fd4020f725318cbbba2c339a"
+ ],
+ "445": [
+  "evidence/small21a/triples21.445.gz",
+  "1f2dc69238029a2fe22b663be735a6ce0fc9e4b8ffe12ba8847f052828a548c0"
+ ],
+ "446": [
+  "evidence/small21b/triples21.446.gz",
+  "9378a1c2fec9a83ee50203e9136b246b37328398b7da5b70a1be3c9c413a5736"
+ ],
+ "447": [
+  "evidence/small21c/triples21.447.gz",
+  "5a400cb521063b830cf53fb87348b734cf934bc4ffc0c3d61e96d2b6436e56ed"
+ ],
+ "448": [
+  "evidence/small21b/triples21.448.gz",
+  "a62b5ecfd11ce357ca773a1806de1b1b665924293811573e7c8331d1ea05d012"
+ ],
+ "449": [
+  "evidence/small21b/triples21.449.gz",
+  "7851c462f4599ee0df6fd6a4098cfeccc02a104856eb67bacac8a37bc5b6fc67"
+ ],
+ "450": [
+  "evidence/small21e/triples21.450.gz",
+  "f63a7c0af44b1177969eba913d327d84c754a8e6fadc2bd92d2d55587522b166"
+ ],
+ "451": [
+  "evidence/small21a/triples21.451.gz",
+  "81865974691391fac1f1503dcd616df5b9e4b8e8b5c17a9b9370db2c4d14ded0"
+ ],
+ "452": [
+  "evidence/small21b/triples21.452.gz",
+  "c0298df275cb6b1ca7da4fdbcdbf705cfc0e66fe5312657a598eb5798fc752d8"
+ ],
+ "453": [
+  "evidence/small21c/triples21.453.gz",
+  "1f9c3152b5cf719d9c128521f3154f2bb0b76e9e6ca5ae58605ff01882fa8ed8"
+ ],
+ "454": [
+  "evidence/small21b/triples21.454.gz",
+  "80fbeb982559e92fb85565afc1e07f228e0be7b320f46c878b519990b9d9ffb6"
+ ],
+ "455": [
+  "evidence/small21d/triples21.455.gz",
+  "3963f1b0558e124d3db76bfc2429d0815cd47938a04783cf1bd98bd3f053456d"
+ ],
+ "456": [
+  "evidence/small21b/triples21.456.gz",
+  "d5f8f1c986560fe422315030a6bc0225de22103496a44418a4dec21e9778f9a8"
+ ],
+ "457": [
+  "evidence/small21a/triples21.457.gz",
+  "0f975ac8a795294fcb33b4aace08cba18ca1bab171d1c3e01d0591b5ed8cb165"
+ ],
+ "458": [
+  "evidence/small21b/triples21.458.gz",
+  "cc657c873e804c1fcc90968998fb234c2606a9d05b1600c3d7a477d2404427a8"
+ ],
+ "459": [
+  "evidence/small21b/triples21.459.gz",
+  "3f6a217e3160a19c9ef2bd5d2af6c37b97a1f0666da4edc743663eb6b9a8338c"
+ ],
+ "460": [
+  "evidence/small21a/triples21.460.gz",
+  "8a8d183a2f9337ab7764e8d3c4374d56a12999654ba76af169f6215c3a04ade8"
+ ],
+ "461": [
+  "evidence/small21b/triples21.461.gz",
+  "ddda9d0228711b90722706b29ce2f6982ef86cbfdc07fc3370d0cba44e8b8adb"
+ ],
+ "462": [
+  "evidence/small21a/triples21.462.gz",
+  "700996e55b710b7269defc88a95f854a049c1b07b10bdb478c2c6350d28d86c5"
+ ],
+ "463": [
+  "evidence/small21e/triples21.463.gz",
+  "850117bf17db31040afb013e8d7dff247a7ab8e925cf315d90cd0933b5d28a5b"
+ ],
+ "464": [
+  "evidence/small21a/triples21.464.gz",
+  "70916119a8079753c98fca551984be687ac2a52cf3a98dd326862ca9cd31fbc2"
+ ],
+ "465": [
+  "evidence/small21c/triples21.465.gz",
+  "48b281ddd2d8d913e0c8738fc74d7b93618365d3983f0b5a4b8a18f5d25ed775"
+ ],
+ "466": [
+  "evidence/small21b/triples21.466.gz",
+  "72ab28d56420b9df004c6ebb84afa87915adbf0b1dd8c84880d91064e3ceca81"
+ ],
+ "467": [
+  "evidence/small21a/triples21.467.gz",
+  "f1b4401554fe50537c4b7abe9a1a449f62c1034a5ed99a014f6945574e2d4f87"
+ ],
+ "468": [
+  "evidence/small21a/triples21.468.gz",
+  "7a89a6d113204e0fb143d8bc0f1ae012f8628d0e3061b38af4885cf8deb7bdf3"
+ ],
+ "469": [
+  "evidence/small21e/triples21.469.gz",
+  "3a4764721c9dac0cf119eebf02b7a9340a7d9148249503b33098bd39706459ad"
+ ],
+ "470": [
+  "evidence/small21b/triples21.470.gz",
+  "ffe5ec056b069d393948a448dc033cd69aee40d725b9386c6e402783c175a136"
+ ],
+ "471": [
+  "evidence/small21e/triples21.471.gz",
+  "66142d95b41fc2f6e9b8d46875f333eb43ba555e386cac459482e14e5b9300c1"
+ ],
+ "472": [
+  "evidence/small21a/triples21.472.gz",
+  "652bb65d496195459b88b91c06aa853eb3c1f2198c0c989f21b8667f8d548d93"
+ ],
+ "473": [
+  "evidence/small21b/triples21.473.gz",
+  "0c0300fe49a4bf55685009ccaec8e20ae743e4eb939241d4b38b14fc8126d39e"
+ ],
+ "474": [
+  "evidence/small21b/triples21.474.gz",
+  "ce04b36c9ab5dc96dec4b307130d8ba1d756264fdf3e954eab04265646e2016b"
+ ],
+ "475": [
+  "evidence/small21b/triples21.475.gz",
+  "9699e1d6fed45ff70fbf588f78bd78e2e6fa8e99c44758b716a1d3b4ab0c8eed"
+ ],
+ "476": [
+  "evidence/small21c/triples21.476.gz",
+  "a7a4824068b32795a9002cb6a7d95cd9828d6f493ce8aa28accd5d6328e94fc6"
+ ],
+ "477": [
+  "evidence/small21a/triples21.477.gz",
+  "ad6cefba52b0477092160d5de5671ff512e63f6d87e86e9dbd3099d50062dffc"
+ ],
+ "478": [
+  "evidence/small21a/triples21.478.gz",
+  "2de7c138af9541072275b3844230a71480e826aceb12c74f6e2262c86dffdb16"
+ ],
+ "479": [
+  "evidence/small21a/triples21.479.gz",
+  "6b4a8ed15746320463eac7cf66e2569644b30f1386d51b8995f816b84dd1559e"
+ ],
+ "480": [
+  "evidence/small21a/triples21.480.gz",
+  "0b9caa4be3591f9cf76379259930b74d4fdbac1f556c4bd599667640361f4b8e"
+ ],
+ "481": [
+  "evidence/small21a/triples21.481.gz",
+  "7918bd9970e3e2f92fbbf8342c4b7018ffcf358d93cf7d49b002f10d3294bf9d"
+ ],
+ "482": [
+  "evidence/small21b/triples21.482.gz",
+  "2b666b0e53bd35e64f2f5953fe6353cdaa0d1370ce9067f526fbae375a529e9f"
+ ],
+ "483": [
+  "evidence/small21a/triples21.483.gz",
+  "dfafd8620f02f440556ef4930ddf4bfe0c1f13eeec22bf3b1c1da5e9fa050e8f"
+ ],
+ "484": [
+  "evidence/small21e/triples21.484.gz",
+  "09b2cf8ca59f41ae1c5c36c515b8756444b6129c97931cb49ba72c168bbfd22c"
+ ],
+ "485": [
+  "evidence/small21d/triples21.485.gz",
+  "6723481fb27c83290e63c129d290f087dddfd5cfb88dc95c2c118494f17e8217"
+ ],
+ "486": [
+  "evidence/small21b/triples21.486.gz",
+  "a8ed4d565fa4bd852b26111d8f0552773cf8f09d2a0129bbd8c83e01a811ea27"
+ ],
+ "487": [
+  "evidence/small21b/triples21.487.gz",
+  "0cbc13f78241f351eddecf1c88af91d025ee80386c7f635ee4084dc972f50285"
+ ],
+ "488": [
+  "evidence/small21e/triples21.488.gz",
+  "9e4e20db4bc1f1c32f9d1df77ec7133fce6246f70731e3b0252fe79b710b5997"
+ ],
+ "489": [
+  "evidence/small21c/triples21.489.gz",
+  "015939098ad2274ca72ccb6f47561b05c973f311c98be43bef1cc3788f3cae8b"
+ ],
+ "490": [
+  "evidence/small21e/triples21.490.gz",
+  "9744e2a8b7418fb11471651ebe7d0749ce5af158381ab3cbb72d0b973eef06b6"
+ ],
+ "491": [
+  "evidence/small21a/triples21.491.gz",
+  "f79b123071362304c73e943648e03c456c690ca454135eb2a3f4ba20c4abb5f0"
+ ],
+ "492": [
+  "evidence/small21b/triples21.492.gz",
+  "826889a52e3027354be302644b0aacccf8ba6a70ecea1318035b70a563fd7904"
+ ],
+ "493": [
+  "evidence/small21e/triples21.493.gz",
+  "f1e88eda8caac4956723b827e02e9bb2735536ce1b106bd50b73d27341f7856d"
+ ],
+ "494": [
+  "evidence/small21d/triples21.494.gz",
+  "f5b9098184df3c12bb1546d2f17903e090aa9060f59c8fce0f867320dae4b4c9"
+ ],
+ "495": [
+  "evidence/small21a/triples21.495.gz",
+  "86d6505f22e78f656004ba8b47310bc09fc25e9d0b8b50147a072ba5eaada022"
+ ],
+ "496": [
+  "evidence/small21a/triples21.496.gz",
+  "46a8e8056868c2a12ad5e1f50eff318689339e301f9862231ee4b5afdc5327db"
+ ],
+ "497": [
+  "evidence/small21a/triples21.497.gz",
+  "6833876eca33d1a96fc5a6fd026645af43004767988b8c923a48d7ee5d81836c"
+ ],
+ "498": [
+  "evidence/small21a/triples21.498.gz",
+  "f1a36e8c9c2647074673077f039928fed9827b22af56817c681d7ebbce5b870e"
+ ],
+ "499": [
+  "evidence/small21b/triples21.499.gz",
+  "7b8b3c128c3a988932f7dfbd1ae151ae675549e217812325fdb5017b4b32dc4e"
+ ],
+ "500": [
+  "evidence/small21a/triples21.500.gz",
+  "45d24720f7afd1d785de94cee2bdb9fc9a15118f9756972b5379a77e60bb034f"
+ ],
+ "501": [
+  "evidence/small21d/triples21.501.gz",
+  "7b35822898c63a0de3a15346aa205a9ab491dd0729483e4d9763110c83f35b37"
+ ],
+ "502": [
+  "evidence/small21b/triples21.502.gz",
+  "1f07ce74d8b5e30f266e67fbb1575aff049055ddc7d6530d889302afb7569c68"
+ ],
+ "503": [
+  "evidence/small21a/triples21.503.gz",
+  "5225214547ab1a016f560261a61c8b11cd4bd7c34e29ffe4e7fc11d09760d441"
+ ],
+ "504": [
+  "evidence/small21e/triples21.504.gz",
+  "a347b675f2190ec2352bcc2bb90f547f6c76ced76ccf9b8e1b76de1b5933d851"
+ ],
+ "505": [
+  "evidence/small21a/triples21.505.gz",
+  "fe2466e43689f3ca45495d69c447c95098785e5cba5e67e6a4b43d8d30f4aa6b"
+ ],
+ "506": [
+  "evidence/small21b/triples21.506.gz",
+  "d9bea9738b6c56dd786e23af009246daa1edd8b57d6efa22064ae9da290125a4"
+ ],
+ "507": [
+  "evidence/small21a/triples21.507.gz",
+  "df4185fa7cede1b44862cbaff3cfbdd8c044d72216195b1ceefc2dd6789b10c7"
+ ],
+ "508": [
+  "evidence/small21a/triples21.508.gz",
+  "a56813e23c0b27514478c445dc2b0676acec08b144b40f638d21cc991ffd05a9"
+ ],
+ "509": [
+  "evidence/small21a/triples21.509.gz",
+  "d307f5ac07fd5de136e37ba02e29fd72cccc6bdc1bc1a0bcc7e30ba62f8f1284"
+ ],
+ "510": [
+  "evidence/small21a/triples21.510.gz",
+  "a5bb938d9805657c963f6c5d56d3434a56c658aabe14adac0676d2e9c1f45a28"
+ ],
+ "511": [
+  "evidence/small21b/triples21.511.gz",
+  "f59a3744d92bd822f8e258724ded226266830cb600455886c68c3417e5f966dc"
+ ],
+ "512": [
+  "evidence/small21d/triples21.512.gz",
+  "eebcb21eb8361507cb80b3ba0b2ee282629177cc3b042172ff3a5c6e57b630f5"
+ ],
+ "513": [
+  "evidence/small21a/triples21.513.gz",
+  "cce6970ab0ffd4fbc35423ebb7b642e2278e6731d88d3ae978c8ddafafd12217"
+ ],
+ "514": [
+  "evidence/small21d/triples21.514.gz",
+  "c27c837ed973df90a95d1195bb8c80fca14f980264cd65d926d1602fbe2779ca"
+ ],
+ "515": [
+  "evidence/small21e/triples21.515.gz",
+  "487ab2c9bcb33eec05d0e36b2e1c199f1f99a0694c9d8a0d5751082cff9f3d15"
+ ],
+ "516": [
+  "evidence/small21b/triples21.516.gz",
+  "e6da4dd80f1f207bbdd3a2e01e45e26257d021c99332d43fdc9810416e7a87d1"
+ ],
+ "517": [
+  "evidence/small21d/triples21.517.gz",
+  "9205cbaf1e0dee23afd85678f11f27c7587bc7564a220c39e3168bcb07a598ab"
+ ],
+ "518": [
+  "evidence/small21d/triples21.518.gz",
+  "c0967a906e6484c4a51c0a51ec9789f9cbd7f9a3802ae985b24b48d65e976231"
+ ],
+ "519": [
+  "evidence/small21e/triples21.519.gz",
+  "94a2754ae071d45fed7c62e663334b7b88537fb00bc7c6b389b360f630328841"
+ ],
+ "520": [
+  "evidence/small21a/triples21.520.gz",
+  "ee1444f18a760e7f16db3b3480e824dbedf35abeb78b5f48de480ba68abb2ebc"
+ ],
+ "521": [
+  "evidence/small21c/triples21.521.gz",
+  "b67597f3c6529a37de22959d239026915b0339fadbb6295af1862a4b14005723"
+ ],
+ "522": [
+  "evidence/small21c/triples21.522.gz",
+  "9b1e4e6495ccfd1188a48884eb16667902b652585dc546fa47a307cb62f880b8"
+ ],
+ "523": [
+  "evidence/small21a/triples21.523.gz",
+  "ba1b20451cf8aafcec58f27fff5358727797f698d13b09a57951cd689a71b544"
+ ],
+ "524": [
+  "evidence/small21a/triples21.524.gz",
+  "96a0446c7b1082e0b5e85c847b19ee5f6fa7409cfe3a8902e7b7d8020124ae80"
+ ],
+ "525": [
+  "evidence/small21a/triples21.525.gz",
+  "c0df8296f12e6629e129024bf8a74a01cf57ee7a3b27ffaa7fa5b07921980bd6"
+ ],
+ "526": [
+  "evidence/small21e/triples21.526.gz",
+  "0cb2f08359206f1976be78465f3b48f8e75b18d7c1abd815ed1a3c309622cd2d"
+ ],
+ "527": [
+  "evidence/small21a/triples21.527.gz",
+  "a7619e72908dd101efaf9a94febf39bbd77592e9ef6bd725d22771f79f4da72e"
+ ],
+ "528": [
+  "evidence/small21c/triples21.528.gz",
+  "8653e5c3f4882bde3ff3cef6957bf31267647635153da591ef740edbfd063772"
+ ],
+ "529": [
+  "evidence/small21a/triples21.529.gz",
+  "2742f946112d3c7002e5474e22d058633ca35b42f9e2cfaa20bc0c56a1792655"
+ ],
+ "530": [
+  "evidence/small21a/triples21.530.gz",
+  "21f78758a33e3502bb75460e83a58c628afbc4f0794b7b90584705d5872d481d"
+ ],
+ "531": [
+  "evidence/small21a/triples21.531.gz",
+  "c14f578f599c54e203be3b921b60a77975c93462e88dccc92fd72de5c3b1666d"
+ ],
+ "532": [
+  "evidence/small21e/triples21.532.gz",
+  "9c9a4f0da1e31c6180f9f4ce86a2274b0ae2329c8c18a5b1df4a9c4cc8791128"
+ ],
+ "533": [
+  "evidence/small21a/triples21.533.gz",
+  "798998fdd87e3a52c78802ca270574a101320a83683da0e9ab5d2347297f29b7"
+ ],
+ "534": [
+  "evidence/small21b/triples21.534.gz",
+  "9b410bfd0a019d310d72ce04ef17d6bf87f0b0e9400b497871351a31630ef039"
+ ],
+ "535": [
+  "evidence/small21e/triples21.535.gz",
+  "520456f2a61a70ba3a0433d3580d4ed53f49c7d979e4bfe056e30735230fb9ea"
+ ],
+ "536": [
+  "evidence/small21a/triples21.536.gz",
+  "73e0bee2a449abc6c85a437b6fce1e7419a6fafb92004081e09bceb27d9c6f87"
+ ],
+ "537": [
+  "evidence/small21a/triples21.537.gz",
+  "4583e13c3bf4fa5329cc5cc3f975476afbf1066477a7b0166809efd11d2db8eb"
+ ],
+ "538": [
+  "evidence/small21a/triples21.538.gz",
+  "6aa0d90041cf651cdfa4e873f48c1506a19656847eab0a1c6a5c7bda8a95f1cf"
+ ],
+ "539": [
+  "evidence/small21c/triples21.539.gz",
+  "da7a36d9c00ee72a3a409b3afcdf1b0a9dc231402850aa2a449379c204747180"
+ ],
+ "540": [
+  "evidence/small21a/triples21.540.gz",
+  "3f07c3f6a0320f1e229a5d9fb8d96980bda5dd2882cbb7c8cf714f17173377c3"
+ ],
+ "541": [
+  "evidence/small21a/triples21.541.gz",
+  "76329123dc81b9374877ca721d3dbc902b20703d648f24c999803b86e5949616"
+ ],
+ "542": [
+  "evidence/small21a/triples21.542.gz",
+  "eeedcfa44633fe96ef20d18572d199418d5952ac3bd757b3eef6a215cc3cb63e"
+ ],
+ "543": [
+  "evidence/small21b/triples21.543.gz",
+  "6a24e4ca0e8aa5655825cac279d7b69ac9eca8791bbb46f8a9eabf14975d1e54"
+ ],
+ "544": [
+  "evidence/small21b/triples21.544.gz",
+  "47fcb96018de35161425c4f267517821f2d4af82625976089692b8b98d8ea58b"
+ ],
+ "545": [
+  "evidence/small21b/triples21.545.gz",
+  "95c060ac7b21af03a7b81348d123f249f94c9cfbd273c8c18ecc1799706c6fea"
+ ],
+ "546": [
+  "evidence/small21a/triples21.546.gz",
+  "719038a84b26df68b6d6c9d5bb90e2000c0ac2fcd9311c052c7d30f9fa23b5ad"
+ ],
+ "547": [
+  "evidence/small21d/triples21.547.gz",
+  "fdd3b4d5e03a434b71b0dc875d42d3159291cbf86624c011ae3da1725d81f82b"
+ ],
+ "548": [
+  "evidence/small21c/triples21.548.gz",
+  "9dea76e1a03954b7ce6959960b54b09365c98c8617961d4f0e6fdc5ff5e60c95"
+ ],
+ "549": [
+  "evidence/small21a/triples21.549.gz",
+  "ac22bfefd0b9328c6ceeacd1ec0138634aff3c236c59ed6143965bc656a34857"
+ ],
+ "550": [
+  "evidence/small21a/triples21.550.gz",
+  "a4345bee3103dda4d280112f4b56597d896354bd4f74870a8607d8093ebd7f40"
+ ],
+ "551": [
+  "evidence/small21a/triples21.551.gz",
+  "ffe5f6ea1d845afda30fb0e22a1d3c2102e5c8fb4a4ed89783060a1565e7e9f4"
+ ],
+ "552": [
+  "evidence/small21e/triples21.552.gz",
+  "341c6fddc20c1c3a09cfb7264b6c768b00dba2d0f3f641cf0d83e97893fad2a3"
+ ],
+ "553": [
+  "evidence/small21a/triples21.553.gz",
+  "cf0e25b4a134338e4930377fc9d0a53acdfe25a92c98fa9ad0374c7dd79a3f7e"
+ ],
+ "554": [
+  "evidence/small21a/triples21.554.gz",
+  "84f5f3d41dc4f50a58afd23972dd8c7aeb46350f1ee32fd93e4b88787f9748a9"
+ ],
+ "555": [
+  "evidence/small21a/triples21.555.gz",
+  "64eddba795ca0b24fc8e536023cd94d778e8f0608beac6fb3276cbfc47ea4db2"
+ ],
+ "556": [
+  "evidence/small21a/triples21.556.gz",
+  "de527015e3700febcc453dfa54c714341c2a46b3bb9d5bb7d99a81586c75f613"
+ ],
+ "557": [
+  "evidence/small21a/triples21.557.gz",
+  "480f396c697205d3b2b625f7eabdce5d04b425ad7fa6ecca1760d4eadda805dd"
+ ],
+ "558": [
+  "evidence/small21a/triples21.558.gz",
+  "129e392d829be2d15ea098c851f34429c9dd06d80795d2c96bed73f33de7b811"
+ ],
+ "559": [
+  "evidence/small21e/triples21.559.gz",
+  "c5671369196ca951ba6ae9bfabbf64d7a1c59b87eda1c92e055c0d5b9d6a2c7c"
+ ],
+ "560": [
+  "evidence/small21a/triples21.560.gz",
+  "0661024470e5ce409babcdffee4776de57e4d881713c5cef3547ced6b4c0bbfe"
+ ],
+ "561": [
+  "evidence/small21a/triples21.561.gz",
+  "9bf6984061251b7113f031c2eb198b46a5537788eb74d0f04e320dc1d4ac1b19"
+ ],
+ "562": [
+  "evidence/small21d/triples21.562.gz",
+  "e913cfeb86fe587246f57a52b6edca186e296ca8efde817c31ef14a8fedf2a6a"
+ ],
+ "563": [
+  "evidence/small21b/triples21.563.gz",
+  "a20e20c462bcb3d08be7af86b068e6f29efa59a8cdf150454ade489b9f5771d2"
+ ],
+ "564": [
+  "evidence/small21a/triples21.564.gz",
+  "182752908fb658a1f02867b5564f1d1818309ddc8cdb6c72779666fa32158b28"
+ ],
+ "565": [
+  "evidence/small21a/triples21.565.gz",
+  "2aee95005e9539601e5448c75dbadaa8c335e78b0471bbed522a75dc0e1c8e8f"
+ ],
+ "566": [
+  "evidence/small21a/triples21.566.gz",
+  "0295b2320b83cb6dd013b6eaf3f7429290177de94b688d8217ba5bb425a5def2"
+ ],
+ "567": [
+  "evidence/small21a/triples21.567.gz",
+  "bd14a1a2d19b3b05b9784eea333f4331d7aafc7bcb68c15fecfa1540bc3e98ea"
+ ],
+ "568": [
+  "evidence/small21a/triples21.568.gz",
+  "1749de6f316fc4b9da3c1627b17ccf3a09bd428725cf3fd6c7f119fba0ad387d"
+ ],
+ "569": [
+  "evidence/small21b/triples21.569.gz",
+  "5db68aa76b723f9b90daf184742b7423b27e973cc00baf86debc29a1c9f5715e"
+ ],
+ "570": [
+  "evidence/small21d/triples21.570.gz",
+  "5b4481b45703311bf52458539b9c3ef6e49b455ab0a7abca430ea73c9b4da920"
+ ],
+ "571": [
+  "evidence/small21e/triples21.571.gz",
+  "a119462f506ee1dd85d3e8fd1f6152c645c4eabc4cbc061fdff5154d097781d1"
+ ],
+ "572": [
+  "evidence/small21e/triples21.572.gz",
+  "707ba47bae7a059d5a2ef00619d37a02ac979776dd4e3a88e7a4f135210b1665"
+ ],
+ "573": [
+  "evidence/small21d/triples21.573.gz",
+  "cbc1333c2f745ec78a31604b4be7b61776ce8285ad92325c927f088df6b4a19f"
+ ],
+ "574": [
+  "evidence/small21a/triples21.574.gz",
+  "35ccff4cb6026788589a17236f5e6507c9f876c20345c9d02eb39fda3e091f65"
+ ],
+ "575": [
+  "evidence/small21a/triples21.575.gz",
+  "ac61f5d98ecd2489fd4c3862cb0f3529588bf520fb19c65e1ad35a713a6caf23"
+ ],
+ "576": [
+  "evidence/small21a/triples21.576.gz",
+  "164940be85f660bb120e84b3e84819d45741addd2118f64e1bc660f366f81b46"
+ ],
+ "577": [
+  "evidence/small21a/triples21.577.gz",
+  "250a6d27392d0e80c17b6518f1214f42c8264e5cfa2b3d283823183cfb238af6"
+ ],
+ "578": [
+  "evidence/small21a/triples21.578.gz",
+  "eb0b6bde07b59546ae80e3c32f190bdc00aad8e2f4e4478157fcc234ad8ccc5a"
+ ],
+ "579": [
+  "evidence/small21e/triples21.579.gz",
+  "24091a9692518efff57b79a31b29eb09f5b6488132d30df76af701a89ead50c2"
+ ],
+ "580": [
+  "evidence/small21e/triples21.580.gz",
+  "1cdbb728f734853333e898d524297bd60e5914176ac0941b8abd2fce42f10bd1"
+ ],
+ "581": [
+  "evidence/small21b/triples21.581.gz",
+  "039bfb02cdc88a2fe55633c6363d7394ef54508d377a8c6779c098dfd4a041ff"
+ ],
+ "582": [
+  "evidence/small21b/triples21.582.gz",
+  "c5d45fa69aa3d4fb878e36f0ee16df2798d9baad34ee658cd6f50f63f4b7e095"
+ ],
+ "583": [
+  "evidence/small21b/triples21.583.gz",
+  "c5980031b646e33e553831244c94533ff6221a19d449106832ddcf169b311dc0"
+ ],
+ "584": [
+  "evidence/small21d/triples21.584.gz",
+  "e76d8826f2ce2fdb37238c48acefcfcfb87c7f582c2697a51b259e9348d6d31f"
+ ],
+ "585": [
+  "evidence/small21e/triples21.585.gz",
+  "8fd7bf6629a4399dc7e37151e1221bc0e9984da9e3e944a72e53f9f0b06f30d0"
+ ],
+ "586": [
+  "evidence/small21b/triples21.586.gz",
+  "540265257e411aca30bcffb9f23dc2cf75eba4cf2b12ef7c6c3e3ef4a9662596"
+ ],
+ "587": [
+  "evidence/small21b/triples21.587.gz",
+  "56b7fa65f801265519714cf2944ddd5f3a9a101669d7c0e2a33d0c37ce8ef1cb"
+ ],
+ "588": [
+  "evidence/small21c/triples21.588.gz",
+  "3b9212fe2615f49e8df96b7bd52ff0282b8b556f241087a7b74d00256b09cfb1"
+ ],
+ "589": [
+  "evidence/small21d/triples21.589.gz",
+  "8aaacb82f5855ebe1a7d57a468a196a13a53e73929e89bf4c1c011c2bda81912"
+ ],
+ "590": [
+  "evidence/small21a/triples21.590.gz",
+  "88729ef59563d33f4a01a22439b6566f8cc592a4d8bec86b348eb24570d65773"
+ ],
+ "591": [
+  "evidence/small21b/triples21.591.gz",
+  "06ef0d545cdbc3c15157f363bc6dd57583018f7721c7aae693db3e52a0efb067"
+ ],
+ "592": [
+  "evidence/small21a/triples21.592.gz",
+  "eaf2f67e200447fe277417801c7c17932ed4f9ccbdd31678306f06a26a2e3ddd"
+ ],
+ "593": [
+  "evidence/small21a/triples21.593.gz",
+  "5cb6f03a96c00779b815fce640b79c8417a02bdc168ced754829e363ebe84090"
+ ],
+ "594": [
+  "evidence/small21a/triples21.594.gz",
+  "9bfbb2e56570c109436388b84bb72ec140ee15228e0edc0893f455e2624e14df"
+ ],
+ "595": [
+  "evidence/small21a/triples21.595.gz",
+  "b7ebe922b3852a8908aa4772e576efb94c2993926ff572d3f441bf5decbe5aaa"
+ ],
+ "596": [
+  "evidence/small21e/triples21.596.gz",
+  "541d6ef93c1a617f4094e0d3c5c050d977c9da9f94f076d52c7beab0acf0c25b"
+ ],
+ "597": [
+  "evidence/small21e/triples21.597.gz",
+  "4e482626218ab2ac7a02fdf5f74d2282442be873464c67a066db32b2d4dffe8a"
+ ],
+ "598": [
+  "evidence/small21b/triples21.598.gz",
+  "af19f848007ddb687e919b4ca8a483febf2dc0ec904d700bb53647c39e12d774"
+ ],
+ "599": [
+  "evidence/small21a/triples21.599.gz",
+  "f016a350561a5b2f24b5e325e486e5f580539640a4eebc3f005f56ac4c34ce70"
+ ],
+ "600": [
+  "evidence/small21a/triples21.600.gz",
+  "3360a85715e6023080ad2f607229c19a71830602dfefd26cc08597e9c8fba970"
+ ],
+ "601": [
+  "evidence/small21a/triples21.601.gz",
+  "e1a878c7d67f864535631febf7426985fc9ce2733316eee5a57a4f5a91e22eb8"
+ ],
+ "602": [
+  "evidence/small21a/triples21.602.gz",
+  "b0ef85fc29fdd51913b19cdbabc57af6511ebf2a34438287bfa2f71061568e19"
+ ],
+ "603": [
+  "evidence/small21b/triples21.603.gz",
+  "22843d4643b4806075ab78f8694a308033059101882f551c53fc6933149c323e"
+ ],
+ "604": [
+  "evidence/small21a/triples21.604.gz",
+  "faeaf97b23bf5ced2873379d13630b3ecc8782cf94c7969eb9d38ff527e855b8"
+ ],
+ "605": [
+  "evidence/small21a/triples21.605.gz",
+  "ce4e927ec24fcf0a113a0929639912f1e017cc0d51afe09e381a0eb7e711c3bc"
+ ],
+ "606": [
+  "evidence/small21b/triples21.606.gz",
+  "8fc40a9509ddcff342109d53af205dc99d5d5e8acdde178ee883d2238a896936"
+ ],
+ "607": [
+  "evidence/small21b/triples21.607.gz",
+  "55ba0bf678225bfad480cd6b06779fc7219f9f74ff39087d99898274f1895a5f"
+ ],
+ "608": [
+  "evidence/small21b/triples21.608.gz",
+  "a9682e370082cfdc86ebe79da08266f061bd68a033611116ac18eaafc128ebd4"
+ ],
+ "609": [
+  "evidence/small21a/triples21.609.gz",
+  "7cbd3714d431af7bc03af1c0f8e9f3ed6681fbe4eea067cf27273e3c849ab081"
+ ],
+ "610": [
+  "evidence/small21d/triples21.610.gz",
+  "7dc5e83693e70d9bd7ee06c590d00bb6479948abb789e13211b627ba26beb439"
+ ],
+ "611": [
+  "evidence/small21a/triples21.611.gz",
+  "5ae2c35ba65a3202f81da92b344ca72c80579fe6a70916b50aa232c5abfdb3ce"
+ ],
+ "612": [
+  "evidence/small21a/triples21.612.gz",
+  "c0bb8f6ed6ea3cbf86b90bf68e2ec960bbd1c0a3c9de2086982c000be3b3cba7"
+ ],
+ "613": [
+  "evidence/small21c/triples21.613.gz",
+  "57e384e3ca35e6ca5c517c4987cdb7e757784be4560367c63a5164b0f687f61c"
+ ],
+ "614": [
+  "evidence/small21a/triples21.614.gz",
+  "7286c0f8e549f9a32d8411fb2d5c4ab4f702b8144abfd756040aa086c88ef403"
+ ],
+ "615": [
+  "evidence/small21c/triples21.615.gz",
+  "ace8103941324de414580581cc2530150d9b7b0b69603afbe9517d3958b0aa52"
+ ],
+ "616": [
+  "evidence/small21e/triples21.616.gz",
+  "cbd6741d3fbe3de447f7bbd434000386abf859e3d5cd00dbdf4bd0247686117c"
+ ],
+ "617": [
+  "evidence/small21a/triples21.617.gz",
+  "a4a8d95d1aad637e83008def6ba0deb0de16bbc6e4074ff1bb92baa5b2fc93a6"
+ ],
+ "618": [
+  "evidence/small21a/triples21.618.gz",
+  "2254ab349bed267309d464524bfa2a20a97bd7043ebe0f1e7b9717fd4d2237e0"
+ ],
+ "619": [
+  "evidence/small21a/triples21.619.gz",
+  "fd50931dfa61ae1f06a14a519711b44cb6308fc00b843d409169397685d01602"
+ ],
+ "620": [
+  "evidence/small21b/triples21.620.gz",
+  "ffa8159c47c36c19a7166f1ec503842a87003028ddb14cffc9cf31ccebb47afa"
+ ],
+ "621": [
+  "evidence/small21a/triples21.621.gz",
+  "ae41da6851c70ecbdb8451aba6d0c9971ad1d25bc6baccfe19df6654486baf4a"
+ ],
+ "622": [
+  "evidence/small21e/triples21.622.gz",
+  "9b2f13b51fe50887c64be74a473a7851a6d7ac8701fe55484306e51febf096ea"
+ ],
+ "623": [
+  "evidence/small21a/triples21.623.gz",
+  "ea107dec2c2da23536c85f7af6bbd477306fe2326ebbf86e9cccc8d4ba056f7e"
+ ],
+ "624": [
+  "evidence/small21e/triples21.624.gz",
+  "c7644389f4b7d495a01d1000025143ea45e7362480d5ebde1d57350039ed5584"
+ ],
+ "625": [
+  "evidence/small21a/triples21.625.gz",
+  "81f332f4249e884ebe9cea3ede0dd9ce568711b87818fd201cff805155450c3a"
+ ],
+ "626": [
+  "evidence/small21c/triples21.626.gz",
+  "71ebd00a8f7d2ebdf2959e8701b6b73b929fa2ecaffa32d3dafdba4a627334e8"
+ ],
+ "627": [
+  "evidence/small21a/triples21.627.gz",
+  "262bea40281f48a681b9e06ac8e274d73b133b701bf40617127355c7ae1caff9"
+ ],
+ "628": [
+  "evidence/small21b/triples21.628.gz",
+  "117f73b8dae399ea74c4c5d808a622d4ed147067d848e05e37644f54fea32db6"
+ ],
+ "629": [
+  "evidence/small21a/triples21.629.gz",
+  "59537acb969df87a480efed841d2267e20a029662a5c013b03039dfb8dcf66aa"
+ ],
+ "630": [
+  "evidence/small21e/triples21.630.gz",
+  "9bb7f03cea0f397ac141bfa121884362b68108964e8f9c5731e4b84956c9f6b4"
+ ],
+ "631": [
+  "evidence/small21a/triples21.631.gz",
+  "f08887a8e8e268ed04e01ccf2856d304c21d17bb580c3b6d6b76eedcda59cb17"
+ ],
+ "632": [
+  "evidence/small21a/triples21.632.gz",
+  "b72b4240d80d3a04f57fe06d244b5e766759aede70832a7c41de7a061d74dc7f"
+ ],
+ "633": [
+  "evidence/small21c/triples21.633.gz",
+  "4a349b5c415315abfae184d1ff0419f1c7bf68ec9671e470536972ab4ab489fb"
+ ],
+ "634": [
+  "evidence/small21a/triples21.634.gz",
+  "103215a1368e4e9fb4099914ef0af54cd84f053786b93b9c69db2a1d301206e6"
+ ],
+ "635": [
+  "evidence/small21a/triples21.635.gz",
+  "a2f054c6aa21e9fe9a124084e036c0af06d9ad9208f3ba232b3709fee572fe0f"
+ ],
+ "636": [
+  "evidence/small21c/triples21.636.gz",
+  "2aff6c590db7ba6968ed8d0e8608aee09a899c49aae77b473b9c646f0c703385"
+ ],
+ "637": [
+  "evidence/small21a/triples21.637.gz",
+  "1863708f15cc04a532f5bf0cdd1a912a9279c454cb379ca5e2d17f7257c8dfb0"
+ ],
+ "638": [
+  "evidence/small21a/triples21.638.gz",
+  "d8cc54f51f2bd746b18c8d47b29f02ce8442385f8017302cb80ea9c0fe003b66"
+ ],
+ "639": [
+  "evidence/small21e/triples21.639.gz",
+  "18eb304fe5fb75331174123a609281cfc5acc6fc90c5e5fd12ec9a2bb0c2cab0"
+ ],
+ "640": [
+  "evidence/small21e/triples21.640.gz",
+  "9c25fcc2829a81135dfece20a91bc58698fee0ac77a95fe9ec966dc95895b3cf"
+ ],
+ "641": [
+  "evidence/small21b/triples21.641.gz",
+  "93f0a0365001e4c690b006649ef1498da7653119fe1fc10c3c1b6b58c7bc3fdb"
+ ],
+ "642": [
+  "evidence/small21a/triples21.642.gz",
+  "2b73fecde2e388fecad46e40ff508a7ac531749324ce857cf34acdbe11d6716f"
+ ],
+ "643": [
+  "evidence/small21c/triples21.643.gz",
+  "8ab38fd3f629c90c4885f0a91aa291eee7a9d568559fca34e61ef099a069e347"
+ ],
+ "644": [
+  "evidence/small21a/triples21.644.gz",
+  "4a3e25a15de235bcc1b675818b6d06099d42f5111417471d1a4ac37c30ead2c8"
+ ],
+ "645": [
+  "evidence/small21a/triples21.645.gz",
+  "87adacd2899fcfb1deb07bbac083ca6d9c61c9f5b2d87b77bfbba01baa156a3a"
+ ],
+ "646": [
+  "evidence/small21a/triples21.646.gz",
+  "07320cc55787bff5d1ad2976eec2342119b1aab692abe118cf8be19427ff611d"
+ ],
+ "647": [
+  "evidence/small21a/triples21.647.gz",
+  "0e3cd8d512cf7e15ae4bd89ba6265da6b5c51d9599ab3686b5c17de91da1385f"
+ ],
+ "648": [
+  "evidence/small21a/triples21.648.gz",
+  "ab10565c8c92e9980fb3b7d3a67ac6dcfe5a3498f2505602cbb2871da750a18f"
+ ],
+ "649": [
+  "evidence/small21a/triples21.649.gz",
+  "cb1a621e135d84381b207df3b78d5fa7cb39f848392d53f77c3ddd7e1216fead"
+ ],
+ "650": [
+  "evidence/small21b/triples21.650.gz",
+  "0e7bf3370f2802c2cc69857733f53dec2cfebfa50ad101441c173d799c03fb5c"
+ ],
+ "651": [
+  "evidence/small21b/triples21.651.gz",
+  "9727b4024670a3ee40b352cb1dcc56c043716aef957ab45c709761c4c7e013aa"
+ ],
+ "652": [
+  "evidence/small21e/triples21.652.gz",
+  "775aff0835d325769247cc9f83b655ec70ff7e1ddd6f86354c75023f9cecc609"
+ ],
+ "653": [
+  "evidence/small21d/triples21.653.gz",
+  "31e371f41605a26c2e17b473ccd546ea05adf7d3f2d7005f041defe07d192d0f"
+ ],
+ "654": [
+  "evidence/small21e/triples21.654.gz",
+  "59a8f7af9dc36a0b2e5164576c1b24347dc607a85c8854dbf6cb1f194ce23e25"
+ ],
+ "655": [
+  "evidence/small21c/triples21.655.gz",
+  "6ce6030164637dc0f13eda30e50ade35bd70702acd38509f36527f944a1ccb91"
+ ],
+ "656": [
+  "evidence/small21b/triples21.656.gz",
+  "9e1532048f994199763fa76e5ac1b1f06bc082e8d6b40270aea036cb7ea9c698"
+ ],
+ "657": [
+  "evidence/small21d/triples21.657.gz",
+  "6edf7cb71ccf0df267d8be598be79155af3979749cb2e643fe4a8e5be8802560"
+ ],
+ "658": [
+  "evidence/small21a/triples21.658.gz",
+  "17705c62dc6dd74d010c23d59bb6fb91fd7b497beb78651f4bc9e0a6c1034d30"
+ ],
+ "659": [
+  "evidence/small21d/triples21.659.gz",
+  "f5c41f8a7839a4a6cc163218b7472aa157cbb5bc65d17b6c541f45d48e994ad0"
+ ],
+ "660": [
+  "evidence/small21d/triples21.660.gz",
+  "b131d2b5115be363ab4b6a73aaae04144be610d995f61c9c23fbf6d5a5835856"
+ ],
+ "661": [
+  "evidence/small21a/triples21.661.gz",
+  "12b7a6dd7254d6fa7f2152aaf38b9151137b8807dbb5a5cfdce8d02474e338ae"
+ ],
+ "662": [
+  "evidence/small21e/triples21.662.gz",
+  "21e7e0c8c3814d424b87d36e2e2790b29813f8d54ec058077324b7b4d554ebe4"
+ ],
+ "663": [
+  "evidence/small21a/triples21.663.gz",
+  "c31e0be7ae7fdb47fbf125341299b85d55ecb6d4d8ffea280aa70a0953fa3473"
+ ],
+ "664": [
+  "evidence/small21e/triples21.664.gz",
+  "87eb84e0c3dd08ed90d0ed08465b7c2d66b489d88b5c3fe766db314f4ea1b05c"
+ ],
+ "665": [
+  "evidence/small21a/triples21.665.gz",
+  "66e12f02eff2405dc822eb6dea7ab815c5daade3d807ca4a386fc315d1c96380"
+ ],
+ "666": [
+  "evidence/small21a/triples21.666.gz",
+  "266cbed257380891a4a38192931e64a986385f9d5309792c668a41e39ce30732"
+ ],
+ "667": [
+  "evidence/small21a/triples21.667.gz",
+  "7b95c4dae52bcbdfb0395c29148a0695f0c4b89e9374e599502fd88cc85b0306"
+ ],
+ "668": [
+  "evidence/small21a/triples21.668.gz",
+  "f00b3a4a50716a5d20c650398a5dc046c7aa186e3f30f84c926a4d90a56cedc9"
+ ],
+ "669": [
+  "evidence/small21e/triples21.669.gz",
+  "1dc5cbb90c9bca7b6f23111c48c7480805203b55d83d9823b43b09b5cc7b5b9c"
+ ],
+ "670": [
+  "evidence/small21b/triples21.670.gz",
+  "a3e2c1be6883dc2d81dea0606f3e9f798ab007f62e91d15bd8313ab3703fef34"
+ ],
+ "671": [
+  "evidence/small21c/triples21.671.gz",
+  "1c04951d5b94857158d80c30dff36da5b39f3185bb17dce014d6f5e996f15e7b"
+ ],
+ "672": [
+  "evidence/small21e/triples21.672.gz",
+  "2c26889127f0776d7bc82bde26bf068f6c780046ff3d093b6d1a9b1a7b8fc15c"
+ ],
+ "673": [
+  "evidence/small21a/triples21.673.gz",
+  "9f5275e28cafe4c957b94e4eec3145bc1b4b41464384b20ff18a7cc7b9a859f2"
+ ],
+ "674": [
+  "evidence/small21e/triples21.674.gz",
+  "666b5d261b389d0340fcc07d1b93df6df755f50f2db3635f09afc959120ae050"
+ ],
+ "675": [
+  "evidence/small21a/triples21.675.gz",
+  "0bb385bf7020ef2975a9ef2f4ddf257923e6ffe6ed35374c2997d88465367d82"
+ ],
+ "676": [
+  "evidence/small21a/triples21.676.gz",
+  "030f790ee8f2efb37ba4aa3e62444c5f866b13408e5b8369cc1035a765455cf5"
+ ],
+ "677": [
+  "evidence/small21a/triples21.677.gz",
+  "a803a5004ab4b763b908c9b96f2cc7323e5363d89cbe3527df8f89aefe8b0139"
+ ],
+ "678": [
+  "evidence/small21a/triples21.678.gz",
+  "335d7a0e8a82aa854af6026c2cb9418913934b984b05138011e9064cdd872b04"
+ ],
+ "679": [
+  "evidence/small21a/triples21.679.gz",
+  "e9c7308c59df89d7c7fc035dbaaf5bd159d98fb77d92f3122284921c90b05b92"
+ ],
+ "680": [
+  "evidence/small21a/triples21.680.gz",
+  "3b2622298d275c1e60dc6b21d988fe81e6a63485f53456d896d9a809c5d66572"
+ ],
+ "681": [
+  "evidence/small21a/triples21.681.gz",
+  "8023b4e27e1793fdc268a002f43061ff847332ac085172fec4e8892890de7a28"
+ ],
+ "682": [
+  "evidence/small21c/triples21.682.gz",
+  "6cf3fcd57e581fe8d1832f5175ed0139c07b24110cd759e89a89b25a768303da"
+ ],
+ "683": [
+  "evidence/small21a/triples21.683.gz",
+  "7a78a10075d28969281b0b9415ecd2eb990fcb3018c9910a9e69f2fc50e3ac04"
+ ],
+ "684": [
+  "evidence/small21a/triples21.684.gz",
+  "10d4c52b1d516f794bc5cdb9c301c1ce9f7091f4d68d8df14c94da37125db246"
+ ],
+ "685": [
+  "evidence/small21a/triples21.685.gz",
+  "384d2578d0089287e83d87477b74ff1c3c34ca98c82ce31ff09598355a506ddc"
+ ],
+ "686": [
+  "evidence/small21d/triples21.686.gz",
+  "bccddc9ff1c3dc6c66451a725e8abe9e9a554494f2cdb187654580cb6f5bdacb"
+ ],
+ "687": [
+  "evidence/small21a/triples21.687.gz",
+  "8e1cf3183e927075ade97f696f3336713aa21dd0762a8a82d31e616a0d80089d"
+ ],
+ "688": [
+  "evidence/small21b/triples21.688.gz",
+  "b45946e4a3e504d74be7f18f74780fb636a50bc56665f14dfe54af3e9cf0ba76"
+ ],
+ "689": [
+  "evidence/small21a/triples21.689.gz",
+  "c02b54a5de1410860c8fdb5bf751c9daa4f0da72874fc73a89848ecf5042b7e6"
+ ],
+ "690": [
+  "evidence/small21c/triples21.690.gz",
+  "e03e0dc132bd27258c9dd1a83228b4ede49da74160f437311646e4574b91e2ab"
+ ],
+ "691": [
+  "evidence/small21c/triples21.691.gz",
+  "5a4f590fc91a212e1989ef20af6702a7a9c9344bc3df66b26608369bf1e2ddb2"
+ ],
+ "692": [
+  "evidence/small21a/triples21.692.gz",
+  "88a75ede414f20db609676fcee0a554e789634c9ac50692f24bc48f910095e85"
+ ],
+ "693": [
+  "evidence/small21d/triples21.693.gz",
+  "b3ed9e292addb4a8e69d8d0671343ad64a15e09850239c59f719c350ad2f7349"
+ ],
+ "694": [
+  "evidence/small21d/triples21.694.gz",
+  "31b33431adc091d5d864278a3b089ac02b35e9851c9849e8fb9e7d2e6901f4b1"
+ ],
+ "695": [
+  "evidence/small21a/triples21.695.gz",
+  "473673fe0838c5d3c6cdd9cb578bd92bbb3837637917384ad87413d8bed606e3"
+ ],
+ "696": [
+  "evidence/small21d/triples21.696.gz",
+  "71d092ecee22d7cc3fa997cccbc5f6ce46575e802e9c720222b282c87246b794"
+ ],
+ "697": [
+  "evidence/small21d/triples21.697.gz",
+  "18d7e7c73a04531cf23186078ba4a991abf1dd6d721fc5af5b905ddd8738e5da"
+ ],
+ "698": [
+  "evidence/small21a/triples21.698.gz",
+  "00bd8613329b34cba90c5082bc924950e845ea6698c462e30216ed7f4dbe03fd"
+ ],
+ "699": [
+  "evidence/small21a/triples21.699.gz",
+  "874d9ee2ccccf8491863555d62a31c468db23b741b252314d887b920398ff144"
+ ],
+ "700": [
+  "evidence/small21a/triples21.700.gz",
+  "de6b799f045d718e7bb14df09e627d5e471833932b8014f562f8b12024aefacd"
+ ],
+ "701": [
+  "evidence/small21a/triples21.701.gz",
+  "b1ed3697cbb829c1531ffc11b0cfbb04d30763cdf3e10614a04883abcdb68e2f"
+ ],
+ "702": [
+  "evidence/small21a/triples21.702.gz",
+  "78fa447b3aa82d237218162085ac6af14fc4f5d3af27c3a9b114650fb7de3268"
+ ],
+ "703": [
+  "evidence/small21d/triples21.703.gz",
+  "f5ad878c764b29f56ca5ea57ab276299061cfc13cc6b80b75d883564f9fbd20a"
+ ],
+ "704": [
+  "evidence/small21e/triples21.704.gz",
+  "f241aab639fedbcf5a18eaa6673b4ba7c829406bedb27eab4c0fd543f8b7d3d9"
+ ],
+ "705": [
+  "evidence/small21e/triples21.705.gz",
+  "9f1a8dde589613b573561cec5bac7f0008f855db96d6ce580e1645b4b78923df"
+ ],
+ "706": [
+  "evidence/small21d/triples21.706.gz",
+  "f0511c201adc1a807d10de769c16ca5f84a5cf3e3b4fe40ddb5bf0c24f9e3d7a"
+ ],
+ "707": [
+  "evidence/small21a/triples21.707.gz",
+  "1366116a8e45d90c9da8d8d21bd08a3e1aca137ec8aa8e6bc4db6fab2720820b"
+ ],
+ "708": [
+  "evidence/small21a/triples21.708.gz",
+  "82c1445d4f1381375d49e698001e9a639dac99231b6af7953566302974a56a47"
+ ],
+ "709": [
+  "evidence/small21e/triples21.709.gz",
+  "d251789371a38431b2dc163f60d4ef480e26ea400012e9978956b059ca0f3051"
+ ],
+ "710": [
+  "evidence/small21d/triples21.710.gz",
+  "2b2bc32d33b52a9fdfdd61c76dc9cf50503034b2a42875695978fcc23a3ab745"
+ ],
+ "711": [
+  "evidence/small21a/triples21.711.gz",
+  "6134f12014ff4980b5ad9c24212c3e1200c5f169192a348bb1bbf52c1be3685b"
+ ],
+ "712": [
+  "evidence/small21e/triples21.712.gz",
+  "946c3b7aa9027c5a30d3f63514ea999c4b244ba6bee80b62a73101abff286fe3"
+ ],
+ "713": [
+  "evidence/small21a/triples21.713.gz",
+  "d5c6d23bb743a3700b5d278ad0a03a3f8fc0ae9cd0a3c11cfdcf12abaed27269"
+ ],
+ "714": [
+  "evidence/small21e/triples21.714.gz",
+  "87d83fd4b3d9c2303fe6ab082115af663a2e3b772f25367f84e305dccae9fdca"
+ ],
+ "715": [
+  "evidence/small21a/triples21.715.gz",
+  "a3cf326ad4c4d718a60d1351852320b376f85456d079d0a3691ac3cc7d97bc9e"
+ ],
+ "716": [
+  "evidence/small21b/triples21.716.gz",
+  "eb58f9fa576174a89c3818bbe65c18101c2820d7e7611eeb1c77f6271e5c3c51"
+ ],
+ "717": [
+  "evidence/small21c/triples21.717.gz",
+  "9c59669c6aebb6aec40ff0a2015edf426796f944aee9c6aa9cd7d8d38efc22df"
+ ],
+ "718": [
+  "evidence/small21a/triples21.718.gz",
+  "442334ee9dad07af0e45374b63d68a66be5be80803d3f2218b537442df9f4bab"
+ ],
+ "719": [
+  "evidence/small21e/triples21.719.gz",
+  "9bcb0ea9b15efa66e07160701b1d35324d4c42d1cafb1d96b5a0a0613a29b4b6"
+ ],
+ "720": [
+  "evidence/small21a/triples21.720.gz",
+  "ca6f4d6cb682c71e612e3b2c311c0d3d9677e3c7bddc3d612e81b40aa46b1f01"
+ ],
+ "721": [
+  "evidence/small21a/triples21.721.gz",
+  "045adeb55e3b64a4a218fb54897aef61dcb7d3e7f1abd187c5a44e65a64435dd"
+ ],
+ "722": [
+  "evidence/small21a/triples21.722.gz",
+  "4781bcfc846b08c9aa28c31f81f2348bef6c142470e760d0bf3b925a5bd085ba"
+ ],
+ "723": [
+  "evidence/small21a/triples21.723.gz",
+  "9cce78c2e152abdc931dfaa83f29c020b639a54bebcefeeeb97e52d57828dafa"
+ ],
+ "724": [
+  "evidence/small21d/triples21.724.gz",
+  "386f22fff60ab2ba8c3276ffaf77fae7f00c27998e7d0e236cf0afe262895b18"
+ ],
+ "725": [
+  "evidence/small21d/triples21.725.gz",
+  "c1af1276a1199316e60d9408e4043e14192d3e72071e56be119d2a523478efd2"
+ ],
+ "726": [
+  "evidence/small21c/triples21.726.gz",
+  "3313e87d002bd92ed9159aa37d883c99030f0c7f5910d8ee615dc56fe9f8da38"
+ ],
+ "727": [
+  "evidence/small21a/triples21.727.gz",
+  "a32121e9d6a0a9ead730906e555b7dd78143141119bcd5e260a0eed50518b552"
+ ],
+ "728": [
+  "evidence/small21a/triples21.728.gz",
+  "1f8cb66623a3cd698d7ef35915ad26b83a49e2a0bc4ba17ee7e03dca21bd4d54"
+ ],
+ "729": [
+  "evidence/small21a/triples21.729.gz",
+  "078ec5f0f334a28bd6032e1223d5c5f706aaa6dd3e6a4af00a4a9a038fb08213"
+ ],
+ "730": [
+  "evidence/small21a/triples21.730.gz",
+  "b595e2e57e277691115dba75f811c1513edf59f1a7e9091c0942557d236cad07"
+ ],
+ "731": [
+  "evidence/small21a/triples21.731.gz",
+  "9fd4cefee29ca96b5a3836f96bed30ebdf95ff32c9bfc5fec80ae5862e5c104d"
+ ],
+ "732": [
+  "evidence/small21a/triples21.732.gz",
+  "d823a47fc47de2cba95df5a540b5a0c224c30b9c24e18c9118927fa03acf4297"
+ ],
+ "733": [
+  "evidence/small21a/triples21.733.gz",
+  "116d94469d37823d4b1779a7118da203a9d8c87d76f293a519dee85fe89b3711"
+ ],
+ "734": [
+  "evidence/small21a/triples21.734.gz",
+  "264c84c1dac406b8ca514b67840d3c23fd8db0d227e1d00ed6323889ea10d29a"
+ ],
+ "735": [
+  "evidence/small21a/triples21.735.gz",
+  "afa1a0cd2d6d718f7b783f7b6955ec0b064cc4cc28c00ce6e44a9e17616bc569"
+ ],
+ "736": [
+  "evidence/small21a/triples21.736.gz",
+  "9775230a705af6be71b428175148753274416a18a2243dc86aef64781c200bef"
+ ],
+ "737": [
+  "evidence/small21b/triples21.737.gz",
+  "f5645dd4241332e2eae5179ca4a6843db1d8a53a685d4b8751b8ab09ee7ce561"
+ ],
+ "738": [
+  "evidence/small21a/triples21.738.gz",
+  "5b6b4f70110cd44306003e1aa35db55d786b956e6166d07b4793fa7d78603964"
+ ],
+ "739": [
+  "evidence/small21e/triples21.739.gz",
+  "717907c99e68ecabce4bad9db8af1e2adba2741aefc5c9f5266a652abf08a8aa"
+ ],
+ "740": [
+  "evidence/small21a/triples21.740.gz",
+  "02c02dde0ea91443eb84543cbe6ebbabd915d85b448de3e224e276d9c08dee3d"
+ ],
+ "741": [
+  "evidence/small21e/triples21.741.gz",
+  "0dbcefe0e4a87586a9830bd35d7636806f1f85a2e817647013cac5f34f213037"
+ ],
+ "742": [
+  "evidence/small21a/triples21.742.gz",
+  "f9a8280cb52affca2ff7418cff88ff446779c9fc10c15d9c51aed03ee7e97230"
+ ],
+ "743": [
+  "evidence/small21c/triples21.743.gz",
+  "683aa974e4a168a30ef1f0e4706c98f9f8f8e8995aaeddf1be847d8198605a6d"
+ ],
+ "744": [
+  "evidence/small21e/triples21.744.gz",
+  "83d4ad3a5bbabd9bf8fc33494f2db6b85be934ba3ebac0a5434ea6388b0eacee"
+ ],
+ "745": [
+  "evidence/small21b/triples21.745.gz",
+  "75e02ee3d9385336fb4cd5bca9baa5da175655a184a40b59df32ec034a1c5211"
+ ],
+ "746": [
+  "evidence/small21a/triples21.746.gz",
+  "adef3920fc82de60bea1bb70bd5fd8ff3dd07a5c6648160dca15e207efcb6ee6"
+ ],
+ "747": [
+  "evidence/small21a/triples21.747.gz",
+  "cb06008fba249a8fe58df8c3af0716f67220cdef5a768b3d1d418434622568b0"
+ ],
+ "748": [
+  "evidence/small21cedar/triples21.748.gz",
+  "6f42b1c0002462ec6f057821b48b2c6329ab85f44fe93e8964befffd3bce1cd6"
+ ],
+ "749": [
+  "evidence/small21cedar/triples21.749.gz",
+  "54d634a40bef45f3d4439b76da1f454ce0c346248fbee5aa30500e867936358c"
+ ],
+ "750": [
+  "evidence/small21a/triples21.750.gz",
+  "679b3177ada98f0b66bc4760b9d8dbe00276a9ea29382cd4ea78d78d1e92a709"
+ ],
+ "751": [
+  "evidence/small21a/triples21.751.gz",
+  "a3bd39ecec341161d6625c6e3bb32a8efb93d041681ee891d92c867fcbb4ee74"
+ ],
+ "752": [
+  "evidence/small21a/triples21.752.gz",
+  "ae392044be0fa838fe9d7fb08959e3c13a276d9476489a5b6e29b3367427b35c"
+ ],
+ "753": [
+  "evidence/small21e/triples21.753.gz",
+  "fa4356bfb286f33fd0ee7087ac5194509232ca936c308ca287b1aefcf5149a27"
+ ],
+ "754": [
+  "evidence/small21c/triples21.754.gz",
+  "120dfea3eff4ae49c4685a19d7ecd18b64d93bf3257a9bc10a91795807247cd5"
+ ],
+ "755": [
+  "evidence/small21b/triples21.755.gz",
+  "8722c3b59705a54d7d763c11c8aeb33b8172e6248f34bf3017a83af3e971b652"
+ ],
+ "756": [
+  "evidence/small21a/triples21.756.gz",
+  "b16c3ef2abb93c94f4d856adb78fb338138cd64ee30f11b9bde2993092aa755c"
+ ],
+ "757": [
+  "evidence/small21cedarC/triples21.757.gz",
+  "9899c04949cfbd34a0db4ac2abf055fc9fd33858c1bdb5c56389eeaa9beddb5d"
+ ],
+ "758": [
+  "evidence/small21a/triples21.758.gz",
+  "0c8328cd90277570bf780eba20c94e13feba6eab0d090f4272bdabdb0ca11b98"
+ ],
+ "759": [
+  "evidence/small21a/triples21.759.gz",
+  "7316ca0bb12e44f1712623c107b6fb91f91c9e366e3dec5b7994ff2056445c71"
+ ],
+ "760": [
+  "evidence/small21a/triples21.760.gz",
+  "c57002290580d44d26c0be13f9325cce0f1c272932b347d33b8dabdfc2b75d60"
+ ],
+ "761": [
+  "evidence/small21a/triples21.761.gz",
+  "89fe904a4de3a186cf924ef5117fb638a5ec9fbcb8075e261f78d557c9e0f8e6"
+ ],
+ "762": [
+  "evidence/small21c/triples21.762.gz",
+  "4d97ffd6195926e95a51947c2103f0245250cbac080aefe1dfd94c65559d54ea"
+ ],
+ "763": [
+  "evidence/small21laurel/triples21.763.gz",
+  "d6ed5787f6d82d1c5367de4c1ebe4c9cb7f6820d1ac614222bb87d50056ef4ab"
+ ],
+ "764": [
+  "evidence/small21deepA/triples21.764.gz",
+  "34b59cc942040da161bf68e77549eac05cd9dcc5aa776a939c4218554285cf92"
+ ],
+ "765": [
+  "evidence/small21cedar/triples21.765.gz",
+  "9eab6b144fa6b7cc17ed44dec910677040e7558d771dff800d351570444da48a"
+ ],
+ "766": [
+  "evidence/small21cedar/triples21.766.gz",
+  "89a946206f8e5f0a4d94a99a39039249b9fb2251d0924fccd63056ce1e35531e"
+ ],
+ "767": [
+  "evidence/small21a/triples21.767.gz",
+  "c03f3422c259f21ccbe9cef0ace5e1b91865531361916b7baa6f1886ac2dc2b8"
+ ],
+ "768": [
+  "evidence/small21a/triples21.768.gz",
+  "d1d16db901834abdf890426d752f9a5c9255b9302acf2f80e6094be7c0a20437"
+ ],
+ "769": [
+  "evidence/small21a/triples21.769.gz",
+  "03e4cbea50cce1edee648fe4858b5a513ed3c5773bfbc801a41f3840584942db"
+ ],
+ "770": [
+  "evidence/small21cedarC/triples21.770.gz",
+  "2d9be090f5099a7fd1ba8ab06b1082bed8a3b0ef8b83d54e61f7f79945387c8d"
+ ],
+ "771": [
+  "evidence/small21c/triples21.771.gz",
+  "215e7a79c1fd69bc0fb07e469d2e313af43a46d884bb16376132ca748818775c"
+ ],
+ "772": [
+  "evidence/small21cedar/triples21.772.gz",
+  "192e5005407b31515dc58a6fbfd5319abccca70780ea75dd299249a73008deda"
+ ],
+ "773": [
+  "evidence/small21b/triples21.773.gz",
+  "7fe7b5fb82c8722c9d06eca2f8b4f5486872ca74a25d64ee0349d07d5fe05982"
+ ],
+ "774": [
+  "evidence/small21c/triples21.774.gz",
+  "4af9c1c6a579732c3c4359f421948c33ebaf834961a0015db777e1b59ab09f8b"
+ ],
+ "775": [
+  "evidence/small21d/triples21.775.gz",
+  "9f8bd59a96e54c9af28201da4b9824449d4f0a08904bc7322f668e7af3aee161"
+ ],
+ "776": [
+  "evidence/small21a/triples21.776.gz",
+  "51608c19bd7c03c1b9e690c4fb20e7766bf7a720dd77cced0ff0482013b8e577"
+ ],
+ "777": [
+  "evidence/small21a/triples21.777.gz",
+  "0f86ab1114e5353e39a6e5152fc4d0086c294bff3decad345e02a7276d23075a"
+ ],
+ "778": [
+  "evidence/small21a/triples21.778.gz",
+  "37703e8e1ccac23e734b5186fbee13c90cc4802d9c225ad73b38b6a6add8e0a7"
+ ],
+ "779": [
+  "evidence/small21b/triples21.779.gz",
+  "7ad7ac9d7ef456c09d75431b5ad34d5a34be523464bd61130bd510bd8f464d27"
+ ],
+ "780": [
+  "evidence/small21a/triples21.780.gz",
+  "106da5f72f44fd4ebc3b57e1e5df857870cfd643451c4f87f19b1c7f97b9fc1c"
+ ],
+ "781": [
+  "evidence/small21d/triples21.781.gz",
+  "b90afd11bfd7b5311a82b4c7cd1360addc8f0142118386bb5639dd02ab5d3d51"
+ ],
+ "782": [
+  "evidence/small21b/triples21.782.gz",
+  "0e15ba5be51166ed76975c203dd0d6ff9397d714a8917b2fc0b5067633cfb727"
+ ],
+ "783": [
+  "evidence/small21d/triples21.783.gz",
+  "a1cccf7835d71bbe60b3ef4e14600e07e114e0dc5edaff30c7163801b63b5889"
+ ],
+ "784": [
+  "evidence/small21b/triples21.784.gz",
+  "c90bb22c29dcc10016be1674d95dad4b0890b9f11816b7ba1d7a1046fae37255"
+ ],
+ "785": [
+  "evidence/small21a/triples21.785.gz",
+  "60a8af7d8cf925580520e5cb0b753bdc1ebc8df90a93234d0f76e2e76b44aac5"
+ ],
+ "786": [
+  "evidence/small21c/triples21.786.gz",
+  "8efdf7e2a20ed0c23c4d7d8eb1dc45a47deda28142ca99a045808da84567424e"
+ ],
+ "787": [
+  "evidence/small21a/triples21.787.gz",
+  "11ca75cb01a01b93614f9230a346938b6bcd54afabd2641dd097f0a6d4c47759"
+ ],
+ "788": [
+  "evidence/small21b/triples21.788.gz",
+  "e1128ebf1c93287594fae903d1cfdf2dd94cf89e7c2820e31116700a323ccfa2"
+ ],
+ "789": [
+  "evidence/small21c/triples21.789.gz",
+  "1a4246a9126b07fb77293273a1f3b7380822932f45e5544bc1fd29c72cc5c8de"
+ ],
+ "790": [
+  "evidence/small21a/triples21.790.gz",
+  "76b1f1697012f052eb79e0febebce9edd5e218f07c3dc9df762e0e3cca752758"
+ ],
+ "791": [
+  "evidence/small21cedar/triples21.791.gz",
+  "9c9d069805f7f90324704c7cf764918dd8e1cc734a41ba83805159114fdb9f6a"
+ ]
+}

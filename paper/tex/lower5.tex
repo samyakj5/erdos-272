@@ -1,0 +1,224 @@
+\subsection{Five-point avoiders with a larger first minimum}
+\label{mid:lower5}
+
+For \(h>5\) the first position \(c\) lies in every member of
+size at most five. This improves both the pair estimates and
+the information obtained from short intervals.
+
+\begin{proposition}\label{prop:lower5}
+Suppose \(k=5\) and either the minimum size is below five or
+there is a proper split as in Section~\ref{mid:upper5}.
+Then \(|\mathcal F|\le B(n)\) in each of the following ranges.
+The final column counts pivots after reflection.
+\[
+\begin{array}{c|c|r}
+ n & h &\text{Pivots}\\\hline
+ 31\text{--}33&6&49\\
+ 34\text{--}42&6,7&173\\
+ 43\text{--}49&6,7,8&163
+\end{array}
+\]
+\end{proposition}
+
+Use Calculation B with the following changes. In each trial
+retain the same \(c,h\) in the first star, in the colour count
+and in the bounds below for sets missing \(c\). Continue to
+measure at size five.
+
+\paragraph{The first star and the short members.}
+For the price at \(c\) use Lemma~\ref{lem:anchoredprice} with
+parameter three. For a gap \(g\), the correction is at most
+\[
+  {\bf1}_{g\in\{6,12\}}\bigl({\bf1}_{3g<n}+{\bf1}_{4g<n}\bigr),
+\]
+since a support of price one spans at least \(3g\) and a support
+of price two spans at least \(4g\). Use this in place of the
+correction in \eqref{eq:upper5raw}. Take also the bound
+\[
+ h(n-3)-\binom h2+
+ \begin{cases}
+   2&n\le36,\\
+   3&37\le n\le48,\\
+   4&n=49.
+ \end{cases}
+\]
+Here is a direct derivation for all the list lengths in use,
+including \(h=7,8\). At the root \(x\), take the partners at
+distance six first, then those at distance twelve and then all
+others. In either direction a partner at distance twelve gives
+zero correction if the partner at distance six in that direction
+has occurred. Indeed the latter belongs to every support for the
+former in Lemma~\ref{lem:anchoredprice}. Each direction therefore
+contributes at most two. If both partners at distance six occur,
+the second contributes at most one, since each support of value
+two at that gap uses the opposite partner. If at most one occurs
+and \(n\le48\), each partner at distance twelve contributes at most
+one, so again the sum is at most three.
+
+For \(n\le36\) there is no contribution at distance twelve.
+If both partners at distance six occur, take second a direction
+in which the point at distance eighteen from \(x\) lies outside
+the board. Such a direction exists. Every positive support at
+gap six in this direction contains either that point or the
+opposite partner at distance six. Hence the second correction
+vanishes. The linear terms sum to \(h(n-3)-\binom h2\) in
+every order.
+
+For minimum size \(s_0=2,3,4\) use \(S\le n+2,n+1,n-2\),
+respectively. The short-member argument of Section~\ref{mid:shortfive}
+only uses the common pair \(c,d\) of the short members and is
+unchanged. In the first line of the witness table separate the
+minimum two case, which has \(r=1\) and tails of sizes at most
+one and four. The other lines still apply, keeping also any
+smaller bound on \(S\) from that table. At every position after
+the first, an avoider of size at most five contains \(c\).
+Its partner list therefore has length at most four. In the
+witness sum use \(u_j=4\) for \(j<b\) or \(b=0\), and
+\(u_j=5-b\) otherwise.
+
+\paragraph{The remaining stars and the two tails.}
+Every measured row missing \(c\) has size at least \(h\ge6\).
+Use the pair bounds \(c_{xy}(i)\) of Calculation B with minimum
+size \(h\), while retaining the test for measured intervals at
+size five. For the linear part take also
+\(n-4-i+\gamma(x,y)\) from Lemma~\ref{lem:anchoredprice}
+with parameter four, where \(\gamma\) is the tabulated upper
+bound at \(x,y\). The eligible interval tests with minimum size
+five may still be used.
+
+For two disjoint lists of sizes \(u,v\) and \(i\) initial
+exclusions, put
+\[
+ H_{xy}=c_{xy}(i),\qquad
+ L_{xy}=\min\{H_{xy},n-i-u-v-2+\gamma(x,y)\}.
+\]
+Apply the individual edge bounds following
+Lemma~\ref{lem:crossprojection}. The traces on the lists are
+progressions. Indeed either list is a singleton or is obtained
+from an actual member by deleting positions which the rows in
+question miss. Here the rows and witnesses are distinct by
+their sizes, and \(n-i-u-v\ge4\).
+
+For each star after \(c\), take \(u=1\) and maximize over all
+actual list lengths \(1\le v\le w\), where \(w\) is the relevant
+upper bound. At each length, use the lesser of
+\[
+      \sum_y L_{xy}+c(v),\qquad
+      \left\lfloor\frac{\sum_y(H_{xy}+2L_{xy})}{3}\right\rfloor ,
+\]
+with each sum separately maximized by the largest scores and
+the applicable hit requirements. The constants are
+\(c(1),\ldots,c(4)=0,0,2,3\). Indeed a three-term list
+has at most one progression of length at least three. On four
+positions each possible middle term determines at most one
+progression triple, since one side has just one available point.
+Thus there are at most two such triples. Choose a position
+common to all of them if there are any, possible since two
+triples share two positions. Assign the triples and any
+progression of length four to that position, using at most
+three other positions in the assignment of
+Lemma~\ref{lem:crossprojection}.
+
+The width four bound may also be
+used in a star at a point of a tail whenever the opposite tail
+has at most four positions, using its own width bound. Take the
+minimum with the ordered star bound.
+
+For a proper split with \(r=|P|\), the two tails have length
+\(d_0=5-r\), and \(i=r\). Maximize the two-row sum \(F\) of
+Section~\ref{mid:average} for each of the three edge scores
+\[
+ \sum_{l,j=0}^{d_0-1}c_{xy}(r+l+j),
+ \qquad H_{xy}+2L_{xy},\qquad H_{xy}+3L_{xy}.
+\]
+Write the maxima as \(F_0,F_1,F_2\). For each score the full sum
+is at most \(d_0 F/2\) by adding the inequalities for all pairs
+of rows. The two-tail charge is therefore at most the integer
+part of
+\[
+   \min\left\{\frac{F_0}{2d_0},\
+              \frac{d_0 F_1}{6},\
+              \frac{d_0(F_2+4c(d_0))}{8}\right\}.
+\]
+
+\paragraph{Short intervals through the first position.}
+A cell in the guaranteed rectangle is necessarily absent if
+it has length below five or has length below \(h\) and misses
+\(c\). Count such cells, obtaining \(Q_0\), and let \(E_0\)
+count those certified marked among them. Reject \(c,h\) if
+\(Q_0>Q\) or \(E_0>E\). Among the \(f\) certified marked cells
+of length five through \(c\), at least
+\[
+            m=f-\min(Q-Q_0,E-E_0)
+\]
+are actual members. For \(m\ge1\) this gives one more bound
+on the sum of \(b(X)\) over measured crooked members missing
+\(c\). The colour bound on \(\chi\) is retained separately.
+
+Indeed, for any two such actual intervals \(I,J\), possibly
+equal, put \(P'=I\cap J\). Take \(c\) as already excluded,
+and order \(P'\setminus\{c\}\) increasingly. At the next
+position \(x\), with \(i\) initial exclusions, use the width
+four star bound, also taking the average over the orderings
+of four partners outside the excluded set and \(x\). Thus take
+the four largest scores \(\sum_{l=0}^3c_{xy}(i+l)\), sum and
+divide by four. The remaining rows must meet both tails. If
+\(I=J\) there are no such rows. Otherwise sum the first of
+the three edge scores above over the actual tails, now with
+\(r=|P'|\), \(d_0=5-r\), and divide by \(d_0^2\).
+This is the average over independent orders of those tails.
+
+Let \(D(I,J)\) be the sum of the resulting bounds, rounding
+down each star and the final tail contribution. For each
+candidate \(I\) use \(D(I,I)\) as a score. The cheapest actual
+one is bounded by the \(m\)-th largest score over all \(f\)
+candidates. For \(m\ge2\) use also the \(\binom m2\)-th largest
+score \(D(I,J)\) over distinct unordered pairs. Take the lesser.
+When comparing with the previous bounds, add twice the short
+count separately. It suffices to allow \(n+2\) for minima two
+and three together, one for a unique short four-set, \(n-2\)
+for several, and zero for a proper split at minimum five.
+
+\paragraph{Verification.}
+Use the same range subdivision as in Section~\ref{mid:upper5}.
+Here are the colouring choices for this calculation.
+\begin{enumerate}
+\item For the initial bound use the parity split. After each
+colouring, colour twice more by listing the classes in reverse
+order and reversing insertion order within each class. At
+each \(c,h\) take the least of the three class counts satisfying
+\eqref{eq:upper5keep}, then maximize over the parity choices.
+If the initial \(V\) is within \(33\) of \(B(n)\) or exceeds it,
+one may also delete candidates failing \eqref{eq:upper5keep}
+before colouring for each \(c,h\) whose sum of charges exceeds
+\(2(B(n)-34)+1\).
+\item With interval constraints, retain the initial colour bound
+at each \(c,h\) and use it alone if it gives \(s+V\le B(n)\).
+Otherwise use the usual colouring. Begin with the parity split
+if the arms are exact and \(n\le39\), and use it as a second
+test under the same conditions as in Calculation B otherwise.
+For both moduli use the threshold \(Z-z_0\le4\) with exact arms.
+If also \(Z=z_0\), one may again apply \eqref{eq:upper5keep}
+before colouring at \(c,h\) whose total exceeds \(2(B(n)-s)+1\).
+These extra tests are needed only when the preceding bound fails
+to raise \(s\). For a fixed \(c,h\), if a partial maximum over
+residue choices reaches the previous colour bound, keep that
+bound and stop this test. A smaller maximum may be used only
+after all choices have been included.
+\item For the direct trace alternative use \(V=J+n+2\), exact
+arms, \(o\le6\), and at least one of
+\(Q\le35\), \(Z=z_0\), or \(Q\le75\) and \(Z\le35\).
+Use a completed list only when \(J\le B(n)-s-n-2\). Skip
+the direct test for a negative target. If the target is exceeded
+or a further vertex is required after \(390\,000\) insertions,
+continue with the ordinary trial.
+\end{enumerate}
+Calculation \texttt{L} uses the \(385\) pivots of
+Proposition~\ref{prop:lower5}, taking \(6\le h\le H\)
+together at each pivot, with \(H\) the upper endpoint in the
+table. The recorded minimum initial margin \(B(n)-V\) is
+\(29\). The comparison counts after the initial bounds are
+\(157\,975\) ordinary trials and \(15\,662\) direct attempts.
+In \(1\,478\) of these attempts the improved lower bound on
+\(A\) leaves a smaller range for further testing. This last
+count excludes immediate disposals.

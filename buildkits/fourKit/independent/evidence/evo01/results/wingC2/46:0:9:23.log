@@ -1,0 +1,23 @@
+PASS 46 0 9 {'checks': 9, 'nominal': 3, 'raw': 2} None 0.002
+PASS 46 0 10 {'checks': 15, 'nominal': 3, 'raw': 5} None 0.005
+PASS 46 0 11 {'checks': 19, 'nominal': 4, 'raw': 6} None 0.008
+PASS 46 0 12 {'checks': 31, 'nominal': 4, 'raw': 12} None 0.015
+PASS 46 0 13 {'checks': 39, 'nominal': 4, 'raw': 16} None 0.022
+PASS 46 0 14 {'checks': 67, 'nominal': 8, 'raw': 26} None 0.037
+PASS 46 0 15 {'checks': 77, 'nominal': 6, 'angle': 2, 'raw': 31} None 0.076
+PASS 46 0 16 {'checks': 87, 'nominal': 4, 'calls': 3, 'witness': 3, 'raw': 36, 'angle': 1} None 0.143
+part 46 0 17 100 (38, 74, 0, 74) {'checks': 100, 'nominal': 4, 'calls': 9, 'witness': 9, 'angle': 3, 'raw': 33} 0.4
+PASS 46 0 17 {'checks': 117, 'nominal': 4, 'calls': 9, 'witness': 9, 'angle': 3, 'raw': 43} None 0.413
+part 46 0 18 100 (78, 97, 117, 154) {'checks': 100, 'nominal': 5, 'calls': 12, 'witness': 12, 'angle': 6, 'raw': 25} 0.73
+PASS 46 0 18 {'checks': 131, 'nominal': 5, 'calls': 12, 'witness': 12, 'angle': 6, 'raw': 43} None 0.758
+part 46 0 19 100 (0, 39, 80, 119) {'checks': 100, 'calls': 17, 'witness': 17, 'angle': 7, 'raw': 25} 1.29
+PASS 46 0 19 {'checks': 107, 'calls': 17, 'witness': 17, 'angle': 7, 'raw': 30} None 1.292
+part 46 0 20 100 (123, 163, 82, 122) {'checks': 100, 'calls': 21, 'witness': 21, 'angle': 9, 'raw': 18} 1.68
+PASS 46 0 20 {'checks': 127, 'calls': 21, 'witness': 21, 'angle': 11, 'raw': 32} None 1.717
+part 46 0 21 100 (84, 166, 0, 166) {'checks': 100, 'calls': 25, 'witness': 25, 'angle': 6, 'raw': 18} 2.56
+PASS 46 0 21 {'checks': 143, 'calls': 25, 'witness': 25, 'angle': 8, 'raw': 39} None 2.602
+part 46 0 22 100 (0, 21, 169, 253) {'checks': 100, 'calls': 22, 'witness': 22, 'angle': 6, 'raw': 21} 2.97
+PASS 46 0 22 {'checks': 145, 'calls': 23, 'witness': 23, 'angle': 8, 'raw': 42} None 3.341
+part 46 0 23 100 (0, 42, 170, 254) {'checks': 100, 'calls': 25, 'witness': 25, 'angle': 6, 'raw': 18} 3.22
+PASS 46 0 23 {'checks': 157, 'calls': 26, 'witness': 26, 'angle': 8, 'raw': 45} None 3.59
+total 46 0 9 23 0 14.022

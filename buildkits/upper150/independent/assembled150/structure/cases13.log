@@ -1,0 +1,10 @@
+board 181 13 boxes 7 rules 10 failures 0
+board 181 13 boxes 9 rules 15 failures 0
+board 181 13 boxes 1 rules 9 failures 0
+board 182 13 boxes 3 rules 10 failures 0
+board 182 13 boxes 2 rules 7 failures 0
+board 183 13 boxes 3 rules 8 failures 0
+board 183 13 boxes 1 rules 7 failures 0
+board 184 13 boxes 1 rules 5 failures 0
+boxes 27 queries 137 iterations 1157 failures 0
+Passed

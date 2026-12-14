@@ -1,0 +1,21 @@
+PASS 57 4 15 {'checks': 9, 'nominal': 3, 'proj': 2} None 0.004
+PASS 57 4 16 {'checks': 19, 'nominal': 4, 'angle': 1, 'proj': 5} None 0.023
+PASS 57 4 17 {'checks': 29, 'nominal': 4, 'angle': 1, 'proj': 10} None 0.04
+PASS 57 4 18 {'checks': 33, 'nominal': 5, 'angle': 3, 'calls': 4, 'witness': 3, 'proj': 6} None 0.112
+PASS 57 4 19 {'checks': 55, 'nominal': 6, 'angle': 5, 'calls': 23, 'witness': 6, 'proj': 11} None 0.4
+PASS 57 4 20 {'checks': 77, 'nominal': 7, 'angle': 5, 'calls': 67, 'witness': 18, 'proj': 9} None 1.652
+part 57 4 21 100 (41, 53, 54, 80) {'checks': 100, 'nominal': 3, 'angle': 8, 'calls': 114, 'witness': 32, 'proj': 5} 3.49
+PASS 57 4 21 {'checks': 107, 'nominal': 3, 'angle': 8, 'calls': 114, 'witness': 32, 'proj': 11} None 3.496
+part 57 4 22 100 (42, 55, 56, 83) {'checks': 100, 'angle': 6, 'calls': 132, 'witness': 36, 'proj': 6} 6.35
+PASS 57 4 22 {'checks': 109, 'angle': 6, 'calls': 142, 'witness': 38, 'proj': 11} None 7.483
+part 57 4 23 100 (45, 58, 59, 87) {'checks': 100, 'angle': 6, 'calls': 161, 'witness': 38, 'proj': 4} 9.42
+PASS 57 4 23 {'checks': 113, 'angle': 9, 'calls': 176, 'witness': 40, 'proj': 8, 'fail0': 2} None 11.791
+part 57 4 24 100 (30, 44, 90, 119) {'checks': 100, 'angle': 7, 'calls': 164, 'witness': 37, 'proj': 4, 'fail0': 1} 12.68
+PASS 57 4 24 {'checks': 119, 'angle': 13, 'calls': 181, 'witness': 39, 'proj': 8, 'fail0': 4} None 15.486
+part 57 4 25 100 (31, 61, 169, 213) {'checks': 100, 'angle': 11, 'calls': 175, 'witness': 37} 14.63
+PASS 57 4 25 {'checks': 149, 'angle': 19, 'calls': 225, 'witness': 46, 'proj': 10, 'fail0': 4} None 19.724
+part 57 4 26 100 (0, 30, 124, 154) {'checks': 100, 'angle': 3, 'calls': 164, 'witness': 40, 'proj': 6} 8.78
+PASS 57 4 26 {'checks': 185, 'angle': 18, 'calls': 275, 'witness': 61, 'proj': 14, 'fail0': 6} None 29.586
+part 57 4 27 100 (94, 109, 24, 46) {'checks': 100, 'angle': 5, 'calls': 119, 'witness': 43} 9.28
+PASS 57 4 27 {'checks': 183, 'angle': 22, 'calls': 178, 'witness': 61, 'proj': 9, 'fail0': 6} None 16.115
+total 57 4 15 27 0 105.913

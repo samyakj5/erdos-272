@@ -1,0 +1,5 @@
+Size 6 core 4 supports 42 completions checked 28 14
+PASS 37 7 reserve, cells, simultaneous, (min, c, p) (2424, 703, 56, (1, 2, 16))
+correction 48 8 10 25 margin -61 saving 75 final 14
+PASS 48 8 reserve, cells, simultaneous, (min, c, p) (4095, 1152, 136, (2, 5, 27))
+PASS 59 9 reserve, cells, simultaneous, (min, c, p) (6380, 1770, 44, (38, 10, 32))

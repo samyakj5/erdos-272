@@ -1,0 +1,25 @@
+PASS 55 0 13 {'checks': 13, 'nominal': 4, 'raw': 3} None 0.004
+PASS 55 0 14 {'checks': 11, 'nominal': 3, 'raw': 3} None 0.005
+PASS 55 0 15 {'checks': 31, 'nominal': 7, 'raw': 9} None 0.015
+PASS 55 0 16 {'checks': 31, 'nominal': 4, 'raw': 12} None 0.022
+PASS 55 0 17 {'checks': 51, 'nominal': 7, 'raw': 19} None 0.034
+PASS 55 0 18 {'checks': 55, 'nominal': 7, 'raw': 21} None 0.039
+PASS 55 0 19 {'checks': 97, 'nominal': 6, 'raw': 43} None 0.082
+part 55 0 20 100 (20, 39, 0, 39) {'checks': 100, 'nominal': 8, 'raw': 41} 0.08
+PASS 55 0 20 {'checks': 103, 'nominal': 8, 'raw': 44} None 0.086
+part 55 0 21 100 (42, 82, 0, 82) {'checks': 100, 'nominal': 4, 'angle': 2, 'raw': 43} 0.17
+PASS 55 0 21 {'checks': 109, 'nominal': 4, 'angle': 2, 'raw': 49} None 0.18
+PASS 55 0 22 {'checks': 83, 'nominal': 3, 'angle': 5, 'raw': 33, 'calls': 1, 'witness': 1} None 0.208
+part 55 0 23 100 (45, 88, 134, 177) {'checks': 100, 'angle': 5, 'calls': 4, 'witness': 4, 'raw': 39} 0.3
+PASS 55 0 23 {'checks': 119, 'angle': 5, 'calls': 4, 'witness': 4, 'raw': 51} None 0.318
+part 55 0 24 100 (0, 45, 91, 181) {'checks': 100, 'nominal': 3, 'angle': 5, 'calls': 2, 'witness': 2, 'raw': 39} 0.25
+PASS 55 0 24 {'checks': 117, 'nominal': 3, 'angle': 5, 'calls': 2, 'witness': 2, 'raw': 49} None 0.261
+part 55 0 25 100 (47, 92, 255, 323) {'checks': 100, 'angle': 11, 'calls': 7, 'witness': 7, 'raw': 30} 0.81
+PASS 55 0 25 {'checks': 145, 'angle': 11, 'calls': 7, 'witness': 7, 'raw': 55} None 0.846
+part 55 0 26 100 (0, 23, 188, 234) {'checks': 100, 'angle': 9, 'calls': 10, 'witness': 10, 'nominal': 1, 'raw': 29} 0.87
+PASS 55 0 26 {'checks': 163, 'angle': 9, 'calls': 10, 'witness': 10, 'nominal': 1, 'raw': 62} None 0.925
+part 55 0 27 100 (143, 166, 71, 141) {'checks': 100, 'angle': 12, 'calls': 11, 'witness': 11, 'raw': 25} 1.21
+PASS 55 0 27 {'checks': 185, 'angle': 13, 'calls': 11, 'witness': 11, 'raw': 69} None 1.287
+part 55 0 28 100 (24, 47, 238, 284) {'checks': 100, 'angle': 10, 'calls': 12, 'witness': 12, 'raw': 26} 0.98
+PASS 55 0 28 {'checks': 167, 'angle': 10, 'calls': 12, 'witness': 12, 'raw': 62} None 1.042
+total 55 0 13 28 0 5.356

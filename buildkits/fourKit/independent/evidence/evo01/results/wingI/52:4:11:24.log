@@ -1,0 +1,22 @@
+PASS 52 4 11 {'checks': 7, 'nominal': 3, 'proj': 1} None 0.002
+PASS 52 4 12 {'checks': 9, 'nominal': 3, 'proj': 2} None 0.003
+PASS 52 4 13 {'checks': 17, 'nominal': 2, 'angle': 1, 'proj': 6} None 0.028
+PASS 52 4 14 {'checks': 29, 'nominal': 5, 'angle': 2, 'proj': 8} None 0.055
+PASS 52 4 15 {'checks': 51, 'nominal': 5, 'angle': 7, 'calls': 8, 'witness': 5, 'proj': 9} None 0.347
+PASS 52 4 16 {'checks': 77, 'nominal': 8, 'angle': 9, 'calls': 31, 'witness': 9, 'proj': 13} None 1.209
+PASS 52 4 17 {'checks': 93, 'nominal': 5, 'calls': 78, 'witness': 22, 'angle': 8, 'proj': 12} None 4.707
+part 52 4 18 100 (42, 54, 55, 82) {'checks': 100, 'angle': 9, 'calls': 124, 'witness': 33, 'proj': 6} 13.59
+PASS 52 4 18 {'checks': 109, 'angle': 9, 'calls': 124, 'witness': 33, 'proj': 13} None 13.599
+part 52 4 19 100 (29, 43, 87, 115) {'checks': 100, 'angle': 8, 'calls': 153, 'witness': 35, 'proj': 5} 29.77
+PASS 52 4 19 {'checks': 111, 'angle': 11, 'calls': 153, 'witness': 35, 'proj': 10} None 29.832
+part 52 4 20 100 (31, 45, 91, 120) {'checks': 100, 'angle': 7, 'calls': 165, 'witness': 36, 'proj': 5} 46.71
+PASS 52 4 20 {'checks': 111, 'angle': 9, 'calls': 170, 'witness': 37, 'proj': 10} None 58.003
+part 52 4 21 100 (79, 93, 47, 69) {'checks': 100, 'angle': 6, 'calls': 206, 'witness': 42} 71.54
+PASS 52 4 21 {'checks': 143, 'angle': 15, 'calls': 231, 'witness': 47, 'proj': 10} None 87.257
+part 52 4 22 100 (64, 95, 0, 95) {'checks': 100, 'angle': 10, 'calls': 195, 'witness': 39} 83.3
+PASS 52 4 22 {'checks': 163, 'angle': 24, 'calls': 235, 'witness': 47, 'proj': 11} None 164.916
+part 52 4 23 100 (98, 113, 49, 72) {'checks': 100, 'calls': 205, 'witness': 41, 'angle': 7} 109.35
+PASS 52 4 23 {'checks': 177, 'calls': 258, 'witness': 51, 'angle': 27, 'fail0': 1, 'proj': 11} None 342.133
+part 52 4 24 100 (99, 114, 49, 97) {'checks': 100, 'angle': 7, 'calls': 205, 'witness': 41} 119.69
+PASS 52 4 24 {'checks': 181, 'angle': 29, 'calls': 262, 'witness': 52, 'fail0': 1, 'proj': 10} None 364.972
+total 52 4 11 24 0 1067.064

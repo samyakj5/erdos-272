@@ -1,0 +1,22 @@
+PASS 37 1 5 {'checks': 7, 'nominal': 3, 'raw': 1} None 0.002
+PASS 37 1 6 {'checks': 9, 'nominal': 3, 'raw': 2} None 0.004
+PASS 37 1 7 {'checks': 19, 'nominal': 5, 'raw': 5} None 0.013
+PASS 37 1 8 {'checks': 35, 'nominal': 5, 'calls': 5, 'witness': 4, 'raw': 9} None 0.094
+PASS 37 1 9 {'checks': 59, 'nominal': 6, 'calls': 18, 'witness': 10, 'raw': 14} None 0.353
+PASS 37 1 10 {'checks': 89, 'nominal': 7, 'calls': 33, 'witness': 18, 'raw': 20} None 0.959
+PASS 37 1 11 {'checks': 95, 'nominal': 7, 'calls': 42, 'witness': 21, 'raw': 17, 'angle': 3} None 1.693
+part 37 1 12 100 (0, 58, 59, 117) {'checks': 100, 'nominal': 3, 'calls': 62, 'witness': 34, 'raw': 8, 'angle': 4} 3.15
+PASS 37 1 12 {'checks': 113, 'nominal': 3, 'calls': 64, 'witness': 35, 'raw': 11, 'angle': 6, 'proj': 2} None 3.299
+part 37 1 13 100 (62, 77, 0, 23) {'checks': 100, 'nominal': 1, 'calls': 86, 'witness': 43, 'raw': 3, 'angle': 2} 4.95
+PASS 37 1 13 {'checks': 131, 'nominal': 1, 'calls': 90, 'witness': 45, 'raw': 13, 'angle': 5, 'proj': 2} None 5.25
+part 37 1 14 100 (97, 128, 48, 95) {'checks': 100, 'calls': 79, 'witness': 44, 'angle': 1, 'raw': 3} 3.74
+PASS 37 1 14 {'checks': 173, 'calls': 115, 'witness': 62, 'angle': 8, 'raw': 15, 'proj': 2} None 7.561
+part 37 1 15 100 (100, 132, 50, 98) {'checks': 100, 'calls': 92, 'witness': 46, 'raw': 2} 5.8
+PASS 37 1 15 {'checks': 173, 'calls': 126, 'witness': 63, 'raw': 11, 'angle': 10, 'proj': 3} None 10.676
+part 37 1 16 100 (119, 135, 0, 25) {'checks': 100, 'calls': 90, 'witness': 45, 'angle': 1, 'raw': 2} 7.37
+PASS 37 1 16 {'checks': 171, 'calls': 116, 'witness': 58, 'angle': 12, 'raw': 13, 'proj': 3} None 13.031
+part 37 1 17 100 (104, 120, 52, 77) {'checks': 100, 'calls': 92, 'witness': 46, 'raw': 2} 8.46
+PASS 37 1 17 {'checks': 181, 'calls': 122, 'witness': 61, 'raw': 11, 'angle': 17, 'proj': 2} None 16.147
+part 37 1 18 100 (122, 138, 78, 103) {'checks': 100, 'calls': 90, 'witness': 45, 'raw': 2} 8.59
+PASS 37 1 18 {'checks': 191, 'calls': 128, 'witness': 64, 'raw': 12, 'angle': 17, 'proj': 3} None 17.263
+total 37 1 5 18 0 76.347

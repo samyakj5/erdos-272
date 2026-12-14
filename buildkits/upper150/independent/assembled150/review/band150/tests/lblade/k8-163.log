@@ -1,0 +1,4 @@
+PASS 163 163 8 8 8 1 444 3.9 {'boxes': 444, 'descent': 233, 'split': 106, 'field': 27, 'farstrip': 62, 'spacing': 1, 'trio': 1, 'bridge': 4, 'private': 5, 'hull': 2, 'tielight': 2, 'breaklight': 1}
+PASS 163 163 8 9 9 1 445 6.79 {'boxes': 445, 'descent': 268, 'split': 88, 'field': 33, 'farstrip': 49, 'spacing': 2, 'private': 2, 'tielight': 2, 'breaklight': 1}
+PASS 163 163 8 10 10 1 591 9.97 {'boxes': 591, 'descent': 340, 'split': 125, 'spacing': 8, 'field': 37, 'farstrip': 53, 'exact': 8, 'trio': 2, 'away': 15, 'tielight': 1, 'private': 1, 'bridge': 1}
+Sweep 163 163 8 10 3 3 0 1480 9.97

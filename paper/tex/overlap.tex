@@ -1,0 +1,177 @@
+\subsection{The cost of an overlap}\label{mid:overlaps}
+This subsection gives the common estimates. The next two subsections
+give the alternatives for sizes five and six, respectively.
+For the moment assume $h=k=K$. We describe a calculation that gives
+several upper bounds on the \emph{same} sum $\beta$ in
+\eqref{eq:midbill}. Write $H(i,w)$ for an upper bound on the sum of
+$b(X)$ over measured crooked members containing a prescribed position
+and meeting a list of at most $w$ other positions, with $i$ additional
+positions forbidden. Take $H(i,0)=0$. Write $J(i,u,v)$ for the analogous
+bound with two disjoint lists of lengths at most $u,v$ which must both
+be met. In particular we can use
+\[
+ J(i,u,v)\le\min\left\{\sum_{j=0}^{u-1}H(i+j,v),
+                              \sum_{j=0}^{v-1}H(i+j,u)\right\}
+\]
+in the sense that the right side is an available bound. For exact list
+sizes Lemma~\ref{lem:crossprojection} gives another choice within
+its stated range when $K=6$ and both traces are progressions.
+This last hypothesis holds for the disjoint parts of two intersecting
+witnesses after their common points have been excluded. It also
+holds for the two disjoint parts used below after splitting a
+common part. In fact the common part is
+itself a progression, and the intersection of two progressions on
+the line is empty or a progression. When a measured crooked member
+is tested against a witness, they must be distinct. In the uses with
+a forbidden point of the witness this is automatic. For an avoiding
+witness at a prescribed root the member contains the root and the
+witness misses it. Bounds for lists of size \emph{at most} a given
+size can always be obtained by maximizing over the possible sizes.
+
+Put $C_j=\sum_{i=0}^{j-1}H(i,K)$. Suppose two witnesses $U,V$ of
+sizes $u,v$ meet in $j$ points, $0<j<\min(u,v)$. Write $I=U\cap V$.
+A bound for the measured crooked sum is
+\[
+                 D(u,v;j)=C_j+J(j,u-j,v-j).
+\]
+Indeed order $I$, use the first position met and take any avoider of
+that position of size at most $K$. Discard from the avoider the
+positions already excluded. Members missing $I$ meet both tails.
+If a third member of size at most $K$ meets $I$ in exactly $a$ points,
+$0<a<j$, we can use
+\begin{equation}\label{eq:properhit}
+ D'(u,v;j,a)=C_a+J(a,j-a,K-a)+J(j,u-j,v-j).
+\end{equation}
+Order the $a$ positions first. Members missing these positions but
+meeting $I$ must meet the remaining part of the third witness.
+The last term is unchanged. These are disjoint categories of rows.
+In particular the exclusions in the middle term apply only to the
+$a$ positions, and a row in the final term need not avoid the third
+witness. The three terms may be bounded by different methods.
+Whenever the actual choices are unknown, take a maximum over them.
+
+\paragraph{An elementary observation.}
+If $s\ge4$ there is a point $x$ of any $s$-set $Y$ such that
+$Y\setminus\{x\}$ is not a progression. Otherwise deletion of
+either endpoint gives two progressions agreeing on $s-2$ consecutive
+terms, hence having the same step. Then $Y$ is itself a progression,
+and deletion of the second term is impossible. If $Y$ is short
+and lies in every short member, an avoider of this $x$ can be taken
+of size $K$ and meets $Y$ in at most $s-2$ points. Another useful
+version applies when the positions of $Y$ are known. Score every
+possible nonempty proper intersection $I$ with an avoiding member.
+If every $x\in Y$ has such an avoider, the largest score can be
+discarded. Choose $x$ in the intersection attaining that score.
+The resulting avoider has a different intersection. Here the
+second largest is taken with multiplicity over distinct $I$, and
+the two rules need not select the same $x$.
+
+\subsection{Short members and split intersections at size five}\label{mid:shortfive}
+In this paragraph $k=h=5$ and $25\le n\le49$. For the short-member
+count let $r\le3$ be the number of available positions among the
+three possible completions of the common pair to a three-term
+progression. Within the resulting $2+r$ positions there is at most
+one pair, at most $r$ triples and at most $\binom r2$ four-sets.
+All other short members have a private position outside these
+$2+r$ positions. Thus the bounds for minimum sizes $2,3,4$ are
+respectively $n+2,n+1,n-2$. In this computation we pay twice the
+appropriate short-member bound, then use the following choices
+for the measured sum.
+\begin{enumerate}
+\item For minimum $s=2,3$ take a smallest member and a five-member
+avoiding $c$. Use $D(s,5;j)$ with $1\le j<s$.
+\item For minimum four and at most five short members the same
+choice gives $D(4,5;j)$, $1\le j\le3$, with short charge at most ten.
+\item For at least six short four-sets use $D(4,4;2)$ if a pair
+meets in two points. Otherwise they all have the same three-set
+$T$ in common. Indeed, starting with $T+x,T+y$, a row missing a
+point of $T$ would contain both $x,y$ and two points of $T$.
+It would force every row into $T\cup\{x,y\}$, which has just five
+four-subsets. An avoider of a point of $T$ has size five and must
+meet $T$, since it cannot contain all the outside labels. Use
+$D'(4,4;3,a)$ with $a=1,2$.
+\item If the minimum is five and two five-members meet in $j=2,3$
+points which another five-member meets in a proper nonempty part,
+use $D'(5,5;j,a)$ for $1\le a<j$ and no short charge.
+\end{enumerate}
+These four alternatives correspond to the maximum in
+\texttt{five/verify.py} at index $13$. Its array entries $1,2,3,4,11$
+are respectively the two smallest sizes, the small four-set family,
+the large four-set family and the last alternative above.
+The complementary five-member calculation is described below.
+
+\subsection{Short members and split intersections at size six}
+\label{mid:split6-table}
+Here $h=k=6$. The following table records the choices actually
+needed. A single number in either of the last two columns is an
+upper bound, and a range means take the maximum. The last column
+specifies $a$ in \eqref{eq:properhit}; a dash uses $D$. The charge
+$2S$ is added separately in this table.
+\[
+\begin{array}{crcrcc}
+\toprule
+\text{Index}&\min |X|& (u,v)& S\le&j&a\\
+\midrule
+20&2&(2,6)& n+7&1&-\\
+30&3&(3,6)& n+6&1,2&-\\
+41&4&(4,6)& 1&1,2&-\\
+42&4&(4,4)\ \text{or}\ (4,5)& n+3&2,3&-\\
+43&4&(4,6)& n-3&1,2&-\\
+51&5&(5,6)& 1&1,2,3&-\\
+52&5&(5,5)& n-2&2,3&-\\
+53&5&(5,5)&6&4&-\\
+54&5&(5,5)&n-4&4&1,2,3\\
+60+j&6&(6,6)&0&2,3,4&1,\ldots,j-1\\
+\bottomrule
+\end{array}
+\]
+For the first two lines use a six-member missing $c$. Indices $41,51$
+have exactly one short member. For index $42$ another short member
+meets a four-member in two or three positions. If there is a second
+short member but this fails, every other short member contains the
+four-set, which is a progression by intersection. This gives index
+$43$. In all three cases $41,43,51$ the elementary observation above
+gives the stated restriction on $j$.
+
+For minimum five with several short members, index $52$ applies
+unless all pairs meet in four positions. If so, take index $53$
+for at most six short members. More than six forces a common
+four-set $T$, by the same argument as for a common three-set at
+size five. A six-member avoiding a point of $T$ must hit $T$,
+since it cannot contain all the outside labels. This gives $54$.
+Finally when the minimum is six and the last line fails, all
+intersections of sizes two through four are unsplit. No restriction
+is imposed here on an intersection of size five.
+
+\paragraph{Combining the first payment with the short count.}
+If every short member contains the first position charged, one may
+include its crooked charge in the first term. In \eqref{eq:staranchors}
+use $B=2$ at index $42$ and $B=3$ at indices $43,52,54$.
+Indeed, at index $43$ the unique four-member is a progression,
+being the intersection of that member with another short member.
+Thus at $43,52,54$ every crooked short member has size five.
+The partner list is a six-member missing this first position.
+For $35\le n\le53$ the calculation in \texttt{six/project487.py}
+rounds $\delta_2(n)$ up to five and, for $n\ge50$, rounds
+$\delta_3(n)$ up to seven.
+
+The payment remaining from the short members is at most $S$ plus the
+number of short progressions, since every crooked member paid at
+least one. A progression of length $s$ through two fixed points
+has at most $\binom s2$ choices, by their indices. Hence in $42,52$
+the remaining charges are at most $n+3+6+10=n+19$ and $n-2+10=n+8$.
+Start with $c$ or $d$, both in the common part. If one bounds the
+remaining terms as a function of the first position, at least one
+of these two choices incurs at most the second largest such bound.
+
+In $43,54$ a common four-term progression has at most two regular
+extensions to size five. Indeed a four-term progression in a
+five-term one has to use consecutive terms. The remaining charges
+are therefore at most $(n-3)+3=n$ and $(n-4)+2=n-2$, respectively.
+Every possible first position in the common part belongs to all
+short members, including the first of the $a$ positions used in $54$.
+In each alternative replace only the first term of $C_j$ or $C_a$.
+The other terms still use minimum size six. One may compare this combined payment with
+the original bound including $2S$ and take the smaller. One may
+not take the smaller of the two first terms and separately the
+smaller of the two remainders.

@@ -1,0 +1,74 @@
+\subsection{Two-sided traces at the distinguished point}
+\label{lg:double}
+
+Assume an ordinary member contains $c$, so that the union of
+ordinary members through $c$ is an interval containing $c$.
+This holds whenever the depth used below is positive.
+The following saving in \eqref{lg:marks-bound} applies before
+division or rounding.
+
+\begin{lemma}\label{lg:double-marks}
+In \eqref{lg:marks-bound} one may replace $tz$ by $2z$.
+\end{lemma}
+
+\begin{proof}
+Translate $c$ to zero.  Let $I$ be the union of the
+ordinary members through zero.  For a crooked member $X$
+through zero let $Y=X\cap I$ and put $e_X=|X\setminus I|$.
+As in Section~\ref{lg:marks}, each arm of $Y$ is a
+progression with endpoint zero.
+
+Suppose $Y$ is crooked.  Both arms are nonempty off zero,
+and their steps differ.  After reflection write
+\[
+ Y=\{0,d,\ldots,ad\}\cup\{-jD:1\le j\le b\},
+ \qquad a,b\ge1,\quad 0<d<D ,
+\]
+where the negative arm consists of the $b$ negative
+multiples of $D$ closest to zero.  A progression in $X$
+spanning $id,0,-jD$, with $1\le i\le a$ and $1\le j\le b$,
+has a term immediately below zero in $I$.  Thus its step
+is a multiple of $D$ and $D\mid id$.  When this divisibility
+fails the pair $\{id,-jD\}$ is private among members through
+zero.  It is uncovered by any ordinary member, since an
+interval containing both terms contains zero.
+The indices $i$ for which divisibility holds are precisely
+the multiples of $D/\gcd(d,D)\ge2$.  There are therefore at least
+\[
+ b\left(a-\left\lfloor\frac{a\gcd(d,D)}{D}\right\rfloor\right)
+ \ \ge\ \frac{ab}{2}
+ \ \ge\ \frac{a+b-1}{2}=\frac{|Y|-2}{2}
+\]
+such pairs.  Consequently twice their number, together
+with the $e_X$ exterior incidences, pays at least $|X|-2$.
+
+For the members with progression trace, use precisely
+the marks of Section~\ref{lg:marks}.  At each exterior
+position the fixed-pair bound after deleting the members
+making marks there still includes the incidences from
+members with crooked trace.  Thus these incidences were
+already paid.  The private uncovered pairs are disjoint
+between members.  They now need at most $2z$ units in total.
+The same correction for members of size below $t+2$ as in
+\eqref{lg:marks-bound} finishes the proof.
+\end{proof}
+
+In particular, for $h>k$ in the first alternative of
+Lemma~\ref{lg:witness}, take $t=k-2$.  Let $P^*_k(v)$ be
+the maximum of the sum defining $P_k(v)$ in
+Section~\ref{lg:low-rays}, omitting division by $t$ and
+the floor.  Take $o<n$ as an upper bound on the number
+of positions outside $J_0$ and let $u>0$ be a lower bound
+on the depth of $c$ from the corresponding end.  The bound
+on the number of members of $\mathcal G$ through $c$ becomes
+\[
+ \left\lfloor\frac{1}{t}
+       \max_{0\le j\le\min\{n-o-1,\lfloor z/u\rfloor\}}
+       \big(P^*_k(o+j)+2(z-uj)\big)\right\rfloor .
+\]
+The monotonicity and truncation arguments for $P_k$
+apply without change.  One may use $u=s-r$ as in
+Section~\ref{lg:low-rays}, or $u=a-r$ in the orientation
+of Section~\ref{lg:nearest}, whenever positive.  This
+bound can be used at each through-$c$ count, with all
+the previous comparisons retained.

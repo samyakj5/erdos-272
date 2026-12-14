@@ -1,0 +1,4 @@
+PASS 207 207 11 11 11 1 8859 6.02 {'boxes': 8859, 'descent': 4609, 'split': 2125, 'rung': 1976, 'sixty': 100, 'field': 39, 'high63': 10}
+PASS 207 207 11 11 11 2 5452 12.12 {'boxes': 5452, 'descent': 2818, 'split': 1317, 'rung': 1261, 'exact': 44, 'field': 12}
+PASS 207 207 11 11 11 3 3705 13.33 {'boxes': 3705, 'descent': 1952, 'split': 876, 'rung': 841, 'exact': 32, 'field': 4}
+Sweep 207 207 11 11 3 3 0 18016 13.33

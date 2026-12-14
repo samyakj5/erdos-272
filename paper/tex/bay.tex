@@ -1,0 +1,433 @@
+\subsection{Two charges for triples inside the ordinary union}
+\label{lg:armprices}
+In the first witness alternative take \(42\le n\le119\),
+\(k\in\{7,8\}\), \(k\le h\le10\), with \(n,k,h\) fixed.
+Let \(\mathcal G\) consist of the crooked members of size at
+least \(k\). Write \(N=|\mathcal G|\) and let \(U\) bound the
+number of these members with \(f(X)=1\). For \(X\in\mathcal G\)
+put \(Y=X\cap J_0\), \(x=|X\setminus J_0|\), \(f=f(X)\), and
+\[
+ b_v=\min\bigl(3,|X|-\max\{|P|:v\in P\subseteq X,\
+                                  P\text{ a progression}\}\bigr),
+ \qquad E_X=\sum_{v\in X\setminus J_0}b_v.
+\]
+Thus \(E_X\ge x\min(3,f)\). Write \(E\) for an upper bound
+on \(\sum_X E_X\).
+
+\paragraph{Interior charges.}
+Call a pair in \(Y\) broken if the closed interval it spans
+cuts \(X\) in a crooked set. A broken pair is uncovered, since
+an ordinary member covering both points would give a progression
+on restriction to this interval. Each unspanned triple \(a<b<c\) of \(Y\) is
+unspanned in \(X\), since its least containing progression lies
+in \(J_0\). Thus it is private, and \(a,c\) is broken.
+Let \(A_X\) count incidences of such triples with their broken
+pairs. Let \(T_X\) count such triples for which at least one
+of \(a,b\) and \(b,c\) is broken, counting each triple once.
+
+Use upper bounds \(w_+,o_+,z_+,a_+\) on the ordinary width,
+exterior size, uncovered count and arm imbalance, respectively.
+For \(w_+\ge2\),
+\[
+ \sum_X A_X\le Q=z_+(w_+-2),\qquad
+ \sum_X T_X\le Q'=
+ \left\lfloor\frac{(D'-2)z_++\lfloor z_+^2/D'\rfloor}{2}\right\rfloor,
+\]
+where
+\[
+ D'=\max\left(2,\left\lfloor\frac{w_+-1+a_+}{2}\right\rfloor,
+                         1+\lfloor\sqrt{z_+}\rfloor\right).
+\]
+The first bound in \texttt{bay.budgets} holds since a fixed
+pair has at most \(w_+-2\) third terms.
+For the second count assign a triple to a broken adjacent pair.
+Number positions from the two ends of \(J_0\) inwards, starting
+at one. A cell \(i,j\) now has at most \(i+j-2\) third terms,
+all outside the pair. For uncovered degrees \(r_i,s_j\) and
+actual area \(z\), the initial segments in rows and columns give
+\[
+ \sum_{(i,j)\ {\rm uncovered}}(i+j-2)
+ =\sum_i\binom{r_i}{2}+\sum_j\binom{s_j}{2}
+ \le \frac{(D'-2)z+z^2/D'}2 .
+\]
+Indeed \(D'\) bounds both strict arm lengths and exceeds
+\(\sqrt z\), so \eqref{lg:ferrers} applies. The expression
+is nondecreasing in \(z\) at fixed \(D'\ge2\), and integrality
+permits the two floors. This is \texttt{marina.tip}. For
+\(w_+<2\) both actual charges vanish and \(Q'\ge0\) suffices.
+We address the possible negative value of \(Q\) below.
+
+\paragraph{A list in two parts.}
+The two closed arms at the pivot are covered separately whenever
+\(J_0\) is nonempty, so \(Y\) is a concatenation of at most two
+progressions, assigning the pivot to just one if necessary.
+For crooked lists of this form of diameter at most \(118\)
+the following pairs give the minima, first at \(f(Y)=1\),
+then at \(f(Y)\ge2\).
+\[
+\begin{array}{c|cc}
+ |Y|&A_X&T_X\\ \hline
+ 5&(8,11)&(3,4)\\
+ 6&(10,20)&(4,8)\\
+ 7&(19,26)&(8,11)\\
+ 8&(25,46)&(11,20)
+\end{array}
+\]
+Here is the finite check, including the exceptions needed later.
+Translate to minimum zero and divide by the gcd of the gaps.
+For length \(m\) take \(l+r=m-2\) with \(l,r\ge0\).
+Use the gap sequence of \(l\) copies of \(d\), one gap \(g\),
+and \(r\) copies of \(d'\). Take positive integers with
+\(ld+g+rd'\le118\), fixing unused steps at one and omitting
+them from the gcd test. Keep gcd one. A single progression
+can also be represented this way. For every possible pair of
+initial terms extend at their gap as long as possible and take
+the largest resulting length to find \(f(Y)\). Test broken
+pairs by a change of successive gap and test each triple for
+a missing point at step \(\gcd(b-a,c-b)\) from \(a\) to \(c\).
+For each charge and length the following table gives the strict
+cutoffs and the counts of distinct normalized crooked lists below
+them, in the same two fringe classes.
+\[
+ \begin{array}{c|c|c|c}
+ \text{charge}&m&\text{cutoffs}&\text{counts}\\ \hline
+ A_X&7&(25,37)&(10,14)\\
+ T_X&7&(10,16)&(4,14)\\
+ T_X&6&(6,9)&(2,4)
+ \end{array}
+\]
+The two enumerations \texttt{arm\_verify.table} and
+\texttt{arm2\_verify.table} check all the minima and compare
+the complete lists with \texttt{arm\_list.DATA} and
+\texttt{arm2\_list.DATA}, respectively.
+
+Both charges persist on enlarging a consecutive window,
+since the terms between any two of its points are unchanged.
+In any crooked list one can take a window of any length from
+three to the full length containing a change of gap.
+If the list has fringe one, so does such a window, since the
+core terms retained are consecutive in the core.
+
+Now let \(Y\) be a concatenation of two progressions as above,
+with \(m=|Y|\ge8\) and \(f(Y)\ge2\).  One can delete an end
+retaining fringe at least two.  Otherwise each end deletion
+leaves a list containing a progression of length at least
+\(m-2\), hence exactly \(m-2\) by the fringe assumption.
+The two progressions meet in at least
+\(m-4>\lceil(m-2)/2\rceil\) terms.
+In each progression some two consecutive terms are common,
+so the smallest common spacing equals both steps.
+If distinct their union is too long.  If identical they form
+the middle \(m-2\) terms.  At least one part has length at least
+three, so its outermost term extends the middle progression
+at the step of the next two terms, again impossible.
+Every remaining window still has at most two parts.
+This proves the lower bounds used for longer lists by reduction
+to the displayed lengths.
+
+\paragraph{Exterior charges.}
+At each exterior position take a minimum avoider as partner
+list. For each member through the position, the clipped
+charge at the pair formed with the first hit is at least
+the charge at the position. At most one position needs
+more than \(k\) partners. Thus \eqref{lg:Ct} permits
+\[
+ E=o_+ C_3(k)+{\bf1}_{o_+>0}\bigl(C_3(h)-C_3(k)\bigr).
+\]
+Alternatively use \(P_v(j)\) from Section~\ref{lg:seven-located}
+at minimum size \(K=k\), threshold three and at most \(j\)
+partners. In zero-based coordinates \texttt{mooring.localprice}
+adds the correction from \texttt{towline.prices} to
+\(j(n-2)-\binom j2\). The correction includes \(-j(k-5)\),
+giving base \(j(n-k+3)-\binom j2\) before the directional
+excesses. Put
+\[
+ S_r(j)=\sum_{v=0}^{r-1}P_v(j),\qquad
+ L_r=\max\bigl(\{0\}\cup\{P_v(h)-P_v(k):0\le v<r\}\bigr).
+\]
+The bound in \texttt{mooring.outertotal} is
+\[
+ E=\max_{0\le l\le\lfloor o_+/2\rfloor}
+       \bigl(S_l(k)+S_{o_+-l}(k)+L_{o_+-l}\bigr).
+\]
+Indeed, the two exterior intervals may be enlarged to total
+length \(o_+\) at nonnegative cost. Reflection gives identical
+prices at equal distances from the ends. The longer side
+therefore suffices for the single increase. The comparison
+in \texttt{mooring.ties} uses this value when \(3o_+\le n\).
+For \(2o_+\le n\), \texttt{safehaven.hinged} takes the
+minimum with the first exterior bound.
+
+For \(k=7\) a short member has size below seven. The routine
+\texttt{blueedge.raw\_alt} refines the bound at every \(o_+\)
+in the following cases, indexed by \(i\).
+\[
+\begin{array}{c|l}
+ i&\text{short members}\\ \hline
+ 1&\text{exactly one}\\
+ 2&\text{two through seven}\\
+ 3&\text{more than seven, including one of size at most five}\\
+ 4,5&\text{more than seven, all of size six}
+\end{array}
+\]
+For each split put \(s=5\) at \(i=3\) and \(s=6\) otherwise.
+Use \(S_l(s)+S_{o_+-l}(s)+L_{o_+-l}\), adding the largest
+\[
+ d=\min\bigl(s-{\bf1}_{o_+<n},\,6-{\bf1}_{i\ge2}\bigr)
+\]
+positive differences \(P_v(7)-P_v(s)\) over both intervals,
+or all of them if fewer. Maximize over the same splits.
+In fact a shortest member \(S\) is a suitable partner list
+outside \(S\), and if \(o_+<n\)
+at least one term of \(S\) meets \(J_0\). With two or more
+short members and \(s=6\), the positions needing more partners
+belong to their common intersection of size at most five.
+For \(s=5\) use \(S\) alone. This proves the formula without
+requiring an ordinary member in the case \(o_+=n\).
+Index zero, with no short member, retains the prior bound.
+
+\paragraph{Exceptional shapes.}
+If \(f=1\), the label outside a core has \(b_v=3\).
+A progression through this label of length at least \(|X|-2\)
+would share at least \(|X|-3>\lceil(|X|-1)/2\rceil\)
+terms with the core, forcing a common step and a regular union.
+Likewise, if the label is internal and \(x=1,2\), then \(Y\)
+is crooked, since it shares \(|X|-x-1\) terms with the core.
+It has \(f(Y)=1\).
+
+If \(f\ge2\) and \(x=1\), then \(Y\) is crooked. When also
+\(f(Y)=1\) and the exterior term has cost two, there are two
+distinct progressions of length \(|X|-2\) in \(X\).
+This also occurs if \(f\ge2,\ x=2\), \(Y\) is regular and
+some exterior term has cost two. In each case one progression
+lies in \(Y\) and the other contains an exterior term.
+For \(|X|\ge8\) the two progressions would share at least
+\(|X|-4\) terms, forcing equal steps as in the end-deletion
+argument. Their union would contradict \(f\ge2\). Thus
+\(|X|=7\) and the two progressions meet in exactly three
+terms, since four would again force equal steps.
+Equal steps would give a union of length at least six,
+so the steps differ. Each divides the spacing of the three
+common terms with quotient at most two. Hence the steps
+have ratio two after ordering, and the three common terms
+occupy the first, middle and last positions of the finer
+progression. Up to translation and positive scaling \(X\)
+is one of the three shapes
+\[
+ D_j=\{0,1,2,3,4\}\cup\{-2j,2-2j,4-2j,6-2j,8-2j\},
+                \qquad j=0,1,2 .
+\]
+
+In each comparison separately, keep the maximum nonnegative
+shortfall per normalized full shape. Apply
+\eqref{lg:shapeaggregate} to these charges, using
+\texttt{fabric2.pack} and \texttt{fabric2.price}. At scale
+\(g\), all actual members of that scale are in one residue
+by intersection. After placing the least start at zero the
+other starts are at most the largest primitive diameter \(u\).
+Hence use width \(\min(2u+1,1+\lfloor(n-1)/g\rfloor)\).
+Choose the first member at start zero in a fixed ordering.
+Exclude earlier choices and retain candidates meeting the
+chosen member in a nonempty progression. Colour these in
+decreasing charge order, using the first class containing
+no compatible member and opening a new class if necessary.
+Add the first charge of each class to the chosen charge,
+since at most one member per class occurs. Maximize over
+first choices including the empty selection. Retaining
+larger bounds from shorter widths is safe.
+
+\paragraph{The incidence comparison.}
+For each column use the basic \(R\) of \texttt{bay.rowprice}
+or the raised \(R\) of \texttt{jetty.lifted}.
+\[
+\begin{array}{c|rrrr}
+ q&37&35&33&32\\
+ p'&37&35&33&30\\
+ R\ \text{basic}&76&75&73&70\\
+ R\ \text{raised}&100&96&96&88
+\end{array}
+\]
+In each case the comparison is
+\[
+                  4qN\le 4Q+p'E+(4q-R)U+F .
+\]
+The target paid by \(4A_X+p'E_X\) is \(4q\) for \(f\ge2\)
+and \(R\) for \(f=1\). Use the following exceptional allowance
+\(F\). With \(x=0\) take the positive shortfall on each listed
+seven-term shape using its computed \(A_X\). The table pays
+in full at larger sizes. For \(f\ge2\) with \(x=1\), the
+payments are at least \(80+2p'\) when \(f(Y)\ge2\), and
+\(40+3p'\) otherwise except on the three shapes \(D_j\).
+With \(x=2\) use \(4p'\), increasing this to \(32+4p'\)
+for crooked \(Y\) and to at least \(5p'\) for regular \(Y\)
+unless a shape \(D_j\) occurs. With \(x\ge3\) use \(6p'\).
+Thus include on \(D_j\) the positive parts of
+\(4q-40-2p'\) and \(4q-4p'\).
+
+For \(f=1\) an exterior label or \(x\ge3\) gives \(3p'\).
+With internal label and \(x=2\) use \(32+2p'\).
+With internal label and \(x=1\) use \(40+p'\) for the basic
+price. Thus \(R\) in that row is
+\(\min(76,40+p',3p',32+2p')\).
+For the raised row, \(R\le\min(3p',32+2p',64+p')\).
+It remains to handle \(x=1\) with internal label and
+\(A_X<16\). Here \(Y\) has length six.
+In \texttt{jetty.endpoints} normalize its five core terms
+to \(0,d,2d,3d,4d\) and its label to \(u\), with
+\(1\le d\le\lfloor118/4\rfloor,\ 4d-118\le u\le118\)
+and \(\gcd(d,u)=1\), excluding the five terms and either
+immediate extension. The five core terms are consecutive
+in the full core. Append \(-d\) or \(5d\), translate to
+minimum zero and include the positive part of
+\(R-4A_X-p'\) on the resulting shape, using the interior
+charge of the six terms. Even when the enumeration admits
+additional extensions, colouring this list bounds every
+actual selection. This completes the calculation of \(F\)
+in \texttt{bay.fees} and \texttt{jetty.also}.
+
+\paragraph{Two exterior anchors.}
+An independent comparison in \texttt{breakwater.broken} is
+\[
+                   20N\le5B_*+2Q+20U .
+\]
+At each exterior pair \(u<v\) of gap \(g\) use the charge
+\(\min(2,f_{uv}(X))\) in Lemma~\ref{lg:fixed}, replacing it
+by four if these are the only exterior terms and \(Y\) is
+a progression. To justify this increase, remove the latter
+members at this pair. In each removed member all terms
+outside the union of its progressions through \(u,v\) are
+private at the pair. Indeed any shared term would lie in
+the progression of intersection through \(u,v\).
+If there are \(z_0\) such private terms altogether, deleting
+them leaves the bound \(n-2-z_0+J_2(g)\) for the remaining
+members. To \(n-2+J_2(g)\) it therefore suffices to add the
+following fees for shortages of private terms below four.
+
+On the same side, say on the left, \(u,v\) are consecutive
+in each removed member. Put \(m=|Y|\) and let \(\delta\)
+be the step of \(Y\).
+For fewer than four private terms at least two of the
+\(m\ge5\) terms must lie on progressions through the pair.
+All such progressions have step \(g\). Thus \(v+g,v+2g\)
+occur in \(Y\) and \(r=g/\delta\) is integral.
+If \(r=1\), the first term must be \(v+g\), making \(X\)
+regular. Otherwise at most \(1+\lfloor(m-1)/r\rfloor\)
+terms are on the grid, giving shortage at most
+\((5-m+\lfloor(m-1)/r\rfloor)_+\).
+This is nonincreasing in \(m\), so at most
+\(\lfloor4/r\rfloor\) by taking \(m=5\).
+At most one such member occurs per \(r\), since two would
+also share \(v+g+\delta\), contradicting the step at the
+consecutive pair. Hence \texttt{breakwater.outer} adds
+\(\sum_{r\mid g,\ 2\le r\le4}\lfloor4/r\rfloor\).
+
+For opposite sides we need only consider a progression
+through the anchors having two or more interior terms,
+since otherwise only the midpoint can be nonprivate.
+Its step is a multiple of the step \(\delta\) of \(Y\),
+so \(G=g/\delta\) is integral. Translating \(u\) to zero and dividing by
+\(\delta\) gives the interior list \(a,\ldots,G-b\),
+with \(a,b\ge1,\ a+b\le G-4,\ \max(a,b)\ge2\).
+In particular \(G\ge7\). Every progression through the
+anchors with an interior term has integral step in these
+coordinates. Its first and last interior terms force step
+at least \(\max(a,b)\). Hence all
+indices \(i\) in the list with \(\gcd(i,G)<\max(a,b)\)
+are private. In \texttt{breakwater.middle} sum the positive
+shortfalls below four from this count over all such \(a,b\).
+In \texttt{breakwater.beyond} sum over \(G\mid g,\ G\ge7\).
+This suffices since \(G,a,b\) determine the member.
+
+In \texttt{breakwater.total} sum these pair prices over
+the exterior pairs. On a side of length \(l\) there are
+\(l-g\) pairs at each \(1\le g<l\). Across sides the gaps
+are \(n-1-i-j\) for \(0\le i<l\), \(0\le j<o_+-l\).
+Maximize over \(0\le l\le\lfloor o_+/2\rfloor\)
+to obtain \(B_*\). Enlargement only adds nonnegative pair
+charges. A member with \(f\ge2\)
+and \(x\ge3\) contributes at least six units to this sum.
+At \(x=2\) it contributes four if \(Y\) is regular,
+and otherwise contributes at least two with \(A_X\ge8\).
+For \(x=1,0\) use \(A_X\ge10,26\) respectively.
+Thus the pair contributions at weight five and the interior
+charges at weight two pay at least twenty for each \(f\ge2\).
+The \(20U\) term covers all remaining members.
+
+If \(w_+<2\), contraction by \eqref{lg:geometry} gives
+\(4z_+\le(w_++1)^2\), hence \(Q\ge-1\) even if the signed
+formula is retained. Here \(J_0\) is empty, so each member
+has at least seven exterior charges and at least twenty-one
+exterior pairs. Even allowing negative terms \(4Q,2Q\),
+we have \(7\cdot30-4>4\cdot37\) and \(5\cdot21-2>20\).
+If \(N=0\) the positive exterior allowances at \(o_+=n\)
+already suffice.
+
+\paragraph{The adjacent-pair comparison.}
+The bound in \texttt{marina.quayside} is
+\[
+                   16N\le Q'+4E+6U+F' .
+\]
+Use targets \(16,10\) for \(f\ge2,f=1\) respectively.
+At \(x=0\) use the listed seven-term shortfalls for \(T_X\).
+At \(x=1,\ f\ge2\), use \(8+8\) for \(f(Y)\ge2\)
+and \(4+12\) otherwise, including a shortage four on
+the three \(D_j\) when the exterior cost drops to two.
+At \(x=1,\ f=1\), an exterior label suffices. For an
+interior label \(T_X+4\) suffices except when \(T_X<6\),
+necessarily on the six-term list. The two qualifying shapes
+are the two orientations of \(\{0,1,2,3,4,6\}\). For each
+five-term progression therein try both immediate extensions,
+retaining only those outside the interval spanned by the list.
+Charge each resulting seven-term shape \(6-T_X\).
+The extensions have charge two, exactly the listed shortfall on the
+two orientations of \(\{0,1,2,3,4,5,7\}\).
+For \(x\ge2,\ f\ge2\) the exterior pays
+at least sixteen. For \(f=1,\ x\ge2\), an exterior label
+or \(x\ge3\) suffices, and in the remaining case \(T_X\ge3\).
+In \texttt{marina.kinks} the resulting maximum shortfalls
+\(1,2,4,5\) occur on \(14,2,1,2\) distinct shapes,
+respectively. Their aggregate gives \(F'\).
+
+\paragraph{Four further comparisons.}
+Let \(F_2\) be the aggregate allowance in \texttt{boathouse.doubles}
+from charging two units on just the shapes \(D_j\).
+At \(k=8\) use \(F_2=0\), since the shapes have size seven.
+Retaining seven-term charges in \(F,F'\) is harmless. Then
+\[
+\begin{aligned}
+  6N&\le Q'+E+3U+F_2,\\
+ 24N&\le3Q'+4E+12U+4F_2,\\
+ 10N&\le Q'+2E+4U+F_2,\\
+ 33N&\le3Q'+7E+14U+\lceil 7F_2/2\rceil .
+\end{aligned}
+\]
+To check all four at once, lower bounds for the pair
+\((T_X,E_X)\) are listed below. In each row take any
+applicable alternative.
+\[
+\begin{array}{c|c|l}
+ f&x& (T_X,E_X)\text{ lower bounds}\\ \hline
+ 1&0&(8,0)\\
+ 1&1,2&(0,3)\ \text{or}\ (4,1)\ \text{or}\ (3,2)\\
+ 1&\ge3&(0,3)\\
+ \ge2&0&(11,0)\\
+ \ge2&1&(8,2)\ \text{or}\ (4,3)\ \text{or on }D_j\ (4,2)\\
+ \ge2&2&(3,4)\ \text{or}\ (0,6)\ \text{or on }D_j\ (0,4)\\
+ \ge2&\ge3&(0,6)
+\end{array}
+\]
+The targets at \(f=1\) are \(3,12,6,19\). At \(f\ge2\)
+the only possible shortages are on \(D_j\), bounded
+respectively by \(2,8,2,7\), as required. The first inequality
+is used in \texttt{boathouse.third} and \texttt{mooring.ties}.
+The next three are used in \texttt{ebbwater.mixedtip}.
+At \(k=7\) with a short member, \texttt{blueedge.newraw}
+also applies all four with the refined exterior bound.
+
+All these comparisons independently bound the measured
+count. Use integer parts after division, and take minima.
+In particular a new upper bound on the one-label count
+under an additional condition can be substituted for \(U\)
+inside that condition. A previous bound valid throughout
+continues to apply there. No regular-grid loss or short-member
+reserve is deducted inside these charges.

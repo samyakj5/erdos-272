@@ -1,0 +1,1753 @@
+\subsection{The size-nine calculations on boards 91 through 149}
+\label{lg:nine-middle}
+For $k=9$ there are six alternatives per board, three each at
+$h=9$ and $h=10$. We first treat the first alternative at
+$h=9$. Measurements begin at size nine. The threshold-ten
+tests below account separately for the nine-members.
+
+\paragraph{More than nine short members at $k=h=9$.}
+Here and in the following short-member tests we are in the first
+alternative, $91\le n\le149$.  Write $m>9$ for the number of
+members of size below nine, $u$ for the crooked ones among them,
+and $s$ for the number requiring payment, omitting ordinary intervals
+of size at least three.  Thus $u\le s\le m$.  All short members
+contain the distinguished pair, and $u\le n-2$ by
+Lemma~\ref{lem:pairs-fixed}.  Write $T$ for the original reserve
+(\texttt{gain}).  This reserves $n-2$ separately for crooked
+members, so $T-s\ge n-2-u$.  Indeed besides a possible pair the
+regular reserve is obtained by maximizing over the pair gap $g$.
+At step $d>1$ dividing $g$ and length $i=3,\ldots,8$, with
+$v=1+\lfloor(n-1)/d\rfloor$, there are at most
+\[
+                    \bigl(\min(i-g/d,v+1-i)\bigr)_+
+\]
+starts.  Summing at each step gives \texttt{bound\_short} by
+splitting at $i=\lfloor(v+1+g/d)/2\rfloor$.  The simultaneous cap
+\texttt{bound\_regular} uses the same sum with $g/d$ replaced by zero.
+
+Let $D_t$ bound the raw clipped cost at $t=1,2,3$, including
+the short crooked members.  Write $W(t)$ for the sum of the
+correction bounds in \eqref{lg:clip} on measured members only.
+For grid parameters $x,y$ it suffices to have
+\[
+       T-s\ge x,\qquad u+t(T-s)\ge y+tx.
+\]
+Indeed every crooked short member costs at least one. If $C$
+counts the measured crooked members, then
+\[
+ t(C-(T-s))\le D_t+W(t)-u-t(T-s)\le D_t+W(t)-y-tx.
+\]
+Thus $C-(T-s)$ is at most
+$\lfloor(D_t-y+W(t))/t\rfloor-x$.  Conversely if that adjusted
+count must exceed $L$ (target plus established regular losses),
+the raw clipped sum must be at least $t(L+1+x)+y-W(t)$.
+This gives the grid threshold with one subtracted for an inclusive
+failure bound.  It does not deduct the reserve twice.
+Always one may use $(x,y)=(0,n-2)$.  If $s-u\le p$ one may use
+\[
+ (x,y)=((T-(n-2)-p)_+,n-2).
+\]
+For positive $x$, this follows from $T-s\ge x$ and
+$u+T-s\ge T-p=n-2+x$.
+If $m\le R$ and $m-u\le p$, use $(T-R,R-p)$, since
+$u+t(T-s)\ge tT-(t-1)m-p$.  This latter formula allows a raw
+bound depending on $m$ to be evaluated at $R$ whenever
+$D_t(m)+(t-1)m$ is nondecreasing on the range in question.
+
+\paragraph{Clipped prices for the split.}
+Use $C_t$ of \eqref{lg:Ct} and put
+\[
+ \begin{aligned}
+ F_t(j)&=j C_t(9)-9\binom j2,\\
+ H_t(j,b;w)&=F_t(b)+(j-b)C_t(w-b)
+                   -(w-b)\left(\binom j2-\binom b2\right),\\
+ M_t(j,r)&=r C_t(r)-r^2(2j+r-1)/2 .
+ \end{aligned}
+\]
+Let $B_t(i,l,j)$ denote $F_t(j)$ plus the cheaper orientation
+of \eqref{lg:tails} for two witnesses of sizes at most $i,l$
+meeting in $P$ of size $j$.  If a further member of size at most
+$w$ meets $P$ in $b$ terms, replace $F_t(j)$ by $H_t(j,b;w)$.
+Use minimum avoiders for these $b$ first hits, then partners
+outside $P$ on the further member.  With both differences of
+size at most $r$, misses cost at most $M_t(j,r)$, including
+when one actual difference is empty and misses are impossible.
+Thus \texttt{third9} uses $w=9,r=9-j$.  All exclusions plus
+padded partners are at most $17$ here.
+
+Unless indicated otherwise, take the single central saving $\rho$
+on a complete bound.  When \texttt{mosaic.bonus} is positive it
+is $n-18-D$, with $D$ the central pair bound.  Removing a central
+partner from a list of length $i$ with $l$ earlier exclusions
+saves at least $n-1-i-l$ before paying $D$, by monotonicity of the
+excess in \eqref{lg:Ct}.  We can achieve $i+l\le9$, giving
+$\rho=n-10-D$.  In fact choose a first hit in the ordinary
+central member $I$ on the shared $b$ terms if possible, and
+otherwise on the remaining $j-b$ terms if these meet $I$.
+In the latter case $I$ meets the further member outside $P$.
+If $I$ misses $P$ it meets both defining differences.  Use
+these central hits first within their respective groups.
+For the ordinary two-witness price use just the common group
+and differences.  The same rule applies with one witness using
+only minimum avoiders.  If the bonus is zero use $\rho=0$.
+
+\paragraph{Sparse short members.}
+The sparse case means a short member of size at most six, or a
+short pair of members with overlap $j=2,\ldots,5$.  The first
+test (\texttt{thin}) takes the maximum of $F_t(6)$ and
+$B_t(8,8,j)$ for these overlaps, with $(x,y)=(0,n-2)$.
+For the former take hits on the small member using minimum
+avoiders, padding to six.  A further split is as follows.
+\begin{enumerate}
+\item A member of size at most six and a minimum avoider of one
+of its points give $B_t(6,9,j)$, $1\le j\le5$.  Otherwise all
+sizes are seven or eight.  Include $B_t(8,8,j)$ for $j=3,4$,
+and include
+\[
+           H_t(j,b;8)+M_t(j,8-j),
+      \qquad 5\le j\le7,\quad 2\le b\le4 .
+\]
+The maximum of these choices is \texttt{lean9}.  In particular
+it covers an overlap of five if a third short member misses
+any term of the intersection, since the distinguished pair lies
+in all three.
+\item If an overlap of five is common to every short member,
+use $B_t(8,8,5)$ with $x=d_5=(T-(n-2)-7)_+$ and $y=n-2$.
+The intersection is a progression.  A progression of size
+seven or eight containing it must use the same step, since
+four doubled steps would already span eight gaps.  There are
+at most three and four starts respectively.
+\item It remains to consider a pair $E,F$ of overlap two.
+If another short pair has intersection $P$ of size $j=6,7$,
+then $|P\cap E|+|P\cap F|\le j+2$, so one gives $2\le b\le4$
+in the first case.  With only overlaps of two, the differences
+outside the distinguished pair are disjoint, each of size
+at least five.  Use $m\le v=\lfloor(n-2)/5\rfloor$.  Retain
+the original \texttt{thin} bound, using $(T-v,0)$ independently
+for the grid necessity and reserving $v$ at price $48$.
+\end{enumerate}
+In \texttt{arch2}, \texttt{arch3}, \texttt{arch4} and
+\texttt{arch10} split the first case again.  If some size is at
+most five use $B_t(5,9,j)$, $1\le j\le4$, as above.
+Otherwise use \texttt{lean9} with $p$ equal to the maximum
+over $g$ of the start sum above for $6\le i\le8$
+(\texttt{regularshort}).  The code checks $T-(n-2)-p\ge0$.
+
+\paragraph{Dense short members.}
+Now short sizes are seven and eight with every overlap at
+least six.  Any two regular ones have the same step since the
+intersection has at least six terms and neither fits five doubled
+steps.  At either length $i$ the starts differ by at most $i-6$
+grid steps, giving at most five regular members in total.  Thus
+$x=d_x=(T-(n-2)-5)_+$, $y=n-2$ suffice.
+\begin{enumerate}
+\item If two meet in $P$ of size six and a third short member
+misses part of $P$, its contact $b$ is four or five, as each
+defining member adds at most two points.  Use
+$H_t(6,b;9)+M_t(6,2)$ (\texttt{split6}).
+\item Otherwise, if there is a six-term intersection $P$, every
+short member contains it.  If a seven-member occurs, pair it with
+a minimum avoider of one of its points, giving $B_t(7,9,j)$
+for $1\le j\le6$.  If any member of size at most nine meets $P$
+partially, one may instead use $H_t(6,b;9)+M_t(6,2)$,
+$1\le b\le5$.  In the remaining case all short extensions have
+two points.  A minimum avoider of a point of $P$ misses $P$ and
+meets all $m>9$ extensions, so some point $x_0$ occurs twice.
+Choose two such extensions $\{x_0,y_1\},\{x_0,y_2\}$, and one
+avoiding $x_0$, possible by the disjoint defining differences.
+Members missing $P$ through $x_0$ hit this last extension.
+Members missing both contain $y_1,y_2$.  This gives
+\[
+              F_t(6)+C_t(2)-12+C_t(1)-7 .
+\]
+If $I$ misses $P$ it supplies both central hits in one of these
+last two groups.  The maximum of the bounds in this item is
+\texttt{overlap6}.
+\item With no overlap six, a seven-member, if present, is
+contained in every short member and is itself a progression,
+by intersection.  Use the seven-member price in the previous
+item.  For the common six-term reserve take six consecutive terms
+of this progression.
+\item Otherwise all sizes are eight and all overlaps seven.
+Fix two members $P\cup\{x_1\},P\cup\{x_2\}$.  A short member
+missing any term of $P$ must take six terms of $P$ and both
+$x_1,x_2$.  It would exclude every new extension of $P$, forcing
+all short members inside a nine-set, with at most nine choices.
+Thus they all extend the same seven-term progression $P$ by
+$m$ distinct labels.  Any member missing $P$ contains every label.
+In particular a minimum avoider of a point of $P$ meets $P$ in
+$b=1,\ldots,6$ terms.  The cost on the members hitting $P$ is
+bounded by
+\[
+             \max_{1\le b\le6} H_t(7,b;9)
+                    \qquad(\texttt{through7}).
+\]
+This expression deletes the whole $M_t(7,2)$ from \texttt{third9}.
+Misses cost at most $C_t(1)-7$ by two prescribed labels.  If $I$
+misses $P$, both labels lie in $I$ and the central saving belongs
+to this last price.  There are at most two regular extensions,
+so use $(T-R,R-2)$ at an upper bound $R$ for $m$.
+\end{enumerate}
+For the preliminary \texttt{many} test take the sparse maximum
+and the following dense prices, deducting $td_x$ from each dense
+choice before the maximum.  Use $B_t(7,9,j)$ for a seven-member,
+$B_t(8,8,6)$ for a six-overlap, and the last item's two prices
+added together otherwise.  Deduct $n-2$ throughout.  One may
+still use $(0,n-2)$ for the common grid necessity.
+Items two and three use $(T-R,R-5)$ for their common six-term
+reserve.  In \texttt{lodge9} item one is called \texttt{overlap6}
+and all other dense items use this same reserve, taking any six
+consecutive terms in item four.  Adding back $td_x+n-2$ to
+\texttt{many} recovers an upper bound on the dense raw cost
+before using this reserve.
+
+\paragraph{The additional split in \texttt{arch10}.}
+In item three all members meet the seven-member $P$.
+Apply \texttt{through7} without misses, by a minimum avoider as
+above.  At most three short members are regular including $P$.
+With $r_6,r_7$ the respective bounds from \texttt{reserve6} and
+\texttt{reserve9}, use $R=\min(r_6,1+r_7)$ and $(T-R,R-3)$.
+The bound $r_7$ here applies just to the eight-member extensions.
+
+In item two set $J=9+2(1+\lfloor(n-1)/6\rfloor)$.  For $m\le J$
+repeat its price with $R=\min(r_6,J)$.  For $m>J$ use $t=2,3$
+without a central saving.  A partial witness of size at most
+nine gives the previous partial price.  Otherwise take an avoider
+of size at most nine missing $P$.  If a singleton extension
+$\{x_0\}$ occurs, all misses of $P$ contain $x_0$ and must hit a
+defining extension avoiding $x_0$.  Otherwise all extensions
+are pairs.  A repeated point outside $P$ gives a seven-term
+progression with $P$ by intersection, so is one of at most two
+adjacent grid points.  At most nine extensions avoid those
+two positions, since their disjoint pairs meet the avoider.
+Some $x_0$ therefore occurs with at least
+$B=\lceil(m-9)/2\rceil$ distinct companions.  Misses through
+$x_0$ are treated as above.  The rest contain all $B$ companions.
+Two have gap at most five, as $B\ge2+\lfloor(n-1)/6\rfloor$.
+The possible steps through this pair form a divisibility chain.
+While more than two rows remain, choose a row whose least
+intersection step with the others is largest.  Every other row
+contains its grid between the two anchors, since that other
+row's least step divides this one.  Thus all intersections with
+the chosen row have precisely that step and their union is a
+progression.  The private positions outside the union suffice
+for the clipped charge.  Remove the row and repeat.  The last
+two rows both pay from their private positions outside their
+intersection.  All private payments avoid $P$, $x_0$ and the
+$B$ companions, so at most $n-7-B$ are needed.  A class with
+just one row from the outset costs at most $t$.  This proves the
+weaker allowance used in
+\[
+         F_t(6)+C_t(2)-12+\max\{t,n-7-B+4t\}.
+\]
+Take the maximum with the partial price.  Each increment of
+$m$ can lower this bound by at most one, so use $R=r_6$ after
+adding $(t-1)m$.  The grid necessity remains valid for all $t$.
+
+At $t=2$ in these extra prices one may use the ordered prices of
+Lemma~\ref{lem:pairs-clipped} at minimum size nine after the first
+hit, since a term of the common progression has been excluded.
+This includes the two difference groups in the partial price,
+whose total for misses is $2C_2(2)-26$ with the new prices.
+Retain the unrestricted first list for six terms.
+For the seven-term estimate \texttt{alt7} use minimum size
+eight on the first list and nine on every later list of hits
+in the common progression.
+In item three the unique seven-member is regular and there
+are no misses. In item four every short member has size eight.
+In either case all short members contain $P$ and hence disappear
+after the first exclusion. In item four add the ordinary miss
+price $C_2(1)-7$ when $I$ misses $P$, and otherwise the
+applicable miss price below. Take this comparison separately
+without the central saving or any further saving on the hits.
+In \texttt{filterpair}, let $K$ denote the minimum size used
+for a list. The routine uses the same
+divisor list and eligible orders as in that lemma.  It takes
+$J+2-V+E_*(P)$ for the excess over $m_0-2$ in the notation of
+the lemma, maximizing over the least allowed $V$ and the
+thresholds $s+I_u$ in range.
+Independently, on the same residual rows use the denominator
+deductions of \eqref{lg:fee} and the downward-closed group
+deduction of the ordered prices with a minimum size.  Indeed the
+residual rows there are unions of their intersections and have
+at least $b_X$ terms outside every anchored progression, precisely
+what the assignment argument needs.  The smaller bound on the
+excess over $m_0-2$ is increased by $K-2-t$ to use base
+$m_0-K+t$.  Retain only positive excesses for the disjoint-step
+recursion.  Even the last padded class has at least $K$ positions.
+
+\paragraph{Private triples for the short reserve at price $48$.}
+For the sparse refinement with all sizes at least six, a crooked
+short member supplies at least six unspanned triples.  At size
+six use Lemma~\ref{lg:denominator} up to longest length four
+and $S(5)=6$ in Lemma~\ref{lg:shift} otherwise.  The seven-member
+bound is eleven as in Section~\ref{lg:dense8}.  At size eight
+one has at least twenty for longest length at most six, using
+Lemma~\ref{lg:denominator} through length five and $2S(6)=20$
+at length six.  The seven-term core case is counted below.
+Thus $48s-6u\le48p+42(n-2)$, giving credit $6(n-2)$.
+
+For an extension of a progression of length $l=6,7$ by a single
+label, count the $\binom l2$ triples through that label.  An
+off-grid label can lose only midpoint pairs, at most three,
+at one of $l-1$ half-grid positions.  For an integral crooked
+extension with $g\ge1$ intervening grid positions only pairs of
+offsets among $g+1,\ldots,g+l$ with gcd greater than $g$ can
+be spanned.  For $g=1,\ldots,l-2$ their counts are respectively
+$(4,2,1,1)$ and $(7,4,2,1,1)$, with zero beyond this range.
+For the seven-term core this gives a total loss at most
+$6\cdot3+2(7+4+2+1+1)=48$.  Hence credit
+$(21(R-p)-48)_+$ for $p=2$ in item four or $p=3$ for the
+seven-member case of \texttt{arch10}.
+
+For the common six terms in items two and three credit at least
+$10(R-5)$, or use the larger of this and $15(R-5)-35$.
+Indeed at rate fifteen the seven-member losses total at most
+$5\cdot3+2(4+2+1+1)=31$.  A crooked eight-member with a
+seven-term core has this core on the same grid as the six terms,
+by at least five common terms.  The core must contain all six,
+since a missing endpoint would extend it to a regular member.
+There are two such cores, and at each only a gap-one label on
+either side can cost one below fifteen.  This adds at most four.
+All credited triples are private by the intersection hypothesis.
+These credits are deducted from the combined allowance $48R$.
+The resulting allowance is nondecreasing in $R$, justifying
+replacement of the actual count by its upper bound.
+
+\paragraph{Reserves for a common progression at size nine.}
+Continue with the dense short-member cases. Write $a$ in this
+paragraph and the following tests for the smaller of the lower
+bounds $A,B$ on the inclusive arms of $J_0$, and $o,z,e$ for the
+three upper bounds of \eqref{lg:geometry}. Let $q$ be the
+guaranteed central radius (\texttt{mid}), and $I$ an actual
+ordinary member in that radius. Omit tests needing $I$ if no
+finite radius is available. For finite $q$ we have $q<a$.
+The length of $I$ can be bounded by
+\[
+ r_* = 2q+1-i,\qquad
+ (q+1)^2-i(i+1)/2>
+ \begin{cases}
+ e,&(A-q)(B-q)>z,\\
+ e+z,&\text{otherwise}.
+ \end{cases}
+\]
+Use the largest qualifying $1\le i\le q+1$, or $i=0$ by
+the original guarantee. Indeed we delete the longest $i$
+diagonals in the square of possible endpoint radii, in which
+all cells are covered under the first test.
+
+Take $P$ of length $j=6$ contained in all the short members,
+or $j=7$ when counting just distinct single-label extensions of
+$P$. Denote the numbers counted by $m_j$. A repeated term
+outside $P$ when $j=6$ must be one of its two adjacent grid
+extensions, since the intersection is a progression of length
+seven. If $l$ of those positions are available, at most
+$2^l-1$ members use only them outside $P$, and every other
+member uses a distinct further position. Thus
+$m_6\le n-5$, and of course $m_7\le n-7$.
+
+In the union of ordinary intervals through a fixed consecutive
+pair in $P$, all extra positions are confined to the list in
+the paragraph on labels in ordinary intervals in
+Section~\ref{lg:dense8}. Indeed the step of the trace divides
+the step of $P$ with quotient at most three. With two extras
+the possibilities are two full steps at either end, the
+midpoint of the chosen pair and the two neighboring half-steps,
+and the two trisection points. Removing the two adjacent full
+extensions leaves at most seven distinct private candidates.
+With one extra only the two adjacent extensions and a midpoint
+are possible. Thus if the union omits $w$ board positions,
+\[
+             m_j\le w+c_j,\qquad (c_6,c_7)=(10,3).
+\]
+For $j=6$ this includes three members using no private candidate.
+
+Suppose $5(n-o)\ge3(n-1)$, $3a>2o$ and $2(a-q)>o$.
+If two terms are on one closed side of the pivot in $J_0$,
+use the interval reaching that end, so $w\le n-a$. Otherwise
+at most two terms are in $J_0$. All exterior terms are on
+one end, since $|J_0|$ is at least three steps. If two were
+inside, at least four successive exterior terms would give
+step $d\le(o-1)/3$, placing both interior terms within the
+first $2d$ positions, strictly before the pivot from that end.
+Thus at most one is inside, and $4d\le o-1$. Even adjacent
+extensions reach at most $2d$ positions into $J_0$, missing
+the central radius. Each member needs a private hit in $I$.
+This proves the additional bound
+$\max(n-a+c_j,2q+1)$.
+
+For the narrower test put
+\[
+ D_j=\left\lfloor\frac{n-1}{j-1}\right\rfloor,\quad
+ b_j=\left\lfloor\frac{n-a-q}{j-1}\right\rfloor,\quad
+ U=a-q,\quad V=a-D_j.
+\]
+Require $a>\max(q+b_j,D_j,q)$ and $UV>z$. If a term lies
+within radius $q$, take a neighbor toward the pivot if possible,
+taking either neighbor at the pivot. If the step starts at,
+reaches or crosses the pivot, the radii are at most $q,D_j$
+respectively. If an inward step remains on the same strict side,
+both radii are at most $q$. If there is no inward neighbor,
+the term is an endpoint at radius $i\le q$ and its neighbor
+lies on the same side at radius at most
+\[
+             i+\lfloor(n-a-i)/(j-1)\rfloor\le q+b_j.
+\]
+In the latter two cases the loss within $J_0$ is at most
+$\lfloor z/(a-q-b_j)\rfloor$ by the one-sided estimate.
+By \eqref{lg:low-vis} the omitted width
+is at most $o+L_j$, where
+\[
+ L_j=\max\left(U+V-\lceil2\sqrt{UV-z}\rceil,
+                   \left\lfloor\frac z{a-q-b_j}\right\rfloor\right).
+\]
+The radical also bounds the first branch of that formula by
+squaring. In \texttt{reserve9} one may instead enlarge $b_7$
+to $\lfloor(n-a)/6\rfloor$ in both test and bound, and use
+$\lfloor z/U\rfloor+\lfloor z/V\rfloor$ for the radical
+term by counting the two strips separately.
+For $j=7$ a miss of the central radius forces all labels into
+$I$. In particular the code may use
+$m_7\le\max(r_*,o+L_7+3)$ or replace $r_*$ by $2q+1$.
+
+For $j=6$ when $P$ misses the radius, $m_6\le2q+1$ unless
+there is an adjacent extension in that radius. Then it is
+unique. Reflect and write this point as offset $x\in[-q,q]$
+from the pivot with $P$ at $x+d,\ldots,x+6d$, $x+d>q$.
+In particular $6d\le n-a-x$. The pair $x,x+d$ gives loss
+at most $L_6$ by the same two tests. When $6(q+1)>n-a$
+we have $x>0$ and can use just
+$\lfloor z/(a-q-b_7)\rfloor$. Denote the applicable loss by
+$L'$. At most $o+L'+4$ members contain $x$, using the
+seven-term count and allowing the seven-term set itself.
+Those missing $x$ take private central hits. Since
+$3(x+2d)\le n-a+2x\le n-a+2q$, the second term of $P$ is
+in $J_0$ if $q+\lfloor(n-a-q)/3\rfloor<a$. In this case a
+central hit on the right including the pivot is seen with
+the first two terms. Step $d$ would force $x$,
+and refining in thirds uses both extras between the terms.
+Only $x+d/2$ is possible. Thus at most $q+1$ members miss
+$x$, otherwise allow $2q+1$. This proves \texttt{reserve6}
+by taking the maximum over these cases and intersecting with
+the earlier bounds. The common six-term bound in
+\texttt{lodge9} uses just the earlier tests.
+
+\paragraph{Cost of missing a common seven-term progression.}
+Consider now $m>9$ distinct extensions, all of size eight.
+All misses of $P$ contain every label. The ordinary allowance
+is $C_t(1)-7$, with the saving $\rho$ here if $I$ misses
+$P$, and on the earlier hits if $I$ meets $P$.
+
+First suppose $I$ meets $P$. When there are at least two
+misses, each contains the entire progression $K$ spanning the
+labels with step $g$ equal to the gcd of their differences.
+Indeed every pairwise intersection contains $K$. If $g\le5$,
+anchor at two consecutive terms of $K$. All intersection
+steps through this pair form a divisibility chain. Apply the
+removal argument of the additional split in \texttt{arch10}
+above, paying the final two rows from their disjoint differences.
+No payment uses $K$ or $P$ and no paid position is reused.
+Hence a bound, allowing also a single miss, is
+\[
+                        \max(t,n-7-m).
+\]
+This implies the weaker versions adding $2t$, $4t$ or
+$(4t-9)_+$ to $n-7-m$ as in \texttt{common}, taking a maximum
+with $t$ as needed. In particular $g\le5$ above
+$1+\lfloor(n-1)/6\rfloor$, and $g\le3$ above
+$1+\lfloor(n-1)/4\rfloor$.
+
+With $L=L_7$ available from the pair through $P$, at most
+three labels are in its visible union. For $g\ge l$ the two
+end strips of total width at most $o+L$ give
+\[
+               m\le 3+\lfloor(o+L+2l-2)/l\rfloor .
+\]
+Use $l=6,4,2$. Above the last bound $K$ is an ordinary
+interval. If also $m>o+2$, at least three labels are in
+$J_0$, so the hull contains adjacent positions on a common
+closed side in $J_0$. The ordinary member reaching that end
+has length at least $a$. Its trace in any miss is an interval,
+as it contains the adjacent pair. Join this trace to $K$
+and extend maximally at step one within the miss. Positions
+of that miss outside this section are private among misses,
+since every pairwise intersection is an interval. They avoid
+the ordinary member as well as $K$. At least $m-L-3$ labels
+are outside $J_0$, giving the further bound
+$\max(t,n-a-m+L+3)$.
+
+Let $r$ be the short ceiling, and set
+$H=\min(r,\max(r_*,o+2,3+\lfloor(o+L+2)/2\rfloor))$ when
+$L$ is available, $H=r$ otherwise. The last improvement applies
+above $H$. For $m\le H$ put
+$D=\lfloor(n-1)/9\rfloor$, $w=\min(a-2D,49-o)$.
+If $6\le g\le D\le29$ and $w>0$, two consecutive terms of
+$K$ lie on a common closed side in $J_0$ at inclusive depth
+at least $w$ from that end. For a span crossing the pivot,
+take two nearest terms on the side with more terms. Otherwise
+take the nearest two, with at least eight more steps beyond,
+a distance at least $48$. By Lemma~\ref{lg:low-antichain}
+and \eqref{lg:low-vis} the cost is at most
+$2(o+\lfloor z/w\rfloor)$ since every divisor order through
+$29$ has width at most two. If this is at most $n-7-H$
+the small-gap cost above is therefore valid even without
+the gap condition. This explains the reduction of
+\texttt{top} to nine. The tests with finite radius unmet
+may always use the ordinary allowance instead.
+
+\paragraph{When the central interval misses the seven terms.}
+Here $m\le r_*$ and the code may test $m$ individually above
+\texttt{top}. In radius $i\le q$ at least
+$s=m-2(q-i)$ labels remain. If $s\ge3$ and
+$i<6(\lceil s/2\rceil-1)$, two on one closed side have gap
+at most five. The cost on misses is at most
+$o+\lfloor z/(a-i)\rfloor$ by Lemma~\ref{lg:low-antichain}.
+Take the minimum with $C_t(1)-7-\rho$, with no further saving.
+
+If $m>q+1$, $5(n-o)\ge3(n-1)$ and $3a>2o$, two terms of
+$P$ cannot lie on one closed side in $J_0$. Otherwise the
+extreme member there sees two consecutive terms and all
+labels on that side. Of the three possible labels at most
+one can lie in $I$ disjoint from $P$, and at most $q$ are
+on the opposite side. The earlier exterior argument gives
+at least six exterior terms at one end. Thus $o\ge6$ and
+all seven lie in the first $O=o+\lfloor(o-1)/5\rfloor$
+positions after reflection. The preceding visible-pair bound
+loses another six, since paid positions avoid $P$. Every
+regular member of length $9\le i<m$ hits $P$, so at step
+$d\ge2$ at most $1+\lfloor(O-1)/d\rfloor$ starts occur
+in the common residue. This gives the initial deficits
+of \texttt{outer}.
+
+For an additional rejection put $f=\lfloor z/(a-q)\rfloor$,
+$v=o+f$, and trim $f$ positions from each end of $J_0$.
+Each label is seen with every remaining position, since
+$(a-q)(f+1)>z$. Thus two terms of $P$ cannot lie on one
+closed side of the trimmed interval, since then every label
+would be seen with a fixed consecutive pair. If
+$2(n-o-2f)\ge n-1$ and $2(a-f)>v$, the trimmed interval
+has at least three steps of $P$ in length. All exterior
+terms relative to it are therefore on one end. Two inside
+would force five outside, step at most $(v-1)/4$ and both
+inside terms strictly before the pivot from that end.
+Hence $v\ge6$ and all terms have radius at least
+$c=a-f-\lfloor(v-1)/5\rfloor$. In the square of endpoint
+radii below $c$, all intervals miss $P$. The two radii needed
+to contain the labels sum to at least $m-1$, so truncated at
+$c$ their sum is at least $s=\min(c,m-1)$. At least
+$cs-\lfloor s^2/4\rfloor$ cells omit a label. Each is covered
+since one radius is below $q$ and the other below $c\le a-f$.
+They are all absent, so reject if this number exceeds $e$.
+
+These tests explain the grouping of \texttt{common}. Below
+or at \texttt{top} retain the ordinary price. Above it, handle
+the disjoint case individually through $r_*$ or include it in
+the ordinary price by raising the threshold to at least $r_*$.
+When $I$ meets $P$, subdivide using the gap and $H$ tests,
+raising $H$ to the initial threshold if needed. The cases
+without a guaranteed $I$ retain a separate ordinary price.
+Each improved miss bound decreases by at most one per additional
+label, so the grouped upper endpoint applies to the adjusted
+cost for $t\ge2$. The grid necessity still uses all three $t$.
+
+\paragraph{Two contacts with the seven terms.}
+For the additional \texttt{gain7} calculation assume $I$ meets
+$P$, $t=2$ and $\rho>0$. Write $C=C_2$. All members of size
+at most nine hit $P$, and their traces are progressions, by
+intersecting with a short extension whose label they omit.
+For radii $i,j<a$ with $(a-i)(a-j)>z$, write $D(i,j)$ for
+the pair bound using \eqref{lg:low-vis} with depths
+$a-i,a-j$ and the smaller of \eqref{lg:low-inflate} and its
+preceding bound at gap at most $\min(n-1,i+j)$.
+
+Take $r=\max(D_7,q+b_7,q)$ and an integer
+$\max(r,6)\le b<a$ with
+$(a-b)(a-r)>z$, $(a-5)^2>z$ and $6(b+1)-9>e$.
+Three alternative savings beyond $\rho$ on \texttt{through7}
+are
+\[
+\begin{aligned}
+ G_1&=H_2(7,1;9)-\max_{2\le l\le5} H_2(7,l;9),\\
+ G_2&=C(8)-C(7)-2-D(b,r),\\
+ G_3&=C(8)-C(7)-D(q,q+\lfloor(n-a-q)/3\rfloor).
+\end{aligned}
+\]
+Set $G_3=0$ if its visibility test fails.
+A witness with two to five contacts gives $G_1$. Otherwise
+a minimum avoider of an interior term has a single contact,
+since six terms omit an endpoint. Among single-contact
+witnesses of size at most nine choose one whose contact is
+outside $I$ or which has another term within radius $b$, if
+possible. Otherwise take any singleton-contact witness of
+size at most nine.
+Write $Z$ for the chosen member and $x$ for its contact.
+It has size nine.
+At first hit $x$ use an avoider of $x$ with nine partners
+allowed. For later hits use the eight terms of $Z$ off $P$.
+Separating a partner from a list of length $i$ after $l$
+exclusions saves $C(i)-C(i-1)-l$ before paying for that pair,
+by applying the ordered bound to the remaining list.
+
+If $x\notin I$, take as second and third hits a term in
+$P\cap I$ and its chosen neighbor of radius at most $r$
+from the reserve proof. A partner in $Z\cap I$ for both
+gives $\rho$ and $G_2$. If the chosen neighbor is $x$ itself,
+take just the second hit with its central partner as above,
+and at $x$ use a point of $I$ in its avoider. This gives the
+same combined saving since
+\[
+ C(9)-C(8)+C(8)-C(7)-1
+ \ge (n-10)+C(8)-C(7)-2 .
+\]
+If $x\in I$ and $Z$ has another
+point in radius $b$, get $\rho$ at $x$ and then use that
+other point at the chosen neighbor of $x$, giving at least
+$G_2$. Otherwise every singleton-contact witness meets $P$
+in $I$ and has no other term in radius $b$.
+
+A minimum avoider of $x$ can now meet $P$ in six points
+only when $x$ is an endpoint. The next two terms are at radius
+at most $q+\lfloor(n-a-q)/3\rfloor$ by the same six-step
+calculation as before. At $x$ take one partner in $I$ for
+$\rho$, and then one of those two terms different from that
+partner for $G_3$. In the remaining case the avoider has one
+contact $y\ne x$. Every actual ordinary member in the square
+of radii at most $b$ contains both contacts. If the two radii
+required to include them are $s,v$, the $(s+v)(b+1)-sv$
+cells omitting one are covered, since one radius is below
+$q$ and the other at most $b$. Their number is at most $e$.
+Thus $s+v\le5$, as a sum of six already forces at least
+$6(b+1)-9$ cells. The gap is at most five, so at $x$ use
+partner $y$ for an additional saving of at least
+\[
+ G_4=C(9)-C(8)-\rho-
+       \left(o+2(a-5)-\left\lceil2\sqrt{(a-5)^2-z}\right\rceil\right)
+\]
+by Lemma~\ref{lg:low-antichain}. This proves the positive
+part of the minimum of the four savings.
+
+If $b\ge5+\lfloor(n-1)/8\rfloor$, use also the split in
+\texttt{strong7}. Outside the last case omit $G_4$ from the
+minimum. In the last case the step of $P$ is at most five.
+Each singleton-contact witness has contact at radius at most
+five by the same square argument with a witness of different
+contact. No regular nine-member can be such a witness, since
+its neighbor would be in radius $b$. A regular nine-member
+meeting $P$ in six or seven points has the same step as $P$,
+as five doubled steps do not fit. Hence at every step at least
+six the entire nine-member allowance is unused. Here apply
+the original gain with those initial deficits.
+
+
+\paragraph{Intersections at $k=h=9$ in the first alternative.}
+\label{lg:intersections-nine}
+Suppose $91\le n\le149$ and there are at most nine short members.
+A $j$-intersection is the common part of two distinct $9$-members
+meeting in $j$ points.  Call it indivisible if every member of
+size at most nine contains it or misses it.  Distinct indivisible
+intersections are disjoint, by applying this condition to both
+defining pairs.  For $1\le t\le3$ use \eqref{lg:Ct}.  Besides
+the doubly listed allowance one may use the trial prices there
+or the disjoint-step recursion at the end of
+Section~\ref{lg:reps}, using as item value the positive part
+of \eqref{lg:fee} after the downward-closed deduction there.
+The base is still $n-2$ before exclusions.  In each estimate
+use the same allowance throughout its partner lists.
+\begin{itemize}
+\item Use the ordinary two-witness bound for a $j$-intersection,
+or \eqref{lg:part150} for one met partially, taking all
+$1\le b<j$ in the latter bound.
+\item For a $u$-intersection and a $v$-intersection meeting in $j$
+points write $D_t(u,v,j)$ for the two-witness bound on members
+meeting both, plus the two costs for missing either intersection,
+as in Section~\ref{lg:ten150}.  Here each defining member has
+size nine and a miss of the first intersection costs
+$(9-u)C_t(9-u)-(9-u)^2(u+8)/2$.
+\end{itemize}
+In these estimates the central saving applies once.  In the last
+case, if the central interval misses either intersection it hits
+both corresponding differences, and otherwise the two-witness
+argument applies.  The partner limit plus the number of
+preceding exclusions at the selected first hit is at most nine.
+Take a central hit first within its group, as in
+Section~\ref{lg:rank150} for a partial intersection.
+
+The first group consists of a $4$- or $5$-intersection,
+a partially met $3$-, $6$- or
+$7$-intersection, or a pair priced by
+\[
+ D_t(u,v,0)\quad (u=6,7,\ v=6,7,8),\qquad
+ D_t(8,8,j)\quad(1\le j\le3).
+\]
+Use their maximum if any occurs.  For the complementary case write
+\[
+ B=\left\lfloor\frac{224n}{225-n}\right\rfloor,\qquad
+ r_0=\sum_{d\ge2}\min\{2,(b_d(n)-8)_+\}.
+\]
+The following $M,R$ bound all $9$-members and regular $9$-members
+of nonunit step, respectively.
+\[
+\begin{array}{c|c|c}
+\text{case, in order}&M&R\\ \hline
+7\text{-intersection}&n+1+4\lfloor(n-9)/7\rfloor&r_0+3\\
+6\text{- or }3\text{-intersection}&
+ \max\{n+2+9\lfloor(n-8)/7\rfloor,n+B\}&r_0+4\\
+\text{no partial intersection}&73&r_0\\
+\text{partial intersection}&n+B&r_0+3
+\end{array}
+\]
+Use ordinary two-witness costs at the indicated overlaps in the
+first two lines and \eqref{lg:part150} with $2\le j\le8$ in the
+last.  The general bound is also available in every line.
+
+Indeed for an intersection $P$ of size $p=7$ or $6$, every
+$9$-member contains $P$ or misses it.  At most $n-2$ crooked
+members contain it, and at most $10-p$ regular ones since they
+must have its step.  The others hit both defining extensions.
+For each of the $(9-p)^2$ choices of two hits, these members
+are disjoint off those hits.  A larger intersection of size at
+least six would be disjoint from $P$, sizes four and five are
+excluded, and a triple would be met partially by a defining
+member.  This gives $(9-p)^2\lfloor(n-p-2)/7\rfloor$ further
+members.  Outside $P$ any two $9$-members meet in at most three
+points, so at each step there are at most two regular starts.
+
+Otherwise the overlaps have sizes $1,2,3,8$.  Equality or overlap
+eight is transitive by the exclusion of seven.  Chosen
+$8$-intersections of different classes are disjoint since they
+overlap in at most three points and overlaps one through three
+are excluded.  Thus the class argument of Section~\ref{lg:rank150}
+gives at most three nonsingleton classes and at most $n$ members
+beyond one representative per class.  The regular bound $r_0+3$
+also holds, since starts from distinct classes at a fixed step
+are six to eight steps apart.
+
+For $b$ representatives let $A$ be their incidence matrix and
+let $s$ count the distinct $3$-intersections.  For each such
+triple $P$ its columns coincide, say with $v_P$.  The representatives
+through it are disjoint off it and hit a member of size at most
+nine avoiding a point of $P$, hence missing all of $P$.
+Thus $\sum_P\|v_P\|^2\le9s$.  The matrix
+\[
+ T=2AA^{\mathsf T}-3J-2\sum_P v_Pv_P^{\mathsf T}
+\]
+has rank at most $n-2s$ by the constant row sums and disjoint
+triples.  Its off-diagonal entries are $\pm1$, and its diagonal
+entries lie between $9$ and $15$.  Consequently
+\[
+ 225b^2-540bs\le(\operatorname{tr}T)^2
+       \le(n-2s)(b^2+224b).
+\]
+The first inequality follows by expanding the square and dropping
+its nonnegative quadratic correction.  For $b\ge46$ we have
+$2s(b^2+224b)\ge540bs$, giving $225b^2\le n(b^2+224b)$.
+For $b\le45$ use $B\ge45$ at $n\ge91$. Thus $b\le B$ throughout.
+Without a triple the last two lines of the table and the
+large-step one-label restriction follow directly from
+Section~\ref{lg:rank150}.  In particular without partial
+intersections each point lies in at most nine $9$-members by
+the disjoint traces on its avoider, giving $1+9\cdot8=73$.
+Throughout use the dependent-count rule of that section with
+$R$ reduced to the minimum of $R,M$ and the nonunit allowance.
+
+\paragraph{A further division of the first group.}
+When one of the initial configurations occurs, one may
+separately take the maximum for a partially met $4$-, $5$- or
+$6$-intersection or for
+\[
+ D_t(7,7,j)\quad(0\le j\le5),\qquad
+ D_t(8,8,j)\quad(1\le j\le6).
+\]
+The same maximum covers $D_t(7,8,j)$ for $1\le j\le5$.
+Here are details of this last comparison.  Put $q=n-2$ and
+$\delta=\max_g J_t(g)$.  In \eqref{lg:fee} each divisor $i>1$
+costs at most $\max\{3,6\omega(i)-\varphi(i)\}$, by charging
+each edge $a\to a\ell=i$ to its upper endpoint, with $\omega$
+counting distinct prime factors.  For $i<149$ this is at most
+six except at $6,10,12,30$, whose excesses total twelve.
+Indeed four prime factors are impossible, and with three the
+totient is at least twelve except at $30$.  There are at most
+$2\lfloor\sqrt{148}\rfloor-1=23$ divisors besides one.
+Thus $\delta\le150\le2q-23$.  All three allowances
+$\mathcal J_t$ are nondecreasing through length nine, and their
+increments through length four are at most $\delta$. Indeed
+each trial price leaves every scaled adjusted fee at most
+the scaled $\delta$. Taking floors and minima preserves these
+integer increment bounds. In \texttt{toll.py} the trials
+apply through $\lfloor 2n/25\rfloor\ge7$, after which
+returning to the doubly listed allowance preserves monotonicity
+since it was included in the minimum.
+For disjoint steps delete one item from a maximizing selection
+when the last slot is needed.
+In the mixed estimate order the first hits in the smaller
+difference first.  For $j\le3$, putting $a=8-j$, subtraction
+from $D_t(8,8,j)$ leaves at least
+\[
+ C_t(a)-7a+C_t(1)-2C_t(2)+22
+ \ \ge\ 2q-21-\delta .
+\]
+Here $\mathcal J_t(a)\ge\mathcal J_t(2)$ and
+$\mathcal J_t(2)-\mathcal J_t(1)\le\delta$.
+For $j=4,5$ subtraction from $D_t(8,8,6)$ leaves at least
+\[
+ \begin{aligned}
+  2C_t(9)-3C_t(4)+C_t(1)-25&\ge 7q-79-3\delta,\\
+  C_t(9)-2C_t(3)+C_t(1)-16&\ge 4q-46-2\delta,
+ \end{aligned}
+\]
+respectively, by \eqref{lg:Ct}. Here we used
+$\mathcal J_t(9)\ge\mathcal J_t(i)$ and
+$\mathcal J_t(i)-\mathcal J_t(1)\le(i-1)\delta$ for $i=4,3$.
+All three lower bounds are nonnegative.
+
+In the absence of these further configurations retain the initial
+witness cost.  The $4$-, $5$- and $6$-intersections are indivisible.
+All $7$-intersections, if present, have a common step and residue
+and at most two consecutive starts, since they share at least six
+terms pairwise.  The $8$-intersections split into disjoint groups
+with at most two consecutive starts per group, since two distinct
+ones overlap in zero or seven terms.  For each group choose one
+intersection and two defining members.  There are at most three
+groups by the two-label count of Section~\ref{lg:rank150}.
+
+For crooked $9$-members of fringe at most $i=1,2$, put $l=9-i$.
+An upper bound is
+\[
+ S_l=\sum_{\substack{d\ge1,\ 1\le a\le d\\
+                  b=1+\lfloor(n-a)/d\rfloor\ge l}}
+         \left\lfloor\frac{b-3}{l-3}\right\rfloor
+      +\lfloor n/4\rfloor+i(n-2)+22 .
+\]
+First set aside members containing a $7$- or $8$-intersection.
+At most $n-2$ contain any of the former by their common pair.
+For $i=1$ their eight-term cores contain those intersections,
+since agreement in six terms forces the same grid and a missing
+seventh term would extend the core.  This gives at most four
+possible cores and hence at most four members whose core is
+unrepeated.  A repeated core is an $8$-intersection.  If every
+$8$-intersection has at most nine extensions there are at most
+$3\cdot2\cdot9$ corresponding members.  Otherwise every
+$9$-member hits a core with more than nine extensions, so the
+defining labels in each other group lie in that core.  There
+can be at most one other group, since labels chosen unequal
+in two such groups give disjoint members.  The large group
+contributes at most $n-2$ crooked members by a common pair,
+and the other contributes at most $2\cdot9$.  These bounds
+give the stated allowance $i(n-2)+22$ in either case.
+
+Among the rest, a shared consecutive four-term window of two
+cores gives an indivisible intersection of size four through six.
+It has the window's step, since a finer step requires at least
+seven terms.  It lies in both cores by maximality.  At most two
+cores can contain it on that grid, since each extends it on at
+least one side and a shared extension gives a strictly larger
+intersecting indivisible set or an excluded overlap.  For each
+such intersection discard one of the two members, costing at
+most $\lfloor n/4\rfloor$ in total.  Disjoint window lists on
+each grid give the sum in $S_l$.  Use
+$\min\{W_i(9),W_i(10)+S_{9-i}\}$ for the near count.
+
+\paragraph{The regular bound in this further division.}
+In the same case one may use $R=r_0+2$.  On each nonunit step
+normalize the starts of regular $9$-members to a subset of
+$\{0,\ldots,8\}$ beginning at zero.  A pair at distance three
+through five must be the extreme pair, since its indivisible
+intersection meets every member at this step.  Call a pair at
+distance $i=1,2$ a shift of type $i$.  The smaller starts of
+shifts of each type differ by at most one, by their overlapping
+$8$- or $7$-intersections.  Any three starts require a shift.
+The only lists of four or more are
+$(0,1,2,8)$ and $(0,6,7,8)$.  Indeed for four starts the outer
+gaps are one, two or at least six.  A gap of at least six gives
+the displayed lists.  Two small outer gaps cannot be equal by
+the shift restriction. For outer gaps one and two, reflect
+if necessary to write the four starts as $0,1,1+x,3+x$
+with $1\le x\le5$. For $x=1,2$ there are two shifts of
+type two starting two apart. For $3\le x\le5$ the middle
+gap gives a prohibited nonextreme pair. Thus neither case
+is possible. Every four-element sublist therefore spans eight.
+
+There is at most one type-two step.  For two type-one steps
+$d<e$ normalize the first common part to
+$P=\{d,\ldots,8d\}$ in steps of $d$, with labels $0,9d$.
+The second common part $Q$ is disjoint from $P$ and its
+labels are $9e$ apart.  One label lies outside $[0,9d]$, so
+its member forces $0,9d\in Q$.  A third type-one step is
+therefore impossible.  Four starts at $d$ would force $Q$ to
+contain endpoints for two consecutive shifts, including a
+point of $P$.  At $e$ every member contains $0,9d$ since the
+$e$-grid has no point in $P$, also excluding four starts.
+
+Finally suppose a type-two shift occurs at a third step $f$.
+Its seven common points miss $P,Q$ by the mixed restriction
+and the different steps.  Each of its two exterior pairs must
+hit $P$, else it contains $0,9d$, forcing $f=9d$ and leaving
+the opposite pair outside $[0,9d]$.  Thus $8f\le7d$.
+Each pair also hits $Q$, since a member missing $Q$ would
+span $9e$.  Hence each consists of one point from each grid.
+Now $\operatorname{lcm}(d,e)=9d$, since $Q$ contains $0,9d$
+and misses $P$.  For $g=\gcd(d,e)$ we have $e=9g$ and
+$g\mid f$.  The two $Q$-points are $jf$ apart with
+$j\in\{8,9,10\}$.  If $j=9$ the $P$-points are also $9f$
+apart, forcing $9d\mid9f$.  Otherwise $9\mid f/g$, forcing
+$f\ge e$.  Both contradict $f<d$.  Thus at most two steps
+have more than two starts, and a step with four starts uses
+both types and precludes any other excess.  This proves the
+regular bound.
+
+\paragraph{Prices at size nine.}\label{eqnine:prices}
+Write $f$ for the number of labels off a longest progression
+(the core), $L=9-f$, and $v$ for the number of unspanned triples.
+For crooked members the bounds at $f=1,2,3,\ge4$ are respectively
+$19,30,44,48$.  The local checks proceed as follows.
+Use core coordinates $1,\ldots,L$. For $L=8$ the only separate
+integral losses at $-a$ or $9+a$ count pairs $1\le i<j\le8$ with
+$\gcd(a+i,a+j)>a$. For $a=1,\ldots,6$ they are
+$9,5,2,2,1,1$, and beyond this they vanish. A nonintegral
+label spans only midpoint pairs, at most four.
+At $L=7$ use the active-label rule at rate $38$.
+The full list below $38$, up to reflection, is
+\[
+\begin{array}{c|l}
+v&\text{labels}\\\hline
+30&(-1,9)\\
+31&(-3,-1)\\
+36&(-2,10),\ (7/2,9/2)\\
+37&(-3,9),\ (5/2,7/2).
+\end{array}
+\]
+For a short independent specification, if a label is inactive
+its $21$ core pairs all count. The other supplies at least
+$21-7$ by the single-label gcd or midpoint count. At most three
+core terms complete both labels to a three-term progression,
+and a longer progression through both would activate both.
+Thus this case gives at least $39$. With both active enumerate
+unions of the required label sets of size at most two as in
+the active-label rule, retaining unions of size two, and test
+all $84$ triples in each completion of longest length seven.
+The routine \texttt{audit(7,2,38)} called by
+\texttt{repeat9.py} lists these cases.  Check the printed
+count of nine and the full list against the table and its
+reflections $y\mapsto8-y$, counting each symmetric pair once.
+The assertion on this call checks only the minimum of $30$.
+For $L=5,6$ use the rate-$48$ calculation and four-row table
+for three labels above. In its third row rechoose the core
+as the half-grid from $1/2$ to $3$. Thus for $L=6$ every
+exception has a gap-one integral label, and apart from
+$\{-1,5/2,7/2\}$ and its reflection all are integral.
+For $L\le4$, among the $84$ triples the number spanned is
+at most $16+2\cdot8$. Indeed there are at most
+$\sum_{i=1}^9\min(i-1,9-i)=16$ triples in progression by
+middle rank. Each four-term progression contributes just two
+additional triples and uses two such three-term progressions,
+neither reusable since the union would have length five.
+
+\paragraph{The mixed surcharge.}\label{eqnine:offset}
+The nonintegral exception just described costs one below $48$.
+For core step $d$ it lies on one residue modulo $d/2$, with $d$
+even. All these rows at fixed $d$ share that residue by
+intersection. Write $b_s=1+\lfloor(n-1)/s\rfloor$.
+On the projected grid the shape is
+$P=\{0,4,6,7,8,9,10,12,14\}$ or $14-P$.
+The total cost is bounded by
+\[
+ \Omega(n)=
+ \sum_{\substack{2\mid d\\1\le d\le(n-1)/5}}
+ \min\{4,2(b_{d/2}-14)_+\}
+ \qquad (\texttt{offset}).
+\]
+The second bound counts translations in both orientations.
+For the first, translate the least minimum to zero. Every
+minimum is then in $0,\ldots,14$ by intersection. Among the
+$\binom{30}5$ five-subsets of the resulting list of translates,
+none passes the test that all ten pair intersections are nonempty
+with constant successive differences in sorted order
+(\texttt{price9.py}).
+
+
+\paragraph{The correction at price \(48\).}
+Here \(k=h=9\), \(91\le n\le149\).  Consider any collection
+\(\mathcal C\) of crooked members of size at least nine, and
+fix a longest core in each, allowing the change of six-term
+core in Section~\ref{lg:local} for its third exceptional form.
+Write \(W\) for an upper bound on the number with one label,
+and \(U\) for such a bound at size exactly nine.
+Let \(o,z\) bound the exterior size and the number of uncovered
+pairs inside the ordinary union from above, and let \(a_0\)
+bound both inclusive pivot arms from below.  Use \(o=n,a_0=0\)
+if the union can be empty.  As usual \(b_d=1+\lfloor(n-1)/d\rfloor\).
+
+\begin{lemma}\label{lg:nine48}
+The total private count on \(\mathcal C\) satisfies
+\[
+ \sum_{X\in\mathcal C} v(X)
+ \ \ge\ 48|\mathcal C|-F-\Omega(n)-
+ \sum_{d:\,b_d\ge6}(I_d+P_d+Q_d+R_d).
+\]
+Here \(\Omega(n)\) is the mixed nine-member allowance above.
+One may also omit its cap of four per step, as in
+\texttt{ridge9.py} and \texttt{lodge9.py}.
+Use \(F=20W\), or \(F=20W-7(W-U)_+\) in the limited
+calculation.  The integral, midpoint, supplementary midpoint
+and third-point allowances below may use their indicated
+improvements independently.
+\end{lemma}
+
+\begin{proof}
+At one label the ordinary target after paying the fee is
+\(28=\binom82\). In the limited calculation increase it to
+\(35\) on members of size at least ten.  Indeed if the actual
+counts at nine and above nine are \(x,y\), then
+\(20x+13y=13(x+y)+7x\le13W+7\min(W,U)\).
+For three or more labels use the local estimates of
+Section~\ref{lg:local}. At sizes ten and above the minimum
+even after the exceptional discounts is at least \(48\).
+At size nine all losses except those assigned to \(\Omega(n)\)
+can be paid at an integral label of gap one, at cost at most
+four.  In particular there is no charge for a block of three
+successive half-integers.  Thus \(\texttt{midoff}\) removes the
+entire block term of \(\texttt{united\_loss}\) at parameters
+\(9,9,9\), including its restriction on eligible centres.
+This term is distinct from both midpoint terms below.
+
+\smallskip\noindent\emph{Integral labels.}
+Normalize the core to \(1,\ldots,L\).  A left label at \(-j\)
+has gap \(j\), and reflect for right labels.  Use the lists
+\[
+ H=(13,6,4,3,3),\qquad B=(7,4,2,1,1)
+\]
+at gaps one through five, extended by zero.  At one integral
+label use \(H\), with one further unit at gap six for \(L=8\).
+For two labels use \(H\) at both integral labels, or \(B\)
+at the sole integral label. In the latter case pay its
+companion's midpoint pairs separately only when \(L=7\).
+
+For clarity, write \(s_L(y)\) for the number of core pairs
+spanned with \(y\) in the core enlarged by \(y\), and
+\(s_L(y,t)\) for the number of spanned triples involving
+at least one of the two labels in the enlargement by \(y,t\).
+Test a triple by requiring every term from its minimum to
+maximum in steps of the gcd of the two successive differences.
+The one-label comparison bounds \(s_L(-j)\) by
+\(\binom L2\) less the target, plus the indicated gap allowance.
+For two labels, before deducting spans there are \(L^2\)
+triples involving a label.  The mixed comparison is
+\[
+ 48-L^2+s_L(-j)+1+
+       \mathbf1_{L>7}\lfloor L/2\rfloor\le B_j .
+\]
+The unit covers a joint completion. With both labels integral
+check \(48-L^2+s_L(-j,t)\le H_j+H_i\) for
+\(1\le j\le L-2,\ j\le i\le2L,\ t=-i,L+1+i,\ t\ne-j\).
+These are the gap tests of \(\texttt{price9.py}\) and
+\(\texttt{tablet}\) with \(L\ge8\) for one label and \(L\ge7\)
+for two. One can stop at \(L=157\), and omit lengths at which
+\(S(L)\) or \(2S(L)\) already pays the respective target.
+A separate span vanishes at gap at least \(L-1\). A progression
+through both integral labels and two core terms reaches the
+nearer label within one step and the farther within two, with
+step at most \(L-1\). Outside the tested ranges only separate
+spans and at most one joint completion remain. The mixed
+comparison therefore suffices for the nearer label there.
+
+For each \(d\) put \(b=b_d\) and \(v=\lfloor(b-3)/4\rfloor\).
+Define \(E_d(C,L_0)\) for either list \(C\) by \(u=(b-L_0-1)_+\),
+\(c_0=0\) and
+\[
+\begin{split}
+ c_j&=\min\{2u,\ 2(j+1)\lceil u/(L_0-1)\rceil,\
+    2\mathbf1_{o>0}(\lfloor o/d\rfloor+2)+4(j+2)\},\\
+ E_d(C,L_0)&=\sum_{j=1}^5(c_j-c_{j-1})C_j .
+\end{split}
+\]
+The integral summation argument of Section~\ref{lg:local}
+applies since the starts at a fixed label and direction differ
+by at most four and all cores have length at least six.
+In particular two such cores would share consecutive terms,
+forcing the missing term next to the later core. The bound
+\(2u\) counts the possible labels in either direction.
+In blocks of \(L_0-1\) starts the labels before their cores
+must all precede the earliest start, giving at most \(j+1\)
+per block. An interior label and the second core term cannot
+be covered together by an ordinary interval. Thus at distance
+at most \((j+2)d\) they cross the pivot or reach an end,
+giving the last bound after adding exterior positions.
+Summation by parts gives \(E_d\).
+
+Write \(D=E_d(B,7)\), \(m=\min(9,d-1)\), and set
+\[
+\begin{split}
+ A_d&=E_d(H,6)+\mathbf1_{d>1}\max\{D,7mv\},\\
+ I_d&=2(b-14)_++\max\{A_d,3\mathbf1_{d\ge3}D\}.
+\end{split}
+\]
+Indeed supports modulo \(d\) have size at most two and intersect
+pairwise. In a triangle there are only mixed requests. In a
+star use \(H\) on the common residue and \(B\) on one additional
+core residue. If several additional core residues occur, their
+members share one off-residue label. An avoider of size at most
+nine limits the number of such residues to \(m\). In each, four
+consecutive shared core terms would require at least three
+off-residue fillers. Thus there are at most \(v\) rows there.
+The gap-six unit needs fifteen grid positions and occurs on
+one residue, giving the separate translation term.
+
+\smallskip\noindent\emph{The improvement \(\texttt{lighter}\).}
+One may replace \(I_d\) by the smaller of itself and
+\[
+ \max\left\{3\mathbf1_{d\ge3}D,\quad E_d(B,6)+C(b)+
+ \mathbf1_{d>1}\max\left\{D,m\min\left(D,7\left\lfloor
+          (b-2)/5\right\rfloor\right)\right\}\right\},
+\]
+where the successive upper endpoints \(8,10,12,16,200\)
+for \(b\) have \(C(b)=0,12,56,113,138\), respectively.
+Indeed in a star with several other core residues, each row
+on them has just one off-residue term, common to all.
+Three consecutive core terms in common would already require
+two fillers. The start separation on each residue is thus
+at least five steps. This proves the new bound for these rows.
+
+The common residue now uses \(B\), with no separate tail.
+The gap-one payment still covers the integral three-label
+exceptions. Only members wholly on one residue can need the
+additional \(C(b)\), and all such members for this \(d\)
+share the same residue.  To verify \(C(b)\), form the following
+list as in \(\texttt{permit9.py}\).  Use the preceding length
+and gap ranges and both choices of the one-label target \(p\).
+For a single label of gap \(j\) assign weight
+\(p-\binom L2+s_L(-j)-B_j\). For two integral labels assign
+\(48-L^2+s_L(-j,t)-B_j-B_i\). Keep positive weights only.
+The mixed comparison proves that the omitted far gaps need
+no further payment. Include reflections, translate to minimum
+zero, and retain the largest weight of each duplicate set.
+
+At each indicated upper endpoint \(b'\), discard shapes of
+diameter at least \(b'\). Their actual hulls pairwise intersect,
+so translating the greatest left endpoint to zero makes every
+hull contain zero.  List every such integer translate of each
+shape separately. Join distinct vertices exactly for nonempty
+progression intersection. Actual rows form a clique, with at
+least one vertex starting at zero if the clique is nonempty.
+Order by decreasing weight then decreasing degree, keeping
+generation order on ties. Repeatedly form an independent set
+by taking the first remaining vertex and passing over all its
+neighbours within this colour. Remove the class and repeat.
+The sum of class maxima bounds the clique weight. Also try
+each possible vertex starting at zero, adding its weight to the
+colour bound on its neighbours and taking the maximum over
+these choices. Taking the smaller bound gives the stated
+comparisons for both choices of fees. Using the endpoint
+\(b'\) is valid because the translated candidates for a
+shorter grid are included.
+
+\smallskip\noindent\emph{Fractional labels.}
+All remaining terms vanish for \(b<7\). For even \(d\) let
+\(H_2\) bound eligible internal midpoint positions on one
+residue modulo \(d/2\). For \(3\mid d\) let \(H_3\) bound
+eligible internal thirds on one residue modulo \(d/3\).
+Use the interior-position rule of Section~\ref{lg:multifringe}
+with \((m,\sigma)=(5d/2,d/2),(3d,d/3)\), respectively.
+Put \(u=a_0-m\). For \(u\le0\) use \(b_\sigma\). Otherwise put
+\(r=\max(m,\lfloor z/u\rfloor)\) and
+\[
+ E=o+\begin{cases}
+ 2r,&z\ge u^2,\\
+ \min\{2r,\max(r+m,2u-\lceil2\sqrt{u^2-z}\rceil)\},&z<u^2 .
+ \end{cases}
+\]
+Take \(\min\{b_\sigma,E,2+\lfloor(E-2)_+/\sigma\rfloor\}\).
+To verify this, call a label internal when it lies strictly
+between core terms, even if it is exterior to \(J_0\).
+There are at least seven core terms. On a side with at least
+three terms, the third is at most \(m\) positions away.
+If an ordinary interval contained the label and that term,
+each of the two intervening core gaps would require a filler,
+distinct from the label. Only one other label is available.
+For a label inside \(J_0\) either the third term lies outside
+\(J_0\), placing the label within \(m\) positions of an end,
+or their pair is uncovered. In the latter case they strictly
+straddle the pivot, and the third term has depth at least
+\(a_0-m=u\) from its own end. A label of depth \(i\) from
+the opposite end therefore gives an uncovered rectangle of
+area at least \(iu\), by taking every pair reaching at least
+as far on both sides. Thus both end strips have width at
+most \(r\). If one has width at most \(m\), the sum is at
+most \(r+m\). Otherwise their greatest depths \(i,j\)
+give two uncovered rectangles with
+\[
+                 z\ge u(i+j)-ij .
+\]
+For \(z<u^2\) we have \(i,j\le\lfloor z/u\rfloor<u\), so
+\((u-i)(u-j)\ge u^2-z\) implies
+\(i+j\le 2u-\lceil2\sqrt{u^2-z}\rceil\).
+Adding the exterior gives two end intervals of total length
+at most \(E\). If disjoint these meet any one residue modulo
+\(\sigma\) in at most two initial positions and one more per
+\(\sigma\) remaining positions in each interval. If they overlap
+one interval suffices. This proves the claimed minimum.
+
+The following pairs of entries give the original allowances
+and those after \(\texttt{fractions}\). Take zero outside the
+indicated divisibility conditions. For \(2\mid d\) put
+\(j=\min(2,d/2-1)H_2,\ p=3\min(18,d)v\) and
+\(J_t=\mathbf1_{d\ge4}\max(tj,p)\). Then
+\[
+\begin{array}{c|l|l}
+ &\text{original}&\text{improved}\\\hline
+ P_d&4H_2+J_4
+    &3H_2+\min(H_2,9)+J_3\\
+ Q_d&4H_2+16&\min(4H_2+16,3H_2+21)\\
+ R_d\ (3\mid d)&6H_3&\min(6H_3,4H_3+12)
+\end{array}
+\]
+The first two lines require \(2\mid d\). For two nonintegral
+labels at \(L\ge8\), the bound
+\(L^2-2\lfloor L/2\rfloor-7\ge49\) suffices.
+At \(L=7\) pay the ordinary midpoint pairs and allow one
+joint completion from \(7^2-48=1\). The remaining charges
+are the denominator-two and denominator-three cases of
+Section~\ref{lg:local}.
+
+At an ordinary midpoint, the bracketing pair fixes the full
+core residue. Four consecutive shared terms force three
+common fillers. At most two occurrences are possible, since
+each core extends at least four terms on one side. In a
+duplicate each core has at most two terms on its shorter side
+and at least one core has only one there. Otherwise they
+share the nearest four terms. The total is therefore at most
+three. A single seven-term core costs at most three. On a
+nine-term core the limited one-label target \(35\) leaves
+at most \(4-(36-35)=3\) to pay, and longer one-label cores
+need no midpoint payment. The only possible premium over
+three is at the exact central midpoint of an eight-term
+one-label core.
+
+All such premium rows lie in one residue modulo \(d/2\).
+In half-step units their centres have span at most fourteen.
+If all have the same parity there are at most eight. Centres
+of opposite parity have disjoint core grids, so must be
+within seven units. Thus if both parities occur their
+diameters sum to at most fourteen and there are at most
+nine centres. A premium row has singleton projected support,
+forcing the common-residue case. This gives the first terms
+of \(P_d\). The triangle or a single further residue uses
+the indicated additional copies. If several other projected
+core residues occur in a star, all their rows share one
+off-residue point and have just one midpoint to pay.
+An avoider permits at most nine such projected residues
+and thus at most \(\min(18,d)\) full residues. On each use
+the bound \(v\) from the overlap restriction. These are
+two-label rows costing at most three each, giving \(p\).
+
+For \(Q_d\) all rows lie in one projected residue.
+Each occurrence costs at most three. In a duplicate at
+\(y=1/2\) with bracketing terms \(0,1\), each companion
+has odd integral distance from \(y\), and \(y\) bisects
+two core terms that far apart. At distance at least three
+that core contains \(-1,0,1,2\). The other contains at
+least three of these. Their intersection needs an adjacent
+common midpoint absent in the first row. Thus both companions
+are at distance one. The cores extend in opposite directions
+and on their short sides end within \(3/2\) steps of \(y\),
+as do the labels. Two duplicated positions farther than
+three steps apart give disjoint outward rows. Hence at most
+seven positions on the half-grid are duplicated. This gives
+both \(4H_2+14\le4H_2+16\) and \(3H_2+21\).
+
+For \(R_d\) all rows lie on one residue modulo \(d/3\).
+Each internal third allows two possible full residues and
+costs at most two per single occurrence. At a duplicate
+within one full residue the common bracketing terms force
+both intervening third points in both members. The extra
+two core pairs and at most one remaining joint completion
+cost at most three per row, split equally between the two
+labels. There cannot be another common core term, since
+the next gap would require further fillers. Thus exactly
+two rows occur, extending in opposite directions from
+the gap, giving at most three per duplicated position
+and residue. Two such gaps on the same full residue have
+starts at most one step apart by intersection of the
+outward rows. There are at most \(3\cdot2\cdot2=12\)
+duplicated position-residue pairs. This proves both bounds
+for \(R_d\).
+
+The integral replacement, cancellation of the unused block
+term and fractional reductions concern separate summands.
+Taking their sum therefore gives the claimed inequality.
+\end{proof}
+
+\paragraph{Two further bounds on crooked nine-members.}
+Take $k=h=9$ in the first alternative with at most nine members
+of size less than nine. Use the preceding convention on
+indivisible intersections. The following two tests
+are independent. In each, first cover the listed witness cases
+by the partial-intersection and two-intersection costs
+(\texttt{third9} and \texttt{two}).
+\begin{itemize}
+\item In \texttt{faint9} take divisible $4,5,6$-intersections
+and pairs of $7$-intersections meeting in at most five terms.
+Call the complementary case I (\texttt{burden}).
+\item In \texttt{relaxed} take divisible $5$-intersections
+and pairs of lengths $(6,6),(6,7),(7,7)$ meeting in at most
+$3,4,5$ terms respectively.
+Call the complementary case II (\texttt{ledger}).
+\end{itemize}
+In I all $7$-intersections, and in II all $6$- and
+$7$-intersections, have a common pair if present. Indeed the
+specified minimum overlaps force a common step and residue.
+A relative step factor of two would require at least
+$2(j-1)+1$ positions to fit $j$ common terms, too many in
+each comparison. The resulting intervals overlap pairwise in
+at least two terms, giving the claim by the extreme starts
+and ends. Set aside the crooked nine-members with $f\ge2$
+containing any of these intersections, at most $n-2$ by
+Lemma~\ref{lem:pairs-fixed}. Denote the remaining crooked
+nine-members with $f\ge2$ by $U$ and write $b=|U|$.
+Mutual overlaps in $U$ are at most six in I and five in II,
+since $f\ge2$ precludes an eight-term progression.
+
+\paragraph{Degrees and ordered hits.}
+Fix $x$ and a point $y$ in a chosen avoider of $x$ of size at
+most nine. Restrict to $a$ rows of $U$ containing $x,y$ and
+avoiding $\ell$ other positions. Their mutual overlaps have
+size at most three in I and at most four in II, since the
+avoider would split a larger intersection.
+In I the repeated positions other than $x,y$ are among the
+three completions to a three-term progression. If $j\le3$
+positions repeat, their total multiplicity is at most
+$a+\binom j2$, since no pair of them can occur twice. Hence
+$7a\le n-2-\ell-j+a+\binom j2$ and
+$a\le d_\ell=\lfloor(n-2-\ell)/6\rfloor$.
+
+In II normalize $x,y$ to $0,1$. By listing their ranks
+in progressions of length three or four, the possible
+additional shared positions are the singletons $-1,2,1/2$
+or the edges of the three paths
+\[
+ (-2,-1,2,3),\qquad (-1/2,1/2,3/2),\qquad (1/3,2/3).
+\]
+Include the empty set in this list of allowed sets.
+Let $X$ be the set of positions apart from $0,1$ occurring at
+least twice. Each trace on $X$ is a union of allowed sets by
+repetition, and the intersection of any two traces is allowed.
+Traces of size at least three therefore occur at most once.
+The following small calculation bounds their total excess
+over two (\texttt{repeat9.py}, routine \texttt{peak}).
+For each of the $512$ subsets $X$ of the nine vertices list
+all $S_i\subseteq X$ of size at least three that are unions
+of allowed sets, in increasing mask order. Put
+$N_i=\{j<i:S_i\cap S_j\text{ is allowed}\}$. Starting at
+$w(\varnothing)=0$ use
+\[
+ w(V)=\max_{i\in V}\big\{|S_i|-2+w(V\cap N_i)\big\}.
+\]
+This chooses the last selected index. For $V$ the full list
+the maximum of $w(V)-|X|$ over $X$ is $4$.
+Smaller traces only decrease the excess. Thus
+$7a\le n-2-\ell-|X|+2a+|X|+4$ and in II take
+$d_\ell=\lfloor(n-2-\ell+4)/5\rfloor$.
+
+In each case the degree of any point $x$ in $U$ is at most
+$\delta=\sum_{j=0}^8 d_j$ by ordering the first hits in its
+avoider. Hitting a fixed member of size at most nine gives
+$b\le9\delta$. In I use the stronger starting bound
+$D=\sum_{i,j=0}^8 d_{i+j}$ by first ordering hits $x$ in that
+member, then hits $y$ in its avoider with the $i$ earlier
+excluded positions omitted. The two exclusion lists are
+disjoint and padding to nine uses only nonnegative summands.
+
+\paragraph{The two Gram estimates.}\label{eqnine:gram}
+Let $A$ be the $b$ by $n$ incidence matrix of $U$ and let
+$T=5AA^{\mathsf T}-6J$ with $J$ all ones. Its rank is at
+most $n$ since $A{\bf1}=9{\bf1}$. By Cauchy on the nonzero
+eigenvalues,
+\[
+ (39b)^2=(\operatorname{tr}T)^2\le n\sum_{u,v} T_{uv}^2 .
+\]
+Over all ordered pairs including the diagonal, the sum of
+overlap sizes $j$ is the sum of squared point degrees, at most
+$9b\delta$. Use the respective identities
+\[
+ (5j-6)^2=
+ \begin{cases}
+  40j-39+25(j-1)(j-3)&\text{in I},\\
+  65j-64+25(j-1)(j-4)&\text{in II}.
+ \end{cases}
+\]
+The last terms contribute $1200b$ or $1000b$ on the diagonal.
+Off the diagonal they are nonpositive except at indivisible
+intersections of size $p=4,5,6$ in I or $p=5$ in II.
+For each such intersection the rows containing it are
+disjoint outside it, since a larger overlap would be a distinct
+intersecting indivisible intersection or exceed the size limit
+in $U$. An avoider of one of its points misses it entirely
+and hits all these disjoint extensions, so there are at most
+nine rows through it. Pay at most
+$9\cdot8\cdot25(p-1)(p-3)\le4500p$ in I and
+$9\cdot8\cdot100=1440p$ in II. Distinct such intersections
+are disjoint. This proves
+\[
+ \begin{aligned}
+ \mathrm{I}\qquad (39b)^2&\le n\big(-39b^2+(1200+360\delta)b+4500n\big),\\
+ \mathrm{II}\qquad (39b)^2&\le n\big(-64b^2+(1000+585\delta)b+1440n\big).
+ \end{aligned}
+\]
+In I lower $D$, and in II lower $B=9\delta$, one integer at
+a time while the corresponding inequality fails at that value.
+This excludes only impossible values and stops by zero.
+
+\paragraph{Regular rows and windows.}
+Let
+\[
+ R_\nu=\sum_{2\le d\le(n-1)/8}\min(\nu,b_d-8).
+\]
+The regular nonunit nine-members number at most $R_4$ in I
+and $R_5$ in II. At each step their common residue and pairwise
+intersection put the starts in a translate of $\{0,\ldots,8\}$.
+In I any start difference $3,4,5$ defines an indivisible
+intersection, in II so does a difference $4$. Every row on
+that step meets this intersection by the interval property
+and therefore contains it. Such a difference must occur
+between the extremes. Normalize the smallest start to zero
+and write $z$ for the largest. In I, $z\le3$ gives at most four starts. For
+$z=4,5,6,7,8$ the possible interior starts, before comparing
+them with one another, belong respectively to
+\[
+ \{2\},\quad \varnothing,\quad \varnothing,\quad
+ \{1,6\},\quad \{1,2,6,7\}.
+\]
+Every three of the last four contain a forbidden difference.
+In II, six starts would force $z>4$, so no two could differ
+by four. At most two starts are then in $\{0,4,8\}$ and at
+most one in each of $\{1,5\},\{2,6\},\{3,7\}$.
+
+For lengths $l\ge t$ used below set
+\[
+ V_{l,t}=\sum_{d=1}^{\lfloor(n-1)/(l-1)\rfloor}
+ \ \sum_{\substack{1\le z\le d\\w_z\ge l}}
+ \left\lfloor\frac{w_z-t+1}{l-t+1}\right\rfloor,\qquad
+ w_z=1+\left\lfloor\frac{n-z}{d}\right\rfloor .
+\]
+This counts available groups of consecutive $t$-term windows
+on individual grids. A core of length at least $l$ uses at
+least $l-t+1$ windows. In I a shared four-term window in $U$
+gives an indivisible intersection of length $p=4,5,6$. Its
+step is the step of the window since refinement requires at
+least seven terms. It lies in both cores, since otherwise
+one would extend. Among cores sharing windows at this
+intersection at most two can be longer than $p$, since
+two extensions to the same side give a larger intersecting
+indivisible intersection or a forbidden overlap. Thus the
+number of nine-members with $f=2$ is at most
+\[
+ F=V_{7,4}+\lfloor n/4\rfloor+n-2
+   =\texttt{slots9}(n,7)-(n-2)-22.
+\]
+We deleted at most one row per disjoint repeated intersection
+before counting windows and restored the set-aside rows.
+To include also $f=3$ rows with $v<48$, take the cores
+with a gap-one label as above. When $p=6$ at most two
+such cores can equal the intersection, since there are two
+gap-one positions and a repeated one gives at least seven
+common terms. Thus at most three deletions suffice for $p=6$
+and at most one for $p=4,5$. The combined bound is
+\[
+ E=V_{6,4}+\lfloor n/2\rfloor+n-2.
+\]
+In II a shared five-term window in $U$ is itself an indivisible
+intersection, again permitting only two longer cores.
+The number of $f=2$ rows \emph{in $U$} is therefore at most
+$W=V_{7,5}+\lfloor n/5\rfloor$.
+
+\paragraph{The price-$63$ corrections.}
+Use the threshold-ten baseline with its retained grid
+deficits. Write $\Lambda$ for the local allowance
+$\texttt{united\_loss}(n,10,10,9,o,z,a_0)$, with the
+usual upper bounds $o,z$ on the exterior and uncovered pairs
+and lower bound $a_0$ on both pivot arms. Let $A_1$ bound
+one-label crooked members of size at least nine and $J_1$
+those of size at least ten. When given upper bounds $m,r$
+for all nine-members and the nonunit regular ones respectively,
+the ordinary correction in \texttt{cap} is
+\[
+ 63\cdot9+46m+17r+27J_1+\Lambda.
+\]
+Indeed use the reserve of nine below size nine and allow
+$63-17$ per nine-member, since crooked ones supply even $19$
+and ordinary intervals are retained. Restore $17$ for each
+nonunit regular one. For higher sizes the one-label fee is
+$63-\binom92=27$.
+
+In I and II instead include one-label rows of size nine in
+the common local allowance, with fee $63-\binom82=35$.
+The six integral losses listed above fit the price-$63$
+list $H=(14,7,5,4,3,3)$. The integral count already permits
+cores down to length seven, and at a given orientation and
+label, starts for these six gaps differ by at most five.
+A request shared with such a row on the same grid would give
+two consecutive shared terms, forcing the missing adjacent
+term. The separate unit allowance at gap seven is unchanged.
+A midpoint on a core of length eight uses at most four
+pairs, as already allowed on a core of length nine.
+The same bracketing and overlap rules apply to duplicates.
+A row with this single midpoint lies wholly in its projected
+residue. In particular it cannot occur on a secondary core
+residue in the case with several such residues requiring
+a common exterior label. The mixed and supplementary charges
+are unchanged. Thus the common part of the correction is
+\[
+ 63(9+R_\nu)+35A_1+\Lambda,\qquad
+ \nu=4\text{ in I},\quad \nu=5\text{ in II}.
+\]
+This leaves only the crooked nine-members with $f\ge2$.
+
+In I put $M=D+n-2$. Add
+\[
+                 15M+14F+4\min(M,E).
+\]
+The first term pays down to $48$, the last down to $44$ for
+all rows needing this, and $14F$ then reaches $30$ at $f=2$.
+One can also omit the Gram reduction and use the coarser
+$19M+14F$.
+
+In II add
+\[
+ \begin{aligned}
+ &15B+10W+33(n-2)+\Omega(n)\\
+ &\quad+64\left\lfloor\frac{n-1}{6}\right\rfloor
+ +16\left\lfloor\frac{n-1}{12}\right\rfloor
+ +72\left\lfloor\frac{n-1}{5}\right\rfloor .
+ \end{aligned}
+\]
+The set-aside rows cost at most $33$ each. On $U$ first pay
+down to $48$, then to $38$ for $f=2$. Of the exceptions
+below $38$ the six integral forms lie at offsets $-4$ through
+$10$ from the first core term. At fixed step they share a
+residue by intersection, with starts spanning at most fourteen
+steps and at least two apart since six common terms are
+forbidden. There are at most eight, costing at most eight
+each. The three midpoint forms lie on one residue modulo
+half their even step, thus on at most two core residues.
+On each the starts span at most six steps and are at least
+two apart. This gives at most eight rows at cost at most two
+per even step. The integral exceptions below $48$ at $f=3$
+use offsets $-6$ through $11$ after the core choice above.
+The same argument gives at most eighteen distinct starts
+per step at cost at most four each. The remaining exceptions
+cost $\Omega(n)$.
+
+\paragraph{A further one-label reduction in I.}
+After treating the cases of two $8$-intersections meeting
+in one through five points separately, suppose no such pair
+exists. Distinct $8$-intersections are disjoint or meet in six
+or seven points. Equality or overlap at least six is transitive
+since two successive such overlaps force at least four common
+points. Each class has at most three progressions, of the same
+step with starts at most two apart, and a common pair.
+
+Choose one progression per class, each with two defining
+nine-members. If there are $p$ classes, each of the $2p$
+added labels hits at most one other chosen progression, since
+the chosen progressions are disjoint. Each pair of classes
+requires at least two such hits between them. With at most
+one hit, on one side both defining rows miss the opposite
+progression and on the other at least one does. The latter
+row's label could not equal both distinct opposite labels.
+Thus $2\binom p2\le2p$ and $p\le3$.
+
+A repeated eight-term core is an $8$-intersection. If each
+has at most nine extensions, at most $81$ rows use them.
+Otherwise let $P$ have more than nine. Every nine-member
+meets $P$, since missing it would require all those labels.
+Each core of another class therefore has all its labels in
+$P$, hence at most eight. At most one other class exists,
+since from two others we could take disjoint cores with
+distinct labels in $P$, giving disjoint rows. Thus the
+class of $P$ contributes at most $n-2$ crooked rows by
+Lemma~\ref{lem:pairs-fixed} and the other at most $24$.
+This total also covers $81$ on the boards considered here.
+
+Set aside further at most $n-2$ rows containing a
+$7$-intersection. In a one-label crooked nine-member any
+$8$-intersection it contains equals its core. Indeed they
+share at least seven terms, so have the same step, and
+different starts would give a regular row. Thus among the
+remaining one-label nine-members the four-window proof of I
+applies without change. Their count including both allowances
+is at most
+\[
+ S=V_{8,4}+\lfloor n/4\rfloor+2(n-2)+24
+   =\texttt{slots9}(n,8)+n .
+\]
+Paying $27$ above size nine and $35$ at nine therefore
+permits replacing $35A_1$ by
+$27A_1+8\min(A_1,S)=35A_1-8(A_1-S)_+$.
+
+\paragraph{The extra split for two eight-term intersections.}
+In \texttt{arch10} the \texttt{altfaint} price uses the same
+partial and double-intersection prices as \texttt{faint9}
+at $t=2$, with every partner list priced at minimum size nine
+by \texttt{filterpair}, omitting the central saving. Only the
+measured rows are charged. For two seven-term intersections
+the two miss prices together are $4C_2(2)-60$ with this choice
+of $C_2$, exactly as in the routine.
+
+In \texttt{arch4} and \texttt{arch10} consider the alternative
+to the further one-label reduction in the first Gram calculation.
+There are two eight-term intersections meeting in one through
+five points. Use the ordinary double-intersection price at
+$t=2$ with the central saving. For overlap one take also the
+following saving of $130$ in place of the central saving.
+Translate the common point to zero and order the remaining
+seven terms of one progression by distance from zero, breaking
+ties by position. At first hit $x$ take the other progression's
+seven nonzero terms in order of distance from $x$, with the
+same tie rule. In a pair class with anchors $x,y$ the possible
+intersection steps divide $|x-y|$ and cannot divide $|x-b|$
+for any earlier excluded position $b$ strictly between them,
+including zero if applicable. When these steps form a chain
+use the removal argument for misses above, now continuing
+until just one row remains. On $m_0$ available positions at
+least nine remain unused before the last charge of at most
+two. Thus $m_0-7$ suffices, also for the empty class, with
+at most thirteen exclusions. This saves five relative to the
+base $m_0-2$ and needs no positive excess. The usual
+disjoint-step upper bound on excesses remains valid.
+
+For completeness the finite test in \texttt{discount8.py}
+forms
+\[
+ X_{i,d}=\{(l-i)d:0\le l\le7,\ l\ne i\},
+ \qquad 0\le i\le7,\quad 1\le d\le\lfloor118/7\rfloor .
+\]
+Take unordered disjoint pairs $X,Y$ with
+$\max(X\cup Y)-\min(X\cup Y)\le118$, thus allowing all the
+boards in this split. For each orientation sum over the $49$
+ordered hits the indicator that every two remaining divisors
+are comparable, with the exclusions just specified. Among
+$4568$ pairs the minimum of the larger of the two sums is
+$26$. This gives $5\cdot26$.
+
+
+\paragraph{Transfer to the size-nine calculation.}
+For $91\le n\le149$ the list in \texttt{nineplay.py} has six
+choices per board at $k=9$. For $h=9$ the first alternative
+uses \texttt{select}. The procedures \texttt{beam80},
+\texttt{beam2} and the five \texttt{arch} variants use the
+preceding splits, with particular improvements omitted where
+indicated. The other procedures use the same arguments with
+weaker bounds. In particular \texttt{alpine9} groups the
+ordinary miss price up to the larger of $r_*$ and the gap-six
+threshold, while \texttt{crest9}, \texttt{ridge9} and
+\texttt{bluff9} use $2q+1$ and the gap-four threshold.
+\texttt{lodge9} needs only the common six-term reserve.
+
+The three bounds called \texttt{hard}, \texttt{short} and
+\texttt{ranks} cover respectively the initial configurations
+in the intersection test above with at most nine
+short members, more than nine short members, and the complementary
+configurations with at most nine. For the first and third use
+the common reserve nine. The extra \texttt{light9} split
+applies to the first, and each partial-price or Gram division
+applies independently to both. A bound on either of the latter
+two divisions applies to their original union only after taking
+the maximum of its witness and complementary prices. Thus it
+is valid to take the smaller bound separately for each original
+part. In a grid test, any initial deficits hold for the whole
+case under consideration. Subsequent lower bounds are conditional
+on exceeding the chosen goal. Combine lower bounds by the
+coordinatewise maximum. A conditional upper bound is valid
+after taking its maximum with the goal. A smaller return at
+the box's closing threshold can be read as that threshold,
+since it certifies closure and is never needed for a sharper
+descent.
+In the split by
+\texttt{strong7} replace the original result by the remaining
+case's result only when the first case is proved at or below
+the goal. An independently applicable bound, as in
+\texttt{skyline} or \texttt{reservoir}, needs no additional
+reserve saving.
+In particular, at $h=9$ the call to \texttt{crevice} in
+\texttt{reservoir} uses Lemma~\ref{lg:farbound} before
+deducting regular losses.  In the first alternative $L=9$
+and the two choices of $(q,t)$ are $(9,2)$ and $(8,3)$.
+In the combined second and third alternatives $L=10$
+and the choices are $(10,2)$ and $(9,4)$.  Each choice
+uses $W_1(L)$ at its own measured threshold and is omitted
+when the hypotheses for $F(q)$ fail.
+
+For $h=9$ alternatives two and three the common calculation
+(\texttt{second80} or \texttt{b29}) reserves $n$ for all
+nine-members, by Lemma~\ref{lg:witness}. The pair flag here
+sets the reserve. The overridden witness price takes the
+maximum at overlaps one and eight, without assuming either
+one always occurs. The measured threshold and regular losses
+both start at ten, and the price-$63$ allowance is
+$63n+27J_1+\Lambda$.
+
+For $h=10$ the separate second and third alternatives use
+Lemma~\ref{lg:witness} directly. In the first alternative
+\texttt{tall80} uses \texttt{apex9}, as does board $121$.
+The other boards above $119$ use \texttt{tower}.
+Every member of size at most nine contains the first distinguished
+point $c$. If $T$ is the short reserve, use $(x,y)=(0,n-2)$
+unconditionally, or $(T-9,0)$ with at most nine short members.
+In \texttt{tariff9} the regular baseline and the step
+deficits both start at size nine, including regular
+nine-members. Its local goal is the closing threshold
+$\lfloor(\texttt{G.minimum}(n)+\texttt{B.budget4}())/4\rfloor$,
+which may be smaller than the goal used by \texttt{bridge}.
+For the price-$63$ test write $C_2(10)$ for the ordered hit
+bound at $c$ through its avoider, $A_1,J_1$ for the one-label
+counts bounded at thresholds nine and ten respectively, and set
+$U=C_2(10)-y$. We use $U$ in the combined price estimate below.
+In addition to the local allowance at threshold ten with avoider
+limit ten, it suffices to allow
+\[
+ 63(T-x)+17U+27A_1
+ -\left\lceil\frac{U+17(A_1-J_1)_+}{2}\right\rceil .
+\]
+Omitting the final deduction gives the weaker \texttt{tower}
+test. Indeed nine-members with at least two labels need at most
+$33$ apiece, by the size-nine prices, supplied by $33/2$ per
+clipped unit. Single-label rows need $35$ at nine and $27$
+above, using the pooled local argument for price $63$ with
+the larger avoider limit. After the clipped payment the
+remaining single-label fee is at most $37/2$ at nine and
+$27$ above. Thus use $37A_1/2+(17/2)\min(A_1,J_1)$, rounding
+the total down. More precisely if $s$ short members need
+payment including $u$ crooked ones, their clipped sum is at
+least $u$, so the size-nine clipped bound is $C_2(10)-u$.
+Replacing this by $U$ costs at most $(33/2)(y-u)_+$, covered
+by the $63(T-x-s)$ slack in the reserve. This verifies the
+combined bound even when $U$ alone would be too small.
+
+The many-short witness test \texttt{adjcost} at $h=10$ pairs
+any member of size at most seven with an avoider of a point
+other than $c$. Otherwise all short sizes are eight. Use two
+with overlap two through six, or the common seven-term case
+above if all overlaps are seven. In the two-witness bound put $c$
+first with ten partners, then allow eight partners for the
+other shared hits since their avoiders contain $c$. This is
+the \texttt{off} variant. In the common seven-term case
+all short members contain $P$, including $c$. A minimum avoider
+of a term of $P$ other than $c$ has size at most nine and
+contains $c$. With $b$ its contact size, $1\le b\le6$, the
+price before savings is
+\[
+ \begin{aligned}
+ C_t(10)&+(b-1)C_t(8)-8\binom b2\\
+ &+(7-b)C_t(9-b)-(9-b)\left(\binom72-\binom b2\right)
+ +C_t(1)-7 .
+ \end{aligned}
+\]
+The second line pays for first hits on the rest of $P$ using
+the avoider outside $P$, then for misses of $P$ through two
+distinct extension labels.
+When all short sizes are eight use the additional
+reserve saving \texttt{shortgain} from the earlier regular
+start bound with $i=8$, dropping its board length cap. In the
+common seven-term case it applies to all the short members.
+One central saving at the ordinary rate of \eqref{lg:low-bonus}
+suffices. The unconditional test and the division at nine
+short members can each be used independently.

@@ -1,0 +1,4 @@
+running 59 4 4 2 500 Geo(D=1308, lo=4, hi=5, lz=92, hz=122, le=70, he=94, la=0, ha=14) 47.52
+running 59 4 4 2 1000 Geo(D=1344, lo=0, hi=3, lz=92, hz=183, le=0, he=86, la=0, ha=18) 59.7
+PASS 59 59 4 4 4 2 1465 68.688 {'boxes': 1465, 'descent': 954, 'split': 255, 'field': 86, 'cloud56': 46, 'balcony87': 57, 'center': 55, 'parity': 2, 'loss': 1, 'cloud': 3, 'radius': 2, 'cloud45': 1, 'peeled': 3}
+Sweep 59 59 4 10 1 1 0 68.689

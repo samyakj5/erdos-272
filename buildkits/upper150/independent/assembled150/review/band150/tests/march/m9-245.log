@@ -1,0 +1,7 @@
+PASS 245 250 9 9 10 1 444 1.01 {'boxes': 444, 'descent': 279, 'split': 82, 'field': 57, 'center': 21, 'bridge': 4, 'hull': 1}
+PASS 245 250 9 9 10 2 240 1.4 {'boxes': 240, 'descent': 141, 'split': 49, 'field': 24, 'center': 20, 'sixty': 6}
+PASS 245 250 9 9 10 3 366 1.56 {'boxes': 366, 'descent': 217, 'split': 74, 'center': 24, 'field': 46, 'sixty': 3, 'bridge': 2}
+PASS 245 250 9 11 12 1 272 2.04 {'boxes': 272, 'descent': 175, 'split': 48, 'field': 33, 'discount': 3, 'center': 11, 'bridge': 2}
+PASS 245 250 9 11 12 2 326 2.43 {'boxes': 326, 'descent': 193, 'split': 66, 'field': 31, 'center': 17, 'sixty': 18, 'breaklight': 1}
+PASS 245 250 9 11 12 3 135 2.59 {'boxes': 135, 'descent': 82, 'split': 26, 'field': 13, 'center': 4, 'sixty': 10}
+Sweep 245 250 9 12 72 72 0 1783 2.59

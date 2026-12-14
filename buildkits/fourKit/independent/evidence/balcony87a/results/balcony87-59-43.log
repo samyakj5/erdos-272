@@ -1,0 +1,6 @@
+running 59 4 4 3 500 Geo(D=1360, lo=0, hi=1, lz=229, hz=273, le=0, he=42, la=0, ha=17) 57.96
+running 59 4 4 3 1000 Geo(D=1332, lo=4, hi=4, lz=138, hz=160, le=35, he=52, la=0, ha=13) 108.09
+running 59 4 4 3 1500 Geo(D=1220, lo=2, hi=2, lz=161, hz=180, le=66, he=85, la=0, ha=8) 127.87
+running 59 4 4 3 2000 Geo(D=1336, lo=4, hi=5, lz=46, hz=88, le=130, he=172, la=0, ha=12) 151.91
+PASS 59 59 4 4 4 3 2478 155.064 {'boxes': 2478, 'descent': 1521, 'split': 478, 'field': 97, 'balcony87': 196, 'center': 108, 'cloud56': 55, 'parity': 11, 'cloud': 3, 'cloud45': 2, 'loss': 2, 'hull': 1, 'peeled': 2, 'private': 1, 'bridge': 1}
+Sweep 59 59 4 10 1 1 0 155.064

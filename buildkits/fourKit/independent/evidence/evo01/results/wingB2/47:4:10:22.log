@@ -1,0 +1,21 @@
+PASS 47 4 10 {'checks': 7, 'nominal': 3, 'proj': 1} None 0.002
+PASS 47 4 11 {'checks': 13, 'nominal': 3, 'angle': 1, 'proj': 3} None 0.023
+PASS 47 4 12 {'checks': 25, 'nominal': 3, 'calls': 1, 'witness': 1, 'angle': 1, 'proj': 8} None 0.044
+PASS 47 4 13 {'checks': 43, 'nominal': 6, 'angle': 4, 'calls': 10, 'witness': 6, 'proj': 6} None 0.173
+PASS 47 4 14 {'checks': 59, 'nominal': 6, 'calls': 39, 'witness': 12, 'angle': 4, 'proj': 8} None 0.879
+PASS 47 4 15 {'checks': 59, 'calls': 64, 'witness': 20, 'angle': 6, 'proj': 4} None 2.094
+part 47 4 16 100 (24, 47, 0, 47) {'checks': 100, 'calls': 137, 'witness': 37, 'angle': 6, 'proj': 6} 4.98
+PASS 47 4 16 {'checks': 103, 'calls': 137, 'witness': 37, 'angle': 7, 'proj': 8} None 5.013
+part 47 4 17 100 (25, 49, 75, 99) {'checks': 100, 'calls': 160, 'witness': 40, 'angle': 3, 'proj': 5} 7.57
+PASS 47 4 17 {'checks': 115, 'calls': 190, 'witness': 46, 'angle': 4, 'proj': 8} None 9.724
+part 47 4 18 100 (40, 52, 105, 143) {'checks': 100, 'calls': 191, 'witness': 43, 'angle': 4, 'proj': 1} 9.59
+PASS 47 4 18 {'checks': 131, 'calls': 236, 'witness': 52, 'angle': 5, 'proj': 9} None 12.595
+part 47 4 19 100 (0, 53, 54, 107) {'checks': 100, 'calls': 201, 'witness': 43, 'proj': 3, 'angle': 3} 16.57
+PASS 47 4 19 {'checks': 123, 'calls': 236, 'witness': 50, 'proj': 7, 'angle': 5} None 22.926
+part 47 4 20 100 (28, 55, 152, 192) {'checks': 100, 'calls': 207, 'witness': 43, 'angle': 5, 'fail0': 1} 29.57
+PASS 47 4 20 {'checks': 145, 'calls': 272, 'witness': 55, 'angle': 13, 'fail0': 1, 'proj': 5, 'fail-4': 2} None 39.167
+part 47 4 21 100 (56, 69, 0, 27) {'checks': 100, 'calls': 223, 'witness': 46, 'proj': 2, 'angle': 1} 45.81
+PASS 47 4 21 {'checks': 135, 'calls': 257, 'witness': 52, 'proj': 6, 'angle': 10, 'fail0': 2} None 56.699
+part 47 4 22 100 (0, 56, 113, 224) {'checks': 100, 'calls': 131, 'witness': 44, 'angle': 5, 'fail0': 2} 44.96
+PASS 47 4 22 {'checks': 153, 'calls': 179, 'witness': 59, 'angle': 12, 'fail0': 3, 'proj': 6, 'fail-3': 1} None 60.134
+total 47 4 10 22 0 209.473

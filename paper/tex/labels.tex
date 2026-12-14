@@ -1,0 +1,132 @@
+\paragraph{Counting the extra positions of repeated five-sets.}
+At threshold seven call a five-set \(P\) repeated if it occurs
+as the intersection of two six-members. Thus \(P\) is a progression.
+An extension label of \(P\) is a position \(u\) outside \(P\)
+such that \(P\cup\{u\}\) is a six-member.
+
+We use the hypothesis that no six-member properly splits an
+intersection of size two through four of two six-members.
+No label can be used by two distinct repeated five-sets \(P,Q\).
+Indeed suppose \(u\) were such a label. If
+\(1\le |P\cap Q|\le3\), the intersection
+\((P\cap Q)\cup\{u\}\) would be properly split by another
+extension of \(P\). If \(|P\cap Q|=4\), we would have three
+different five-term progressions through the same four-set,
+which we have ruled out. Finally if \(P,Q\) are disjoint,
+choose labels \(v\ne u\) of \(P\) and \(w\ne u\) of \(Q\).
+The row \(P\cup\{v\}\) must meet \(Q\cup\{u\}\), so \(v\in Q\).
+Similarly \(w\in P\). The two new extensions meet in
+\(\{v,w\}\), properly split by \(P\cup\{u\}\).
+
+Let \(\lambda\) be the number of distinct positions \(u\) such
+that for some five-term progression \(P\) avoiding \(u\), the
+six-set \(P\cup\{u\}\) is crooked and passes the necessary
+pivot and interval tests of Section~\ref{mid:forced}, with
+measured interval threshold seven.
+It suffices to enumerate the start, step and extra position,
+taking the union of the successful extra positions over all
+progressions. For each crooked six-member having a five-term
+intersection choose one such intersection and take the extra
+position. Equal extra positions would force the same repeated
+five-set and hence the same six-member. Thus at most \(\lambda\)
+crooked six-members have such an intersection.
+
+Use these counts whenever the two arm lengths are positive.
+Lower bounds on the lengths suffice, as in
+Section~\ref{mid:forced}.
+
+For \(h>6\) use \(\lambda_x\) for the same count with the
+additional restriction \(x\in P\), where \(x=c\).
+This is valid since every six-member contains \(c\).
+As in the complementary calculation, only intersections of
+sizes one and five are possible for distinct six-members.
+The components joined by five-term intersections are therefore
+disjoint off \(c\). There are at most \(h\) components
+since an avoider of \(c\) of size \(h\) meets them all.
+Each component of size at least two consists of extensions
+of a single repeated five-set, and at most two extensions
+are progressions. Counting singleton components as well gives
+the following additional bounds in the repeated five-set case,
+with \(T_6\) as above.
+\[
+                U\le \lambda_x+2h,\qquad
+                T_6\le 10\lambda_x+32h.
+\]
+Indeed each crooked extension costs at most ten, while
+each regular or singleton row costs at most sixteen.
+
+Now let \(h=6\). Delete all crooked six-members having a
+five-term intersection with some other six-member.
+Two progressions of length six meeting in five terms have
+the same step, since the five shared terms include consecutive
+terms of each progression and therefore determine both steps
+by their minimum spacing. Their starts differ by one step.
+By Lemma~\ref{lem:compressed} and its proof, at each step
+there are at most three regular rows, with three necessarily
+consecutive. Delete the middle of three, or one of a pair of
+consecutive starts when there are just two. This costs at most
+\(\lfloor(n-1)/6\rfloor\) deletions, since two adjacent
+progressions together span six gaps.
+
+Let \(W\) count the remaining six-members. Thus
+\[
+              U\le \lambda+\lfloor(n-1)/6\rfloor+W.
+\]
+Compress identical incidence columns using the \emph{original}
+family of six-members. Any subfamily without five-term
+intersections has degree at most six at each compressed
+position. Indeed two distinct rows in that subfamily intersect
+in just one class, since all intersections of size two through
+four are unsplit. Since \(h=6\) and the minimum size is six,
+each point has a six-member avoiding it. Avoiding one point
+of a class avoids the entire class. Such a six-member meets
+the rows through the class in disjoint nonempty sets of
+positions. This applies in particular to the remaining
+\(W\) rows.
+
+Fix a repeated \(P\) and let \(j\) count its compressed classes.
+At most one remaining row misses \(P\). Indeed two such rows
+would contain all its extension labels, so their intersection
+would have size at least two and, after the deletions, at most
+four. An extension of \(P\) would meet this intersection in
+just its label, giving a proper split.
+If \(j\le2\), counting by the classes in \(P\) gives
+\(W\le 1+6j\le13\).
+If \(j\ge3\), the remaining rows either already include an
+extension of \(P\), or one can be adjoined without creating a
+five-term intersection. To verify the latter assertion suppose
+a remaining row met the proposed extension in five terms.
+It would have to contain its label and four points of \(P\).
+It cannot contain another extension label, since this would give
+three five-term progressions through the same four-set.
+Its intersection with a different extension is therefore the
+four-set, a single compressed class. This contradicts \(j\ge3\).
+Counting the extension once and at most five other rows through
+each of the \(j\) classes gives \(W\le2+5j\), including the
+possible row missing \(P\).
+
+Consequently in the repeated five-set case \(W\le27\).
+When a six-member meets \(P\) in \(r=2,3,4\) terms, it misses
+some extension label. Indeed, for \(r=2,3\) a shared label gives
+a proper split by another extension, and for \(r=4\) two such
+labels give three five-term progressions through a four-set.
+Intersecting the six-member with an extension whose label it
+misses gives exactly these \(r\) terms. This intersection is
+unsplit, so it forms one compressed class and \(j\le6-r\).
+The corresponding bounds on \(W\) are \(22,17,13\), respectively.
+
+For \(h=6\), in the two cases of the complementary calculation
+other than the last one, one can also use
+\[
+  T_6\le\max\left\{
+      16\cdot26,\,
+      10\bigl(\lambda+\lfloor(n-1)/6\rfloor+27\bigr)
+                 +12f_6+6\lfloor(n-1)/7\rfloor
+             \right\}.
+\]
+Without a repeated five-set, the first case has \(U\le26\)
+by the preceding compression bound. With a repeated five-set
+use \(T_6\le10U+6R_6\). There are at most \(2f_6\) regular
+six-members plus one for each step with three such members,
+and three require seven gaps. All these estimates may be
+minimized with the earlier bounds.

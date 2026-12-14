@@ -1,0 +1,15 @@
+PASS 33 7 3 {'checks': 5, 'nominal': 2, 'calls': 4, 'witness': 1} None 0.058
+PASS 33 7 4 {'checks': 19, 'nominal': 4, 'calls': 26, 'witness': 6} None 0.36
+PASS 33 7 5 {'checks': 27, 'calls': 64, 'witness': 14} None 1.198
+PASS 33 7 6 {'checks': 39, 'calls': 102, 'witness': 20} None 3.006
+PASS 33 7 7 {'checks': 39, 'calls': 121, 'witness': 20} None 5.448
+PASS 33 7 8 {'checks': 59, 'calls': 204, 'witness': 30} None 12.24
+PASS 33 7 9 {'checks': 67, 'calls': 252, 'witness': 34} None 17.973
+PASS 33 7 10 {'checks': 67, 'calls': 268, 'witness': 34} None 26.346
+part 33 7 11 100 (2, 2, 0, 4) {'checks': 100, 'calls': 384, 'witness': 49} 46.83
+PASS 33 7 11 {'checks': 107, 'calls': 408, 'witness': 52, 'proj': 2} None 46.857
+part 33 7 12 100 (0, 2, 5, 9) {'checks': 100, 'calls': 393, 'witness': 48, 'fail0': 2, 'proj': 1} 59.04
+PASS 33 7 12 {'checks': 147, 'calls': 553, 'witness': 68, 'fail0': 2, 'proj': 6} None 59.66
+part 33 7 13 100 (10, 19, 0, 9) {'checks': 100, 'calls': 406, 'witness': 49, 'fail0': 4} 66.9
+PASS 33 7 13 {'checks': 197, 'calls': 782, 'witness': 96, 'fail0': 4, 'proj': 3} None 69.231
+total 33 7 3 13 0 242.378

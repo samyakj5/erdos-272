@@ -1,0 +1,167 @@
+\paragraph{The failure report in \texttt{spark}.}
+This check concerns the implementation of the common-pair case in
+Section~\ref{four:centred}.  All numerical bounds come from the
+complete boundary searches.  No inequality uses the failure report.
+Nevertheless the program adds to the signed integer
+\texttt{worst[2]} even on some branches of a successful search,
+so we check that each such read follows an assignment and that
+the sum fits.
+
+For \(n=24,\ldots,30\), the numbers of placements \((n,h,c,p)\)
+assigned to \texttt{spark} in mode \texttt{overlap} are
+\(862\), \(972\), \(1012\), \(1134\), \(1567\), \(1740\) and \(8\),
+respectively.  We ordered the distinct
+placements lexicographically.  For the first \(296\), ending at
+\((24,6,0,9)\), the complete guarded calls agreed with the original
+success records including the node counts.  For the remaining
+\(6999\) we used the shorter check below.  Each list was matched
+tuple by tuple to its part of the assignment.  In both checks
+we initialized the report to zero, marked each direct assignment
+\(\texttt{worst[2]}=x\) in \texttt{box}, and flagged any addition
+without a mark or with old value exceeding \(2^{31}-1\) less
+the increment.  The mark starts clear at each placement.
+Neither check raised either flag.  The shorter check cleared the
+mark again before each attempted choice at step three and
+omitted the rest of an ordinary node whenever an ordinary
+\texttt{eval} returned \(w<60\).  There were no additions in
+its retained visits.  We used none of its search conclusions.
+
+\paragraph{Why the omission is safe.}
+Write \(A=A_1\), \(G=B(n)-A_*\), and let \(s\) be the loss
+already charged for choices at steps two and three.  With
+\(D\) the through-\(c\) bound from \texttt{refined}, \(E\) the
+off-\(c\) bound in \texttt{box}, and \(M\) the bound after
+pair registration, every positive return is
+\[
+ v=\min\{D+E+A-s-G,\ M+2(E+A-s-G)-1\}.
+\]
+The further tests can reject the call.  If \(0<v<60\),
+\texttt{box} always assigns the three entries starting at
+\texttt{worst[2]} before returning. Its first assignment is
+\(\texttt{worst[2]}=x\), where \(x\) is the loop index over board
+positions other than \(c\). Thus \(0\le x<n\le30\).
+
+Compare a positive ordinary call of remaining budget \(b\)
+with a positive call after tightening the boundary, possibly
+also imposing the two steps.  Put \(u=A-A'\).  We claim
+\[
+              b'\le b-u-s \quad\Longrightarrow\quad v'\le v-u-s .
+\]
+Here the first call has no imposed steps.  We give the details
+since separate monotonicity of the registration count or of
+each remaining loss would be insufficient.
+
+The set of possible ordinary intervals loses \(u\) entries
+and the forced covered region grows.  Any count of rejected
+ordinary intervals decreases by at most \(u\), and impossibility
+of covering a required cell persists.  Thus in \texttt{fill}
+the first and last possible hits can only move inward, and both
+cutoffs on accepted labels, \(b\) and \(b\) less the rejection
+count, dominate the new cutoffs computed with \(b'+s\).
+The strip removed between the first and last covered consecutive
+pairs expands, and the two tests of noncoverage for restoring
+a midpoint only tighten.  Hence the sets of marked labels shrink
+and their multiplicities do not increase.  In \texttt{mandatory}
+a fixed levy \((J,f)\) on a progression \(P\) through \(x,y\)
+has value
+\[
+ f-|J\cup O\cup(P\setminus\{x,y\})|+
+                  |W\setminus(O\cup P\cup J)|,
+\]
+where \(J\) is the set charged for the fixed allowance \(f\),
+the marks \(W\) shrink and the obstacles \(O\) grow.
+A surviving mark outside \(P\cup O\) was available before.
+The fallback \(f-|J\cup O|\) also decreases weakly.
+In \texttt{hullmark} use \(O=\varnothing\) and a fixed fallback.
+Thus the ordered pair prices cannot increase.
+
+At each root, ordinary protection deletes a pair precisely
+when the interval spanning the triple is covered.  The imposed
+steps delete additional pairs once, and the exceptional shapes
+can only be lost, counting the conditional alternatives as a
+union.  Hence the initial degree bounds decrease weakly.
+In \texttt{refined} the only exceptions inside an expanding
+strip are its intersections with two fixed outward rays stopped
+before \(c\).  The available labels therefore shrink.  The
+largest permitted sums cannot increase and an early return
+already attains the incoming cap.  This proves \(D'\le D\).
+
+In \texttt{four} the coverage and compatibility tests only
+tighten.  At a step of capacity \(K\) let \(H\) be the largest
+compatible count on a residue.  A suffix of length \(L\) with
+\(H'\) compatible entries costs \(K-L\) already and \(L-H'\)
+further, together at least \(K-H\), also for absence.
+Crossing below budget \(100\) only introduces a test.
+Consequently the triple list shrinks.  The \texttt{repair}
+bound is the lesser of the incoming degree and the largest
+remaining triple score, with zero allowed.  Its early exit
+has reached the incoming degree.  For fixed partners \(y,z\)
+the correction in \texttt{high} gives exactly the two largest
+row sums
+\(\texttt{netbox}[t][y]+\texttt{netbox}[t][z]\)
+outside \(c,x,y,z\), replacing a deleted top entry by the
+third if necessary.  Thus \(E'\le E\).
+
+For \(M\) count the union of protected and registered pairs
+off \(c\).  Ordinary registrations determine their intervals
+uniquely, so at most \(u\) pairs disappear initially.
+A fixed scan \(F\) adjoining up to a quota of unused pairs
+in order satisfies
+\[
+             |F(S)\setminus F(T)|\le |S\setminus T|.
+\]
+Indeed inserting one input retains the old output and enlarges
+it by at most one.  Compare both inputs to their union.
+If the central residue has \(a\) entries and the other residues
+at most \(a_0\), with \(a_0\) attained, the old quota is
+\((a-a_0)_+\).  At fixed input another residue or absence
+costs at least this quota.  A central suffix registers every
+available pair on it, losing at most \(a-L\) old additions.
+Both losses are bounded by \(\max(a,a_0)-L\).  Applying the
+scan inequality between changes gives \(M'\le M+u+s\),
+proving the claim.
+
+\paragraph{Propagation and the two additions.}
+In \texttt{rec} put
+\[
+ r_0=h(n-3)-\binom h2+2+7(n-h+1)+A-G,\qquad
+ r_i=\min(r_{i-1},v_i)\quad(1\le i\le3),
+\]
+where \(v_i\) uses budget \(r_{i-1}-1\).
+At an open node these returns are positive.  Repeat an unchanged
+call if the loop stopped on saturation.  A child has
+\(r'_0=r_0-u\), so induction gives \(r'_i\le r_i-u\).
+Nonpositive returns close the node in both searches.
+A positive omitted return below \(60\) either precedes closure
+or gives \(r_3<60\) there and at every open descendant.
+Each step-three trial there has budget at most \(r_3-1-s\).
+Its positive returns are at most every \(v_i-s\) by the claim,
+and at most \(r_0-s\) since the root cap is
+\(h(n-3)-\binom h2+1\) and each of the three degree and four
+cross contributions is at most \(n-h+1\).
+Hence every such return is below \(60\) and writes the report.
+
+These comparisons apply to the original traversal.  Report
+entries never affect a decision.  Each branch restores the
+boundary, \texttt{distribute} restores its spending and choices,
+and \texttt{eval} rebuilds the active arrays.  Cached pair
+prices check \(n,k,x,y,W,O\), and the stored compatibility
+data are specific to a board and a fixed set, with current
+suffixes and rejections applied afresh.  Thus omitted visits
+do not change later answers.  The shortened node count is
+no larger up to each corresponding visit, and an original
+failure or exhausted limit propagates immediately.
+
+A failed step-three choice requires a positive return.
+Its addition ends both scans, with just the enclosing
+step-two addition before exit.  In an omitted subtree the
+assignment just proved is therefore fresh for each such pair,
+even at zero loss.  The two residues have at most \(10\)
+and \(15\) positions, hence at most \(28\) and \(78\)
+intervals of length at least four.  The respective increments
+lie in \([0,327000]\) and \([0,277000000]\), including a
+zero increment for absence.  Starting with \(0\le x<30\)
+both sums fit signed 32-bit arithmetic.  Finally any undecided
+cell has positive branching weight.  A terminal report thus
+requires a failed distribution, whose positive evaluation has
+also written the remaining entries.

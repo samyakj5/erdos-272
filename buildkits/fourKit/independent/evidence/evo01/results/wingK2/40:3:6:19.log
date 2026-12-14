@@ -1,0 +1,22 @@
+PASS 40 3 6 {'checks': 5, 'nominal': 2, 'proj': 1} None 0.001
+PASS 40 3 7 {'checks': 9, 'nominal': 3, 'proj': 2} None 0.001
+PASS 40 3 8 {'checks': 21, 'nominal': 4, 'calls': 4, 'witness': 3, 'proj': 4} None 0.055
+PASS 40 3 9 {'checks': 33, 'nominal': 5, 'calls': 21, 'witness': 6, 'angle': 1, 'proj': 5} None 0.434
+PASS 40 3 10 {'checks': 65, 'nominal': 5, 'calls': 37, 'witness': 15, 'angle': 2, 'proj': 11} None 1.037
+PASS 40 3 11 {'checks': 69, 'nominal': 6, 'calls': 74, 'witness': 21, 'angle': 3, 'proj': 5} None 2.482
+PASS 40 3 12 {'checks': 99, 'calls': 130, 'witness': 38, 'proj': 8, 'angle': 4} None 4.659
+part 40 3 13 100 (26, 50, 140, 176) {'checks': 100, 'calls': 157, 'witness': 43, 'angle': 5} 7.72
+PASS 40 3 13 {'checks': 125, 'calls': 181, 'witness': 49, 'angle': 6, 'proj': 8} None 9.137
+part 40 3 14 100 (54, 67, 0, 26) {'checks': 100, 'calls': 164, 'witness': 43, 'proj': 5, 'angle': 1} 10.08
+PASS 40 3 14 {'checks': 119, 'calls': 184, 'witness': 48, 'proj': 8, 'angle': 4} None 11.725
+part 40 3 15 100 (28, 55, 154, 194) {'checks': 100, 'calls': 179, 'witness': 45, 'angle': 3} 13.27
+PASS 40 3 15 {'checks': 133, 'calls': 215, 'witness': 54, 'angle': 5, 'proj': 8} None 15.946
+part 40 3 16 100 (58, 86, 0, 28) {'checks': 100, 'calls': 184, 'witness': 46, 'proj': 3} 23.43
+PASS 40 3 16 {'checks': 123, 'calls': 204, 'witness': 51, 'proj': 6, 'angle': 5} None 25.78
+part 40 3 17 100 (30, 58, 162, 204) {'checks': 100, 'calls': 176, 'witness': 44, 'angle': 4} 23.48
+PASS 40 3 17 {'checks': 137, 'calls': 216, 'witness': 54, 'angle': 9, 'proj': 6} None 27.152
+part 40 3 18 100 (75, 89, 30, 59) {'checks': 100, 'calls': 179, 'witness': 44, 'proj': 3, 'fail0': 1, 'angle': 1} 30.95
+PASS 40 3 18 {'checks': 131, 'calls': 211, 'witness': 52, 'proj': 7, 'fail0': 1, 'angle': 7} None 41.765
+part 40 3 19 100 (30, 59, 165, 208) {'checks': 100, 'calls': 88, 'witness': 44, 'angle': 4} 15.25
+PASS 40 3 19 {'checks': 137, 'calls': 108, 'witness': 54, 'angle': 9, 'proj': 6} None 17.425
+total 40 3 6 19 0 157.6

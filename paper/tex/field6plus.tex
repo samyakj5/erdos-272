@@ -1,0 +1,64 @@
+\paragraph{Unequal cutoffs.}
+The optional calculation in \texttt{field6plus.py} uses separate
+left and right cutoffs $Q_1,Q_2$.  Take the largest integers
+$2\le Q_1<A$, $2\le Q_2<T$ satisfying respectively
+\[
+   (A-Q_1)(TQ_1-e)>Q_1 z,\qquad
+   (T-Q_2)(AQ_2-e)>Q_2 z.
+\]
+Require both cutoffs to exist, $Q_1Q_2>e$ and
+$\lfloor e/Q_2\rfloor<Q_1-1$, $\lfloor e/Q_1\rfloor<Q_2-1$.
+For $0\le i\le Q_1,0\le j\le Q_2$ with $ij\le e$ we have
+$(A-i)(T-j)>z$.  Indeed for $e>0$ the minimum on this region
+occurs on $ij=e$, where $AT+e-Ti-Ae/i$ is concave between
+$e/Q_2$ and $Q_1$.  For $e=0$ the two axes suffice.
+Truncate the nearest distances at $Q_1,Q_2$ as in
+Section~\ref{lg:low-field}.  If the resulting distances $i,j$
+satisfied $ij>e$, set $j'=\lfloor e/i\rfloor+1\le j$.
+The $i$ by $j'$ rectangle of absent cells would be covered by
+the product test, since $(i-1)(j'-1)\le e$. This contradicts
+$ij'>e$.  Thus $ij\le e$.
+Let $r$ be the largest $i$ occurring with $j=Q_2$, and $s$
+the largest $j$ with $i=Q_1$, using zero for an empty group.
+Maximize over $0\le r\le\lfloor e/Q_2\rfloor$ and
+$0\le s\le\lfloor e/Q_1\rfloor$ with
+\[
+ H=e-rQ_2-sQ_1+rs\ge0,\qquad
+ b=\min(Q_1-1-r,Q_2-1-s).
+\]
+
+Put $C=(A-Q_1)(T-Q_2)$.  If the two degree sums in the preceding
+argument overlap in $P>0$ cells, the same reasoning now gives
+\[
+ z\ge P+(T-Q_2)a'+(A-Q_1)b'+C\ge(\sqrt P+\sqrt C)^2.
+\]
+At each selected point other than $p$ let $x$ count positions
+in $J_0$ not covered together with this point.  The sets of
+uncovered cells accounting for these degrees are disjoint
+and counted in neither of the degree sums on the remaining
+rows and columns.  Indeed $rQ_2,sQ_1\le e$, so by the
+product test every one of the $r$ rows is covered up to
+column $Q_2$, and likewise for the $s$ columns.
+For $P>0$ the uncovered corner of area at least $C$ is also
+disjoint from the selected rows and columns. The sum of
+degrees for the remaining rows and columns is therefore bounded by
+\[
+ z+\max(0,z-\lfloor2\sqrt{Cz}\rfloor)-\sum x .
+\]
+Implement this last deduction at each point by maximizing
+over $0\le x\le\lfloor z/u\rfloor$ the expression
+\[
+ b\left\lfloor
+ \frac{w(n-2-l)-\binom w2+z-ux+\lfloor(n-1)/6\rfloor}{2}
+ \right\rfloor-Hx,\quad
+ w=\min(o+x,n-1-l).
+\]
+Here $w(n-2-l)-\binom w2$ is nondecreasing on the indicated
+range, and the actual number of exterior positions is at
+most $w$.  The $x$ unseen positions force at least $ux$
+uncovered cells outside the through union, reducing the
+internal pair supply for this point.  The separate deduction
+$Hx$ removes its uncovered cells from the degree estimate
+for the other members.  Add $b$ times the previous price at $p$,
+$bHo$ and $H(z+\max(0,z-\lfloor2\sqrt{Cz}\rfloor))$ to these
+maxima, then divide by $b$ and round down.

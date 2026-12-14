@@ -1,0 +1,22 @@
+PASS 89 89 4 4 4 1 75 0.047 {'boxes': 75, 'descent': 34, 'split': 20, 'field': 6, 'peeled': 14, 'hull': 1}
+PASS 89 89 4 4 4 2 14 0.084 {'boxes': 14, 'descent': 11, 'split': 1, 'field': 2}
+PASS 89 89 4 4 4 3 17 0.095 {'boxes': 17, 'descent': 14, 'split': 1, 'field': 2}
+PASS 89 89 4 5 5 1 41 0.17 {'boxes': 41, 'descent': 32, 'split': 4, 'field': 2, 'peeled': 3}
+PASS 89 89 4 5 5 2 28 0.201 {'boxes': 28, 'descent': 23, 'split': 2, 'center': 1, 'field': 2}
+PASS 89 89 4 5 5 3 20 0.22 {'boxes': 20, 'descent': 15, 'split': 2, 'field': 1, 'center': 1, 'peeled': 1}
+PASS 89 89 4 6 6 1 41 0.358 {'boxes': 41, 'descent': 28, 'split': 6, 'dice': 6, 'clip': 1}
+PASS 89 89 4 6 6 2 60 0.463 {'boxes': 60, 'descent': 47, 'split': 6, 'field': 5, 'center': 1, 'clip': 1}
+PASS 89 89 4 6 6 3 40 0.525 {'boxes': 40, 'descent': 31, 'split': 4, 'field': 3, 'center': 1, 'peeled': 1}
+PASS 89 89 4 7 7 1 45 0.69 {'boxes': 45, 'descent': 28, 'split': 8, 'dice': 6, 'field': 2, 'peeled': 1}
+PASS 89 89 4 7 7 2 54 0.814 {'boxes': 54, 'descent': 43, 'split': 5, 'field': 4, 'dice': 2}
+PASS 89 89 4 7 7 3 54 0.911 {'boxes': 54, 'descent': 41, 'split': 6, 'radius': 1, 'field': 3, 'dice': 3}
+PASS 89 89 4 8 8 1 61 1.167 {'boxes': 61, 'descent': 32, 'split': 14, 'dice': 14, 'field': 1}
+PASS 89 89 4 8 8 2 63 1.333 {'boxes': 63, 'descent': 46, 'split': 8, 'field': 2, 'dice': 7}
+PASS 89 89 4 8 8 3 64 1.446 {'boxes': 64, 'descent': 47, 'split': 8, 'dice': 9}
+PASS 89 89 4 9 9 1 83 1.802 {'boxes': 83, 'descent': 36, 'split': 23, 'dice': 22, 'peeled': 1, 'field': 1}
+PASS 89 89 4 9 9 2 80 2.045 {'boxes': 80, 'descent': 55, 'split': 12, 'dice': 13}
+PASS 89 89 4 9 9 3 80 2.217 {'boxes': 80, 'descent': 55, 'split': 12, 'dice': 13}
+PASS 89 89 4 10 10 1 100 2.635 {'boxes': 100, 'descent': 43, 'split': 28, 'dice': 28, 'peeled': 1}
+PASS 89 89 4 10 10 2 114 3.015 {'boxes': 114, 'descent': 59, 'split': 27, 'dice': 23, 'field': 2, 'radius': 1, 'away': 2}
+PASS 89 89 4 10 10 3 113 3.294 {'boxes': 113, 'descent': 58, 'split': 27, 'dice': 27, 'field': 1}
+Sweep 89 89 4 10 21 21 0 3.294

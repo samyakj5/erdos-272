@@ -1,0 +1,264 @@
+\section{A separate certificate on twenty-one points}\label{sec:twentyone}
+
+\begin{proposition}\label{prop:twentyone}
+The external finite computation gives $t(21)=216$.
+\end{proposition}
+
+Here we describe the verifier and the parts of its input that are needed
+to reproduce the conclusion. The coordinates in this section are
+$0,\ldots,20$. With centre $10$ the construction of Section~\ref{sec:star}
+has $216$ distinct members. The witness check tests their $23\,220$
+unordered intersections.
+
+\subsection{Branching and covers}
+Make a graph on all $2^{21}$ masks, including the empty mask. Join two
+distinct masks precisely when their intersection is a nonempty
+progression. Our upper bound is a clique bound. The list of progressions
+is generated from all starting points, positive differences and lengths
+that fit on the board, including length one.
+For a nonempty mask $I$ let $H(I)$ be the intersection of all progressions
+containing it. For at least two points this is the progression from
+$\min I$ to $\max I$ with step the gcd of the differences from $\min I$.
+
+The target at a node is an upper bound on the size of a clique
+among the remaining candidates. Use the first occurring reflection
+orbit among masks of sizes zero to three. Reflect once if necessary
+to include its representative. Remove every earlier orbit, remove
+the representative, and restrict to its neighbours. Its reflection
+is retained if distinct and adjacent. The target after this step
+is $215$. If none of the short masks occurs, use the analogous
+split on masks of size four. If
+these too are absent, all remaining masks have size at least five and
+the target is $216$. There are $792$ short orbits and $3\,015$ orbits
+at size four. Indeed, of the $1\,562$ masks of size at most three
+exactly $22$ are fixed by reflection, and of the $5\,985$ four-point
+masks exactly $45$ are fixed. The verifier checks the two lists
+against all masks. Among the $232$ masks of size below three,
+$12$ are fixed by reflection. The verifier checks that the first
+$122$ short orbits exhaust precisely these sizes.
+
+Suppose a node has candidate set $V$ and target $b$. Delete distinct
+vertices $y_1,\ldots,y_s$ in order, and check target $b-1$ on
+\[
+ \bigcup_{i=1}^s\bigl(N(y_i)\cap(V\setminus\{y_1,\ldots,y_i\})\bigr).
+\]
+Indeed, a clique meeting the deleted list has a first element $y_i$
+on it. Every other vertex in the clique lies in the corresponding set
+in the union. The residual graph still needs target $b$.
+This gives an induction over the recorded tree, including nodes that
+use several deletion groups.
+
+For the residual graph a class starts empty or with all masks containing
+a specified three- or four-point set $I$ but missing a point of $H(I)$.
+A clique uses at most one of these masks, since an intersection containing
+$I$ that is a progression must contain $H(I)$. When inserting a mask,
+first delete all its neighbours from the class. This preserves the same
+property. The checker requires that each remaining candidate belong
+to at least $m>0$ of the $w$ classes and that $w<m(b+1)$.
+Counting incidences with a clique $K$ then gives
+\[
+             m|K|\le w<m(b+1).
+\]
+Consequently $|K|\le b$. The checker counts each mask at most once
+per class and checks the residual multiplicities pointwise.
+
+More explicitly, in \texttt{verify.go} the routine \texttt{finish}
+retains an implicit mask only if none of the insertions removes it.
+It counts an inserted mask at its last occurrence, provided that
+no later insertion removes it and it has not already been counted
+implicitly. To test the multiplicities, put $b'=\ceil{\log_2 m}$.
+For $1<m\le64$ the routine \texttt{charge} uses $b'$ binary digits
+per candidate, initially representing $2^{b'}-m$. It adds one for
+each incidence and removes a candidate from the unsatisfied list
+on the first carry beyond those digits, exactly at incidence $m$.
+For $m=1$ the first incidence suffices.
+
+\subsection{The exceptional orbit}
+The main calculation covers $791$ short roots, all four-point roots
+and the last branch. It checks $386\,629$ nodes and $94\,147\,979$
+classes. The omitted root, at zero-based index $166$, requires the
+member $X=\{0,10,17\}$. Since all of the first $122$ orbits have
+been removed, every member has size at least three.
+If the triples have a common point, it is in $X$. For each of the
+three choices, the separate verifier checks a cover with explicit
+exceptions and branches on the first actual exception. For a class defined
+by a triple $I$ its implicit contribution at $Y$ is
+\[
+           {\bf1}_{I\subseteq Y}-{\bf1}_{H(I)\subseteq Y}.
+\]
+A sum over submasks therefore suffices for checking all multiplicities.
+Additional explicit members in such a class contain $H(I)$, making
+them incompatible with every implicit member. The explicit members are
+also checked against one another. After fixing $X$ and $h$ further
+members, the checker uses fewer than $m(216-h)$ classes at
+multiplicity $m$ on the candidates outside the listed exceptions.
+Thus a clique avoiding all exceptions adds at most $215-h$ members.
+For each possible first exception take its remaining neighbours as
+candidates and increase $h$ by one. The routine \texttt{verify}
+in the separate checker for this orbit tests the exceptions for
+distinctness and membership in the current candidate list. It
+removes each exception and all its predecessors before forming
+that exception's child.
+
+The checker allows a restriction to candidates whose interval
+hulls meet a prescribed subinterval of $[0,17]$. Indeed, the greatest
+left endpoint of all member hulls is at most their least right
+endpoint, so all contain a common integer. This integer belongs to
+the hull $[0,17]$ of $X$. For each of the three possible common
+points of the triples, the verifier requires the subintervals
+tested to cover every integer in $[0,17]$.
+
+Suppose instead the triples have empty intersection. Take an inclusion
+minimal subfamily with this property. For each triple choose a point
+in all the others but outside that triple. These points are distinct
+and each triple contains all but one of them. Hence there are at most
+four triples, and pairwise intersection gives at least three. Four
+triples are all triples on four points. Three have the form
+\[
+  \{b,c,x\},\quad\{a,c,y\},\quad\{a,b,z\},
+\]
+where $a,b,c$ are distinct, and $x,y,z$ are outside $\{a,b,c\}$ and
+are not all equal. The prescribed $X$ remains a constraint in either case.
+In this computation we allow all triples meeting $X$, even those
+excluded by earlier reflection orbits.
+
+Partition members containing at least two of $a,b,c$ by their first
+pair in the list $ab,ac,bc$. A member containing just $a$ of these
+points must contain $x$, and likewise for the other two choices.
+A member avoiding all three must contain $x,y,z$, so it contains
+a specified pair of distinct points from this list. For four triples
+take the fourth point for each of $x,y,z$ and omit the last group,
+which would miss $\{a,b,c\}$. Thus at most seven groups, each with
+two prescribed positions, suffice.
+
+\subsection{The integer grid calculation}
+Call a nonprogression member crooked. A group with anchors $u,v$ and
+forbidden set $D$ has at most $21-2-|D|$ crooked members by
+Lemma~\ref{lem:pairs-fixed}. If a required member misses both anchors,
+one may split the group by the first hit on it. In any part with two or
+more members, their common anchors and hit force their whole progression
+hull in every member. Count using the larger forced set, retaining
+one as the alternative bound for a singleton part. The forbidden
+positions now include earlier possible hits. If the hull meets any
+forbidden position, or contains a required crooked triple, the part
+has size at most one. In the latter case every member containing
+the hull would strictly contain the required triple and so meet
+a distinct member in a crooked triple. Thus, if $H$ is the forced
+hull and $D'$ the enlarged forbidden set, the routine \texttt{cap}
+in \texttt{empty.go} charges one in either obstructed case and
+$\max\{1,21-|H\cup D'|\}$ otherwise, by the same lemma applied
+with fixed progression $H$.
+
+The greatest left endpoint of the members is at most their
+least right endpoint, by pairwise intersection. Thus all interval
+hulls meet in an integer $p$. Mark the intervals through $p$
+contained in some actual interval member of length at least three.
+For a chosen group an alternative bound charges each allowed position
+$s$ outside the anchors the width of the divisor poset of
+$\gcd(v-u,|s-u|)$, taking $u<v$. Only positions whose span with
+$u,v,p$ is unmarked need be charged. To see this, if no interval member
+contains the anchors, every such span is unmarked and the sum of
+the widths is at least the pair bound $21-2-|D|$. Otherwise all
+interval members containing the anchors give the same progression
+step for the trace of a crooked member, since the traces agree between
+the anchors. On their union the trace is a progression. Extend it
+maximally at this step within the member, and choose $s$ outside that
+extension. Such an $s$ lies outside the union, so its span with
+$u,v,p$ is unmarked. Two members choosing the same $s$ have intersection step
+the least common multiple of their trace steps, as seen on $[u,v]$.
+This step divides $s-u$. Comparable trace steps are impossible, since
+the intersection would extend the coarser trace to $s$. Hence the
+steps for a position chosen at least twice form an antichain
+of divisors of the stated gcd. For a position chosen just once,
+the width is at least one regardless of the trace step.
+The gcd is at most ten since three distinct positions are congruent
+modulo it. Only $6$ and $10$ have divisor posets of width two, and
+the other possibilities give chains. Thus the width here is the
+largest number of divisors with the same number of prime factors
+counted with multiplicity.
+
+For any chosen subset of groups use these position charges and use the
+elementary caps for all other groups. Give each eligible interval one
+unit, and deduct the charges whose spans it marks at the cell for
+that span. Add the full undeducted charges as a constant. Each row of
+the marked diagram is a prefix of right endpoints starting at $p$,
+possibly empty. As the left endpoint increases, the last marked endpoint
+is nondecreasing. If $P_i(j)$ is the prefix sum of weights in row $i$
+up to $j$, the maximum is obtained by the recurrence
+\[
+ D_i(j)=P_i(j)+\max_{\ell\le j}D_{i-1}(\ell).
+\]
+Use zero before the first row and the index $p-1$ for the empty prefix.
+The actual diagram is allowed. Its rewards include every interval
+member and each deduction occurs just once at its span, leaving
+the charges for unmarked spans in the bound.
+For progressions of a fixed step $d\ge2$ only one residue can occur,
+since distinct residues give disjoint sets. An eligible progression
+must have at least three terms, span $p$ and meet each required set
+in a nonempty progression. At each $2\le d\le10$ take the largest
+eligible count over the residues modulo $d$.
+As a second bound for these steps, greedily group the eligible
+progressions into classes of pairwise disjoint sets. Use the first
+available class, scanning the list in increasing lexicographic order
+of step and endpoints, and repeat in reverse order. At most one
+member occurs per class. Take the least of the two class counts
+and the sum of the residue bounds.
+
+The verifier also tests whether requiring an additional eligible
+progression forces the bound. For each required ordinary interval
+add $5\,000$ to its cell and subtract $5\,000$ from the constant.
+These terms cancel on every actual diagram since the cell must be
+marked. Maximizing over all diagrams remains valid. If the bound
+follows, delete the additional progression from the candidates for
+a counterexample. Repeat only while the list shrinks. Finally any
+other three prescribed triples of the displayed form give another
+valid partition, keeping all the original constraints.
+
+We can count the configurations before the grid tests directly.
+In the four-triple case at least two of the four points belong to
+$X$, giving $\binom32\binom{18}2+\binom33\binom{18}1=477$ choices.
+In the three-triple case take $a<b<c$ and put
+$r=|\{a,b,c\}\cap X|$. Each outside label has eighteen choices
+unless the other two points of its triple miss $X$, in which case
+it must lie in $X\setminus\{a,b,c\}$. One of the prescribed
+triples may equal $X$. Excluding the all-equal labels leaves
+\[
+ (L_0,L_1,L_2,L_3)=(3^3-3,\ 2\cdot18^2-2,\ 18^3-18,\ 18^3-18).
+\]
+The total is $477+\sum_{r=0}^3\binom3r\binom{18}{3-r}L_r=636\,345$.
+The routine \texttt{bound} in \texttt{empty.go} first counts all
+eligible ordinary intervals, adding the residue bounds and elementary
+group caps. Of the pivot tests over these configurations, $97\,847$
+remain above $216$ at this stage. For these it tries the diagram
+bounds, then \texttt{final} for the disjointness and additional
+progression tests and \texttt{replay} for alternative partitions
+as needed. The recorded number left above $216$ is zero.
+
+\paragraph{Checking the certificate.}
+The twenty-one-point certificate uses integer arithmetic in
+64-bit Go and Python, outside Lean. In the supplement for boards
+of sizes $21$ through $24$, \texttt{bash certified21/replay.sh}
+runs the three verifiers and checks their outputs with
+\texttt{crosscheck.py}. The main proof has $791$ individual jobs
+and $34$ batches. Each batch starts with all short masks removed
+and deletes both orientations of every four-point orbit skipped
+before the next index being tested. Indices $0,\ldots,3014$ fix
+four-point representatives. Index $3015$ has no member of size
+below five and uses target $216$.
+
+Require the final Python check to pass. The main verifier can
+report a failed job and continue. The check rejects such reports,
+matches all $825$ job identifiers, filenames and SHA-256 digests
+of the uncompressed proofs against \texttt{map21.json}, and requires
+each index from $0$ to $3015$ exactly once across the batches.
+It also checks agreement of the two short-orbit lists.
+The final line prints the main node and class totals given above.
+For root $166$ the common-point calculation must finish with $340$ nodes and
+$119\,114$ classes, and the empty-intersection calculation must
+report mask $132097=1+2^{10}+2^{17}$, $636\,345$ configurations,
+$97\,847$ pivot tests after the first bound and zero unresolved
+tests. Finally the Python check constructs the
+witness and tests every unordered pair of distinct members.
+The separate \texttt{check21.py} checks the recorded totals and
+can verify the proof-file digests. Establishing the upper bound
+requires checking the covers and the empty-intersection branch.

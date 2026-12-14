@@ -1,0 +1,9 @@
+running 61 4 4 3 500 Geo(D=1380, lo=1, hi=1, lz=254, hz=259, le=55, he=60, la=0, ha=4) 37.61
+running 61 4 4 3 1000 Geo(D=1344, lo=1, hi=1, lz=206, hz=207, le=78, he=79, la=9, ha=9) 66.77
+running 61 4 4 3 1500 Geo(D=1300, lo=4, hi=4, lz=122, hz=145, le=38, he=56, la=0, ha=11) 82.13
+running 61 4 4 3 2000 Geo(D=952, lo=4, hi=5, lz=0, hz=48, le=0, he=45, la=13, ha=18) 86.04
+running 61 4 4 3 2500 Geo(D=1128, lo=2, hi=3, lz=97, hz=121, le=0, he=33, la=19, ha=22) 106.61
+running 61 4 4 3 3000 Geo(D=1188, lo=0, hi=0, lz=170, hz=193, le=46, he=68, la=0, ha=12) 122.45
+running 61 4 4 3 3500 Geo(D=916, lo=0, hi=1, lz=49, hz=96, le=0, he=45, la=19, ha=26) 130.41
+PASS 61 61 4 4 4 3 3746 130.856 {'boxes': 3746, 'descent': 2365, 'split': 690, 'field': 113, 'balcony91': 350, 'center': 106, 'cloud56': 61, 'parity': 39, 'loss': 6, 'cloud': 5, 'cloud45': 4, 'peeled': 5, 'private': 2}
+Sweep 61 61 4 10 1 1 0 130.856

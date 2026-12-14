@@ -1,0 +1,13 @@
+FAIL 65 4 4 1 1309 (Geo(D=1036, lo=2, hi=2, lz=106, hz=106, le=87, he=87, la=2, ha=2), 1037, (547, 0, 'arcade'))
+PASS 65 65 4 5 5 1 3512 24.952 {'boxes': 3512, 'descent': 899, 'split': 1307, 'field': 87, 'cloud54': 484, 'scarlet': 338, 'cloud45': 277, 'cloud': 57, 'loss': 4, 'private': 15, 'peeled': 36, 'hull': 1, 'parity': 7}
+FAIL 65 4 6 2 1567 (Geo(D=1564, lo=0, hi=0, lz=317, hz=317, le=58, he=58, la=8, ha=8), 1569, (796, 0, 'arcade'))
+PASS 65 65 4 6 6 3 3271 75.234 {'boxes': 3271, 'descent': 2011, 'split': 630, 'field': 77, 'fern': 241, 'center': 30, 'radius': 67, 'cloud': 31, 'cloud54': 140, 'cloud45': 17, 'parity': 6, 'clip': 1, 'peeled': 9, 'private': 4, 'dice': 7}
+PASS 65 65 4 7 7 3 3615 83.77 {'boxes': 3615, 'descent': 1915, 'split': 852, 'field': 58, 'fern': 438, 'lilac': 33, 'dice': 53, 'center': 6, 'parity': 15, 'radius': 51, 'cloud': 24, 'cloud45': 14, 'cloud54': 142, 'peeled': 9, 'away': 2, 'hull': 1, 'private': 2}
+PASS 65 65 4 8 8 2 7744 124.23 {'boxes': 7744, 'descent': 3838, 'split': 1954, 'field': 144, 'fern': 799, 'dice': 282, 'lilac': 174, 'loss': 4, 'parity': 22, 'cloud54': 142, 'cloud': 253, 'away': 25, 'center': 3, 'radius': 30, 'cloud45': 67, 'peeled': 6, 'bridge': 1}
+PASS 65 65 4 8 8 3 4834 132.98 {'boxes': 4834, 'descent': 2127, 'split': 1355, 'fern': 692, 'field': 54, 'radius': 30, 'dice': 245, 'lilac': 76, 'parity': 26, 'cloud': 36, 'cloud45': 26, 'cloud54': 146, 'peeled': 6, 'loss': 1, 'away': 12, 'private': 1, 'clip': 1}
+PASS 65 65 4 9 9 2 10278 176.417 {'boxes': 10278, 'descent': 3176, 'split': 3552, 'field': 74, 'fern': 1485, 'radius': 14, 'dice': 1043, 'discount': 2, 'lilac': 358, 'cloud54': 173, 'cloud': 108, 'tether': 3, 'parity': 39, 'cloud45': 228, 'peeled': 3, 'away': 17, 'loss': 2, 'private': 1}
+PASS 65 65 4 9 9 3 5535 192.145 {'boxes': 5535, 'descent': 1813, 'split': 1862, 'fern': 745, 'lilac': 141, 'field': 27, 'radius': 26, 'dice': 751, 'parity': 26, 'cloud': 75, 'tether': 3, 'cloud45': 39, 'discount': 1, 'peeled': 3, 'away': 13, 'loss': 2, 'cloud54': 6, 'seat': 1, 'private': 1}
+FAIL 65 4 10 1 1901 (Geo(D=1072, lo=6, hi=6, lz=25, hz=25, le=53, he=53, la=2, ha=2), 1197, (587, 0, 'cloud'))
+FAIL 65 4 10 2 7482 (Geo(D=1420, lo=2, hi=2, lz=211, hz=211, le=54, he=54, la=10, ha=10), 1565, (791, 0, 'cloud'))
+PASS 65 65 4 10 10 3 5927 255.905 {'boxes': 5927, 'descent': 1479, 'split': 2225, 'dice': 924, 'fern': 960, 'field': 23, 'radius': 8, 'parity': 30, 'cloud': 5, 'lilac': 191, 'cloud45': 67, 'tether': 3, 'discount': 1, 'loss': 1, 'away': 7, 'cloud54': 3}
+Sweep 65 65 4 10 8 12 4 255.908

@@ -1,0 +1,122 @@
+\subsubsection{Order of the six-member tests}\label{mid:schedule6}
+Here is the order used for the short and split cases at
+\(h=k=K=6\) on \(36\le n\le51\). This specifies the choices in the finite
+calculation. The validity of each local estimate is independent
+of the order in which it is tried. A cutoff in any optional search
+leaves the incoming bound in force.
+
+Use the subdivision of Section~\ref{mid:upper5} at \(K=6\)
+with the alternatives of Section~\ref{mid:split6-table}. At the
+initial stage without interval restrictions use the least of
+the ordinary colouring and five successive recolourings in
+reversed order. If necessary apply the congruence test of
+Section~\ref{mid:exact6} with modulus six and up to six
+recolourings, then if needed modulus twelve and up to eight
+recolourings. The target is
+\(2B(n)+1-\max_i\beta_i\). If the initial upper bound \(V\) on
+\(|\F|-A\) still exceeds \(B(n)\), the calculation fails.
+Otherwise a counterexample must have at least \(B(n)+1-V\)
+measured intervals, which gives a positive starting value for \(s\).
+
+In subsequent trials begin with the usual greedy bound \(C_0\)
+on \(\chi\) and the interval-dependent overlap estimates
+\(\beta_i\). For a range with either arm inexact, use the
+subdivision as stated.
+
+With both arms exact put \(Q=at-s\), \(w=Z-z_0\), where \(s\)
+is the current required number of measured intervals. Let \(m_0\)
+be the number of short cells and \(f\) the number of these
+certified marked. Consider
+\[
+ \max\{m_0,z_0+f\}\le\nu\le Q,\qquad
+ F(\nu)=P(\min\{Z,\nu-f\})+D_* ,
+\]
+using Section~\ref{mid:triple6}. Begin with \(C(\nu)=C_0\).
+Take \(b=B(n)+1-s\) and put
+\[
+ g=\min_i\max\left\{2b-1-\beta_i,\
+               \left\lfloor\frac{16b-1-F(Q)-T_i}6\right\rfloor\right\}.
+\]
+At \(\nu=Q\) one has \(A=s\), so a counterexample needs
+\(|\F|-A\ge b\). For each index \(i\), the two entries in
+the maximum are the respective integer cutoffs on \(C(Q)\)
+for
+\[
+ \frac{C(Q)+\beta_i}{2}<b,\qquad
+ \frac{6C(Q)+F(Q)+T_i}{16}<b .
+\]
+Each strict inequality holds exactly when \(C(Q)\) is at
+most the corresponding cutoff. By \eqref{eq:midbill} and
+\eqref{eq:triple6}, \(C(Q)\le g\) therefore excludes \(\nu=Q\)
+at every index. In that event iterate the
+improvement of Section~\ref{mid:triple6} to raise \(s\). After
+every strict increase resume the main subdivision. Recompute \(g\)
+after a change to \(\beta_i\).
+
+The following are the optional refinements before bisection.
+\begin{enumerate}
+\item Let \(N_0\) be the number of vertices in the initial
+colouring at this trial. For \(g>0\) and \(N_0\le65\,000\), try
+the marked-cell calculation of Section~\ref{mid:heights6}.
+Use modulus two if \(N_0>15\,000\) or \(C_0-g<5\), otherwise
+six. For \(w>45\) use only the root at each residue. Otherwise
+use depth five and a total limit of \(40\) nodes, increased to
+\(100\) if \(w=0\). Order vertices by the second of the two
+scores there and allow one recolouring if \(w=0\), none otherwise. For \(N_0<28\,000\), if the
+modulus was two or \(w=0\), try also modulus six with depth
+seven, the first score, one recolouring, and a node limit of
+\(36\) if \(w>0\) or \(120\) if \(w=0\).
+Reserve at least one node for each remaining residue. Stop a
+branch early if its bound at all integers \(Q-j\ge0\) for
+\(0\le j\le4\) is at most \(g-2j\). In the second run use
+\(0\le j\le2\). Retain pointwise minima with earlier bounds.
+\item If \(w=0\), or if \(w\le60\) and \(C(Q)\le g+64\),
+use the refinement by actual witness candidates. With \(w=0\)
+also try the bound using both six-member candidates in case \(62\).
+\item Let \(o\) count exterior positions. For \(o\le12\), use
+the exterior calculation when \(w=0\) or one of
+\[
+ \begin{gathered}
+    o\le7,\ Z\le110,\ E\le100,\qquad
+    o\ge8,\ Z\le55,\ E\le64,\qquad
+    Z\le195,\ E\le35
+ \end{gathered}
+\]
+holds. Use the ordered calculation if \(o\le8\), otherwise
+the all-pairs calculation. If \(3\le o\le8\) and \(w=0\)
+try the latter also. Within each weight order candidates by
+increasing \(|N_X\setminus\mathcal M|+|D_X|\). Break ties in
+the original generation order, using progressions first, increasing
+step, start, end and added position for progressions or their
+extensions. For the trace list use the order of
+Section~\ref{mid:upper5} on arm pairs and increasing position
+tuples on exterior subsets of a fixed size, with no exterior
+position first. Take the greatest \(S_i\) among indices
+still possible at \(\nu=Q\), and let \(g'\) be \(B(n)-s\)
+less this short count. A bound sufficient to improve \(s\)
+has been found if \(B_0+C_*(Q)\le6g'+5\). One may stop
+the colouring without using it if the sum of initial class
+weights already exceeds \(6g'+5-B_0\). The choice of \(g'\)
+serves only to stop the search. On success test \(\nu\) in
+decreasing order, using each index's own short reserve \(S_i\)
+in the new bound and taking the least of the available bounds
+before maximizing over all indices. Use the first value not excluded to set
+the new lower bound \(s=at-\nu\), discarding the range if none
+remains.
+\end{enumerate}
+If still inconclusive, the program permits further recolourings
+or else bisects the unmarked count. An unresolved singleton
+is a failure of the calculation.
+
+For the \(352\) reflected pivots in these short and split cases
+on \(36\le n\le51\),
+the records of \texttt{six/verify.py} report exhaustion of the
+ranges in \(164\,508\) rectangle trials. At eleven pivots
+the initial colouring without congruence restrictions exceeded
+the target. At each of these pivots colouring after the residue
+split gave a bound strictly below the target. There were \(13\,103\)
+marked-cell tests and \(205\) witness refinements. The exterior
+calculations were tried \(37\) times and improved the bound
+on \(35\) occasions. No further recolourings were needed after
+these tests. The complementary case is treated separately in
+Section~\ref{mid:rank}.

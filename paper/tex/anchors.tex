@@ -1,0 +1,303 @@
+\subsection{Two fixed positions}\label{subsec:twoanchors}
+The bound we need counts sets through two fixed positions, with weight
+one or two. We give the finite calculation in some detail. In particular,
+the set of available positions need not be an interval.
+
+Number the positions from $0$ to $n-1$, fix $x<y$, and put $g=y-x$.
+For $X\supseteq\{x,y\}$ let $\lambda(X)$ be the greatest length of
+a progression in $X$ containing both $x$ and $y$. For $B=2,3,4$ put
+\[
+ p_B(X)=\max\{0,\min\{2,\,|X|-\max\{B,\lambda(X)\}\}\}.
+\]
+Thus $p_B(X)\ge b(X)$ if $|X|\ge B+2$. A crooked set of size
+$B+1$ has price one.
+
+\begin{lemma}\label{lem:anchoredprice}
+Suppose $n\le53$, $x,y\in V\subseteq[0,n-1]$ and $|V|\ge B$.
+Let $\mathcal U$ be a family on $V$ with progression intersections,
+all of whose members contain $x,y$. Then
+\begin{equation}\label{eq:anchored}
+     \sum_{X\in\mathcal U}p_B(X)\le |V|-B+\Gamma_B(x,y;V).
+\end{equation}
+The nonnegative correction $\Gamma_B$ is increasing under inclusion
+of $V$. For $B=2,3$ it vanishes unless $g=6$ or $12$.
+For $B=4$, write $a=\min(x,n-1-y)$, $d=\max(x,n-1-y)$.
+An upper bound is the number of true entries in the appropriate row
+of the following table, and zero at an unlisted gap.
+\[
+\begin{array}{c@{\quad}lll}
+\toprule
+g&\text{First}&\text{Second}&\text{Third}\\
+\midrule
+6 &(a\ge3,\ d\ge6)\ \text{or}\ d\ge12
+    & a\ge3,\ d\ge12 & a\ge12\\
+10 &a\ge20&&\\
+12 &(a\ge6,\ d\ge12)\ \text{or}\ d\ge24
+    & a\ge6,\ d\ge24 &\\
+18 &a\ge9,\ d\ge18 &&\\
+\bottomrule
+\end{array}
+\]
+Here a comma within an entry denotes conjunction.
+\end{lemma}
+
+\begin{proof}
+Translate the two positions to $0,g$. We construct $\Gamma_B$ as
+the maximum of zero and the values of a finite list of pairs $(D,e)$
+with $x+D\subseteq V$. Thus we may use monotonicity throughout the
+construction. A row is a member of $\mathcal U$ of positive price.
+
+Suppose the inequality fails, and minimize the total size of the
+rows, allowing the available set to vary. Use their union as the
+available set. There are at least two rows, since
+$p_B(X)\le |X|-B$ for a row. No position belongs to just one row.
+Otherwise delete that position from its row and discard the row if
+its new price is zero. The sum goes down by at most one, since
+$\lambda$ cannot increase, and the union loses at least one position.
+The other rows are unchanged. Intersections are preserved, and two
+remaining rows cannot coincide since they would have a crooked
+intersection. This contradicts minimality.
+
+Each row is now a union of progressions containing $0,g$, by taking
+its intersections with the other rows. We can also replace a single
+row $X$ by $X\cap J$, where $J$ is an interval or a full residue class
+containing $0,g$. Intersections remain progressions, as they are
+intersections of progressions containing $0,g$. If this replacement
+is proper and retains the price, we again contradict minimality.
+
+Here are full enumeration rules for the resulting calculation in
+\texttt{pairproof/fixed\_pair.py}. The diameter of each set is at
+most $52$.
+\begin{enumerate}
+\item For $1\le g\le52$, take all unions of the sets
+$\{0,q,\ldots,g\}$ with $q\mid g$. For a given union $H$ retain all
+divisors $q$ for which this whole set is in $H$. Equivalently it
+suffices that $q\in H$, since any contributing divisor at $q$ divides
+$q$. Discard $H=\{0,g\}$, since then the only possible row is a
+progression.
+\item For each retained divisor take an arbitrary initial segment on
+either side, in steps of $q$, from $0$ to the left and from $g$ to
+the right. Take the union with $H$ and enforce the diameter bound.
+These choices contain every possible row. If the longest initial
+segments present in the union have lengths $l_q,r_q$ outside $[0,g]$,
+then $\lambda=\max_q(1+g/q+l_q+r_q)$. Keep only rows of positive
+price. Test deletion of either exterior endpoint, when present, and
+intersection with $q\mathbb Z$ for each retained divisor $q$. Drop
+a row if a proper restriction preserves its price.
+\item Join two different rows when their intersection is a progression
+and their union has diameter at most $52$. Repeatedly delete any row
+having a position which no neighbour shares with it. This preserves
+every row of a minimal counterexample. To test for a neighbour sharing
+$z$, one may require it to contain the progression from
+$\min(0,z)$ to $\max(g,z)$ with step $\gcd(g,|z|)$. Any progression
+containing $0,g,z$ contains this one.
+\item For each clique $\mathcal C$ let $D=\bigcup_{X\in\mathcal C}X$
+and $e=B+\sum_{X\in\mathcal C}p_B(X)-|D|$. Record $(D,e)$ if $e>0$.
+It is enough to retain the greatest value on each support and omit
+a pair if a proper subset already has at least this value.
+\end{enumerate}
+
+For clarity, the last step can be implemented by starting with the
+last row of a clique in a fixed order. At each extension, partition
+the available common neighbours into independent sets, and list these
+sets consecutively. The sum of the greatest prices in the sets met
+by any prefix bounds the additional price in that prefix. Use the
+vertices in reverse order, restricting a child to the earlier neighbours
+of the chosen vertex. On adjoining a row $X$, change $e$ by
+$p_B(X)-|X\setminus D|$. Stop a branch when even ignoring all future
+increases of $|D|$ gives an upper bound at most zero. If the prefix
+bound was $U$ before choosing $X$, at most $U-p_B(X)$ of the bound
+remains, since its independent set is now unavailable. This enumerates
+all positive excesses required above. In particular the minimal
+counterexample would produce an entry covering its excess, which
+proves~\eqref{eq:anchored}.
+
+The counts below are summed over the gaps. A visit includes a clique
+consisting of a single vertex, and does not count a branch discarded
+before recursion.
+\[
+\begin{array}{rrrrr}
+\toprule
+ B&\text{Rows after restrictions}&\text{After deletions}
+   &\text{Visits}&\text{Retained pairs}\\
+\midrule
+ 2&33\,502&5\,706&134\,910&4\\
+ 3&33\,502&5\,706&248\,689&10\\
+ 4&33\,544&6\,104&717\,460&27\\
+\bottomrule
+\end{array}
+\]
+For $B=2$ the list at gap six has the single entry
+$(-12,-6,0,2,3,4,6,9,12)$ of value one, together with its reflection
+about $3$. For $B=3$ use that entry with value two and add
+$(-6,0,2,3,4,6,12)$ and $(-12,-6,0,2,3,4,6,9)$ of value one,
+again with reflections. Double the positions for gap twelve.
+For $B=4$ the counts at gaps $6,10,12,18$ are respectively
+$12,2,11,2$. For each entry $(D,e)$ test the table in the statement
+at every integer $-\min D\le x<n-\max D$ for each $n\le53$.
+This gives the asserted upper bound.
+\end{proof}
+
+Throughout the remainder of this subsection and the next assume
+$n\le53$, $B\in\{2,3,4\}$, and that any two distinct rows meet in
+a nonempty progression. Extensions to larger boards use separate
+correction terms.
+
+\begin{corollary}\label{cor:staranchors}
+Let $x$ be fixed and suppose each row contains $x$ and meets a list
+of $w\le6$ other positions. If $d$ positions outside this list and
+$x$ have been excluded, and $n-d-w+1\ge B$, then the sum of prices
+using the first hit of each row in a suitable ordering is at most
+\begin{equation}\label{eq:staranchors}
+ w(n-d-B)-\binom w2+\delta_B(n).
+\end{equation}
+For each $B$, the following list gives the successive values of
+$\delta_B(n)$, each preceded by the first $n$ at which it is used.
+\[
+\begin{array}{c@{\quad}l}
+2&(1,0),(25,1),(49,2)\\
+3&(1,0),(19,1),(25,2),(37,3),(49,4)\\
+4&(1,0),(16,1),(22,2),(25,3),(31,4),(37,5)
+\end{array}
+\]
+\end{corollary}
+\begin{proof}
+For partner $y$ in position $i+1$ apply~\eqref{eq:anchored} with the
+$i$ preceding partners also excluded. The sum of the linear terms
+gives the first two terms of~\eqref{eq:staranchors}. For the remaining
+terms it suffices to ignore the initial exclusions. Order last the
+partners with zero correction on the full board $T$. For each $x$ and
+each subset $J$ of at most six of its remaining possible partners,
+evaluate $D(J,\varnothing)$ by
+\[
+ D(\varnothing,E)=0,\qquad
+ D(J,E)=\min_{y\in J}\bigl\{\Gamma_B(x,y;T\setminus E)
+                 +D(J\setminus\{y\},E\cup\{y\})\bigr\}.
+\]
+Here the support lists are reflected when changing the order of
+the two anchors, or equivalently translated from their lesser endpoint.
+The maximum over $x,J$ gives the displayed table by the routine
+\texttt{stars}. There are at most eight possible partners with
+positive correction at any one $x$.
+\end{proof}
+
+\subsection{Two disjoint lists}\label{subsec:crossprojection}
+There is a saving when a row can pay for more than one of its hits.
+In this paragraph $B=4$ and the measured rows are crooked sets of
+size at least six. Let $U,W$ be disjoint lists of $a,b$ positions,
+respectively, where $1\le a,b\le6$. Suppose that every row meets both
+lists in progressions. Exclude $d$ other positions and write
+$r=n-d-a-b$. We assume $r\ge4$.
+
+\begin{lemma}\label{lem:crossprojection}
+Let $\gamma(x,y)$ denote the upper bound of Lemma~\ref{lem:anchoredprice}
+at the unordered pair $\{x,y\}$. Then
+\[
+ \sum_X b(X)\le ab(r-2)+\sum_{x\in U,\ y\in W}\gamma(x,y)+C(a,b).
+\]
+Write $c(1),\ldots,c(6)=0,0,2,3,6,8$. One may take
+$C(1,b)=C(b,1)=c(b)$, and otherwise
+\[
+ C(a,b)=\min\left\{\floor{\frac{ab(a+b-2)}3},
+   \floor{\frac{ab(a+b-2)+a c(b)+b c(a)}4}\right\}.
+\]
+\end{lemma}
+\begin{proof}
+At an edge $xy\in U\times W$, start with the $r$ unmarked positions
+and the two endpoints. Each additional mark retained at this edge
+adds one to the bound of Lemma~\ref{lem:anchoredprice}. A row has
+as many edges as the product of its two trace sizes. Call rows with
+at least three edges dense. First choose any collection of incidences
+between dense rows and their edges. At each chosen incidence include
+the full row, retaining all marks it needs there.
+
+Include each one-edge row at its edge and each two-edge row at both
+of its edges. Group the latter rows by their pair of edges. For a
+group of at least two, keep all three marks at both edges. This
+requires at most two extra units for the entire group and the second
+copy of each row pays at least one unit. For a group containing just
+one row, at each edge delete its third mark unless that mark has
+already been retained there. Any mark so deleted is private at that
+edge. Indeed, among two-edge rows it determines the pair of edges
+uniquely, and all marks required by dense rows have been retained.
+Thus pairwise intersections at the edge are unchanged. Coincident
+crooked projections are impossible.
+
+If one copy remains unchanged it pays at least $b(X)$. If both
+copies are shortened, each crooked projection pays at least one.
+A projection which is a progression forces $b(X)=1$, and the two
+projections cannot both be progressions. Two progressions of length
+$|X|-1$ overlapping in $|X|-2$ terms have equal steps, since a single
+deletion leaves consecutive terms in each. Thus they would be the
+two consecutive windows of a progression $X$. This proves that the
+non-dense rows are fully paid, after allowing for the extra marks
+they required. Each chosen dense incidence pays at least $b(X)$.
+We have only to bound the extra marks used for dense rows.
+
+For any list of $j\le6$ positions, assign each progression of length
+at least three in the list to one of its terms. At a term charge the
+number of distinct other terms in progressions assigned to it.
+The total can be made at most $c(j)$. Here is a short independent
+calculation of these constants. Translate the first position to zero,
+choose the others in $[1,52]$ and record the index triples forming
+progressions. For $j=2,\ldots,6$ the numbers of distinct records are
+$1,2,8,54,581$. A subsequence is a progression if and only if each
+of its consecutive triples occurs in the record. For a remaining
+progression $P$, branch on its assigned term $i$, add $P$ to the set
+already retained there (initially $\{i\}$), pay the number of new
+terms, and remove all remaining progressions through $i$ contained
+in that set. Minimize recursively and take the largest result over
+records. This gives the stated costs, both for all progressions and
+for triples alone, as checked by \texttt{pairproof/cover.py}.
+
+When $a=1$, use this assignment on $W$ for the dense rows. Each
+is paid once, at total extra cost at most $c(b)$. Interchange the
+lists when $b=1$. In general, including every dense row on every
+one of its edges costs at most $ab(a+b-2)$. Average this choice with
+two empty choices. Every dense row is paid at least once on average.
+For the second bound average four choices. Use every incidence in
+the first choice. In the second, for each fixed $x$ include rows
+with trace sizes $(1,3)$ at the edge given by the assignment for
+triples in $W$. The third choice interchanges the lists, and the
+fourth is empty. Three-edge rows are now paid four times altogether,
+and each other dense row has at least four edges. Rounding down
+proves the claim.
+\end{proof}
+
+\paragraph{Individual edge bounds.}
+If $H_{xy}$ bounds the sum of $b(X)$ on the original measured
+rows through $x,y$ with the $d$ exclusions, set
+\[
+ L_{xy}=\min\{H_{xy},\,r-2+\gamma(x,y)\}.
+\]
+One may replace the right side of Lemma~\ref{lem:crossprojection}
+by either of
+\[
+ \floor{\frac{\sum_{x,y}(H_{xy}+2L_{xy})}{3}},
+ \qquad
+ \floor{\frac{\sum_{x,y}(H_{xy}+3L_{xy})+a c(b)+b c(a)}4}.
+\]
+For $a=1$ one may also use $\sum_y L_{xy}+c(b)$, and likewise
+when $b=1$. Indeed cap the payment from each projected copy at the
+original $b(X)$. This preserves the preceding argument. An unchanged
+copy still pays $b(X)$ and a shortened crooked copy pays at least
+one. At an edge retaining $t$ extra marks the payment is at most
+$\min(H_{xy},r-2+\gamma(x,y)+t)\le L_{xy}+t$. For the choice
+using every dense incidence take $H_{xy}$ directly. For the other
+choices use $L_{xy}$ and pay for the extra marks as above. In a
+two-edge group of at least two rows the duplicate payments still
+cover the extra marks. The averages give the displayed estimates.
+
+For use without specifying $U,W$, the sum of corrections in
+Lemma~\ref{lem:crossprojection} admits a small finite maximization.
+Visit positions in order within each residue class modulo six. Colour
+a position $0,1,2$ according as it belongs to neither list, to $U$,
+or to $W$. Keep the two colour counts and the last three colours.
+Add the contributions at distances $6,12,18$ from earlier positions
+in the same residue class with opposite nonzero colour. For a given
+state keep only the largest weight and allow at most $a,b$ positions
+of the two colours. At the beginning of a residue class one may
+forget the last three colours. The uncounted edges of gap ten have
+smaller endpoint in $[20,n-31]$ and form a matching for $n\le53$.
+Add at most $\min(a,b,\max(0,n-50))$ for them. This is the calculation
+called \texttt{bip} in \texttt{six/project487.py}.

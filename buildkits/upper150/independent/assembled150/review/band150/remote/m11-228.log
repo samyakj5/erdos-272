@@ -1,0 +1,7 @@
+PASS 228 228 11 11 11 1 3713 2.56 {'boxes': 3713, 'descent': 2297, 'split': 708, 'field': 205, 'center': 166, 'light': 10, 'sixty': 271, 'high63': 53, 'power': 3}
+PASS 228 228 11 11 11 2 2266 6.79 {'boxes': 2266, 'descent': 1243, 'split': 511, 'field': 144, 'center': 358, 'exact': 10}
+PASS 228 228 11 11 11 3 1779 7.27 {'boxes': 1779, 'descent': 972, 'split': 403, 'field': 108, 'center': 280, 'exact': 16}
+PASS 228 228 11 12 12 1 3248 9.94 {'boxes': 3248, 'descent': 2071, 'split': 588, 'field': 184, 'power': 2, 'center': 167, 'light': 2, 'sixty': 198, 'high63': 36}
+PASS 228 228 11 12 12 2 2243 11.0 {'boxes': 2243, 'descent': 1208, 'split': 517, 'center': 376, 'field': 129, 'exact': 13}
+PASS 228 228 11 12 12 3 627 11.38 {'boxes': 627, 'descent': 348, 'split': 139, 'field': 39, 'center': 94, 'exact': 7}
+Sweep 228 228 11 12 6 6 0 13876 11.38

@@ -1,0 +1,669 @@
+module
+
+public import Conjectures.Erdos272.LagoonMiniBluff
+
+/-! A short witness of size 9 and an avoider of size between 47 and 48. -/
+
+@[expose] public section
+namespace Conjectures.Erdos272.ShortBound.Lagoon
+set_option maxRecDepth 64000
+set_option maxHeartbeats 160000000
+
+private theorem partMini9v47h48n300m308_0 : entry 300 308 48 12652 92741 9 9 47 254000 183980 1 5 0 0 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020000000200000002000077110000ffff (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_1 : entry 300 308 48 12652 92741 9 9 47 183980 148009 1 5 861192 0 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020000000200000002000074420000fccc (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_2 : entry 300 308 48 12652 92741 9 9 47 148009 138897 1 5 772773 0 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020000000200000002000044420000cccc (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_3 : entry 300 308 48 12652 92741 9 9 47 138897 135890 1 6 748712 0 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020005000200050002000744420007cccc (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_5 : entry 300 308 48 12652 92741 9 9 47 135890 128818 1 7 740600 0 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20002000020000000200550002005555020055555500774ccc (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_7 : entry 300 308 48 12652 92741 9 9 47 128818 115451 1 8 721159 0 81099 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020555000205555502055555550ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_8 : entry 300 308 48 12652 92741 9 9 47 115451 99943 2 8 682896 0 81099 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020555000205555502055555550ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_9 : entry 300 308 48 12652 92741 9 9 47 99943 85785 2 8 635610 0 81099 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020555000205555002055555550ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_10 : entry 300 308 48 12652 92741 9 9 47 85785 75622 2 8 589116 0 81099 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020557000205555002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_11 : entry 300 308 48 12652 92741 9 9 47 75622 68813 2 8 553324 0 81099 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020077000205550002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_12 : entry 300 308 48 12652 92741 9 9 47 68813 65034 2 8 527979 0 81099 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020777000205550002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_13 : entry 300 308 48 12652 92741 9 9 47 65034 63046 2 8 513370 0 81099 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020777000205500002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_15 : entry 300 308 48 12652 92741 9 9 47 63046 54112 2 8 505514 0 40549 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020557000205550002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_16 : entry 300 308 48 12652 92741 9 9 47 54112 49232 3 8 468574 0 40549 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020557000205550002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_17 : entry 300 308 48 12652 92741 9 9 47 49232 44717 3 8 447100 0 40549 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020077000205550002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_18 : entry 300 308 48 12652 92741 9 9 47 44717 40448 3 8 426262 0 40549 = true := by
+  exact LagoonMiniBluff.certify 0x22000000002000000020077000205500002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_19 : entry 300 308 48 12652 92741 9 9 47 40448 36553 3 8 405568 0 40549 = true := by
+  exact LagoonMiniBluff.certify 0x22000000002000000020577000205500002055555520555dd55 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_20 : entry 300 308 48 12652 92741 9 9 47 36553 33089 3 8 385711 0 40549 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555551205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_21 : entry 300 308 48 12652 92741 9 9 47 33089 29920 3 8 367142 0 40549 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555551205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_22 : entry 300 308 48 12652 92741 9 9 47 29920 27215 3 8 349282 0 40549 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_23 : entry 300 308 48 12652 92741 9 9 47 27215 24853 3 8 333274 0 40549 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_24 : entry 300 308 48 12652 92741 9 9 47 24853 22855 3 8 318631 0 40549 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_26 : entry 300 308 48 12652 92741 9 9 47 22855 16256 3 8 305692 0 20274 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_27 : entry 300 308 48 12652 92741 9 9 47 16256 11518 3 8 258333 0 20274 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_28 : entry 300 308 48 12652 92741 9 9 47 11518 8371 3 8 217978 0 20274 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200720002050000020555111205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_29 : entry 300 308 48 12652 92741 9 9 47 8371 5475 3 8 186321 0 20274 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555111205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_30 : entry 300 308 48 12652 92741 9 9 47 5475 2038 3 8 151321 0 20274 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200520002055000020555111205555557 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_31 : entry 300 308 48 12652 92741 9 9 47 2038 0 2 9 93623 0 20274 = true := by
+  exact LagoonMiniBluff.certify 0x200000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000010000000c0000000d (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_27 : ChainAt 300 308 48 12652 92741 9 9 47 16256 0 20274 :=
+  ChainAt.cons partMini9v47h48n300m308_27 (ChainAt.cons partMini9v47h48n300m308_28 (ChainAt.cons partMini9v47h48n300m308_29 (ChainAt.cons partMini9v47h48n300m308_30 (ChainAt.endAt partMini9v47h48n300m308_31))))
+
+private theorem partMini9v47h48n300m308_32 : entry 300 308 48 12652 92741 9 9 47 22855 20085 3 8 250066 20274 40549 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_33 : entry 300 308 48 12652 92741 9 9 47 20085 18146 3 8 224115 20274 40549 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_34 : entry 300 308 48 12652 92741 9 9 47 18146 15785 3 8 203739 20274 40549 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_35 : entry 300 308 48 12652 92741 9 9 47 15785 12948 3 8 175276 20274 40549 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_36 : entry 300 308 48 12652 92741 9 9 47 12948 9554 3 8 131567 20274 40549 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555111205555557 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_37 : ChainAt 300 308 48 12652 92741 9 9 47 9554 20274 40549 :=
+  ChainAt.close (by decide +kernel : min 40549 (Maple.exteriorCost 9554) < 20274)
+
+private theorem chainMini9v47h48n300m308_33 : ChainAt 300 308 48 12652 92741 9 9 47 20085 20274 40549 :=
+  ChainAt.cons partMini9v47h48n300m308_33 (ChainAt.cons partMini9v47h48n300m308_34 (ChainAt.cons partMini9v47h48n300m308_35 (ChainAt.cons partMini9v47h48n300m308_36 (chainMini9v47h48n300m308_37))))
+
+private theorem chainMini9v47h48n300m308_25 : ChainAt 300 308 48 12652 92741 9 9 47 22855 0 40549 :=
+  ChainAt.split (mid:=20274) (ChainAt.cons partMini9v47h48n300m308_26 (chainMini9v47h48n300m308_27)) (ChainAt.cons partMini9v47h48n300m308_32 (chainMini9v47h48n300m308_33))
+
+private theorem partMini9v47h48n300m308_38 : entry 300 308 48 12652 92741 9 9 47 63046 59975 2 8 459492 40549 81099 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020077000205500002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_40 : entry 300 308 48 12652 92741 9 9 47 59975 54772 2 8 444441 40549 60824 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020577000205550002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_41 : entry 300 308 48 12652 92741 9 9 47 54772 49625 3 8 417560 40549 60824 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020077000205500002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_42 : entry 300 308 48 12652 92741 9 9 47 49625 45091 3 8 388914 40549 60824 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020077000205500002055555520555ddd5 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_43 : entry 300 308 48 12652 92741 9 9 47 45091 41205 3 8 361547 40549 60824 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200770002055000020555551205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_44 : entry 300 308 48 12652 92741 9 9 47 41205 37686 3 8 336058 40549 60824 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200770002055000020555551205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_45 : entry 300 308 48 12652 92741 9 9 47 37686 34809 3 8 310886 40549 60824 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_46 : entry 300 308 48 12652 92741 9 9 47 34809 32401 3 8 288388 40549 60824 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_48 : entry 300 308 48 12652 92741 9 9 47 32401 27999 3 8 267826 40549 50686 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_49 : entry 300 308 48 12652 92741 9 9 47 27999 24619 3 8 224278 40549 50686 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_50 : entry 300 308 48 12652 92741 9 9 47 24619 22019 3 8 181805 40549 50686 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002055000020555111205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_51 : entry 300 308 48 12652 92741 9 9 47 22019 18476 3 8 136739 40549 50686 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555111205555577 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_52 : ChainAt 300 308 48 12652 92741 9 9 47 18476 40549 50686 :=
+  ChainAt.close (by decide +kernel : min 50686 (Maple.exteriorCost 18476) < 40549)
+
+private theorem chainMini9v47h48n300m308_50 : ChainAt 300 308 48 12652 92741 9 9 47 24619 40549 50686 :=
+  ChainAt.cons partMini9v47h48n300m308_50 (ChainAt.cons partMini9v47h48n300m308_51 (chainMini9v47h48n300m308_52))
+
+private theorem partMini9v47h48n300m308_53 : entry 300 308 48 12652 92741 9 9 47 32401 29326 3 8 229523 50686 60824 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555111205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_54 : entry 300 308 48 12652 92741 9 9 47 29326 26783 3 8 190039 50686 60824 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555111205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_55 : entry 300 308 48 12652 92741 9 9 47 26783 23081 3 8 145284 50686 60824 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002050000020555111205555577 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_56 : ChainAt 300 308 48 12652 92741 9 9 47 23081 50686 60824 :=
+  ChainAt.close (by decide +kernel : min 60824 (Maple.exteriorCost 23081) < 50686)
+
+private theorem chainMini9v47h48n300m308_55 : ChainAt 300 308 48 12652 92741 9 9 47 26783 50686 60824 :=
+  ChainAt.cons partMini9v47h48n300m308_55 (chainMini9v47h48n300m308_56)
+
+private theorem chainMini9v47h48n300m308_47 : ChainAt 300 308 48 12652 92741 9 9 47 32401 40549 60824 :=
+  ChainAt.split (mid:=50686) (ChainAt.cons partMini9v47h48n300m308_48 (ChainAt.cons partMini9v47h48n300m308_49 (chainMini9v47h48n300m308_50))) (ChainAt.cons partMini9v47h48n300m308_53 (ChainAt.cons partMini9v47h48n300m308_54 (chainMini9v47h48n300m308_55)))
+
+private theorem partMini9v47h48n300m308_57 : entry 300 308 48 12652 92741 9 9 47 59975 57062 3 8 413374 60824 81099 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020077000205500002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_58 : entry 300 308 48 12652 92741 9 9 47 57062 54166 3 8 396272 60824 81099 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555551205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_59 : entry 300 308 48 12652 92741 9 9 47 54166 51438 3 8 378349 60824 81099 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555551205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_60 : entry 300 308 48 12652 92741 9 9 47 51438 49364 3 8 360475 60824 81099 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555551205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_61 : entry 300 308 48 12652 92741 9 9 47 49364 47289 3 8 346129 60824 81099 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_62 : entry 300 308 48 12652 92741 9 9 47 47289 45429 3 8 331006 60824 81099 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200770002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_64 : entry 300 308 48 12652 92741 9 9 47 45429 41060 3 8 316681 60824 70961 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200070002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_65 : entry 300 308 48 12652 92741 9 9 47 41060 37390 3 8 279313 60824 70961 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_66 : entry 300 308 48 12652 92741 9 9 47 37390 34586 3 8 241955 60824 70961 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_67 : entry 300 308 48 12652 92741 9 9 47 34586 32218 3 8 206972 60824 70961 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555711205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_68 : entry 300 308 48 12652 92741 9 9 47 32218 28857 3 8 168674 60824 70961 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002057000020557111205555577 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_69 : ChainAt 300 308 48 12652 92741 9 9 47 28857 60824 70961 :=
+  ChainAt.close (by decide +kernel : min 70961 (Maple.exteriorCost 28857) < 60824)
+
+private theorem chainMini9v47h48n300m308_67 : ChainAt 300 308 48 12652 92741 9 9 47 34586 60824 70961 :=
+  ChainAt.cons partMini9v47h48n300m308_67 (ChainAt.cons partMini9v47h48n300m308_68 (chainMini9v47h48n300m308_69))
+
+private theorem partMini9v47h48n300m308_70 : entry 300 308 48 12652 92741 9 9 47 45429 42256 3 8 286025 70961 81099 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200070002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_71 : entry 300 308 48 12652 92741 9 9 47 42256 39516 3 8 253565 70961 81099 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555111205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_72 : entry 300 308 48 12652 92741 9 9 47 39516 37052 3 8 219820 70961 81099 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555111205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_73 : entry 300 308 48 12652 92741 9 9 47 37052 33661 3 8 180698 70961 81099 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020557111205555577 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_74 : ChainAt 300 308 48 12652 92741 9 9 47 33661 70961 81099 :=
+  ChainAt.close (by decide +kernel : min 81099 (Maple.exteriorCost 33661) < 70961)
+
+private theorem chainMini9v47h48n300m308_73 : ChainAt 300 308 48 12652 92741 9 9 47 37052 70961 81099 :=
+  ChainAt.cons partMini9v47h48n300m308_73 (chainMini9v47h48n300m308_74)
+
+private theorem chainMini9v47h48n300m308_63 : ChainAt 300 308 48 12652 92741 9 9 47 45429 60824 81099 :=
+  ChainAt.split (mid:=70961) (ChainAt.cons partMini9v47h48n300m308_64 (ChainAt.cons partMini9v47h48n300m308_65 (ChainAt.cons partMini9v47h48n300m308_66 (chainMini9v47h48n300m308_67)))) (ChainAt.cons partMini9v47h48n300m308_70 (ChainAt.cons partMini9v47h48n300m308_71 (ChainAt.cons partMini9v47h48n300m308_72 (chainMini9v47h48n300m308_73))))
+
+private theorem chainMini9v47h48n300m308_39 : ChainAt 300 308 48 12652 92741 9 9 47 59975 40549 81099 :=
+  ChainAt.split (mid:=60824) (ChainAt.cons partMini9v47h48n300m308_40 (ChainAt.cons partMini9v47h48n300m308_41 (ChainAt.cons partMini9v47h48n300m308_42 (ChainAt.cons partMini9v47h48n300m308_43 (ChainAt.cons partMini9v47h48n300m308_44 (ChainAt.cons partMini9v47h48n300m308_45 (ChainAt.cons partMini9v47h48n300m308_46 (chainMini9v47h48n300m308_47)))))))) (ChainAt.cons partMini9v47h48n300m308_57 (ChainAt.cons partMini9v47h48n300m308_58 (ChainAt.cons partMini9v47h48n300m308_59 (ChainAt.cons partMini9v47h48n300m308_60 (ChainAt.cons partMini9v47h48n300m308_61 (ChainAt.cons partMini9v47h48n300m308_62 (chainMini9v47h48n300m308_63)))))))
+
+private theorem chainMini9v47h48n300m308_14 : ChainAt 300 308 48 12652 92741 9 9 47 63046 0 81099 :=
+  ChainAt.split (mid:=40549) (ChainAt.cons partMini9v47h48n300m308_15 (ChainAt.cons partMini9v47h48n300m308_16 (ChainAt.cons partMini9v47h48n300m308_17 (ChainAt.cons partMini9v47h48n300m308_18 (ChainAt.cons partMini9v47h48n300m308_19 (ChainAt.cons partMini9v47h48n300m308_20 (ChainAt.cons partMini9v47h48n300m308_21 (ChainAt.cons partMini9v47h48n300m308_22 (ChainAt.cons partMini9v47h48n300m308_23 (ChainAt.cons partMini9v47h48n300m308_24 (chainMini9v47h48n300m308_25))))))))))) (ChainAt.cons partMini9v47h48n300m308_38 (chainMini9v47h48n300m308_39))
+
+private theorem chainMini9v47h48n300m308_13 : ChainAt 300 308 48 12652 92741 9 9 47 65034 0 81099 :=
+  ChainAt.cons partMini9v47h48n300m308_13 (chainMini9v47h48n300m308_14)
+
+private theorem partMini9v47h48n300m308_75 : entry 300 308 48 12652 92741 9 9 47 128818 122762 1 8 684143 81099 162199 = true := by
+  exact LagoonMiniBluff.certify 0x200020000000020000000205550002055550020555555507744ccc (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_76 : entry 300 308 48 12652 92741 9 9 47 122762 116964 2 8 663594 81099 162199 = true := by
+  exact LagoonMiniBluff.certify 0x200000000200000002055500020555500205555555077444cc (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_77 : entry 300 308 48 12652 92741 9 9 47 116964 112179 2 8 643213 81099 162199 = true := by
+  exact LagoonMiniBluff.certify 0x200000000200000002005200020555000205555552073444c4 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_78 : entry 300 308 48 12652 92741 9 9 47 112179 106800 2 8 625816 81099 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200520002055000020555555203344444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_79 : entry 300 308 48 12652 92741 9 9 47 106800 102363 2 8 605566 81099 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555555203344444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_80 : entry 300 308 48 12652 92741 9 9 47 102363 98729 2 8 588250 81099 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555555203344444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_81 : entry 300 308 48 12652 92741 9 9 47 98729 95733 2 8 573611 81099 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555555203344444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_82 : entry 300 308 48 12652 92741 9 9 47 95733 93353 2 8 561205 81099 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555555203344444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_83 : entry 300 308 48 12652 92741 9 9 47 93353 91336 2 8 551114 81099 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200720002055000020555555203344444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_85 : entry 300 308 48 12652 92741 9 9 47 91336 83490 2 8 542389 81099 121649 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055500020555555204444ddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_86 : entry 300 308 48 12652 92741 9 9 47 83490 78584 2 8 506736 81099 121649 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555555204444ddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_87 : entry 300 308 48 12652 92741 9 9 47 78584 75536 2 8 482824 81099 121649 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555555204444ddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_88 : entry 300 308 48 12652 92741 9 9 47 75536 73682 2 8 467217 81099 121649 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555555203444ddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_90 : entry 300 308 48 12652 92741 9 9 47 73682 68955 2 8 457404 81099 101374 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555555207dddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_91 : entry 300 308 48 12652 92741 9 9 47 68955 66614 2 8 431131 81099 101374 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555555207dddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_93 : entry 300 308 48 12652 92741 9 9 47 66614 61678 2 8 417352 81099 91236 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020002000205500002055555520ddddddd (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_94 : entry 300 308 48 12652 92741 9 9 47 61678 58208 3 8 386246 81099 91236 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002055000020555551205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_95 : entry 300 308 48 12652 92741 9 9 47 58208 55032 3 8 362302 81099 91236 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555551205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_96 : entry 300 308 48 12652 92741 9 9 47 55032 51761 3 8 338416 81099 91236 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_97 : entry 300 308 48 12652 92741 9 9 47 51761 49005 3 8 311200 81099 91236 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_98 : entry 300 308 48 12652 92741 9 9 47 49005 46434 3 8 285429 81099 91236 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200020002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_99 : entry 300 308 48 12652 92741 9 9 47 46434 44062 3 8 257970 81099 91236 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200070002050000020555111205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_100 : entry 300 308 48 12652 92741 9 9 47 44062 41673 3 8 228055 81099 91236 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200070002050000020555711205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_101 : entry 300 308 48 12652 92741 9 9 47 41673 38141 3 8 189653 81099 91236 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020577711205555577 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_102 : ChainAt 300 308 48 12652 92741 9 9 47 38141 81099 91236 :=
+  ChainAt.close (by decide +kernel : min 91236 (Maple.exteriorCost 38141) < 81099)
+
+private theorem chainMini9v47h48n300m308_95 : ChainAt 300 308 48 12652 92741 9 9 47 58208 81099 91236 :=
+  ChainAt.cons partMini9v47h48n300m308_95 (ChainAt.cons partMini9v47h48n300m308_96 (ChainAt.cons partMini9v47h48n300m308_97 (ChainAt.cons partMini9v47h48n300m308_98 (ChainAt.cons partMini9v47h48n300m308_99 (ChainAt.cons partMini9v47h48n300m308_100 (ChainAt.cons partMini9v47h48n300m308_101 (chainMini9v47h48n300m308_102)))))))
+
+private theorem partMini9v47h48n300m308_103 : entry 300 308 48 12652 92741 9 9 47 66614 64422 2 8 398393 91236 101374 = true := by
+  exact LagoonMiniBluff.certify 0x200000000200000002000200020550000205555512045dd555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_105 : entry 300 308 48 12652 92741 9 9 47 64422 60261 3 8 383603 91236 96305 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002055000020555551205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_106 : entry 300 308 48 12652 92741 9 9 47 60261 56154 3 8 353213 91236 96305 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002055000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_107 : entry 300 308 48 12652 92741 9 9 47 56154 52253 3 8 319221 91236 96305 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_108 : entry 300 308 48 12652 92741 9 9 47 52253 48856 3 8 281290 91236 96305 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200070002050000020555511205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_109 : entry 300 308 48 12652 92741 9 9 47 48856 45233 3 8 240433 91236 96305 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200020002050000020555111205555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_110 : entry 300 308 48 12652 92741 9 9 47 45233 40914 3 8 176936 91236 96305 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200070002050000020577711205555777 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_111 : ChainAt 300 308 48 12652 92741 9 9 47 40914 91236 96305 :=
+  ChainAt.close (by decide +kernel : min 96305 (Maple.exteriorCost 40914) < 91236)
+
+private theorem chainMini9v47h48n300m308_105 : ChainAt 300 308 48 12652 92741 9 9 47 64422 91236 96305 :=
+  ChainAt.cons partMini9v47h48n300m308_105 (ChainAt.cons partMini9v47h48n300m308_106 (ChainAt.cons partMini9v47h48n300m308_107 (ChainAt.cons partMini9v47h48n300m308_108 (ChainAt.cons partMini9v47h48n300m308_109 (ChainAt.cons partMini9v47h48n300m308_110 (chainMini9v47h48n300m308_111))))))
+
+private theorem partMini9v47h48n300m308_112 : entry 300 308 48 12652 92741 9 9 47 64422 61687 3 8 372316 96305 101374 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002055000020555551204555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_113 : entry 300 308 48 12652 92741 9 9 47 61687 58809 3 8 351458 96305 101374 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002055000020555511204555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_114 : entry 300 308 48 12652 92741 9 9 47 58809 55759 3 8 327457 96305 101374 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555511204555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_115 : entry 300 308 48 12652 92741 9 9 47 55759 52457 3 8 298890 96305 101374 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555511204555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_116 : entry 300 308 48 12652 92741 9 9 47 52457 48994 3 8 262405 96305 101374 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200070002050000020555111204555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_117 : entry 300 308 48 12652 92741 9 9 47 48994 45259 3 8 212070 96305 101374 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200020002050000020577111204555545 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_118 : ChainAt 300 308 48 12652 92741 9 9 47 45259 96305 101374 :=
+  ChainAt.close (by decide +kernel : min 101374 (Maple.exteriorCost 45259) < 96305)
+
+private theorem chainMini9v47h48n300m308_112 : ChainAt 300 308 48 12652 92741 9 9 47 64422 96305 101374 :=
+  ChainAt.cons partMini9v47h48n300m308_112 (ChainAt.cons partMini9v47h48n300m308_113 (ChainAt.cons partMini9v47h48n300m308_114 (ChainAt.cons partMini9v47h48n300m308_115 (ChainAt.cons partMini9v47h48n300m308_116 (ChainAt.cons partMini9v47h48n300m308_117 (chainMini9v47h48n300m308_118))))))
+
+private theorem chainMini9v47h48n300m308_104 : ChainAt 300 308 48 12652 92741 9 9 47 64422 91236 101374 :=
+  ChainAt.split (mid:=96305) (chainMini9v47h48n300m308_105) (chainMini9v47h48n300m308_112)
+
+private theorem chainMini9v47h48n300m308_92 : ChainAt 300 308 48 12652 92741 9 9 47 66614 81099 101374 :=
+  ChainAt.split (mid:=91236) (ChainAt.cons partMini9v47h48n300m308_93 (ChainAt.cons partMini9v47h48n300m308_94 (chainMini9v47h48n300m308_95))) (ChainAt.cons partMini9v47h48n300m308_103 (chainMini9v47h48n300m308_104))
+
+private theorem partMini9v47h48n300m308_119 : entry 300 308 48 12652 92741 9 9 47 73682 70538 2 8 424484 101374 121649 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002055000020555551203444d55 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_121 : entry 300 308 48 12652 92741 9 9 47 70538 67110 2 8 404176 101374 111511 = true := by
+  exact LagoonMiniBluff.certify 0x2000000002000000020002000205500002055555120445d555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_122 : entry 300 308 48 12652 92741 9 9 47 67110 65272 2 8 380333 101374 111511 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002055000020555551204455555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_124 : entry 300 308 48 12652 92741 9 9 47 65272 62539 3 8 366656 101374 106442 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002055000020555551204555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_125 : entry 300 308 48 12652 92741 9 9 47 62539 59630 3 8 344885 101374 106442 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002055000020555511204555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_126 : entry 300 308 48 12652 92741 9 9 47 59630 56258 3 8 319298 101374 106442 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555511204555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_127 : entry 300 308 48 12652 92741 9 9 47 56258 52849 3 8 285154 101374 106442 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555111204555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_128 : entry 300 308 48 12652 92741 9 9 47 52849 49146 3 8 242276 101374 106442 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200020002050000020575111204555555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_129 : entry 300 308 48 12652 92741 9 9 47 49146 44218 3 8 168839 101374 106442 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200070002050000020777111204555777 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_130 : ChainAt 300 308 48 12652 92741 9 9 47 44218 101374 106442 :=
+  ChainAt.close (by decide +kernel : min 106442 (Maple.exteriorCost 44218) < 101374)
+
+private theorem chainMini9v47h48n300m308_124 : ChainAt 300 308 48 12652 92741 9 9 47 65272 101374 106442 :=
+  ChainAt.cons partMini9v47h48n300m308_124 (ChainAt.cons partMini9v47h48n300m308_125 (ChainAt.cons partMini9v47h48n300m308_126 (ChainAt.cons partMini9v47h48n300m308_127 (ChainAt.cons partMini9v47h48n300m308_128 (ChainAt.cons partMini9v47h48n300m308_129 (chainMini9v47h48n300m308_130))))))
+
+private theorem partMini9v47h48n300m308_131 : entry 300 308 48 12652 92741 9 9 47 65272 62535 3 8 353772 106442 111511 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002055000020555511204455555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_132 : entry 300 308 48 12652 92741 9 9 47 62535 59587 3 8 330199 106442 111511 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555511204455555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_133 : entry 300 308 48 12652 92741 9 9 47 59587 56315 3 8 301594 106442 111511 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555511204455555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_134 : entry 300 308 48 12652 92741 9 9 47 56315 52849 3 8 263744 106442 111511 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555111204455555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_135 : entry 300 308 48 12652 92741 9 9 47 52849 48910 3 8 208983 106442 111511 = true := by
+  exact LagoonMiniBluff.certify 0x220000000020000000200070002000000020577111203455544 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_136 : ChainAt 300 308 48 12652 92741 9 9 47 48910 106442 111511 :=
+  ChainAt.close (by decide +kernel : min 111511 (Maple.exteriorCost 48910) < 106442)
+
+private theorem chainMini9v47h48n300m308_131 : ChainAt 300 308 48 12652 92741 9 9 47 65272 106442 111511 :=
+  ChainAt.cons partMini9v47h48n300m308_131 (ChainAt.cons partMini9v47h48n300m308_132 (ChainAt.cons partMini9v47h48n300m308_133 (ChainAt.cons partMini9v47h48n300m308_134 (ChainAt.cons partMini9v47h48n300m308_135 (chainMini9v47h48n300m308_136)))))
+
+private theorem chainMini9v47h48n300m308_123 : ChainAt 300 308 48 12652 92741 9 9 47 65272 101374 111511 :=
+  ChainAt.split (mid:=106442) (chainMini9v47h48n300m308_124) (chainMini9v47h48n300m308_131)
+
+private theorem partMini9v47h48n300m308_137 : entry 300 308 48 12652 92741 9 9 47 70538 67781 2 8 382361 111511 121649 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002055000020555511203344555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_139 : entry 300 308 48 12652 92741 9 9 47 67781 65434 3 8 360888 111511 116580 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002055000020555511204445555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_140 : entry 300 308 48 12652 92741 9 9 47 65434 62825 3 8 341006 111511 116580 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555511204445555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_141 : entry 300 308 48 12652 92741 9 9 47 62825 59735 3 8 316619 111511 116580 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555511203445555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_142 : entry 300 308 48 12652 92741 9 9 47 59735 56335 3 8 283228 111511 116580 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555111203445555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_143 : entry 300 308 48 12652 92741 9 9 47 56335 52637 3 8 236306 111511 116580 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002000000020577111203345545 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_144 : ChainAt 300 308 48 12652 92741 9 9 47 52637 111511 116580 :=
+  ChainAt.close (by decide +kernel : min 116580 (Maple.exteriorCost 52637) < 111511)
+
+private theorem chainMini9v47h48n300m308_140 : ChainAt 300 308 48 12652 92741 9 9 47 65434 111511 116580 :=
+  ChainAt.cons partMini9v47h48n300m308_140 (ChainAt.cons partMini9v47h48n300m308_141 (ChainAt.cons partMini9v47h48n300m308_142 (ChainAt.cons partMini9v47h48n300m308_143 (chainMini9v47h48n300m308_144))))
+
+private theorem partMini9v47h48n300m308_145 : entry 300 308 48 12652 92741 9 9 47 67781 65378 3 8 346972 116580 121649 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555511203344555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_146 : entry 300 308 48 12652 92741 9 9 47 65378 62635 3 8 324714 116580 121649 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555511203344555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_147 : entry 300 308 48 12652 92741 9 9 47 62635 59525 3 8 295900 116580 121649 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555111203334555 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_148 : entry 300 308 48 12652 92741 9 9 47 59525 55962 3 8 256043 116580 121649 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002000000020575111203334545 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_149 : entry 300 308 48 12652 92741 9 9 47 55962 51205 3 8 185328 116580 121649 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002000000020777111203333344 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_150 : ChainAt 300 308 48 12652 92741 9 9 47 51205 116580 121649 :=
+  ChainAt.close (by decide +kernel : min 121649 (Maple.exteriorCost 51205) < 116580)
+
+private theorem chainMini9v47h48n300m308_146 : ChainAt 300 308 48 12652 92741 9 9 47 65378 116580 121649 :=
+  ChainAt.cons partMini9v47h48n300m308_146 (ChainAt.cons partMini9v47h48n300m308_147 (ChainAt.cons partMini9v47h48n300m308_148 (ChainAt.cons partMini9v47h48n300m308_149 (chainMini9v47h48n300m308_150))))
+
+private theorem chainMini9v47h48n300m308_138 : ChainAt 300 308 48 12652 92741 9 9 47 67781 111511 121649 :=
+  ChainAt.split (mid:=116580) (ChainAt.cons partMini9v47h48n300m308_139 (chainMini9v47h48n300m308_140)) (ChainAt.cons partMini9v47h48n300m308_145 (chainMini9v47h48n300m308_146))
+
+private theorem chainMini9v47h48n300m308_120 : ChainAt 300 308 48 12652 92741 9 9 47 70538 101374 121649 :=
+  ChainAt.split (mid:=111511) (ChainAt.cons partMini9v47h48n300m308_121 (ChainAt.cons partMini9v47h48n300m308_122 (chainMini9v47h48n300m308_123))) (ChainAt.cons partMini9v47h48n300m308_137 (chainMini9v47h48n300m308_138))
+
+private theorem chainMini9v47h48n300m308_89 : ChainAt 300 308 48 12652 92741 9 9 47 73682 81099 121649 :=
+  ChainAt.split (mid:=101374) (ChainAt.cons partMini9v47h48n300m308_90 (ChainAt.cons partMini9v47h48n300m308_91 (chainMini9v47h48n300m308_92))) (ChainAt.cons partMini9v47h48n300m308_119 (chainMini9v47h48n300m308_120))
+
+private theorem partMini9v47h48n300m308_151 : entry 300 308 48 12652 92741 9 9 47 91336 85680 2 8 494908 121649 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002055000020555555203334444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_152 : entry 300 308 48 12652 92741 9 9 47 85680 81974 2 8 462949 121649 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555550203334444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_153 : entry 300 308 48 12652 92741 9 9 47 81974 79797 2 8 440256 121649 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555551203334444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_155 : entry 300 308 48 12652 92741 9 9 47 79797 75187 2 8 426129 121649 141924 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555551203334444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_156 : entry 300 308 48 12652 92741 9 9 47 75187 72504 2 8 393774 121649 141924 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555511203334444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_158 : entry 300 308 48 12652 92741 9 9 47 72504 69433 2 8 373009 121649 131786 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555511203334455 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_160 : entry 300 308 48 12652 92741 9 9 47 69433 66837 2 8 346867 121649 126717 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555511203334455 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_161 : entry 300 308 48 12652 92741 9 9 47 66837 64113 3 8 322084 121649 126717 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555511203334455 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_162 : entry 300 308 48 12652 92741 9 9 47 64113 60933 3 8 292173 121649 126717 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555111203333455 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_163 : entry 300 308 48 12652 92741 9 9 47 60933 57270 3 8 248403 121649 126717 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002000000020577111203333444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_164 : entry 300 308 48 12652 92741 9 9 47 57270 51201 3 8 149077 121649 126717 = true := by
+  exact LagoonMiniBluff.certify 0x200000000200000002000700020000000207777112033337ff (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_165 : ChainAt 300 308 48 12652 92741 9 9 47 51201 121649 126717 :=
+  ChainAt.close (by decide +kernel : min 126717 (Maple.exteriorCost 51201) < 121649)
+
+private theorem chainMini9v47h48n300m308_161 : ChainAt 300 308 48 12652 92741 9 9 47 66837 121649 126717 :=
+  ChainAt.cons partMini9v47h48n300m308_161 (ChainAt.cons partMini9v47h48n300m308_162 (ChainAt.cons partMini9v47h48n300m308_163 (ChainAt.cons partMini9v47h48n300m308_164 (chainMini9v47h48n300m308_165))))
+
+private theorem partMini9v47h48n300m308_166 : entry 300 308 48 12652 92741 9 9 47 69433 66484 3 8 330938 126717 131786 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555511203334455 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_167 : entry 300 308 48 12652 92741 9 9 47 66484 62975 3 8 299046 126717 131786 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555111203333455 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_168 : entry 300 308 48 12652 92741 9 9 47 62975 59008 3 8 250564 126717 131786 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002070000020577111203333444 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_169 : ChainAt 300 308 48 12652 92741 9 9 47 59008 126717 131786 :=
+  ChainAt.close (by decide +kernel : min 131786 (Maple.exteriorCost 59008) < 126717)
+
+private theorem chainMini9v47h48n300m308_167 : ChainAt 300 308 48 12652 92741 9 9 47 66484 126717 131786 :=
+  ChainAt.cons partMini9v47h48n300m308_167 (ChainAt.cons partMini9v47h48n300m308_168 (chainMini9v47h48n300m308_169))
+
+private theorem chainMini9v47h48n300m308_159 : ChainAt 300 308 48 12652 92741 9 9 47 69433 121649 131786 :=
+  ChainAt.split (mid:=126717) (ChainAt.cons partMini9v47h48n300m308_160 (chainMini9v47h48n300m308_161)) (ChainAt.cons partMini9v47h48n300m308_166 (chainMini9v47h48n300m308_167))
+
+private theorem partMini9v47h48n300m308_170 : entry 300 308 48 12652 92741 9 9 47 72504 69073 2 8 344433 131786 141924 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555511203333444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_171 : entry 300 308 48 12652 92741 9 9 47 69073 66660 3 8 308578 131786 141924 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555111203333444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_172 : entry 300 308 48 12652 92741 9 9 47 66660 63752 3 8 278073 131786 141924 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002000000020575111203333444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_173 : entry 300 308 48 12652 92741 9 9 47 63752 59221 3 8 228948 131786 141924 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002000000020777111203333444 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_174 : ChainAt 300 308 48 12652 92741 9 9 47 59221 131786 141924 :=
+  ChainAt.close (by decide +kernel : min 141924 (Maple.exteriorCost 59221) < 131786)
+
+private theorem chainMini9v47h48n300m308_173 : ChainAt 300 308 48 12652 92741 9 9 47 63752 131786 141924 :=
+  ChainAt.cons partMini9v47h48n300m308_173 (chainMini9v47h48n300m308_174)
+
+private theorem chainMini9v47h48n300m308_157 : ChainAt 300 308 48 12652 92741 9 9 47 72504 121649 141924 :=
+  ChainAt.split (mid:=131786) (ChainAt.cons partMini9v47h48n300m308_158 (chainMini9v47h48n300m308_159)) (ChainAt.cons partMini9v47h48n300m308_170 (ChainAt.cons partMini9v47h48n300m308_171 (ChainAt.cons partMini9v47h48n300m308_172 (chainMini9v47h48n300m308_173))))
+
+private theorem partMini9v47h48n300m308_175 : entry 300 308 48 12652 92741 9 9 47 79797 74243 2 8 380806 141924 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020555511203333444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_176 : entry 300 308 48 12652 92741 9 9 47 74243 70676 2 8 327649 141924 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020555111203333444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_177 : entry 300 308 48 12652 92741 9 9 47 70676 66953 3 8 283093 141924 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002000000020577111203333444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_178 : entry 300 308 48 12652 92741 9 9 47 66953 60052 3 8 209340 141924 162199 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002000000020777711203333344 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_179 : ChainAt 300 308 48 12652 92741 9 9 47 60052 141924 162199 :=
+  ChainAt.close (by decide +kernel : min 162199 (Maple.exteriorCost 60052) < 141924)
+
+private theorem chainMini9v47h48n300m308_154 : ChainAt 300 308 48 12652 92741 9 9 47 79797 121649 162199 :=
+  ChainAt.split (mid:=141924) (ChainAt.cons partMini9v47h48n300m308_155 (ChainAt.cons partMini9v47h48n300m308_156 (chainMini9v47h48n300m308_157))) (ChainAt.cons partMini9v47h48n300m308_175 (ChainAt.cons partMini9v47h48n300m308_176 (ChainAt.cons partMini9v47h48n300m308_177 (ChainAt.cons partMini9v47h48n300m308_178 (chainMini9v47h48n300m308_179)))))
+
+private theorem chainMini9v47h48n300m308_84 : ChainAt 300 308 48 12652 92741 9 9 47 91336 81099 162199 :=
+  ChainAt.split (mid:=121649) (ChainAt.cons partMini9v47h48n300m308_85 (ChainAt.cons partMini9v47h48n300m308_86 (ChainAt.cons partMini9v47h48n300m308_87 (ChainAt.cons partMini9v47h48n300m308_88 (chainMini9v47h48n300m308_89))))) (ChainAt.cons partMini9v47h48n300m308_151 (ChainAt.cons partMini9v47h48n300m308_152 (ChainAt.cons partMini9v47h48n300m308_153 (chainMini9v47h48n300m308_154))))
+
+private theorem chainMini9v47h48n300m308_81 : ChainAt 300 308 48 12652 92741 9 9 47 98729 81099 162199 :=
+  ChainAt.cons partMini9v47h48n300m308_81 (ChainAt.cons partMini9v47h48n300m308_82 (ChainAt.cons partMini9v47h48n300m308_83 (chainMini9v47h48n300m308_84)))
+
+private theorem chainMini9v47h48n300m308_6 : ChainAt 300 308 48 12652 92741 9 9 47 128818 0 162199 :=
+  ChainAt.split (mid:=81099) (ChainAt.cons partMini9v47h48n300m308_7 (ChainAt.cons partMini9v47h48n300m308_8 (ChainAt.cons partMini9v47h48n300m308_9 (ChainAt.cons partMini9v47h48n300m308_10 (ChainAt.cons partMini9v47h48n300m308_11 (ChainAt.cons partMini9v47h48n300m308_12 (chainMini9v47h48n300m308_13))))))) (ChainAt.cons partMini9v47h48n300m308_75 (ChainAt.cons partMini9v47h48n300m308_76 (ChainAt.cons partMini9v47h48n300m308_77 (ChainAt.cons partMini9v47h48n300m308_78 (ChainAt.cons partMini9v47h48n300m308_79 (ChainAt.cons partMini9v47h48n300m308_80 (chainMini9v47h48n300m308_81)))))))
+
+private theorem partMini9v47h48n300m308_180 : entry 300 308 48 12652 92741 9 9 47 135890 124897 1 6 660983 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002000000020004440200034ccc (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_181 : entry 300 308 48 12652 92741 9 9 47 124897 120057 1 8 614419 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200770002050000020333440203334ccc (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_182 : entry 300 308 48 12652 92741 9 9 47 120057 118165 1 8 592310 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020333440203334cc4 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_183 : entry 300 308 48 12652 92741 9 9 47 118165 116275 2 8 583350 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020333440203334cc4 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_184 : entry 300 308 48 12652 92741 9 9 47 116275 114247 2 8 574203 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020333440203334cc4 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_185 : entry 300 308 48 12652 92741 9 9 47 114247 111504 2 8 564154 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200020002050000020334440203334cc4 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_186 : entry 300 308 48 12652 92741 9 9 47 111504 107884 2 8 550146 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020334440203334cc4 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_187 : entry 300 308 48 12652 92741 9 9 47 107884 103314 2 8 530837 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020344450203334444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_188 : entry 300 308 48 12652 92741 9 9 47 103314 97810 2 8 504895 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020444550203334444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_189 : entry 300 308 48 12652 92741 9 9 47 97810 91865 2 8 470739 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002050000020445550203334444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_190 : entry 300 308 48 12652 92741 9 9 47 91865 85409 2 8 428916 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002000000020455511203333444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_191 : entry 300 308 48 12652 92741 9 9 47 85409 78703 2 8 374212 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002000000020555511203333444 (by decide +kernel)
+
+private theorem partMini9v47h48n300m308_192 : entry 300 308 48 12652 92741 9 9 47 78703 71610 2 8 294849 162199 1000000 = true := by
+  exact LagoonMiniBluff.certify 0x20000000020000000200070002000000020577111203333444 (by decide +kernel)
+
+private theorem chainMini9v47h48n300m308_193 : ChainAt 300 308 48 12652 92741 9 9 47 71610 162199 1000000 :=
+  ChainAt.close (by decide +kernel : min 1000000 (Maple.exteriorCost 71610) < 162199)
+
+private theorem chainMini9v47h48n300m308_188 : ChainAt 300 308 48 12652 92741 9 9 47 103314 162199 1000000 :=
+  ChainAt.cons partMini9v47h48n300m308_188 (ChainAt.cons partMini9v47h48n300m308_189 (ChainAt.cons partMini9v47h48n300m308_190 (ChainAt.cons partMini9v47h48n300m308_191 (ChainAt.cons partMini9v47h48n300m308_192 (chainMini9v47h48n300m308_193)))))
+
+private theorem chainMini9v47h48n300m308_4 : ChainAt 300 308 48 12652 92741 9 9 47 135890 0 1000000 :=
+  ChainAt.split (mid:=162199) (ChainAt.cons partMini9v47h48n300m308_5 (chainMini9v47h48n300m308_6)) (ChainAt.cons partMini9v47h48n300m308_180 (ChainAt.cons partMini9v47h48n300m308_181 (ChainAt.cons partMini9v47h48n300m308_182 (ChainAt.cons partMini9v47h48n300m308_183 (ChainAt.cons partMini9v47h48n300m308_184 (ChainAt.cons partMini9v47h48n300m308_185 (ChainAt.cons partMini9v47h48n300m308_186 (ChainAt.cons partMini9v47h48n300m308_187 (chainMini9v47h48n300m308_188)))))))))
+
+theorem coverMini9v47h48n300m308 : Covers 300 308 48 12652 92741 9 9 47 :=
+  ChainAt.cons partMini9v47h48n300m308_0 (ChainAt.cons partMini9v47h48n300m308_1 (ChainAt.cons partMini9v47h48n300m308_2 (ChainAt.cons partMini9v47h48n300m308_3 (chainMini9v47h48n300m308_4))))
+
+private theorem gainMini9v47h48n300m308 : WorstPoint.Gram.checkGain false 9 13505 300 9 = true := by
+  decide +kernel
+
+private theorem tollMini9v47h48n300m308 : PairRay.CrestPrime.toll 300 308 9 308 ≤ 12652*300 := by
+  decide +kernel
+
+theorem rangeMini9v47h48n300m308 {n : ℕ} {F : Family} {c x : ℤ} {B Y : Block}
+    (h : WorstPoint.Witness F n c B) (z : WorstPoint.Second F c x Y)
+    (hk : Y.card ≤ B.card) (hn : 300 ≤ n) (hM : n ≤ 308)
+    (hy : 9 ≤ Y.card) (hY : Y.card ≤ 9) (hb : 47 ≤ B.card) (hB : B.card ≤ 48) :
+    F.card ≤ szabo n :=
+  finish (N:=300) (M:=308) (k:=9) (H:=9) (p:=12652) (L:=92741) (m:=48) (v:=47) (P:=13505)
+    h z (by decide) hn hM (by decide) hk (by decide) hB hb hy hY tollMini9v47h48n300m308 (by decide) gainMini9v47h48n300m308
+    (by decide) (by decide) coverMini9v47h48n300m308
+
+end Conjectures.Erdos272.ShortBound.Lagoon

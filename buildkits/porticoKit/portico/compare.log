@@ -1,0 +1,16 @@
+Size 5 core 3 supports 11 completions checked 0 0
+Size 6 core 4 supports 42 completions checked 28 14
+Size 6 core 4 supports 42 completions checked 28 14
+Size 7 core 4 supports 165 completions checked 24 0
+Size 7 core 5 supports 76 completions checked 51 23
+Size 8 core 6 supports 120 completions checked 73 31
+Size 8 core 5 supports 416 completions checked 8 4
+Size 9 core 7 supports 173 completions checked 66 27
+Size 10 core 8 supports 240 completions checked 0 0
+Size 11 core 9 supports 313 completions checked 0 0
+MATCH 6 10 8 180
+MATCH 7 16 10 186
+MATCH 8 18 12 282
+MATCH 9 21 14 337
+MATCH 10 28 16 454
+PASS all primitive supports {5: 1039, 6: 10, 7: 14, 8: 16, 9: 19, 10: 22, 11: 4, 12: 2, 13: 0}

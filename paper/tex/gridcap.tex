@@ -1,0 +1,65 @@
+\subsubsection{Direct enumeration of the two traces}
+\label{par:twotraces}
+Use the arms and upper bounds \(Z,E,Q\) of
+Section~\ref{mid:forced}, with both arms of positive length.
+A measured interval is an interval
+member of size at least \(m\). Choose \(d\ge m\), and let \(S\)
+bound the number of members of size less than \(d\) which are
+not measured intervals. Denote the number of measured intervals
+by \(A_0\).
+
+Form the lists consisting of the empty set and all nonempty
+progressions on \([L,p]\) and \([p,R]\), respectively. Use every
+pair of entries agreeing on membership of \(p\). Take their union
+and adjoin an arbitrary subset of \([n]\setminus[L,R]\). Retain
+only nonintervals of size at least \(d\), subject to the three
+interval tests of Section~\ref{mid:forced}. Additional tests may
+require that a member of size less than \(h_x\) contain \(x\)
+when every member avoiding \(x\) has size at least \(h_x\).
+Color the resulting list greedily, admitting two distinct sets
+to the same class only when their intersection is empty or is
+not a progression. If \(C\) classes suffice, then
+\[
+                      |\mathcal F|\le A_0+S+C.
+\]
+
+Indeed, each arm is contained in some measured interval. The
+intersection of a member with that interval is a progression,
+also when the two members coincide. Its restriction to the arm is
+empty or a progression. The two traces and the exterior subset
+thus recover every required noninterval, and all the tests are
+necessary. At most one actual member occurs in each color class.
+This argument applies also to arms shortened on either side.
+
+Optionally split the calculation by a residue \(r\) modulo a
+positive integer \(b\). Apply this test to the completed candidate
+only. If it is a progression of at least two terms and step \(s\),
+require its first term to be congruent to \(r\) modulo \(\gcd(b,s)\).
+Take the largest bound over \(r\). The initial terms of the
+actual progressions are pairwise congruent modulo the gcd of the
+respective steps, by intersection. There is a simultaneous
+solution of all these congruences by the generalized Chinese
+remainder theorem. Its residue selects a valid case.
+
+Here is one precise implementation (\texttt{gridcap}). Subtract
+one from every position, including \(p\) and any specified
+anchors, before enumeration. For each arm put the empty entry
+first. Visit starting positions in increasing order, listing the
+singleton and then the longer progressions in increasing step
+and, at fixed step, increasing length. Visit pairs in order of
+increasing cardinality of the union, breaking ties by the two
+list indices in order. Use decreasing binary masks for the
+exterior subset, with position zero the least significant bit.
+Try colors in order of creation. A class can be skipped as
+soon as any occupant intersects the proposed member in one
+or two points. Check every occupant before admitting a member.
+An early stop above the target or at a storage limit proves
+nothing for that trial. For fixed exterior size \(o\) and
+absolute arm difference \(\delta\),
+reflection permits the shorter arm to be on the left when
+there are no prescribed anchor locations. Writing
+\(a=(n+1-o-\delta)/2\), the possible zero-based pivots are
+exactly \(a-1,\ldots,a-1+o\) before any further tests. Take the
+maximum of the resulting bounds. With all other parameters
+fixed a coloring remains valid when any of \(Z,E,Q\) decrease,
+by restriction to the smaller candidate list.

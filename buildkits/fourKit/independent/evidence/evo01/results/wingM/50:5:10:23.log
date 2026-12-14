@@ -1,0 +1,22 @@
+PASS 50 5 10 {'checks': 5, 'nominal': 2, 'proj': 1} None 0.002
+PASS 50 5 11 {'checks': 5, 'nominal': 2, 'proj': 1} None 0.002
+PASS 50 5 12 {'checks': 13, 'nominal': 2, 'angle': 1, 'proj': 4} None 0.032
+PASS 50 5 13 {'checks': 27, 'nominal': 5, 'angle': 4, 'proj': 5} None 0.107
+PASS 50 5 14 {'checks': 55, 'nominal': 6, 'angle': 6, 'calls': 25, 'witness': 7, 'proj': 9} None 0.695
+PASS 50 5 15 {'checks': 63, 'nominal': 6, 'angle': 5, 'calls': 62, 'witness': 13, 'proj': 8} None 2.674
+PASS 50 5 16 {'checks': 67, 'calls': 99, 'witness': 21, 'angle': 6, 'proj': 7} None 6.898
+part 50 5 17 100 (38, 49, 50, 74) {'checks': 100, 'angle': 8, 'calls': 177, 'witness': 36, 'proj': 4} 15.4
+PASS 50 5 17 {'checks': 111, 'angle': 12, 'calls': 177, 'witness': 36, 'proj': 8} None 15.515
+part 50 5 18 100 (0, 26, 105, 156) {'checks': 100, 'angle': 8, 'calls': 202, 'witness': 38, 'proj': 3} 23.93
+PASS 50 5 18 {'checks': 119, 'angle': 12, 'calls': 220, 'witness': 41, 'proj': 7} None 28.06
+part 50 5 19 100 (55, 81, 0, 27) {'checks': 100, 'angle': 6, 'calls': 227, 'witness': 40, 'proj': 3} 69.25
+PASS 50 5 19 {'checks': 123, 'angle': 12, 'calls': 245, 'witness': 43, 'proj': 7} None 76.206
+part 50 5 20 100 (29, 42, 155, 175) {'checks': 100, 'angle': 7, 'calls': 236, 'witness': 41} 96.99
+PASS 50 5 20 {'checks': 137, 'angle': 14, 'calls': 284, 'witness': 49, 'proj': 6} None 114.959
+part 50 5 21 100 (58, 86, 0, 57) {'checks': 100, 'calls': 250, 'witness': 42, 'angle': 3, 'proj': 4} 131.71
+PASS 50 5 21 {'checks': 131, 'calls': 289, 'witness': 48, 'angle': 12, 'proj': 6, 'fail0': 1} None 383.786
+part 50 5 22 100 (67, 73, 22, 43) {'checks': 100, 'calls': 275, 'witness': 44, 'angle': 4, 'fail0': 4} 479.1
+PASS 50 5 22 {'checks': 153, 'calls': 361, 'witness': 57, 'angle': 15, 'fail0': 7, 'proj': 5} None 685.875
+part 50 5 23 100 (103, 116, 0, 29) {'checks': 100, 'calls': 132, 'witness': 44, 'proj': 3, 'angle': 1} 123.87
+PASS 50 5 23 {'checks': 139, 'calls': 167, 'witness': 53, 'proj': 5, 'angle': 12, 'fail0': 4} None 372.621
+total 50 5 10 23 0 1687.433

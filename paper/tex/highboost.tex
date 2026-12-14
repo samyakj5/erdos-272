@@ -1,0 +1,76 @@
+\paragraph{The boosted lower bound on the larger boards.}
+For $150\le n\le299$ the following prescription bounds
+$E(120)$ in the two descents and the contact test.
+Take $a=5\lfloor n/5\rfloor$, $N'=a+3$ and $h'=h$, except that
+the first descent uses $h'=25$. Here $n-1\le N'$ and $h'\le h$.
+Use the lists of prime powers of \eqref{eq:pairs-budget}, with at
+most one power per prime up to $t'=\lfloor N'/(h'-1)\rfloor$.
+Order each list by increasing value of the power. Write $L,R$
+for the numbers of positions to the left and right of $c$.
+Since $L+R=N=n-1$, the two remainders modulo $v$ have sum
+at most $2v-2$. Hence
+\[
+ \lfloor n/v\rfloor-1\le
+ w(v)=\lfloor L/v\rfloor+\lfloor R/v\rfloor
+ \le\lfloor N'/v\rfloor .
+\]
+For each list use the first two inclusion-exclusion terms for $D$,
+replacing $w(v)$ by $(\lfloor a/v\rfloor-1)_+$ in the positive
+terms and $w(vz)$ by $\lfloor N'/(vz)\rfloor$ in the negative
+terms. Use the upper values $\lfloor N'/b\rfloor$ for $w(b)$ in
+$H$. All regular members at a blocked step $b$ avoid $c$ and
+have length at least $h'$. If any occur, they have a common point
+on one residue with at most $1+\lfloor N'/b\rfloor$ positions.
+Consequently $b\le t'$ in that case.
+Bound $V$ by summing $f(h',1+\lfloor N'/b\rfloor)$ over the
+blocked steps $b\le t'$. Maximize $100(H-D)+120V$ over the lists,
+including the empty one. Distinct powers on a list are coprime,
+so the count for two divisibility conditions uses their product.
+A pair satisfying $j\ge1$ conditions contributes
+$j-\binom j2\le1$ to the first two inclusion-exclusion terms
+before the substitutions. Hence we have a lower bound for $D$
+and an upper bound for each product in $H$.
+
+Add the greater of two sums over $1\le b\le\lfloor N/2\rfloor$,
+including blocked steps since all summands are nonnegative.
+Write $w=\lfloor N/b\rfloor$. In the first sum, assuming there is
+no aligned regular avoider, use the unrestricted through bound
+preceding \eqref{eq:pairs-window} with $x+y\le w$. In the second
+sum assume there is an aligned regular avoider on some grid.
+Reflect so that it lies on the right of $c$. Every rooted
+regular member must then reach a positive index. Use the
+through bound $F$ with $g=1$ and $x+y\le w$, allowing zero.
+If $w\ge h$ increase this second summand by
+\[
+    \max\{0,\min(120f(h,w),Z-F)\}.
+\]
+In this second case an unblocked step without an aligned
+regular avoider contributes at most $F$. On a step with one,
+the avoider is confined to the positive indices, of which
+there are at most $w$. Thus $w\ge h$ and the step contributes
+at most
+$\min(F+120f(h,w),Z)$, with $Z$ as below. Take the
+first listed $r\ge w$.
+\[
+\begin{array}{c|rrrrr}
+r&24&36&48&72&96\\ \hline
+Z&3980&6780&8020&11820&16080\\[2pt]
+r&128&160&200&250&315\\ \hline
+Z&19020&23720&27680&29580&31480
+\end{array}
+\]
+Indeed maximize \eqref{eq:pairs-window} with $u=120$, $g=i$,
+$1\le\alpha\le i\le j\le\beta\le r$, $0\le x\le r-y$ in
+$Z_y$. These ranges relax the true endpoint constraints.
+The four endpoint loops given there, with no deletions for
+the minimum length, give the respective maxima
+\[
+\begin{array}{rrrrr}
+3880&6280&7260&11280&14300\\
+18560&22320&26880&27980&31080.
+\end{array}
+\]
+The direct calculation is in \texttt{window.go}. This verifies
+the rounded allowances independently of the method used to
+obtain them. Throughout these tests one may replace the ceiling
+in \eqref{lg:boost} by a floor.

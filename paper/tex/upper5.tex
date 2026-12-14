@@ -1,0 +1,440 @@
+\subsection{Five-point avoiders on boards of size 50 to 59}\label{mid:upper5}
+
+There are two reasons to keep a five-member in the count.
+It may give a useful set of partners for a first hit, or its
+intersection with another five-member may divide the remaining
+members into smaller classes. We use the following distinction.
+Say that there is a \emph{proper split} if two five-members meet
+in a set \(P\) of size two or three and some five-member \(T\)
+satisfies \(0<|P\cap T|<|P|\).
+
+\begin{proposition}\label{prop:upper5}
+For \(50\le n\le59\) and \(k=5\), one has
+\(|\mathcal F|\le B(n)\).
+\end{proposition}
+
+We give the verification using \eqref{eq:midbill}. The two calculations
+are as follows.
+\begin{center}
+\begin{tabular}{ccll}
+\toprule
+& \(K\) & Assumptions & Range of \(h\)\\
+\midrule
+A & 6 & Minimum size five, no proper split & \(5,\ldots,8\)\\
+B & 5 & Smaller member or proper split & \(5,\ldots,H(n)\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here \(H(n)=8\) for \(50\le n\le52\) and \(H(n)=9\) for
+\(53\le n\le59\). We use the same notation \(A\) for the interval
+count as in \eqref{eq:midbill}, referring to the first calculation
+by its name only in the text.
+
+Proposition~\ref{lg:castle} and Corollary~\ref{lg:castle11},
+summarized in Proposition~\ref{lg:high}, handle \(h\ge11\).
+Proposition~\ref{prop:portico5} applies at \(h=10\) throughout
+this range and at \(h=9\) for \(n\le52\).
+If \(h=9\), \(n\ge53\), and the second
+calculation does not apply, every five-member contains \(c\).
+An intersection \(P\) of size two or three would be split by a
+five-member missing any chosen point of \(P\setminus\{c\}\).
+Thus all five-member intersections have size one or four, exactly
+the case of Section~\ref{mid:penthouse5}. Finally a five-member
+exists by \(k=5\), so larger minima do not arise.
+
+\paragraph{Pair charges.}
+For \(x<y\) and \(i\) preceding exclusions, use the following
+bound on the sum of \(b(X)\) in any measured crooked class through
+\(x,y\). Start at
+\begin{equation}\label{eq:upper5raw}
+           n-K+2-i+\eta_2(60,y-x,K).
+\end{equation}
+Embed the available positions in a board of length \(60\), using
+\(m_0=n-i\) available positions in Lemma~\ref{lem:pairs-clipped}.
+Requiring the progression to contain both anchors can only
+increase the shortage. The table uses the first divisor
+calculation in that lemma with \(t=2\), before any refinement by
+exterior segments. For each \(1\le g<60\) generate the ideals
+of the divisors greater than one in increasing divisor order,
+adjoining a divisor only if all its proper divisors greater
+than one are present. Include the empty ideal. This gives
+\(356\) pairs of a gap and an ideal. Take the maximum of
+\texttt{coarse} in \texttt{count.py} at each gap and \(K\),
+using zero for an omitted value, as in
+\texttt{check\_fees} in \texttt{article/replay.py}.
+All unlisted gaps have zero correction.
+\[
+\begin{array}{c|rrrrrrr}
+ K\backslash(y-x)&6&10&12&18&24&30&42\\ \hline
+5&4&2&5&2&1&0&0\\
+6&4&2&5&2&1&1&0\\
+7&4&2&5&2&2&2&0\\
+8&4&2&5&2&3&3&1\\
+9&4&2&5&2&3&2&2
+\end{array}
+\]
+When using \(K=5\), take also \eqref{eq:upper5raw} with \(K\)
+replaced by \(h\) in every class already known to miss \(c\).
+No other term has to change, since all its rows still have size at
+least five.
+
+Take the least of the applicable bounds from
+Section~\ref{mid:private} and the subsequent interval tests.
+For precision, in \eqref{mid:more} use the possible completions
+of the pair to a three-term progression and the certified part
+of \(J_{xy}\) as obstacles. Also use the outside strips of
+\(J_{xy}\) for the antichain bound.
+In \eqref{mid:innertest} try the maximal rectangles certified by
+the product inequality \eqref{mid:covered}. For a left endpoint
+\(l\) use \(r=R-\lfloor Z/(l-L+1)\rfloor\) if \(r\ge p\).
+It suffices to try the first \(l\) at each new \(r\).
+For \eqref{mid:masktest} use the same intervals and both arms
+to delete impossible private positions, then test the remaining
+completions with the three necessary conditions of
+Section~\ref{mid:forced}, allowing \(Z+E\) instead of \(Q\).
+The latter refinement can be skipped if the bound is already
+at most \(2n/3\). For the search for intervals avoiding prescribed
+positions one may likewise use \(Z+E\) instead of \(Q\) and
+count only the cells certified by the product inequality in the
+test against \(E\). Try the thresholds \(q\) from the largest
+conditional price down to zero. Once no such interval is certified
+there is no need to continue, since the forbidden set grows.
+The first star has at most \(h-1\le8\) earlier partners.
+The later common positions have at most two initial exclusions
+and five partners. For tails of lengths \(v,w\) the last
+offset is \(i+v+w-2\le7\), where \(i\) counts initial
+exclusions. The largest value occurs for two lists of length
+four with one earlier exclusion. Thus eight exclusions suffice
+in both calculations. The resulting
+price \(c_{xy}(i)\) has the form \(\min(b_{xy}-i,t_{xy})\), where
+the first term comprises \eqref{eq:upper5raw} and all other bounds
+admitting the same subtraction, and the second is independent of
+\(i\).
+
+\paragraph{Witness lists.}
+Use three required sets for an actual witness. These are the two
+closed sides of \(p\) and an interval \(C\) meeting every member.
+Initially \(C=[n]\). To shorten it, for \(1\le u\le a\) and
+\(1\le v\le t\) we may take
+\[
+ C=[p-u+1,p+v-1]
+ \quad\text{if}\quad uv>Q
+ \quad\text{or}\quad
+ uv>E\ \text{ and }\ (a-u+1)(t-v+1)>Z.
+\]
+Indeed the corresponding \(u\) by \(v\) rectangle must contain
+a measured interval. For each \(u\) try \(v=\lfloor E/u\rfloor+1\)
+with the product test, then \(v=\lfloor Q/u\rfloor+1\) if needed.
+Keep a shortest interval found. When part of a witness is removed,
+impose only the requirements not already met by the removed part.
+
+Use the averages of Section~\ref{mid:average} and the ordered
+calculation of Section~\ref{mid:twin}. In the latter, for a fixed
+root \(x\) order the possible partners \(y\ne x\) by decreasing
+\(b_{xy}-t_{xy}\), breaking ties by position. With \(i\) initial
+exclusions, selecting the next partner after \(j\) selections adds
+\(c_{xy}(i+j)\). For each list size and each subset of the three
+requirements, keep the maximum attained sum. Initialize the empty
+list with zero and all other states as unreachable. When no
+requirements are imposed, the maxima can instead start at zero
+throughout, since this only increases the bound. For an upper
+bound \(w\) on list size one may pad a shorter list by unused
+positions, avoiding all exclusions. There is always room since
+\(w\le9\) and \(n\ge50\).
+In a sum of the \(w\) largest scores, a separate upper bound for
+each required hit is obtained by replacing the last score by its
+minimum with the best allowed hit. Such bounds may be minimized.
+
+\paragraph{Calculation A.}
+Apply Section~\ref{mid:twin}, including the maximum over all
+possible \(P\) and the three alternatives for components with
+intersections of size one or four. With \(h=8\) the degree can
+be eight and the two-list calculation takes up to \(4h=32\)
+positions. For both \(h=7\) and \(h=8\), the first charged root
+is \(c\). Count the colours at the same root as the star.
+The test for retaining a class is the existence of
+a candidate \(X\) satisfying
+\begin{equation}\label{eq:upper5keep}
+                      |X|\ge h\quad\text{or}\quad c\in X .
+\end{equation}
+Equivalently, if there are \(C_0\) classes and \(C_{x,h}\)
+of them pass this test at the chosen root \(x\), add
+\(C_{x,h}-C_0\) to its star before maximizing, then restore
+\(C_0\) once. At \(h=5,6\) all classes pass.
+Take both list bounds, the ordered one and the average, for the
+first star. For a repeated four-set use the interval tests on each
+possible extension and take the greatest pair price among the
+remaining distinct labels. In the two four-set calculation, if
+the common root misses \(C\), both disjoint lists must hit \(C\).
+Apply this requirement to the sum over either list. In the bound
+by eight row sums one may exclude the common root and require two
+distinct hits in \(C\), using the two best there and then the six
+best remaining. If there are fewer than two possible hits, that
+choice of root is impossible.
+
+\paragraph{Calculation B.}
+Here \(K=5\). The refinement of Section~\ref{mid:overlaps}
+needed for \(h>5\) is to choose \(c\) as the \emph{first} position
+of the common part. This is possible since the witnesses used
+for the common part have size at most five. In the case of a
+proper split, the splitting member also contains \(c\). Therefore
+the first avoider has size \(h\) and all later charges concern rows
+of size at least \(h\), although the remaining avoiding lists have
+size at most five. When \(h=5\), the same rule uses any first
+position of the common part, taken in the split-off part if there
+is a split. The size restriction \(h=5\) then already holds for
+all measured rows.
+
+The following table gives all required alternatives. The two
+witnesses have common part \(P\), \(r=|P|\), and disjoint tails
+of lengths at most \(v,w\). Write \(b=0\) in the absence of a
+splitting member. Otherwise take \(B_0=P\cap T\) and \(b=|B_0|\).
+The last column bounds the short count \(S\), to be charged twice.
+\[
+\begin{array}{l|c|c|cc|c}
+\text{case}&r&b&v&w&S\le\\ \hline
+\text{minimum two or three}&1,2&0&3-r&5-r&n+8\\
+\text{only one short member, of size four}&1,2,3&0&4-r&5-r&1\\
+\text{several short four-sets}&2&0&2&2&n+4\\
+ &3&0&1&1&5\\
+ &3&1,2&1&1&n-3\\
+\text{minimum five, proper split}&2,3&1,\ldots,r-1&5-r&5-r&0
+\end{array}
+\]
+For the first two lines take a smallest member and an avoider of
+one of its positions different from \(c\), of size at most five.
+Their intersection is nonempty and proper in the smallest member.
+All short members contain \(c,d\). There are at most \(n-2\)
+crooked ones by Lemma~\ref{lem:pairs-fixed}, and at most
+\(1+3+6\) progressions through these two points, by the choice of
+their indices. This gives \(n+8\), or \(n+4\) for four-sets alone.
+
+For several short four-sets with none smaller, use a pair meeting
+in two points if one exists. Otherwise the four-sets give, after
+deleting \(c,d\), distinct pairwise intersecting edges. With at most
+five members use the fourth line. With more than five the edges
+have a common vertex, since without one they form a triangle.
+Thus all four-sets are a common triple with distinct labels,
+giving \(S\le n-3\). An avoider of a point of the triple other
+than \(c\), of size at most five, cannot contain all the labels
+and must split that triple. This proves the exhaustiveness of the
+table.
+
+Let \(H(i,u)\) denote the largest ordered charge through any root
+after \(i\ge1\) exclusions with at most \(u\) partners, omitting the
+hit requirements. Charge the star at the first position by the
+ordered calculation with all hits required, at the same position
+as \eqref{eq:upper5keep}. In the case \(h=5\) this colour test
+retains every class. Order \(B_0\) first if \(b>0\). For the
+remaining positions of \(P\), use
+\[
+       \sum_{j=1}^{r-1} H(j,u_j),\qquad
+       u_j=\begin{cases}
+               5&j<b,\\
+               5-b&j\ge b.
+            \end{cases}
+\]
+Indeed a row first hitting \(P\setminus B_0\) must hit
+\(T\setminus B_0\) if \(b>0\). For those missing all of \(P\) add
+\[
+ \min\left\{\sum_{j=0}^{v-1} H(r+j,w),\
+            \sum_{j=0}^{w-1} H(r+j,v)\right\}.
+\]
+This counts the first hit of one tail and uses the other tail as
+the partner list. It holds for tails shorter than the stated bounds,
+by padding with positions outside \(P\) and the two tails. The
+actual pairs charged always have distinct anchors and all earlier
+positions are excluded.
+
+For the last line of the table use a second bound as well, taking
+the lesser after maximizing each. Try every progression \(P\) of
+length \(r\) and every ordering of it, with the first \(b\) terms
+of the ordering making up \(B_0\). Calculate the star of each
+position separately with the same preceding exclusions as above.
+If \(b=2\), the second position has a five-point avoider.
+For its charge keep only the requirements missed by the first
+position, since that position may have been removed from the
+avoider. At all later positions of \(P\), use the partners
+\(T\setminus B_0\), with only the requirements missed by \(B_0\).
+This rule also applies at the second position when \(b=1\).
+
+For the two tails use instead the pair maximum \(F\) of
+Section~\ref{mid:average}, with lists of length \(5-r\), \(r\)
+exclusions and the remaining hit conditions after \(P\). In
+particular each selected pair of rows of the price matrix is
+tested with a common column list. The maximum divided by
+\(2(5-r)\), rounded down, bounds the charge for both tails.
+
+\paragraph{Computing the colours.}
+For both calculations use the construction of
+Section~\ref{mid:forced}. Process the progressions first, doubling
+each entry, then the progressions with one added point. In each
+part order the generating progressions by increasing step, start
+and end, in that order, and the possible additions by increasing
+position. Place a candidate in the earliest class all of whose
+current occupants have empty or crooked intersection with it.
+For the first few occupants in each class the test for intersection
+of size one or two can be done in parallel using bit sets. This
+only rules out classes. Every successful insertion is checked
+against all the occupants of that class.
+
+In Calculation B there is an extra choice for each modulus \(d=2,3\).
+If no measured progression of step divisible by \(d\) occurs,
+delete both copies of every such progression. Otherwise choose a
+residue modulo \(d\) containing one of them. Every member must meet
+this residue, so delete candidates missing it and colour the rest.
+Maximize the number of retained classes over all \(d+1\) choices.
+With both moduli use all twelve combinations. In particular a
+single bound obtained this way without interval restrictions,
+at each \(h\) and possible first position, remains valid in
+all subsequent calculations.
+
+\paragraph{Exhaustion of the interval ranges.}
+All endpoint counts below include \(p\) in both arms. Write
+\(a',t'\) for the actual arm lengths, \(A\) for the actual
+number of measured intervals, and
+\(q'=a't'-A=z'+e'\) for the actual numbers of absent, unmarked
+and marked but absent cells as in Section~\ref{mid:forced}.
+Let
+\[
+        M(a,t)=\sum_{i=0}^{a-1}\sum_{j=0}^{t-1}
+                        {\bf1}_{i+j+1<K}.
+\]
+Thus \(A\le a't'-M(a',t')\), whose right side is nondecreasing
+in both arms. Each trial supplies an upper bound \(V\) on
+\(\lfloor(\chi+\beta)/2\rfloor\), maximizing the sum at common
+values of \(h\) and any shared first position. A counterexample
+requires \(A\ge B(n)+1-V\). Hence a trial raises the current
+requirement \(A\ge s\) exactly when \(s+V\le B(n)\). Before
+halving and rounding down, the corresponding limit on the sum
+of charges is \(2(B(n)-s)+1\).
+
+First compute \(V\) with only the hull restriction on candidate
+members. Use \eqref{eq:upper5raw} alone in Calculation A.
+At this initial stage of Calculation A allow every position
+outside a repeated four-set as a possible extension label for
+the pair charge with four exclusions. Omitting the hull test on
+these labels can only increase the bound. Once the arms have
+positive lower bounds, test each extension as above.
+Calculation B may use all tests independent of measured intervals,
+including the split modulo two. Require \(V\le B(n)\). This deals
+with \(A=0\) and leaves a positive lower bound \(s=B(n)+1-V\).
+For this subdivision number the positions from one. After reflection
+we have \(1\le p\le\lceil n/2\rceil\). Initialize one range with
+\[
+  1\le a'\le p,\qquad 1\le t'\le n-p+1,\qquad
+  0\le z'\le n^2,\qquad A\ge s .
+\]
+In general use
+\([a,\bar a]\), \([t,\bar t]\), \([z_0,z_1]\) for the first
+three ranges. Process them as follows.
+\begin{enumerate}
+\item Raise \(a,t\) to at least
+\(\lceil(s+M(a,t))/\bar t\rceil\) and
+\(\lceil(s+M(a,t))/\bar a\rceil\), respectively.
+Repeat until stable or the range becomes empty. Set
+\[
+ Q=\bar a\bar t-s,\quad E=Q-z_0,\quad
+ Z=\min\{(\bar a-1)(\bar t-1),
+       Q-\min(a,K-1)-\min(t,K-1)+1\}.
+\]
+Both axes are marked and all their short cells are absent.
+If this initial \(Z\) is positive, count the \(D\) short cells
+in the \(a\) by \(t\) rectangle certified marked by
+\eqref{mid:covered}. All are absent, so \(z'\le Q-D\).
+Replace \(Z\) by \(\min(Z,Q-D)\) and repeat to stability.
+Then in all cases replace \(Z\) by \(\min(Z,z_1)\).
+Discard an empty range or one with \(Z<z_0\).
+\item If \(4at\ge3\bar a\bar t\) or
+\((\bar a-a)+(\bar t-t)\le3\), compute \(V\) using these lower
+arms and upper bounds \(Z,E,Q\).
+In Calculation B a trial with \(s+V>B(n)\) can be repeated with
+the parity split when both arms are exact or \(at\ge500\).
+If still inconclusive, use both moduli when both arms are exact
+and \(Z-z_0\le6\).
+Set \(s' = B(n)+1-V\). If
+\(s'>\bar a\bar t-M(\bar a,\bar t)\), discard the range.
+Otherwise when \(s'>s\), repeat with \(s'\) and upper endpoint
+\(Z\) for the unmarked count.
+\item If the trial was skipped or gave no improvement, bisect
+the arm range of larger relative spread, comparing
+\((\bar a-a)\bar t\) and \((\bar t-t)\bar a\), with ties going
+to the first arm. When both are exact, bisect \([z_0,Z]\)
+instead. Require that no singleton remains unresolved.
+\end{enumerate}
+The bisections are between consecutive integers at the floor
+of the midpoint. All replacements of a range preserve every
+possible counterexample in one of its successors. Every step
+either discards a range, strictly improves an integer bound,
+or makes two smaller ranges.
+
+\paragraph{An alternative for short exteriors.}
+In Calculation B the number of exterior positions is
+\(o=n+1-a-t\) when the arms are exact. Then every measured
+member has empty or progression trace on each arm. Indeed the
+arm lies in an actual measured interval, and intersecting a
+progression with an interval preserves this property. This also
+holds for the interval itself. The two traces decide the entire
+part of the member on the union of the arms.
+
+Thus one may obtain an upper bound \(V\) directly. List all
+traces on each arm, including the empty trace. Combine each pair
+agreeing at \(p\). Reject unions failing the interval tests of
+Section~\ref{mid:forced}, applied within the two arms and without
+a hull test. These tests only inspect the trace. Adjoin every
+subset of the exterior, keeping sets of size at least five which
+are not intervals and whose hull contains \(p\). Give each one
+vertex of weight one. The ordinary colouring rule bounds their
+number by the number \(J\) of classes, so that \(V=J+n+8\)
+suffices. This bounds the entire count outside the measured
+intervals, including the short members.
+
+The direct variant \texttt{D} of Calculation B tries this
+alternative before the second step above when the target
+\(B(n)-s-n-8\) is nonnegative, the arms are exact, \(o\le5\),
+and at least one of the following holds.
+\[
+           Q\le44,\qquad Z=z_0,\qquad Q\le90\ \text{and}\ Z\le35 .
+\]
+Try unions in order of increasing size, listing each arm by
+the empty set first, then increasing start, step and length,
+with the singleton first at its start. For each pair of traces
+visit exterior subsets by decreasing binary mask, with bit zero
+at position one. Stop this alternative and use the ordinary
+trial if \(J>B(n)-s-n-8\) or if a further vertex is required
+after \(390\,000\) insertions. In either event
+\texttt{tracebound} returns one more than the target. Only
+a completed list with \(J\le B(n)-s-n-8\) can raise the bound
+to \(B(n)+1-V>s\). Discard the range if this exceeds the
+maximum interval count. Otherwise repeat with the raised bound.
+
+\paragraph{Verification.}
+In each calculation we use one task per pivot, simultaneously
+maximizing over its allowed \(h\)'s. The integer inputs subtract
+one from all positions, in particular from \(p\). No reflection
+or translation of an anchor relative to \(p\) is used.
+The numbers of tasks per calculation are
+\[
+\begin{array}{c|rrrrrrrrrr|r}
+ n&50&51&52&53&54&55&56&57&58&59&\text{total}\\\hline
+ \lceil n/2\rceil&25&26&26&27&27&28&28&29&29&30&275 .
+\end{array}
+\]
+The recorded comparison for Calculation A has \(18\,950\)
+trials after the initial bounds and minimum initial margin
+\(B(n)-V=58\).
+
+For Calculation B use \texttt{B} first. If its exit code
+is one and its last line begins with \texttt{miss}, the
+routine \texttt{compute} in \texttt{article/replay.py}
+restarts the whole pivot in \texttt{D} with the same
+\(n,H(n),p\). Require a successful calculation at each
+pivot, counting the replacement only once.
+The recorded list uses \(274\) results from \texttt{B} and one
+from \texttt{D}, with \(44\,890\) ordinary trials in total and
+minimum initial margin \(69\). The replacement is at position
+\(26\) on the board of size \(51\), with input \((51,8,25)\).
+It accounts for \(1\,020\) ordinary trials. Among \(34\) direct
+attempts one raises the required interval count and leaves a
+smaller range for further testing. Immediate disposals are
+counted separately from such increases.

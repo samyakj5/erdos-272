@@ -1,0 +1,25 @@
+board 169 12 boxes 28 rules 18 failures 0
+board 169 12 boxes 27 rules 55 failures 0
+board 170 12 boxes 23 rules 16 failures 0
+board 170 12 boxes 22 rules 21 failures 0
+board 171 12 boxes 24 rules 20 failures 0
+board 171 12 boxes 24 rules 27 failures 0
+board 172 12 boxes 24 rules 16 failures 0
+board 172 12 boxes 22 rules 23 failures 0
+board 173 12 boxes 23 rules 20 failures 0
+board 173 12 boxes 23 rules 23 failures 0
+board 174 12 boxes 18 rules 10 failures 0
+board 174 12 boxes 17 rules 21 failures 0
+board 175 12 boxes 19 rules 10 failures 0
+board 175 12 boxes 18 rules 23 failures 0
+board 176 12 boxes 17 rules 10 failures 0
+board 176 12 boxes 16 rules 23 failures 0
+board 177 12 boxes 19 rules 12 failures 0
+board 177 12 boxes 19 rules 25 failures 0
+board 178 12 boxes 16 rules 12 failures 0
+board 178 12 boxes 15 rules 23 failures 0
+board 179 12 boxes 12 rules 5 failures 0
+board 179 12 boxes 9 rules 17 failures 0
+board 180 12 boxes 6 rules 5 failures 0
+boxes 441 queries 2279 iterations 24904 failures 0
+Passed

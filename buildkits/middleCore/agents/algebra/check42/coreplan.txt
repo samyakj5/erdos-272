@@ -1,0 +1,499 @@
+42 7 72,73 check42/hightiderun.py --simple --boost --gap 42 42 7 350000 72 73
+42 7 71 check42/redtiderun.py --simple --boost --gap 42 42 7 350000 71
+43 7 72,73 check42/hightiderun.py --simple --boost --gap 43 43 7 350000 72 73
+43 7 71 check42/redtiderun.py --simple --boost --gap 43 43 7 350000 71
+44 7 72,73 check42/hightiderun.py --simple --boost --gap 44 44 7 350000 72 73
+44 7 71 check42/redtiderun.py --simple --boost --gap 44 44 7 350000 71
+45 7 72,73 check42/hightiderun.py --simple --boost --gap 45 45 7 350000 72 73
+45 7 71 check42/waverun.py --simple --boost --gap 45 45 7 350000 71
+46 7 72,73 check42/hightiderun.py --simple --boost --gap 46 46 7 350000 72 73
+46 7 71 check42/portrun.py --simple --boost --gap 46 46 7 350000 71
+47 7 72,73 check42/hightiderun.py --simple --boost --gap 47 47 7 350000 72 73
+47 7 71 check42/cutterrun.py --simple --boost --gap 47 47 7 350000 71
+48 7 72,73 check42/hightiderun.py --simple --boost --gap 48 48 7 350000 72 73
+48 7 71 check42/cutterrun.py --simple --boost --gap 48 48 7 350000 71
+49 7 72,73 check42/hightiderun.py --simple --boost --gap 49 49 7 350000 72 73
+49 7 71 check42/shoalmap7run.py --simple --boost --gap 49 49 7 350000 71
+50 7 72,73 check42/hightiderun.py --simple --boost --gap 50 50 7 350000 72 73
+50 7 71 check42/shoalmap7run.py --simple --boost --gap 50 50 7 350000 71
+51 7 71 check42/tugboat7run.py --simple --boost --gap 51 51 7 350000 71
+51 7 72,73 check42/hightiderun.py --simple --boost --gap 51 51 7 350000 72 73
+51 7 82,83 check42/hightiderun.py --simple --boost --gap 51 51 7 350000 82 83
+51 7 81 check42/redtiderun.py --simple --boost --gap 51 51 7 350000 81
+52 7 71 check42/brig7run.py --simple --boost --gap 52 52 7 350000 71
+52 7 72,73 check42/hightiderun.py --simple --boost --gap 52 52 7 350000 72 73
+52 7 82,83 check42/hightiderun.py --simple --boost --gap 52 52 7 350000 82 83
+52 7 81 check42/redtiderun.py --simple --boost --gap 52 52 7 350000 81
+53 7 71 check42/brig7run.py --simple --boost --gap 53 53 7 350000 71
+53 7 72,73 check42/hightiderun.py --simple --boost --gap 53 53 7 350000 72 73
+53 7 82,83 check42/hightiderun.py --simple --boost --gap 53 53 7 350000 82 83
+53 7 81 check42/redtiderun.py --simple --boost --gap 53 53 7 350000 81
+54 7 71 check42/brig7run.py --simple --boost --gap 54 54 7 350000 71
+54 7 72,73 check42/hightiderun.py --simple --boost --gap 54 54 7 350000 72 73
+54 7 82,83 check42/hightiderun.py --simple --boost --gap 54 54 7 350000 82 83
+54 7 81 check42/redtiderun.py --simple --boost --gap 54 54 7 350000 81
+55 7 71 check42/brig7run.py --simple --boost --gap 55 55 7 350000 71
+55 7 72,73 check42/hightiderun.py --simple --boost --gap 55 55 7 350000 72 73
+55 7 82,83 check42/hightiderun.py --simple --boost --gap 55 55 7 350000 82 83
+55 7 81 check42/redtiderun.py --simple --boost --gap 55 55 7 350000 81
+56 7 71 check42/brig7run.py --simple --boost --gap 56 56 7 350000 71
+56 7 72,73 check42/hightiderun.py --simple --boost --gap 56 56 7 350000 72 73
+56 7 82,83 check42/hightiderun.py --simple --boost --gap 56 56 7 350000 82 83
+56 7 81 check42/redtiderun.py --simple --boost --gap 56 56 7 350000 81
+57 7 71 check42/ferry7run.py --simple --boost --gap 57 57 7 350000 71
+57 7 72,73 check42/hightiderun.py --simple --boost --gap 57 57 7 350000 72 73
+57 7 82,83 check42/hightiderun.py --simple --boost --gap 57 57 7 350000 82 83
+57 7 81 check42/waverun.py --simple --boost --gap 57 57 7 350000 81
+58 7 71 check42/ferry7run.py --simple --boost --gap 58 58 7 350000 71
+58 7 72,73 check42/hightiderun.py --simple --boost --gap 58 58 7 350000 72 73
+58 7 82,83 check42/hightiderun.py --simple --boost --gap 58 58 7 350000 82 83
+58 7 81 check42/waverun.py --simple --boost --gap 58 58 7 350000 81
+59 7 71 check42/ferry7run.py --simple --boost --gap 59 59 7 350000 71
+59 7 72,73 check42/hightiderun.py --simple --boost --gap 59 59 7 350000 72 73
+59 7 82,83 check42/hightiderun.py --simple --boost --gap 59 59 7 350000 82 83
+59 7 81 check42/waverun.py --simple --boost --gap 59 59 7 350000 81
+60 7 71 check60/reef7run.py --simple --boost --gap 60 60 7 400000 71
+60 7 72,73,82,83,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 60 60 7 350000 72 73 82 83 92 93 101 102 103
+60 7 91 check60/hightiderun.py --simple --boost --gap 60 60 7 350000 91
+60 7 81 check60/schoonerrun.py --simple --boost --gap 60 60 7 350000 81
+61 7 71 check60/portside7run.py --simple --boost --gap 61 61 7 350000 71
+61 7 72,73,82,83,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 61 61 7 350000 72 73 82 83 92 93 101 102 103
+61 7 91 check60/hightiderun.py --simple --boost --gap 61 61 7 350000 91
+61 7 81 check60/schoonerrun.py --simple --boost --gap 61 61 7 350000 81
+62 7 71 check60/reef7run.py --simple --boost --gap 62 62 7 400000 71
+62 7 72,73,82,83,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 62 62 7 350000 72 73 82 83 92 93 101 102 103
+62 7 91 check60/hightiderun.py --simple --boost --gap 62 62 7 350000 91
+62 7 81 check60/schoonerrun.py --simple --boost --gap 62 62 7 350000 81
+63 7 71 check60/ferry7run.py --simple --boost --gap 63 63 7 500000 71
+63 7 72,73,82,83,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 63 63 7 350000 72 73 82 83 92 93 101 102 103
+63 7 91 check60/hightiderun.py --simple --boost --gap 63 63 7 350000 91
+63 7 81 check60/schoonerrun.py --simple --boost --gap 63 63 7 350000 81
+64 7 71 check60/ferry7run.py --simple --boost --gap 64 64 7 500000 71
+64 7 72,73,82,83,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 64 64 7 350000 72 73 82 83 92 93 101 102 103
+64 7 91 check60/hightiderun.py --simple --boost --gap 64 64 7 350000 91
+64 7 81 check60/schoonerrun.py --simple --boost --gap 64 64 7 350000 81
+65 7 71 check60/ferry7run.py --simple --boost --gap 65 65 7 500000 71
+65 7 72,73,82,83,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 65 65 7 350000 72 73 82 83 92 93 101 102 103
+65 7 91 check60/hightiderun.py --simple --boost --gap 65 65 7 350000 91
+65 7 81 check60/schoonerrun.py --simple --boost --gap 65 65 7 350000 81
+66 7 71 check60/tugboat7run.py --simple --boost --gap 66 66 7 350000 71
+66 7 72,73,82,83,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 66 66 7 350000 72 73 82 83 92 93 101 102 103
+66 7 91 check60/hightiderun.py --simple --boost --gap 66 66 7 350000 91
+66 7 81 check60/schoonerrun.py --simple --boost --gap 66 66 7 350000 81
+66 8 81,82,83,91,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 66 66 8 350000 81 82 83 91 92 93 101 102 103
+67 7 71 check60/reef7run.py --simple --boost --gap 67 67 7 400000 71
+67 7 72,73,82,83,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 67 67 7 350000 72 73 82 83 92 93 101 102 103
+67 7 91 check60/hightiderun.py --simple --boost --gap 67 67 7 350000 91
+67 7 81 check60/schoonerrun.py --simple --boost --gap 67 67 7 350000 81
+67 8 81,82,83,91,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 67 67 8 350000 81 82 83 91 92 93 101 102 103
+68 7 71 check60/harvest7run.py --simple --boost --gap 68 68 7 350000 71
+68 7 72,73,82,83,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 68 68 7 350000 72 73 82 83 92 93 101 102 103
+68 7 91 check60/hightiderun.py --simple --boost --gap 68 68 7 350000 91
+68 7 81 check60/bluewaterrun.py --simple --boost --gap 68 68 7 350000 81
+68 8 81,82,83,91,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 68 68 8 350000 81 82 83 91 92 93 101 102 103
+69 7 72,73,82,83,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 69 69 7 350000 72 73 82 83 92 93 101 102 103
+69 7 71 check60/shoalmap7run.py --simple --boost --gap 69 69 7 350000 71
+69 7 91 check60/hightiderun.py --simple --boost --gap 69 69 7 350000 91
+69 7 81 check60/bluewaterrun.py --simple --boost --gap 69 69 7 350000 81
+69 8 81,82,83,91,92,93,101,102,103 check60/ebbwaterrun.py --simple --boost --gap 69 69 8 350000 81 82 83 91 92 93 101 102 103
+70 7 92,93,101,102,103 check70/exact.py --simple --boost --gap 70 70 7 350000 92 93 101 102 103
+70 7 81 check70/redtiderun.py --simple --boost --gap 70 70 7 350000 81
+70 7 71 check70/schoonerrun.py --simple --boost --gap 70 70 7 350000 71
+70 7 72,73,82,83 check70/prun.py --simple --boost --gap 70 70 7 350000 72 73 82 83
+70 7 91 check70/saltrun.py --simple --boost --gap 70 70 7 350000 91
+70 8 82,83,91,92,93,101,102,103 check70/exact.py --simple --boost --gap 70 70 8 350000 82 83 91 92 93 101 102 103
+70 8 81 check70/quayrun.py --simple --boost --gap 70 70 8 350000 81
+71 7 92,93,102,103 check70/exact.py --simple --boost --gap 71 71 7 350000 92 93 102 103
+71 7 71 check70/shoalmap7run.py --simple --boost --gap 71 71 7 350000 71
+71 7 91 check70/redtiderun.py --simple --boost --gap 71 71 7 350000 91
+71 7 81 check70/schoonerrun.py --simple --boost --gap 71 71 7 350000 81
+71 7 72,82,83,101 check70/prun.py --simple --boost --gap 71 71 7 350000 72 82 83 101
+71 7 73 check70/dockrun.py --simple --boost --gap 71 71 7 350000 73
+71 8 82,83,91,92,93,101,102,103 check70/exact.py --simple --boost --gap 71 71 8 350000 82 83 91 92 93 101 102 103
+71 8 81 check70/quayrun.py --simple --boost --gap 71 71 8 350000 81
+72 7 92,93,102,103 check70/exact.py --simple --boost --gap 72 72 7 350000 92 93 102 103
+72 7 81 check70/redtiderun.py --simple --boost --gap 72 72 7 350000 81
+72 7 71 check70/schoonerrun.py --simple --boost --gap 72 72 7 350000 71
+72 7 72,82,83,101 check70/prun.py --simple --boost --gap 72 72 7 350000 72 82 83 101
+72 7 73,91 check70/dockrun.py --simple --boost --gap 72 72 7 350000 73 91
+72 8 82,83,91,92,93,101,102,103 check70/exact.py --simple --boost --gap 72 72 8 350000 82 83 91 92 93 101 102 103
+72 8 81 check70/pierrun.py --simple --boost --gap 72 72 8 350000 81
+73 7 92,93,102,103 check70/exact.py --simple --boost --gap 73 73 7 350000 92 93 102 103
+73 7 71 check70/shoalmap7run.py --simple --boost --gap 73 73 7 350000 71
+73 7 91 check70/redtiderun.py --simple --boost --gap 73 73 7 350000 91
+73 7 81 check70/schoonerrun.py --simple --boost --gap 73 73 7 350000 81
+73 7 101 check70/prun.py --simple --boost --gap 73 73 7 350000 101
+73 7 73,82 check70/dockrun.py --simple --boost --gap 73 73 7 350000 73 82
+73 7 83 check70/dockrun.py --simple --boost --gap 73 73 7 350000 83
+73 7 72 check70/highwaterrun.py --simple --boost --gap 73 73 7 350000 72
+73 8 82,83,91,92,93,101,102,103 check70/exact.py --simple --boost --gap 73 73 8 350000 82 83 91 92 93 101 102 103
+73 8 81 check70/backflowrun.py --simple --boost --gap 73 73 8 350000 81
+74 7 92,93,102,103 check70/exact.py --simple --boost --gap 74 74 7 350000 92 93 102 103
+74 7 81 check70/redtiderun.py --simple --boost --gap 74 74 7 350000 81
+74 7 71 check70/schoonerrun.py --simple --boost --gap 74 74 7 350000 71
+74 7 83,101 check70/prun.py --simple --boost --gap 74 74 7 350000 83 101
+74 7 72,73,91 check70/dockrun.py --simple --boost --gap 74 74 7 350000 72 73 91
+74 7 82 check70/dockrun.py --simple --boost --gap 74 74 7 350000 82
+74 8 82,83,91,92,93,101,102,103 check70/exact.py --simple --boost --gap 74 74 8 350000 82 83 91 92 93 101 102 103
+74 8 81 check70/highwaterrun.py --simple --boost --gap 74 74 8 350000 81
+75 7 92,93,102,103 check70/exact.py --simple --boost --gap 75 75 7 350000 92 93 102 103
+75 7 81 check70/redtiderun.py --simple --boost --gap 75 75 7 350000 81
+75 7 71 check70/schoonerrun.py --simple --boost --gap 75 75 7 350000 71
+75 7 83,101 check70/prun.py --simple --boost --gap 75 75 7 350000 83 101
+75 7 72,73,82,91 check70/dockrun.py --simple --boost --gap 75 75 7 350000 72 73 82 91
+75 8 82,83,91,92,93,101,102,103 check70/exact.py --simple --boost --gap 75 75 8 350000 82 83 91 92 93 101 102 103
+75 8 81 check70/jettylinerun.py --simple --boost --gap 75 75 8 350000 81
+76 7 92,93,102,103 check70/exact.py --simple --boost --gap 76 76 7 350000 92 93 102 103
+76 7 81 check70/highwaterrun.py --simple --boost --gap 76 76 7 350000 81
+76 7 71 check70/schoonerrun.py --simple --boost --gap 76 76 7 350000 71
+76 7 82,83,101 check70/prun.py --simple --boost --gap 76 76 7 350000 82 83 101
+76 7 72,73,91 check70/dockrun.py --simple --boost --gap 76 76 7 350000 72 73 91
+76 8 82,83,91,92,93,101,102,103 check70/exact.py --simple --boost --gap 76 76 8 350000 82 83 91 92 93 101 102 103
+76 8 81 check70/canalrun.py --simple --boost --gap 76 76 8 350000 81
+77 7 92,93,102,103 check70/exact.py --simple --boost --gap 77 77 7 350000 92 93 102 103
+77 7 81 check70/highwaterrun.py --simple --boost --gap 77 77 7 350000 81
+77 7 71 check70/bluewaterrun.py --simple --boost --gap 77 77 7 350000 71
+77 7 83,101 check70/prun.py --simple --boost --gap 77 77 7 350000 83 101
+77 7 72,73,91 check70/dockrun.py --simple --boost --gap 77 77 7 350000 72 73 91
+77 7 82 check70/dockrun.py --simple --boost --gap 77 77 7 350000 82
+77 8 82,83,91,92,93,101,102,103 check70/exact.py --simple --boost --gap 77 77 8 350000 82 83 91 92 93 101 102 103
+77 8 81 check70/canalrun.py --simple --boost --gap 77 77 8 350000 81
+78 7 92,93,102,103 check70/exact.py --simple --boost --gap 78 78 7 350000 92 93 102 103
+78 7 72,73,82,83,101 check70/prun.py --simple --boost --gap 78 78 7 350000 72 73 82 83 101
+78 7 81,91 check70/dockrun.py --simple --boost --gap 78 78 7 350000 81 91
+78 7 71 check70/quaywallrun.py --simple --boost --gap 78 78 7 350000 71
+78 8 82,83,91,92,93,101,102,103 check70/exact.py --simple --boost --gap 78 78 8 350000 82 83 91 92 93 101 102 103
+78 8 81 check70/pierrun.py --simple --boost --gap 78 78 8 350000 81
+79 7 92,102,103 check70/exact.py --simple --boost --gap 79 79 7 350000 92 102 103
+79 7 71 check70/breakersrun.py --simple --boost --gap 79 79 7 350000 71
+79 7 83,93,101 check70/prun.py --simple --boost --gap 79 79 7 350000 83 93 101
+79 7 73 check70/sbrun.py --simple --boost --gap 79 79 7 350000 73
+79 7 82 check70/shrun.py --simple --boost --gap 79 79 7 350000 82
+79 7 72 check70/saltrun.py --simple --boost --gap 79 79 7 350000 72
+79 7 81,91 check70/jettyrun.py --simple --boost --gap 79 79 7 350000 81 91
+79 8 82,83,91,92,93,101,102,103 check70/exact.py --simple --boost --gap 79 79 8 350000 82 83 91 92 93 101 102 103
+79 8 81 check70/quaywallrun.py --simple --boost --gap 79 79 8 350000 81
+80 7 92,93,102,103 check80/willowrun.py --simple --boost --gap 80 7 92 93 102 103
+80 7 72,73,81,82,83,91,101 check80/salt7run.py --simple --boost --gap 80 7 72 73 81 82 83 91 101
+80 7 71 check80/boathouserun.py --simple --boost --gap 80 7 71
+80 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 80 8 82 83 92 93 101 102 103
+80 8 91 check80/filbertrun.py --simple --boost --gap 80 8 91
+80 8 81 check80/salt7run.py --simple --boost --gap 80 8 81
+81 7 92,102,103 check80/willowrun.py --simple --boost --gap 81 7 92 102 103
+81 7 72,73,82,83,91,93,101 check80/salt7run.py --simple --boost --gap 81 7 72 73 82 83 91 93 101
+81 7 81 check80/shelfrun.py --simple --boost --gap 81 7 81
+81 7 71 check80/safehavenrun.py --simple --boost --gap 81 7 71
+81 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 81 8 82 83 92 93 101 102 103
+81 8 91 check80/filbertrun.py --simple --boost --gap 81 8 91
+81 8 81 check80/pierrun.py --simple --boost --gap 81 8 81
+82 7 92,93,102,103 check80/willowrun.py --simple --boost --gap 82 7 92 93 102 103
+82 7 72,82,83,91 check80/hickoryrun.py --simple --boost --gap 82 7 72 82 83 91
+82 7 73,101 check80/sprucebudrun.py --simple --boost --gap 82 7 73 101
+82 7 81 check80/shoal7run.py --simple --boost --gap 82 7 81
+82 7 71 check80/boathouserun.py --simple --boost --gap 82 7 71
+82 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 82 8 82 83 92 93 101 102 103
+82 8 91 check80/filbertrun.py --simple --boost --gap 82 8 91
+82 8 81 check80/shoal7run.py --simple --boost --gap 82 8 81
+83 7 92,93,102,103 check80/willowrun.py --simple --boost --gap 83 7 92 93 102 103
+83 7 72,73,82,83,91,101 check80/hickoryrun.py --simple --boost --gap 83 7 72 73 82 83 91 101
+83 7 81 check80/shoal7run.py --simple --boost --gap 83 7 81
+83 7 71 check80/boathouserun.py --simple --boost --gap 83 7 71
+83 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 83 8 82 83 92 93 101 102 103
+83 8 91 check80/filbertrun.py --simple --boost --gap 83 8 91
+83 8 81 check80/salt7run.py --simple --boost --gap 83 8 81
+84 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 84 7 91 92 93 101 102 103
+84 7 72,73,81,82,83 check80/hickoryrun.py --simple --boost --gap 84 7 72 73 81 82 83
+84 7 71 check80/jettyrun.py --simple --boost --gap 84 7 71
+84 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 84 8 82 83 92 93 101 102 103
+84 8 91 check80/filbertrun.py --simple --boost --gap 84 8 91
+84 8 81 check80/sprucebudrun.py --simple --boost --gap 84 8 81
+85 7 93,102,103 check80/willowrun.py --simple --boost --gap 85 7 93 102 103
+85 7 83,91,92,101 check80/hickoryrun.py --simple --boost --gap 85 7 83 91 92 101
+85 7 72,73,82 check80/sprucebudrun.py --simple --boost --gap 85 7 72 73 82
+85 7 81 check80/salt7run.py --simple --boost --gap 85 7 81
+85 7 71 check80/boathouserun.py --simple --boost --gap 85 7 71
+85 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 85 8 82 83 92 93 101 102 103
+85 8 91 check80/silverbellrun.py --simple --boost --gap 85 8 91
+85 8 81 check80/driftwoodrun.py --simple --boost --gap 85 8 81
+86 7 93,102,103 check80/willowrun.py --simple --boost --gap 86 7 93 102 103
+86 7 72,73,82,83,91,92,101 check80/hickoryrun.py --simple --boost --gap 86 7 72 73 82 83 91 92 101
+86 7 81 check80/sprucebudrun.py --simple --boost --gap 86 7 81
+86 7 71 check80/jettyrun.py --simple --boost --gap 86 7 71
+86 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 86 8 82 83 92 93 101 102 103
+86 8 91 check80/silverbellrun.py --simple --boost --gap 86 8 91
+86 8 81 check80/sprucebudrun.py --simple --boost --gap 86 8 81
+87 7 92,93,101,102,103 check80/willowrun.py --simple --boost --gap 87 7 92 93 101 102 103
+87 7 72,73,82,83,91 check80/hickoryrun.py --simple --boost --gap 87 7 72 73 82 83 91
+87 7 71 check80/silverbellrun.py --simple --boost --gap 87 7 71
+87 7 81 check80/sprucebudrun.py --simple --boost --gap 87 7 81
+87 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 87 8 82 83 92 93 101 102 103
+87 8 91 check80/filbertrun.py --simple --boost --gap 87 8 91
+87 8 81 check80/sprucebudrun.py --simple --boost --gap 87 8 81
+88 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 88 7 91 92 93 101 102 103
+88 7 71,72,73,81,82,83 check80/hickoryrun.py --simple --boost --gap 88 7 71 72 73 81 82 83
+88 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 88 8 82 83 92 93 101 102 103
+88 8 91 check80/filbertrun.py --simple --boost --gap 88 8 91
+88 8 81 check80/sprucebudrun.py --simple --boost --gap 88 8 81
+89 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 89 7 91 92 93 101 102 103
+89 7 71,72,73,81,82,83 check80/hickoryrun.py --simple --boost --gap 89 7 71 72 73 81 82 83
+89 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 89 8 82 83 92 93 101 102 103
+89 8 91 check80/filbertrun.py --simple --boost --gap 89 8 91
+89 8 81 check80/poppyrun.py --simple --boost --gap 89 8 81
+90 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 90 7 91 92 93 101 102 103
+90 7 71,72,73,81,82,83 check80/beechrun.py --simple --boost --gap 90 7 71 72 73 81 82 83
+90 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 90 8 82 83 92 93 101 102 103
+90 8 81 check80/silverbellrun.py --simple --boost --gap 90 8 81
+90 8 91 check80/woodbinerun.py --simple --boost --gap 90 8 91
+91 7 92,93,101,102,103 check80/willowrun.py --simple --boost --gap 91 7 92 93 101 102 103
+91 7 83,91 check80/beechrun.py --simple --boost --gap 91 7 83 91
+91 7 72,82 check80/hickoryrun.py --simple --boost --gap 91 7 72 82
+91 7 73 check80/filbertrun.py --simple --boost --gap 91 7 73
+91 7 71 check80/silverbellrun.py --simple --boost --gap 91 7 71
+91 7 81 check80/mimosarun.py --simple --boost --gap 91 7 81
+91 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 91 8 82 83 92 93 101 102 103
+91 8 91 check80/hazelnutrun.py --simple --boost --gap 91 8 91
+91 8 81 check80/shorerun.py --simple --boost --gap 91 8 81
+92 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 92 7 91 92 93 101 102 103
+92 7 71,72,82,83 check80/beechrun.py --simple --boost --gap 92 7 71 72 82 83
+92 7 73,81 check80/hickoryrun.py --simple --boost --gap 92 7 73 81
+92 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 92 8 82 83 92 93 101 102 103
+92 8 91 check80/woodbinerun.py --simple --boost --gap 92 8 91
+92 8 81 check80/cherryrun.py --simple --boost --gap 92 8 81
+93 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 93 7 91 92 93 101 102 103
+93 7 71,72,82,83 check80/beechrun.py --simple --boost --gap 93 7 71 72 82 83
+93 7 73,81 check80/hickoryrun.py --simple --boost --gap 93 7 73 81
+93 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 93 8 82 83 92 93 101 102 103
+93 8 81 check80/cherryrun.py --simple --boost --gap 93 8 81
+93 8 91 check80/woodbinerun.py --simple --boost --gap 93 8 91
+94 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 94 7 91 92 93 101 102 103
+94 7 71,72,73,81,82,83 check80/beechrun.py --simple --boost --gap 94 7 71 72 73 81 82 83
+94 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 94 8 82 83 92 93 101 102 103
+94 8 81 check80/filbertrun.py --simple --boost --gap 94 8 81
+94 8 91 check80/woodbinerun.py --simple --boost --gap 94 8 91
+95 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 95 7 91 92 93 101 102 103
+95 7 71,72,73,81,82,83 check80/beechrun.py --simple --boost --gap 95 7 71 72 73 81 82 83
+95 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 95 8 82 83 92 93 101 102 103
+95 8 91 check80/woodbinerun.py --simple --boost --gap 95 8 91
+95 8 81 check80/hickoryrun.py --simple --boost --gap 95 8 81
+96 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 96 7 91 92 93 101 102 103
+96 7 71,72,73,81,82,83 check80/rowanrun.py --simple --boost --gap 96 7 71 72 73 81 82 83
+96 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 96 8 82 83 92 93 101 102 103
+96 8 91 check80/woodbinerun.py --simple --boost --gap 96 8 91
+96 8 81 check80/woodbinerun.py --simple --boost --gap 96 8 81
+97 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 97 7 91 92 93 101 102 103
+97 7 72,73,82,83 check80/rowanrun.py --simple --boost --gap 97 7 72 73 82 83
+97 7 71,81 check80/beechrun.py --simple --boost --gap 97 7 71 81
+97 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 97 8 82 83 92 93 101 102 103
+97 8 91 check80/juniperrun.py --simple --boost --gap 97 8 91
+97 8 81 check80/lilacrun.py --simple --boost --gap 97 8 81
+98 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 98 7 91 92 93 101 102 103
+98 7 71,81 check80/crochetrun.py --simple --boost --gap 98 7 71 81
+98 7 72,73,82,83 check80/rowanrun.py --simple --boost --gap 98 7 72 73 82 83
+98 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 98 8 82 83 92 93 101 102 103
+98 8 91 check80/rowanrun.py --simple --boost --gap 98 8 91
+98 8 81 check80/woodbinerun.py --simple --boost --gap 98 8 81
+99 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 99 7 91 92 93 101 102 103
+99 7 71,81 check80/crochetrun.py --simple --boost --gap 99 7 71 81
+99 7 72,73,82,83 check80/rowanrun.py --simple --boost --gap 99 7 72 73 82 83
+99 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 99 8 82 83 92 93 101 102 103
+99 8 91 check80/rowanrun.py --simple --boost --gap 99 8 91
+99 8 81 check80/woodbinerun.py --simple --boost --gap 99 8 81
+100 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 100 7 91 92 93 101 102 103
+100 7 71,81 check80/crochetrun.py --simple --boost --gap 100 7 71 81
+100 7 72,73,82,83 check80/lindenrun.py --simple --boost --gap 100 7 72 73 82 83
+100 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 100 8 82 83 92 93 101 102 103
+100 8 91 check80/sycamorerun.py --simple --boost --gap 100 8 91
+100 8 81 check80/hawthornrun.py --simple --boost --gap 100 8 81
+101 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 101 7 91 92 93 101 102 103
+101 7 71,81 check80/crochetrun.py --simple --boost --gap 101 7 71 81
+101 7 72,73,82,83 check80/lindenrun.py --simple --boost --gap 101 7 72 73 82 83
+101 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 101 8 82 83 92 93 101 102 103
+101 8 91 check80/mulberryrun.py --simple --boost --gap 101 8 91
+101 8 81 check80/woodbinerun.py --simple --boost --gap 101 8 81
+102 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 102 7 91 92 93 101 102 103
+102 7 71,81 check80/crochetrun.py --simple --boost --gap 102 7 71 81
+102 7 72,73,82,83 check80/lindenrun.py --simple --boost --gap 102 7 72 73 82 83
+102 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 102 8 82 83 92 93 101 102 103
+102 8 91 check80/everrun.py --simple --boost --gap 102 8 91
+102 8 81 check80/sycamorerun.py --simple --boost --gap 102 8 81
+103 7 91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 103 7 91 92 93 101 102 103
+103 7 71,81 check80/crochetrun.py --simple --boost --gap 103 7 71 81
+103 7 72,73,82,83 check80/lindenrun.py --simple --boost --gap 103 7 72 73 82 83
+103 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 103 8 82 83 92 93 101 102 103
+103 8 91 check80/sycamorerun.py --simple --boost --gap 103 8 91
+103 8 81 check80/woodbinerun.py --simple --boost --gap 103 8 81
+104 7 83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 104 7 83 91 92 93 101 102 103
+104 7 71 check80/everrun.py --simple --boost --gap 104 7 71
+104 7 81 check80/crochetrun.py --simple --boost --gap 104 7 81
+104 7 72,73,82 check80/lindenrun.py --simple --boost --gap 104 7 72 73 82
+104 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 104 8 82 83 92 93 101 102 103
+104 8 91 check80/everrun.py --simple --boost --gap 104 8 91
+104 8 81 check80/lindenrun.py --simple --boost --gap 104 8 81
+105 7 83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 105 7 83 91 92 93 101 102 103
+105 7 71 check80/everrun.py --simple --boost --gap 105 7 71
+105 7 81 check80/crochetrun.py --simple --boost --gap 105 7 81
+105 7 72,73,82 check80/lindenrun.py --simple --boost --gap 105 7 72 73 82
+105 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 105 8 82 83 92 93 101 102 103
+105 8 91 check80/everrun.py --simple --boost --gap 105 8 91
+105 8 81 check80/sycamorerun.py --simple --boost --gap 105 8 81
+106 7 83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 106 7 83 91 92 93 101 102 103
+106 7 71 check80/everrun.py --simple --boost --gap 106 7 71
+106 7 81 check80/crochetrun.py --simple --boost --gap 106 7 81
+106 7 72,73,82 check80/lindenrun.py --simple --boost --gap 106 7 72 73 82
+106 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 106 8 82 83 92 93 101 102 103
+106 8 91 check80/everrun.py --simple --boost --gap 106 8 91
+106 8 81 check80/sycamorerun.py --simple --boost --gap 106 8 81
+107 7 83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 107 7 83 91 92 93 101 102 103
+107 7 71 check80/everrun.py --simple --boost --gap 107 7 71
+107 7 81 check80/crochetrun.py --simple --boost --gap 107 7 81
+107 7 72,73,82 check80/lindenrun.py --simple --boost --gap 107 7 72 73 82
+107 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 107 8 82 83 92 93 101 102 103
+107 8 91 check80/everrun.py --simple --boost --gap 107 8 91
+107 8 81 check80/lindenrun.py --simple --boost --gap 107 8 81
+108 7 72,73,82,83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 108 7 72 73 82 83 91 92 93 101 102 103
+108 7 71,81 check80/everrun.py --simple --boost --gap 108 7 71 81
+108 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 108 8 82 83 92 93 101 102 103
+108 8 91 check80/everrun.py --simple --boost --gap 108 8 91
+108 8 81 check80/frigidrun.py --simple --boost --gap 108 8 81
+109 7 83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 109 7 83 91 92 93 101 102 103
+109 7 71 check80/everrun.py --simple --boost --gap 109 7 71
+109 7 81 check80/crochetrun.py --simple --boost --gap 109 7 81
+109 7 72,73,82 check80/lindenrun.py --simple --boost --gap 109 7 72 73 82
+109 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 109 8 82 83 92 93 101 102 103
+109 8 91 check80/everrun.py --simple --boost --gap 109 8 91
+109 8 81 check80/hazelrun.py --simple --boost --gap 109 8 81
+110 7 72,73,82,83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 110 7 72 73 82 83 91 92 93 101 102 103
+110 7 71,81 check80/everrun.py --simple --boost --gap 110 7 71 81
+110 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 110 8 82 83 92 93 101 102 103
+110 8 91 check80/everrun.py --simple --boost --gap 110 8 91
+110 8 81 check80/lindenrun.py --simple --boost --gap 110 8 81
+111 7 72,73,82,83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 111 7 72 73 82 83 91 92 93 101 102 103
+111 7 71,81 check80/everrun.py --simple --boost --gap 111 7 71 81
+111 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 111 8 82 83 92 93 101 102 103
+111 8 91 check80/everrun.py --simple --boost --gap 111 8 91
+111 8 81 check80/lindenrun.py --simple --boost --gap 111 8 81
+112 7 72,73,82,83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 112 7 72 73 82 83 91 92 93 101 102 103
+112 7 71,81 check80/everrun.py --simple --boost --gap 112 7 71 81
+112 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 112 8 82 83 92 93 101 102 103
+112 8 91 check80/everrun.py --simple --boost --gap 112 8 91
+112 8 81 check80/vinerun.py --simple --boost --gap 112 8 81
+113 7 72,73,82,83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 113 7 72 73 82 83 91 92 93 101 102 103
+113 7 71,81 check80/everrun.py --simple --boost --gap 113 7 71 81
+113 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 113 8 82 83 92 93 101 102 103
+113 8 91 check80/everrun.py --simple --boost --gap 113 8 91
+113 8 81 check80/lindenrun.py --simple --boost --gap 113 8 81
+114 7 72,73,82,83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 114 7 72 73 82 83 91 92 93 101 102 103
+114 7 71,81 check80/everrun.py --simple --boost --gap 114 7 71 81
+114 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 114 8 82 83 92 93 101 102 103
+114 8 91 check80/everrun.py --simple --boost --gap 114 8 91
+114 8 81 check80/stitchrun.py --simple --boost --gap 114 8 81
+115 7 72,73,82,83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 115 7 72 73 82 83 91 92 93 101 102 103
+115 7 71,81 check80/everrun.py --simple --boost --gap 115 7 71 81
+115 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 115 8 82 83 92 93 101 102 103
+115 8 91 check80/everrun.py --simple --boost --gap 115 8 91
+115 8 81 check80/crochetrun.py --simple --boost --gap 115 8 81
+116 7 72,73,82,83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 116 7 72 73 82 83 91 92 93 101 102 103
+116 7 71,81 check80/everrun.py --simple --boost --gap 116 7 71 81
+116 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 116 8 82 83 92 93 101 102 103
+116 8 91 check80/everrun.py --simple --boost --gap 116 8 91
+116 8 81 check80/stitchrun.py --simple --boost --gap 116 8 81
+117 7 72,73,82,83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 117 7 72 73 82 83 91 92 93 101 102 103
+117 7 71,81 check80/everrun.py --simple --boost --gap 117 7 71 81
+117 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 117 8 82 83 92 93 101 102 103
+117 8 91 check80/everrun.py --simple --boost --gap 117 8 91
+117 8 81 check80/stitchrun.py --simple --boost --gap 117 8 81
+118 7 72,73,82,83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 118 7 72 73 82 83 91 92 93 101 102 103
+118 7 71,81 check80/everrun.py --simple --boost --gap 118 7 71 81
+118 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 118 8 82 83 92 93 101 102 103
+118 8 91 check80/everrun.py --simple --boost --gap 118 8 91
+118 8 81 check80/stitchrun.py --simple --boost --gap 118 8 81
+119 7 72,73,82,83,91,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 119 7 72 73 82 83 91 92 93 101 102 103
+119 7 71,81 check80/everrun.py --simple --boost --gap 119 7 71 81
+119 8 82,83,92,93,101,102,103 check80/willowrun.py --simple --boost --gap 119 8 82 83 92 93 101 102 103
+119 8 91 check80/everrun.py --simple --boost --gap 119 8 91
+119 8 81 check80/stitchrun.py --simple --boost --gap 119 8 81
+120 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 120 7 4
+120 8 82,83,92,93,102,103 check120/certlow.py --simple --boost --gap --spectrum --spruce 120 8 1
+120 8 91,101 check120/oakrun.py --simple --boost --gap 120 8 91 101
+120 8 81 check120/birchrun.py --simple --boost --gap 120 8 81
+121 7 71,72,73,81,82,83,91,93,101,102,103 check120/certlow.py --simple --boost 121 7 4
+121 7 92 check120/repair.py --simple --boost --gap 121 7 9 2
+121 8 82,92,93,103 check120/certlow.py --simple --boost --gap --spectrum 121 8 1
+121 8 83,91,101,102 check120/oakrun.py --simple --boost --gap 121 8 83 91 101 102
+121 8 81 check120/willowrun.py --simple --boost --gap 121 8 81
+122 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 122 7 4
+122 8 82,83,92,93,103 check120/certlow.py --simple --boost --gap --spectrum 122 8 1
+122 8 91,101,102 check120/oakrun.py --simple --boost --gap 122 8 91 101 102
+122 8 81 check120/ashrun.py --simple --boost --gap 122 8 81
+123 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 123 7 4
+123 8 82,83,92,93,102,103 check120/certlow.py --simple --boost --gap --spectrum 123 8 1
+123 8 91,101 check120/oakrun.py --simple --boost --gap 123 8 91 101
+123 8 81 check120/ashrun.py --simple --boost --gap 123 8 81
+124 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 124 7 4
+124 8 82,83,92,93,102,103 check120/certlow.py --simple --boost --gap --spectrum 124 8 1
+124 8 91,101 check120/oakrun.py --simple --boost --gap 124 8 91 101
+124 8 81 check120/ashrun.py --simple --boost --gap 124 8 81
+125 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 125 7 4
+125 8 82,83,92,93,102,103 check120/certlow.py --simple --boost --gap --spectrum --spruce 125 8 1
+125 8 91,101 check120/oakrun.py --simple --boost --gap 125 8 91 101
+125 8 81 check120/ashrun.py --simple --boost --gap 125 8 81
+126 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 126 7 4
+126 8 82,83,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 126 8 1
+126 8 81,91 check120/oakrun.py --simple --boost --gap 126 8 81 91
+127 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 127 7 4
+127 8 82,83,92,93,103 check120/certlow.py --simple --boost --gap --spectrum 127 8 1
+127 8 91,101,102 check120/oakrun.py --simple --boost --gap 127 8 91 101 102
+127 8 81 check120/ashrun.py --simple --boost --gap 127 8 81
+128 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 128 7 4
+128 8 82,83,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 128 8 1
+128 8 91 check120/oakrun.py --simple --boost --gap 128 8 91
+128 8 81 check120/birchrun.py --simple --boost --gap 128 8 81
+129 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 129 7 4
+129 8 82,83,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 129 8 1
+129 8 91 check120/oakrun.py --simple --boost --gap 129 8 91
+129 8 81 check120/birchrun.py --simple --boost --gap 129 8 81
+130 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 130 7 4
+130 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum --spruce 130 8 1
+131 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 131 7 4
+131 8 82,83,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 131 8 1
+131 8 91 check120/oakrun.py --simple --boost --gap 131 8 91
+131 8 81 check120/birchrun.py --simple --boost --gap 131 8 81
+132 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 132 7 4
+132 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 132 8 1
+133 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 133 7 4
+133 8 82,83,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 133 8 1
+133 8 91 check120/oakrun.py --simple --boost --gap 133 8 91
+133 8 81 check120/birchrun.py --simple --boost --gap 133 8 81
+134 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 134 7 4
+134 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 134 8 1
+135 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 135 7 4
+135 8 81,82,83,91,92,93,101,103 check120/certlow.py --simple --boost --gap --spectrum 135 8 1
+135 8 102 check120/repair.py --simple --boost --gap 135 8 10 2
+136 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 136 7 4
+136 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 136 8 1
+137 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 137 7 4
+137 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 137 8 1
+138 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 138 7 4
+138 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 138 8 1
+139 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 139 7 4
+139 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 139 8 1
+140 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 140 7 4
+140 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 140 8 1
+141 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 141 7 4
+141 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 141 8 1
+142 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 142 7 4
+142 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 142 8 1
+143 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 143 7 4
+143 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 143 8 1
+144 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 144 7 4
+144 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 144 8 1
+145 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 145 7 4
+145 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 145 8 1
+146 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 146 7 4
+146 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 146 8 1
+147 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 147 7 4
+147 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 147 8 1
+148 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 148 7 4
+148 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 148 8 1
+149 7 71,72,73,81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost 149 7 4
+149 8 81,82,83,91,92,93,101,102,103 check120/certlow.py --simple --boost --gap --spectrum 149 8 1

@@ -1,0 +1,2 @@
+PASS 64 64 4 4 4 1 2439 14.355 {'boxes': 2439, 'descent': 763, 'split': 838, 'field': 92, 'balcony': 37, 'scarlet': 173, 'cloud56': 259, 'parity': 15, 'cloud45': 186, 'cloud': 22, 'private': 24, 'hull': 2, 'peeled': 26, 'loss': 2}
+Sweep 64 64 4 10 1 1 0 14.355

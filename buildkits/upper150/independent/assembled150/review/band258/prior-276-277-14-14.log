@@ -1,0 +1,5 @@
+Joint(N=276, M=277, K=14, U=14, H=14, V=14, through=False, branch=1) 132767 None 103.28
+Joint(N=276, M=277, K=14, U=14, H=15, V=15, through=False, branch=1) 35 None 103.62
+Joint(N=276, M=277, K=14, U=14, H=14, V=15, through=False, branch=2) 10 None 103.66
+Trial 276 277 132812 0 failures 103.66
+Checked prior 276 277 14 14 15 132812

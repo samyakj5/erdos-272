@@ -1,0 +1,7 @@
+PASS 255 255 11 11 11 1 1122 1.44 {'boxes': 1122, 'descent': 749, 'split': 186, 'field': 46, 'center': 40, 'sixty': 97, 'high63': 4}
+PASS 255 255 11 11 11 2 780 5.37 {'boxes': 780, 'descent': 459, 'split': 160, 'center': 104, 'field': 53, 'exact': 4}
+PASS 255 255 11 11 11 3 650 5.55 {'boxes': 650, 'descent': 389, 'split': 130, 'center': 87, 'field': 41, 'exact': 3}
+PASS 255 255 11 12 12 1 1090 6.55 {'boxes': 1090, 'descent': 729, 'split': 180, 'center': 40, 'field': 43, 'sixty': 95, 'high63': 3}
+PASS 255 255 11 12 12 2 819 7.01 {'boxes': 819, 'descent': 468, 'split': 175, 'center': 100, 'field': 64, 'exact': 12}
+PASS 255 255 11 12 12 3 357 7.2 {'boxes': 357, 'descent': 224, 'split': 66, 'center': 36, 'field': 30, 'exact': 1}
+Sweep 255 255 11 12 6 6 0 4818 7.2

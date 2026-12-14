@@ -1,0 +1,22 @@
+PASS 107 107 4 4 4 1 9 0.023 {'boxes': 9, 'descent': 8, 'peeled': 1}
+PASS 107 107 4 4 4 2 3 0.055 {'boxes': 3, 'descent': 2, 'field': 1}
+PASS 107 107 4 4 4 3 3 0.057 {'boxes': 3, 'descent': 2, 'field': 1}
+PASS 107 107 4 5 5 1 9 0.069 {'boxes': 9, 'descent': 8, 'peeled': 1}
+PASS 107 107 4 5 5 2 5 0.074 {'boxes': 5, 'descent': 4, 'center': 1}
+PASS 107 107 4 5 5 3 4 0.077 {'boxes': 4, 'descent': 3, 'field': 1}
+PASS 107 107 4 6 6 1 8 0.15 {'boxes': 8, 'descent': 7, 'dice': 1}
+PASS 107 107 4 6 6 2 9 0.179 {'boxes': 9, 'descent': 8, 'field': 1}
+PASS 107 107 4 6 6 3 7 0.191 {'boxes': 7, 'descent': 6, 'field': 1}
+PASS 107 107 4 7 7 1 9 0.274 {'boxes': 9, 'descent': 8, 'dice': 1}
+PASS 107 107 4 7 7 2 9 0.305 {'boxes': 9, 'descent': 8, 'dice': 1}
+PASS 107 107 4 7 7 3 8 0.319 {'boxes': 8, 'descent': 7, 'dice': 1}
+PASS 107 107 4 8 8 1 11 0.425 {'boxes': 11, 'descent': 10, 'dice': 1}
+PASS 107 107 4 8 8 2 10 0.484 {'boxes': 10, 'descent': 9, 'dice': 1}
+PASS 107 107 4 8 8 3 10 0.51 {'boxes': 10, 'descent': 9, 'dice': 1}
+PASS 107 107 4 9 9 1 14 0.649 {'boxes': 14, 'descent': 13, 'dice': 1}
+PASS 107 107 4 9 9 2 12 0.726 {'boxes': 12, 'descent': 11, 'dice': 1}
+PASS 107 107 4 9 9 3 12 0.776 {'boxes': 12, 'descent': 11, 'dice': 1}
+PASS 107 107 4 10 10 1 15 0.951 {'boxes': 15, 'descent': 14, 'dice': 1}
+PASS 107 107 4 10 10 2 16 1.102 {'boxes': 16, 'descent': 13, 'split': 1, 'dice': 2}
+PASS 107 107 4 10 10 3 14 1.172 {'boxes': 14, 'descent': 11, 'split': 1, 'dice': 2}
+Sweep 107 107 4 10 21 21 0 1.172

@@ -1,0 +1,238 @@
+\subsection{A second estimate for split intersections at size six}
+\label{mid:triple6}
+
+Take \(h=k=K=6\) and \(35\le n\le53\). We give an alternative to
+\eqref{eq:midbill} for the indices in Section~\ref{mid:split6-table}.
+It uses the same \(\chi\), so the better estimate can be selected
+separately at each index and value of the interval count.
+
+Recall that \(v(X)\) counts triples in \(X\) whose least containing
+progression is not contained in \(X\). Such a triple is private to
+\(X\) and is not an arithmetic triple. For a measured crooked member
+put \(\rho(X)=10\) if \(b(X)=1\) and \(\rho(X)=16\) otherwise.
+Define
+\[
+ \begin{split}
+ U&=\sum_{X\in\F}v(X),\\
+ D&=\sum_{\substack{X\text{ crooked}\\ |X|\ge6}}
+                       \max\{0,\rho(X)-v(X)\},\\
+ T&=16S-\sum_{|X|<6}v(X).
+ \end{split}
+\]
+Then
+\begin{equation}\label{eq:triple6}
+     16(|\F|-A)\ \le\ 6\chi+(4R+U)+D+T .
+\end{equation}
+Indeed \(6\chi\) pays twelve for each of the \(R\) progressions
+and six for each of the \(W\) crooked members. This leaves four
+per progression, \(\rho(X)\) for each measured crooked member
+and sixteen per short member. The following estimates treat the terms \(4R+U,D,T\) separately.
+
+\paragraph{Short members.}
+Write \(S_i\) for the bound on \(S\) in row \(i\) of the index
+table. Use \(T\le T_i\), where
+\[
+ T_i=2S_i+
+ \begin{cases}
+   14S_i&i=20,30,41,51,\\
+   \min\{14S_i,11n+73\}&i=42,43,\\
+   \min\{14S_i,8n+41\}&i=52,53,54,\\
+   0&i=62,63,64 .
+ \end{cases}
+\]
+Here is the verification of the two improvements to \(14S_i\).
+For minimum size \(s=4,5\) put
+\(\lambda_s=14-\binom{s-1}{2}\).
+Normalize the common pair to \(0,12\) and let \(V\) be the image
+of the board. Double the support set in the short-member calculation,
+obtaining
+\[
+ P=\{-24,-12,-6,0,4,6,8,12,18,24,36\}, \qquad P'=V\cap P .
+\]
+Every position of \(V\setminus P'\) is private among short members.
+Indeed, an intersection of two distinct short members is a progression
+through \(0,12\) of length at most four, hence is contained in \(P'\).
+Give a short member \(X\) weight \(w(X)=14-v(X)\).
+Let \(\omega_s(P')\) be the maximum total weight of a clique of sets
+inside \(P'\) in the same graph as before, using sizes \(s\) to five.
+Use the weighted version of the deletion recursion, adding the weight
+of the chosen vertex when it is included.
+
+For a set using two or more positions outside \(P'\), charging
+\(\lambda_s\) per such position already pays its weight. For
+exactly one outside position \(u\), the same holds unless
+\[
+ u\in E=\{2x-y,(x+y)/2:x,y\in P\}\setminus P .
+\]
+Indeed, otherwise no progression of length at least three in the set
+contains \(u\). A consecutive three-term part containing \(u\)
+would witness membership in \(E\). Thus at least \(\binom{s-1}{2}\)
+triples containing \(u\) are unspanned. Write
+\[
+ e_s(u,P')=\max\Bigl(\{0\}\cup
+ \{w(X)-\lambda_s:\{0,12,u\}\subseteq X\subseteq P'\cup\{u\},
+                    \ s\le|X|\le5\}\Bigr).
+\]
+It follows that
+\[
+ \sum_{|X|<6}w(X)\le\lambda_s n+
+ \omega_s(P')-\lambda_s|P'|+\sum_{u\in E\cap V}e_s(u,P').
+\]
+For a direct enumeration of the last three terms, let the original
+positions be \(0,\ldots,n-1\) and the pair \(x,x+g\), with
+\(1\le g<n\) and \(0\le x<n-g\).
+For each integer \(u\in P\cup E\), membership in \(V\) means
+\(12\mid gu\) and \(0\le12x+gu\le12(n-1)\).
+All the candidates are integers since the entries of \(P\) are
+even. The maxima over the pairs are
+\[
+\begin{array}{c|rrrr}
+ &31\text{--}36&37\text{--}42&43\text{--}48&49\text{--}53\\ \hline
+ s=4&67&70&73&73\\
+ s=5&28&34&40&41 .
+\end{array}
+\]
+This gives the stated \(T_i\).
+
+\paragraph{Measured crooked members with a deficit.}
+To bound \(D\), translate the least element to zero and append
+successive maxima from \([1,52]\). On appending \(z\), add to
+the current \(v\) one for each earlier pair \(x<y\) for which
+the progression from \(x\) to \(z\) of step
+\(\gcd(y-x,z-y)\) has a missing term. Later maxima do not change
+any previous payment. Stop at \(v\ge16\) or length nine.
+Among the prefixes with \(v<16\), record only crooked ones of
+length at least six with \(v<\rho\). Test \(b(X)=1\) by all single
+deletions. The last column below further requires that the gcd
+of the terms be one.
+\[
+\begin{array}{c|r|r|r}
+ |X|&\text{Prefixes with }v<16&v<\rho\text{ and crooked}&
+                                  \text{Primitive among these}\\ \hline
+ 6&8\,328&7\,468&5\,479\\
+ 7&725&18&3\\
+ 8&19&0&0\\
+ 9&6&0&0
+\end{array}
+\]
+Every crooked set of length at least nine contains a consecutive
+crooked block of length nine, by taking a block around a change
+of gap. Each unspanned triple of this block stays unspanned in
+the full set. Thus the search is exhaustive.
+
+There is also a short check of the table. A six-set with \(v<16\)
+has at least five spanned triples. Suppose first that it has
+no four-term progression. The spanned triples are themselves
+progressions, two of which must share a pair. Otherwise five
+triples use all fifteen pairs once, although the five pairs
+through a point would have to occur in groups of two.
+Normalize the shared pair to \(0,2\). The third terms of the two
+chosen triples are distinct elements of \(\{-2,1,4\}\).
+Including also the case
+of a four-term progression, the six-set contains a translate
+and positive integer dilation of one of
+\[
+ \{0,1,2,3\},\quad\{0,1,2,4\},\quad\{0,2,3,4\}.
+\]
+In the last two cases the shared pair has an integral midpoint
+before normalization. At sizes seven, eight and nine,
+Lemma~\ref{lg:denominator} requires a progression of length at
+least five, six and eight, respectively. Take every translate
+of every positive integer dilation of each required form that
+fits on \([0,52]\). Adjoin zero if necessary and complete to
+the given size. Removing repetitions leaves
+\(92\,593\), \(28\,595\), \(21\,512\) and \(477\) candidates,
+respectively. Counting spanned triples by their least progressions
+as in Section~\ref{mid:rank} gives the same three columns.
+
+Apply all positive integer dilations and translations of the
+\(5\,482\) primitive shapes that fit the board, retaining candidates
+whose hull contains \(p\) and which pass the interval tests of
+Section~\ref{mid:forced}. Give them weights \(\rho-v\), which lie
+between one and six. Process in decreasing weight, breaking ties
+by the order of the prefix search with increasing new maxima,
+then by increasing dilation and start. Use the first colour class
+in which every pair is incompatible. At most one actual member
+uses each class, so the sum of the initial weights of the classes
+is an upper bound \(D_*\) for \(D\).
+
+\paragraph{The joint term \(4R+U\).}
+Use this calculation for exact positive arms of lengths \(a,t\).
+Write \(N(j)=\binom j3-\lfloor(j-1)^2/4\rfloor\) for the number of
+nonprogression triples on \(j\) consecutive positions.
+Initially allow
+\[
+             N(n)-N(a+t-1)
+\]
+for triples extending outside the two arms. Inside their union
+a triple counted by \(U\) must have its endpoints \(p-i,p+j\) on opposite
+sides of \(p\), with their cell unmarked. A measured interval
+covering both endpoints would contain the triple. Give the cell
+of indices \(0\le i<a\), \(0\le j<t\) the initial allowance
+\[
+ u_{ij}=\begin{cases}
+     i+j-1-{\bf1}_{2\mid i+j}&i,j>0,\\
+     0&\text{otherwise}.
+ \end{cases}
+\]
+This counts the possible middle terms, excluding a midpoint.
+
+For a step \(d\ge2\) a possible measured progression is specified
+by its endpoints \(x\le p\le y\) with \(y-x=md\), \(m\ge5\).
+All those of one step that occur have the same residue modulo
+\(d\). These residues for different steps admit a simultaneous
+solution by the Chinese remainder theorem, since every two
+progressions meet. Work in positions \(0,\ldots,n-1\) and try
+each residue \(r\) of a solution modulo twelve. For
+\(2\le d\le\lfloor(n-1)/5\rfloor\) proceed as follows.
+\begin{enumerate}
+\item If \(d\nmid12\), count the largest possible number of the
+above endpoint pairs in a single residue modulo \(d\) congruent
+to \(r\) modulo \(\gcd(d,12)\). Add four times this count to the
+outside allowance.
+\item If \(d\mid12\), add four to the outside allowance for every
+possible progression in residue \(r\bmod d\). For this step and pair
+put \(c_{dxy}=\min\{4,\varphi(m)\}\).
+If an endpoint is outside the two arms, deduct \(c_{dxy}\) from
+the outside allowance. Otherwise deduct it from the cell allowance
+at \(i=p-x,j=y-p\) when \(i,j>0\). Do nothing further on an axis.
+\end{enumerate}
+To see the validity of the deduction, consider the triples
+\((x,x+ld,y)\) with \(0<l<m\), \(\gcd(l,m)=1\). They are
+nonprogression triples with gcd of differences exactly \(d\), hence
+distinct for different steps or endpoint pairs. Choose any
+\(c_{dxy}\) of them. If the progression occurs, none of the
+chosen triples can contribute to \(U\). If it is absent, its four
+units of unused allowance cover the deduction. The same proof
+applies if an interior cell is unmarked. For a marked cell its
+whole allowance has already been omitted, so no further deduction
+is needed. In particular all modified cell allowances are
+nonnegative.
+
+Let \(P(j)\) be the maximum over \(r\) of the resulting outside
+allowance plus the \(j\) largest modified cell allowances. Thus
+\(4R+U\le P(z)\), and \(P\) is nondecreasing.
+
+\paragraph{Use on a range.}
+Let \(\nu=at-A\) be the actual number of absent cells, and
+let \(f\) count short cells certified marked by \eqref{mid:covered}
+at the current upper bound \(Z\) on \(z\). Then
+\(z\le\min(Z,\nu-f)\). For any upper bound \(C(\nu)\) on
+\(\chi\), and any bound \(\beta_i\) for \(\beta\) in case \(i\),
+we obtain
+\[
+ |\F|-A\le
+ \max_i\min\left\{
+    \left\lfloor\frac{C(\nu)+\beta_i}{2}\right\rfloor,\,
+    \left\lfloor\frac{6C(\nu)+P(\min(Z,\nu-f))+D_*+T_i}{16}\right\rfloor
+              \right\}.
+\]
+The maximum ranges over the alternatives in the index table.
+The first estimate is \eqref{eq:midbill} and the second follows
+from \eqref{eq:triple6}. In particular the minimum is taken
+\emph{before} maximizing over the index. If \(C\) is nondecreasing,
+so is this upper bound \(V(\nu)\). Starting from \(\nu\le Q\),
+the counterexample inequality forces
+\(\nu\le at-B(n)-1+V(Q)\). Iterate any strict improvements,
+discarding the range as soon as the upper bound is below the
+known lower endpoint for \(\nu\).

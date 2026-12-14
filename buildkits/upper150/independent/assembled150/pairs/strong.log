@@ -1,0 +1,19 @@
+Half-grid cases 10 3 4 lower bound 100
+Half-grid cases 9 4 716 lower bound 100
+Half-grid cases 8 5 23216 lower bound 100
+Half-grid cases 11 3 32 lower bound 120
+Half-grid cases 10 4 0 lower bound 120
+Half-grid cases 9 5 1579 lower bound 120
+Half-grid cases 12 3 10 lower bound 150
+Half-grid cases 11 4 5 lower bound 150
+Half-grid cases 10 5 2011 lower bound 150
+Half-grid cases 9 6 53423 lower bound 150
+Half-grid cases 13 3 24 lower bound 170
+Half-grid cases 11 5 16 lower bound 170
+Half-grid cases 10 6 660 lower bound 170
+Half-grid cases 14 3 8 lower bound 196
+Half-grid cases 11 6 5 lower bound 196
+Second threshold 150 230 14 120 passed
+Second threshold 231 300 15 150 passed
+Second threshold 301 350 16 170 passed
+Second threshold 351 400 17 196 passed

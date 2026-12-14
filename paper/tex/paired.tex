@@ -1,0 +1,78 @@
+\paragraph{Testing pairs of six-members.}
+The variant \texttt{tack6} uses the preceding estimates for
+repeated five-sets. It can refine case \(72\) at threshold
+seven when the full witness list used in \texttt{fleet6} fits.
+If the list is incomplete, retain the preceding bound.
+In case \(72\) we may choose two six-members through \(x\)
+with disjoint five-point tails. For the alternative with
+just one outside member, choose that member and one extension,
+taking their common point as \(x\). A measured crooked member
+missing \(x\) meets both tails in progressions, since its traces
+on the two six-members are unchanged. The pair costs and the
+correction for longer measured members are those of the
+complementary calculation above.
+
+For an edge score in the table of Section~\ref{mid:witness6}
+with \(e=1\) and \(u=v=5\), let \(R(y)\) be the sum of its
+five largest entries at \(y\) over all positions other than
+\(y\). For disjoint five-point tails \(Y,Z\), each sum
+at \(y\in Y\) over \(z\in Z\) is at most \(R(y)\).
+Thus \(\sum_{y\in Y}R(y)\) bounds the edge sum for that
+score. After the addition and division in the table, take
+the least resulting bound over the three scores. One may use
+this inexpensive estimate when it is sufficient. Otherwise
+fix \(Y\) and take the five best column sums outside
+\(Y\cup\{x\}\), applying the preceding correction for
+each required hit missed by \(x\).
+
+Choose an integer cutoff \(b\ge0\) at a given root.
+For the pair test retain exactly the tails of candidate
+six-members through \(x\) whose upper bounds exceed \(b\).
+If either actual tail was dropped, its bound alone gives
+a charge of at most \(b\). Otherwise the two actual tails
+occur among the disjoint pairs of retained tails. Maximize
+the least of the three table estimates over these pairs,
+taking zero if there is no such pair.
+Explicitly, if \(s_1,s_2,s_3\) are the sums over the
+\(25\) edges of that pair in table order, use
+\[
+ \min\left\{\left\lfloor s_1/25\right\rfloor,\,
+            \left\lfloor s_2/3\right\rfloor,\,
+            \left\lfloor (s_3+60)/4\right\rfloor\right\},
+\]
+since \(10c(5)=60\). Thus the larger of this maximum
+and \(b\) is a bound. Take its minimum with the earlier
+bounds, including the maximum of the single-tail estimates
+over all candidates. If every tail is dropped, the latter
+maximum already suffices. If there are no candidates at
+all the case is impossible. For more than
+\(192\) retained tails one may omit the pair test and keep
+the largest single-tail estimate. Once this limit is exceeded,
+a tail whose inexpensive estimate is at most the current
+single-tail maximum cannot increase it. The scan may also stop
+when this maximum reaches an earlier valid bound, provided
+that earlier bound is retained.
+
+Write \(F'_x\) for the current first-star bound after any
+saving at \(x\), and \(C_{h,x}\) for the colour bound.
+In \texttt{witness::lists} take
+\[
+ \begin{split}
+ m&=\begin{cases}
+ 31&h=6,\\
+ \min\{h,\lfloor(n-1)/5\rfloor\}& h>6,
+ \end{cases}\\
+ b&=\bigl(2(B(n)-s)+1-24-F'_x-C_{h,x}-2m\bigr)_+ .
+ \end{split}
+\]
+The choice of cutoff affects only which estimates are tried.
+If an earlier two-tail bound is at most \(b\), one may
+use it immediately. In finding the \(6-r\) largest entries
+after excluding \(r\) positions, store the six largest
+entries before exclusions. At least \(6-r\) of these survive
+and each dominates every omitted entry. For the hit correction
+store up to six largest entries on each required set separately.
+This retains the largest allowed hit score whenever a hit is
+possible, since here \(r<6\). A partial calculation of
+the minimum over the three scores may stop once it cannot
+increase a running maximum.

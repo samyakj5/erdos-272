@@ -1,0 +1,20 @@
+PASS 48 2 11 {'checks': 7, 'nominal': 2, 'raw': 2} None 0.011
+PASS 48 2 12 {'checks': 19, 'nominal': 4, 'raw': 6} None 0.033
+PASS 48 2 13 {'checks': 21, 'nominal': 4, 'angle': 1, 'raw': 6} None 0.065
+PASS 48 2 14 {'checks': 31, 'nominal': 3, 'angle': 4, 'raw': 7, 'calls': 1, 'witness': 1, 'proj': 1} None 0.157
+PASS 48 2 15 {'checks': 59, 'nominal': 5, 'angle': 6, 'calls': 14, 'witness': 6, 'root': 1, 'raw': 11, 'proj': 1} None 0.484
+PASS 48 2 16 {'checks': 79, 'nominal': 7, 'calls': 41, 'witness': 15, 'angle': 5, 'raw': 10, 'proj': 3} None 1.455
+PASS 48 2 17 {'checks': 95, 'nominal': 5, 'calls': 72, 'witness': 24, 'angle': 3, 'raw': 10, 'proj': 6} None 3.73
+part 48 2 18 100 (29, 56, 0, 56) {'checks': 100, 'nominal': 3, 'calls': 85, 'witness': 29, 'angle': 6, 'raw': 9, 'proj': 2} 7.34
+PASS 48 2 18 {'checks': 103, 'nominal': 3, 'calls': 85, 'witness': 29, 'angle': 7, 'raw': 9, 'proj': 4} None 7.364
+part 48 2 19 100 (30, 59, 0, 59) {'checks': 100, 'angle': 7, 'calls': 103, 'witness': 35, 'raw': 6, 'proj': 1} 23.24
+PASS 48 2 19 {'checks': 109, 'angle': 10, 'calls': 106, 'witness': 35, 'raw': 6, 'proj': 4, 'fail0': 1} None 52.213
+part 48 2 20 100 (62, 92, 0, 61) {'checks': 100, 'angle': 6, 'calls': 108, 'witness': 36, 'raw': 7} 14.6
+PASS 48 2 20 {'checks': 137, 'angle': 14, 'calls': 127, 'witness': 40, 'raw': 7, 'fail0': 3, 'proj': 8, 'fail-4': 1} None 112.773
+part 48 2 21 100 (95, 125, 63, 125) {'checks': 100, 'calls': 99, 'witness': 33, 'angle': 6, 'raw': 9} 9.79
+PASS 48 2 21 {'checks': 187, 'calls': 178, 'witness': 57, 'angle': 20, 'raw': 9, 'fail0': 4, 'proj': 8, 'fail-4': 1} None 172.655
+part 48 2 22 100 (0, 31, 128, 191) {'checks': 100, 'angle': 8, 'calls': 102, 'witness': 34, 'raw': 7} 9.24
+PASS 48 2 22 {'checks': 199, 'angle': 23, 'calls': 186, 'witness': 60, 'raw': 10, 'fail0': 3, 'proj': 7, 'fail-4': 1} None 138.01
+part 48 2 23 100 (65, 128, 0, 128) {'checks': 100, 'angle': 9, 'calls': 90, 'witness': 30, 'raw': 9, 'root': 1} 10.04
+PASS 48 2 23 {'checks': 193, 'angle': 23, 'calls': 173, 'witness': 56, 'raw': 10, 'root': 1, 'fail0': 3, 'proj': 7, 'fail-4': 1} None 165.674
+total 48 2 11 23 0 654.625

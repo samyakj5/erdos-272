@@ -1,0 +1,10 @@
+PASS 232 233 10 10 10 1 1593 1.46 {'boxes': 1593, 'descent': 1042, 'split': 275, 'field': 122, 'center': 76, 'sixty': 60, 'bridge': 6, 'high63': 5, 'private': 7}
+PASS 232 233 10 10 10 2 637 1.97 {'boxes': 637, 'descent': 364, 'split': 136, 'center': 39, 'field': 25, 'sixty': 73}
+PASS 232 233 10 10 10 3 576 2.19 {'boxes': 576, 'descent': 323, 'split': 126, 'field': 28, 'center': 30, 'sixty': 69}
+PASS 232 233 10 11 11 1 1116 3.35 {'boxes': 1116, 'descent': 719, 'split': 198, 'field': 59, 'center': 30, 'sixty': 105, 'high63': 4, 'bridge': 1}
+PASS 232 233 10 11 11 2 641 3.75 {'boxes': 641, 'descent': 356, 'split': 142, 'center': 40, 'field': 28, 'sixty': 75}
+PASS 232 233 10 11 11 3 272 3.91 {'boxes': 272, 'descent': 165, 'split': 53, 'field': 9, 'center': 9, 'sixty': 36}
+PASS 232 233 10 12 12 1 1023 5.04 {'boxes': 1023, 'descent': 664, 'split': 179, 'field': 67, 'center': 29, 'discount': 4, 'sixty': 76, 'high63': 4}
+PASS 232 233 10 12 12 2 774 5.58 {'boxes': 774, 'descent': 447, 'split': 163, 'center': 37, 'field': 36, 'sixty': 91}
+PASS 232 233 10 12 12 3 312 5.79 {'boxes': 312, 'descent': 193, 'split': 59, 'center': 15, 'sixty': 36, 'field': 9}
+Sweep 232 233 10 12 18 18 0 6944 5.79

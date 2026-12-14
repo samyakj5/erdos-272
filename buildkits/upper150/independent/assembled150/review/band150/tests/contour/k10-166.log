@@ -1,0 +1,4 @@
+PASS 166 166 10 10 10 1 37828 98.42 {'boxes': 37828, 'descent': 28097, 'split': 4867, 'field': 757, 'trio': 1420, 'bank': 261, 'tariff': 1043, 'branch': 288, 'high63': 81, 'sixty': 1009, 'farstrip': 5}
+PASS 166 166 10 10 10 2 31 98.73 {'boxes': 31, 'descent': 26, 'split': 2, 'rung': 2, 'farstrip': 1}
+PASS 166 166 10 10 10 3 39 98.84 {'boxes': 39, 'descent': 32, 'split': 3, 'rung': 2, 'sixty': 1, 'farstrip': 1}
+Sweep 166 166 10 10 3 3 0 37898 98.84

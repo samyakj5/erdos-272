@@ -1,0 +1,174 @@
+\subsection{Private pairs and the clipped count on sixty-one points}
+\label{lg:sixtyone-pairs}
+
+Take $n=61$, $k=6<h$ in the first alternative of
+Lemma~\ref{lg:witness}. Use the $h$ partners and the measured
+crooked members through $c$ from Section~\ref{lg:tide}.
+Translate $c$ to zero.  In this subsection $P$ denotes a
+bound on the unspanned pairs at this root, independently of
+the short-member allowance in Section~\ref{lg:low-first}.
+Write $r(X)$ for the number of unspanned
+pairs of nonzero terms of $X$, as in Section~\ref{sec:pairs},
+and $p_y(X)$ for the number of these pairs incident to $y$.
+For a member assigned to partner $y$ put
+\[
+ s_y(X)=\min(2,f_{0y}(X)),\qquad m_y(X)=\max(s_y(X),p_y(X)).
+\]
+For any ordering of the partners let $R$ count the assigned
+members, $B$ be the sum of their $s_y$, and $M$ the sum of
+their $m_y$.
+
+\begin{lemma}\label{lg:sixtyone-clip}
+For any bound $P$ on the total number of unspanned pairs,
+\[
+                4R\le P+75,\qquad 2R+3B\le P+140+M.
+\]
+\end{lemma}
+
+\begin{proof}
+The two exceptional weights of a rooted crooked member are
+\[
+ (4-r(X))_+,\qquad
+ \max_{y\in X\setminus\{0\}}(2+3s_y(X)-r(X)-m_y(X))_+ .
+\]
+Both vanish if $r(X)\ge6$. Suppose a term $x\ne0$ forms
+an unspanned pair with every other nonzero term. Then
+$r(X)\ge |X|-2$, so only sizes six and seven need attention.
+No progression in $X$ spanning a pair of the remaining
+terms with zero can use $x$, so their status is unchanged.
+After deleting $x$ the remaining set has at least five
+terms and at most one unspanned pair at zero. At size five
+it must be regular by Lemma~\ref{lem:pairs-one}. At size six
+there are no unspanned pairs, so again it is regular.
+For $y\ne x$ this gives $s_y=1$, and for $y=x$ we have
+$m_y\ge4$. Both weights vanish.
+
+Here is a finite enumeration of the remaining possibilities.
+Divide the offsets by their greatest common divisor. The
+diameter of this primitive set is at most $60$.  Reflect it
+so that a nearest nonzero term $d$ is positive and the maximal
+consecutive run through $0,d$ is $[-ad,ud]\cap d\mathbb Z$ with
+$0\le a\le u$. Let $f\ge1$ count the other terms.
+Every such term forms an unspanned pair with $d$ and also
+with $-d$ if present. Thus $f(1+\mathbf1_{a>0})\le5$.
+We have $u\ge2$. Indeed, if $u=1$ and $a>0$ there are at most
+five terms, and if $u=1,a=0$ the term $d$ has only unspanned
+pairs with the other nonzero terms.
+
+Try all $d,u,a,f$ as above satisfying $(a+u)d\le60$ and
+$1+a+u+f\ge6$. Choose the $f$ other terms from
+$[ud-60,60-ad]$, excluding the run, its two immediate grid
+extensions and points of absolute value below $d$. At most
+$5-f(1+\mathbf1_{a>0})$ of the chosen terms may fall outside
+\[
+            [-(a+2f)d,(u+2f)d]\cap 2d\mathbb Z .
+\]
+Indeed a progression through $0,2d$ reaching an outside
+term must have step $2d$, since the only other possible step
+$d$ cannot leave the run.  The intermediate multiples beyond
+the run are themselves outside terms.  A term outside the
+displayed range therefore gives an additional unspanned pair
+with $2d$. Discard sets of diameter above $60$ or common
+divisor above one.
+Check each pair $x,y$ by testing for every multiple of
+$\gcd(x,y)$ between the extremes of $0,x,y$. Discard
+sets with more than five unspanned pairs or a term having
+only unspanned pairs. Restore both orientations and remove
+duplicates. The counts for $r=1,\ldots,5$ are respectively
+$2,12,44,100,154$.
+
+For each of the two weights the positive lists contain
+$58$ and $144$ primitive sets, respectively. For each
+possible root $c\in\{0,\ldots,60\}$ in board coordinates
+and each scale $1\le g\le60$, keep the primitive sets $X$
+for which $c+gX\subseteq[0,60]$. Bound their total
+compatible weight by the recursion
+\[
+ H(\varnothing)=0,\qquad
+ H(S)=\max\{H(S\setminus\{X\}),w(X)+H(S_X)\},
+\]
+where $X\in S$ and $S_X$ consists of the other sets in $S$
+whose intersection with $X$ is a progression. Any family
+using $X$ may use only such other sets at this scale.
+Summing the resulting bounds over $g$ and maximizing over
+$c$ gives $75$ and $140$. These calculations are in
+\texttt{connected.cpp} and \texttt{clip.py}. The pairs
+counted by $r(X)$ are private among the members through zero.
+Summing the two weight inequalities now proves the lemma.
+\end{proof}
+
+\paragraph{Pair supply.}
+The bound $P=1740$ is always available, since among the
+$\binom{60}{2}$ pairs at least thirty form a progression
+with zero. With $l$ terms to the left and $60-l$ to the
+right their number is
+$\lfloor l/2\rfloor+\lfloor(60-l)/2\rfloor+\min(l,60-l)$.
+For a positive depth lower bound $d_0$ in
+Section~\ref{lg:low-rays} and an upper bound $o\le60$ on the
+exterior size one may also take
+\[
+ P=\max_{0\le j\le\min(60-o,\lfloor z/d_0\rfloor)}
+ \left(\frac{v(119-v)}2-
+ \max\{0,\lfloor(v-1)/2\rfloor\}+z-d_0j\right),
+\]
+where $v=o+j$. Indeed $v$ bounds the number of exterior points relative to
+the ordinary union through zero, and $z-d_0j$ bounds
+the uncovered pairs remaining inside. Any unspanned pair
+inside is uncovered, since a same-side pair is covered
+together with zero by an extreme interval, and an interval
+covering an opposite-side pair contains zero. Of the pairs
+involving the exterior, discard those given by an exterior
+point at even distance and its midpoint with zero. These
+give at least $\max(0,\lfloor(v-1)/2\rfloor)$ distinct
+pairs when the exterior has size $v$, since the exterior
+is a union of two end intervals and each contributes at
+least half its length rounded down. The exterior bound after this
+deduction is nondecreasing up to $60$, so the same truncation
+as in Section~\ref{lg:low-rays} applies.
+
+\paragraph{Paying for the larger clipped sum.}
+In one class through \(0,y\), each other term counted by \(p_y(X)\)
+lies outside every progression in \(X\) through the anchors.  No
+other row of this class contains the term, since its intersection
+with \(X\) would span the pair.  When \(p_y(X)>s_y(X)\), pay
+\(m_y(X)=p_y(X)\) from these terms and remove that row and the
+paid terms.  All remaining rows retain their original sizes and
+costs \(s_y\).  With \(m_0\) available positions before these
+payments and \(q\) terms paid, the remaining class has at most
+\(m_0-q\) available positions.  In Lemma~\ref{lg:fixed} adding
+back \(q\) restores the original bound.  The same holds in
+Lemma~\ref{lem:pairs-clipped} when a row remains.  Otherwise
+\(q\le m_0-2=(m_0-6+2)+2\).  The disjoint-step calculation
+still applies to the remaining rows, since they retain every
+earlier partner exclusion.  Thus for \(i\) remaining partners
+in distance order after \(j\) special partners the bound on
+the larger sum is \(F_2(6,i)-ji+2i\).  The individual prices
+\(C_w\) from Lemma~\ref{lg:low-antichain} already bound that
+sum, since every term counted by \(p_y\) is among the terms
+outside the extended progression in its proof.
+
+For the remaining partner comparisons we restrict to $7\le h\le10$,
+the range here in which the tables $F_t(6,h)$ of
+Section~\ref{lg:low-window} are defined.  The calculation in
+Section~\ref{lg:north} needs only $h=7,8$.
+
+Use \(N=R_1+1\) and \(B_*=R_2+1\) from Section~\ref{lg:tide}.
+Failure implies \(R\ge N\), \(B\ge B_*\) and hence
+\[
+  4N\le P+75,\qquad
+  M\ge M_*:=2N+3B_*-P-140 .
+\]
+With no special partners this requires \(M_*\le F_2(6,h)+2h\).
+For \(j=1,2\) put the special partners first, and write
+\(i=h-j\) and \(C\) for the sum of their individual prices.
+The ordinary and enlarged estimates respectively imply
+\[
+ C+F_2(6,i)-ji\ \ge\ \max\{B_*,M_*-2i\}.
+\]
+For these tests alone, we may therefore replace \(R_2\) by
+\(\max\{R_2,M_*-2(h-1)-1\}\). This is a threshold on the
+combined price, without any inference that \(B\) itself
+satisfies the increased lower bound. For fixed other data,
+an increase of \(\delta\) in the lower loss raises \(B_*\)
+by \(2\delta\) and \(M_*\) by \(8\delta\). Raising the
+combined threshold by just \(2\delta\) thus remains valid.

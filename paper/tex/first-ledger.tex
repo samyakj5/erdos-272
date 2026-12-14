@@ -1,0 +1,225 @@
+\clearpage
+\subsection{Checks for the first alternative}\label{lg:first-ledger}
+
+Keep $60\le n\le79$, $k\in\{5,6\}$ and $k\le h\le10$.
+Of the $220$ choices in the first alternative, the following
+table assigns $216$ to tests run on the whole exterior range.
+Names identify the versions of the calculation. A box is counted as in the
+verification of Proposition~\ref{lg:low60-result}.
+\begin{center}
+\begin{tabular}{lrr|lrr}
+test & choices & boxes & test & choices & boxes\\ \hline
+\texttt{coast} & 60 & $2\,247\,280$ & \texttt{rim} & 19 & $671\,860$\\
+\texttt{cover} & 1 & $117\,691$ & \texttt{sand} & 1 & $157\,803$\\
+\texttt{grain} & 48 & $1\,531\,561$ & \texttt{stem} & 2 & $192\,807$\\
+\texttt{joint} & 1 & $207\,214$ & \texttt{strata} & 1 & $292\,922$\\
+\texttt{patch} & 1 & $203\,029$ & \texttt{support} & 6 & $798\,460$\\
+\texttt{petal} & 3 & $205\,910$ & \texttt{zipper} & 1 & $37\,098$\\
+\texttt{ray} & 72 & $448\,284$ &  & & \\
+\end{tabular}
+\end{center}
+The subtotal is $7\,111\,919$ boxes. The separate calculation
+for $(61,6,10,1)$ in Proposition~\ref{lg:ten-six} uses
+Lemma~\ref{lg:grid} with $(Q,V,T)=(144,4,26)$.  In
+\texttt{ten.py} a grid interval of length six through nine
+must have $c$ as a term.  From length ten on this condition
+is dropped.  At every length the hull must contain $p$.
+The minimum before paying for the short members is $24\,509$,
+giving the margin
+\[
+             24\,509-144(61+35)=10\,685 .
+\]
+This comparison uses no subdivision and contributes no boxes.
+
+For the first alternative put
+\[
+ C=4\Bigl(B(n)-P-\sum_{b\ge2}\sum_{i\ge k}A_i(g_b)\Bigr)-(n+1)^2.
+\]
+For the tests in the table, add $C$ to $D_*$ before division by
+four in \eqref{lg:low-target},
+except that for odd $n$ the tests \texttt{coast}, \texttt{cover},
+\texttt{grain}, \texttt{ray} and \texttt{rim} use $C-1$.
+At $(61,5,5,1)$ one has $P=69$ and the double sum is $530$,
+so that $C=4(1846-69-530)-62^2=1144$. The calculation
+\texttt{cover} uses $1143$. A separate run with the constant
+recorded explicitly gives $117\,691$ boxes, with the same
+numbers of boxes discharged by each test. Only this run is
+counted in the table.
+
+The whole-range tests \texttt{zipper}, \texttt{petal},
+\texttt{stem} and \texttt{patch} all use $k=h=6$.  They
+permit the change of threshold in Section~\ref{lg:short-support}
+with allowance $22$ for the six-members.  The first test
+requires the absence of all splits in the case with raised
+threshold.  In the other three, that case may still have splits
+of type $(5,4)$ by Lemma~\ref{lg:nosplit}.
+The tests \texttt{stem} and \texttt{patch} also allow the
+three separate short-member subcases of that section.
+
+The test \texttt{joint} at $(61,5,10,1)$ uses $C=1144$
+and the first two refinements in Section~\ref{lg:track}.
+It also uses Lemma~\ref{lg:support-bound} for the short members.
+The allowance $P=69$ gives savings $69-(n+2)=6$ in general
+and $69-(n-2)=10$ when all short members have size four.
+Take the larger of this and the earlier saving in each case,
+then the minimum over the cases in the group.
+At $(61,6,9,1)$ the test \texttt{strata} uses $C=1296$,
+all three refinements of that section and the grid comparison
+of Section~\ref{lg:strata}. At a fixed position it uses the
+restriction on starts at length $k$ from the end of
+Section~\ref{lg:nearest} in the third group only.
+
+At $(62,6,7,1)$ the test \texttt{sand} adds the direct comparison
+of Section~\ref{lg:short-support} to the latter procedure.
+Here $C=1411$ with $P=79$ for the subdivision.
+The direct comparison itself uses the smaller reserve $S=69$
+and accounts for $88$ discarded boxes. Use fixed $o\le3$ and
+fixed arm difference $a$. For $o<2$ the rounding multiples
+are $64,16,1$, in this order. For $o\ge2$ use only fixed
+$z,e$, with multiples $16,4,1$. In either case use $1$
+only for fixed $z,e$. A successful direct comparison settles
+the whole box without any additional savings.
+
+For $(62,6,6,1)$ the test \texttt{patch} records
+$C=4(1907-79-483)-63^2=1411$. The subdivision includes $19\,776$
+splits and $163\,479$ descents. It discards $1\,953$ boxes by the
+direct comparison in Section~\ref{lg:short-support}. This test
+is used only when the preceding estimate is insufficient and both
+$o\le3$ and the absolute arm difference $a$ are fixed. Use the
+full reserve $P=79$. Round $Z,E,Q$ up and $z^-+e^-$ down to
+multiples of $64$ or $16$, allowing unit precision only when
+both $z$ and $e$ are fixed. A successful comparison bounds the
+whole family by $1907$ and ends this box. It gives no separate
+bound on the crooked members for use in a descendant box.
+
+\paragraph{Exterior sizes when both minima equal six.}
+For $(61,6,6,1)$ the calculation instead starts separately
+on the following eleven inclusive ranges of $o$. Each row uses
+$C=1296$ in \eqref{lg:low-target}. The last range includes the
+empty union at $o=61$. Their total is $976\,799$ boxes.
+\begin{center}
+\begin{tabular}{rlr|rlr}
+$o$ & test & boxes & $o$ & test & boxes\\ \hline
+$0$ & \texttt{reef} & $21\,050$ & $6$ & \texttt{coral} & $55\,746$\\
+$1$ & \texttt{bloom} & $53\,591$ & $7\text{--}9$ & \texttt{reef} & $126\,555$\\
+$2$ & \texttt{bloom} & $70\,854$ & $10\text{--}14$ & \texttt{reef} & $142\,542$\\
+$3$ & \texttt{azure} & $48\,929$ & $15\text{--}23$ & \texttt{reef} & $239\,363$\\
+$4$ & \texttt{azure} & $49\,711$ & $24\text{--}61$ & \texttt{reef} & $128\,051$\\
+$5$ & \texttt{azure} & $40\,407$ &  & & \\
+\end{tabular}
+\end{center}
+For these eleven ranges the allowance at threshold six is $P=78$
+and the nonordinary regular allowance is $483$. Use the
+witness groups of Section~\ref{lg:low-third} with the savings of
+Lemma~\ref{lg:support-bound}.  With no short members,
+price the nine splits $2\le j\le5$, $1\le b<j$ other than
+$(5,4)$ by \eqref{lg:low-three}.  If any of these occurs,
+choose such a split even if $(5,4)$ also occurs.  Otherwise
+the first alternative still gives a pair of six-members
+meeting in two through four positions and
+Lemma~\ref{lg:nosplit} applies.
+
+For this remaining group without short members, let $u$ denote
+the allowance for six-members. Use $u=22$ in \texttt{reef}
+and $u=21$ in \texttt{coral}, \texttt{bloom} and \texttt{azure}.
+Use the same $u$ both in bounding $W_1(6)$ by $W_1(7)+u$
+and when raising the threshold to seven. The latter calculation
+has nonordinary regular allowance $440$ and comparison constant
+\[
+ C_7=4(1846-u-440)-62^2=
+ \begin{cases}
+  1692& (u=22),\\
+  1696& (u=21).
+ \end{cases}
+\]
+To see the transfer, let $G_L$ count crooked members
+of size at least $L$ and let $\Lambda_L$ be the total loss
+on nonordinary regular members at these lengths.  Write
+$c_6,r_6$ for the respective numbers of crooked and
+nonordinary regular six-members.  In this group
+$c_6+r_6\le u$, so
+\[
+\begin{aligned}
+ G_6-G_7&=c_6,\qquad
+ \Lambda_6-\Lambda_7=483-440-r_6=43-r_6,\\
+ G_6-78-\Lambda_6&\le G_7-\Lambda_7+u-121 .
+\end{aligned}
+\]
+Thus reduce the bound at seven by $(C_7-1296)/4$, that is,
+by $99$ or $100$, respectively.  Take the maximum with
+the bounds for the other groups at threshold six before
+taking the minimum with any earlier bound for all groups.
+At seven retain the witnesses with $2\le j\le4$ and $b=j$.
+
+In the separate short-member calculation the three subcases
+in Section~\ref{lg:short-support} give savings $10$ for a
+member of size at most four, $19$ for more than six short
+members all of size five, and $72$ for two through six
+short members all of size five.  A single short member of
+size five saves $77$ and the split case without short
+members saves $78$.  The test \texttt{reef} uses the common
+saving $77$ for these last two cases.  The three tests using
+$u=21$ also separate these cases and repeat the field
+bound with the improved one-label count after applying
+the regular losses.
+
+Use the exterior restrictions and the direct comparison in
+Section~\ref{lg:short-support}. The latter uses fixed arms,
+$o\le3$ and the reserve $\min(P,61+7)$.
+The test \texttt{reef} permits the rounding steps $128,32,8,1$
+for $o=0$, using the last only when $z$ and $e$ are fixed.
+The other three tests also allow Lemma~\ref{lg:spike}.
+In \texttt{bloom} and \texttt{azure} use the position of the
+common grid terms in the depth calculation. For the clipped
+count \texttt{azure} uses the original estimate of
+Section~\ref{lg:rooted-six}, omitting the unequal cutoffs,
+the third unit and the weighted estimate for uncovered degrees.
+For these two tests a new direct bound is computed only for
+fixed $z,e$, with the reserve paid separately. The rounding
+steps are $8,1,32,128$ at $o=1$ and $4,1,16,64$ at $o=2,3$.
+A bound on the number of nonintervals may be reused at smaller
+values of all three upper limits $Z,E,Q$ for the same arms.
+
+\paragraph{Exterior sizes for first minima seven and eight.}
+At $(61,6,h,1)$ with $h=7,8$ use the calculation
+\texttt{north} of Section~\ref{lg:north}. The two columns give
+the numbers of boxes at each $h$. The constant added to $D_*$
+is $C=1296$ on the first interval and $C-1=1295$ on all
+other intervals, using the optional subtraction in
+\eqref{lg:low-target} since $n+1=62$ is even.
+\begin{center}
+\begin{tabular}{crrr}
+$o$ & constant & $h=7$ & $h=8$\\ \hline
+$0$--$8$   & $1296$ & $173\,399$ & $115\,359$\\
+$9$--$11$  & $1295$ & $102\,064$ & $108\,477$\\
+$12$       & $1295$ & $23\,191$  & $27\,827$\\
+$13$--$15$ & $1295$ & $69\,005$  & $68\,875$\\
+$16$--$18$ & $1295$ & $68\,291$  & $60\,609$\\
+$19$--$23$ & $1295$ & $71\,613$  & $49\,265$\\
+$24$--$30$ & $1295$ & $52\,239$  & $16\,440$\\
+$31$--$61$ & $1295$ & $6\,595$   & $925$\\ \hline
+Total & & $566\,397$ & $447\,777$
+\end{tabular}
+\end{center}
+For each $h$ the eight ranges partition the integers from $0$
+through $61$. The last range again includes the empty union.
+
+\paragraph{Combined count.}
+Each complete partition counts as one choice. Thus the
+$216+3=219$ first-alternative subdivisions account for
+\[
+ 7\,111\,919+976\,799+566\,397+447\,777=9\,102\,892
+\]
+boxes. Adding the $1\,968\,893$ boxes in the second and third
+alternatives gives $11\,071\,785$ boxes for $659$ choices.
+The calculation of Proposition~\ref{lg:ten-six} supplies the
+remaining choice. To check the $660$ comparisons,
+\texttt{replay.py} uses $683$ subdivision records comprising $656$ whole ranges
+and $27$ parts.  For each record the program checks the
+comparison constant, the box count and the sum of the
+counts for the separate outcomes.  For each partition it
+also checks that the exterior sizes occur exactly once.
+For the remaining record it checks the result of
+\texttt{ten.py} at $n=61$. Together the $660$ comparisons give
+$|\mathcal F|\le B(n)$ in all three alternatives for the
+parameters of this subsection.

@@ -1,0 +1,325 @@
+\subsection{Refinements for the larger boards}\label{lg:rank150}
+
+We give the refinements of Section~\ref{lg:structured} used with
+$k\ge7$ on $150\le n\le299$.  On a band write $n_-,n_+$
+for the least and greatest board sizes and similarly $h_-,h_+$
+for the first minimum.  Use the larger board and the upper size
+bounds in increasing cost estimates.  A reduction requiring
+$h>k$ applies on a whole band only if $h_->k$ or if that case
+is considered separately.  Throughout this subsection a short
+member has size below $k$.  In the class counts we use
+$n\ge3k+1$, which holds throughout the ranges tested here
+since $k\le14$.
+
+\paragraph{Allowances on a band.}
+Let $H_{g,d}(n)$ be the summand at step $d$ in $H_g$ of
+Lemma~\ref{lg:threshold}, with $L=k$, taken as zero if $d\nmid g$.
+Write $b_d(n)=1+\lfloor(n-1)/d\rfloor$ and set
+\[
+ S_d=\sum_{3\le i<k}a_i(b_d(n_-)),\qquad
+ P=n_+-1+\max_{1\le g<n_+}\sum_{d\ge2}\min(S_d,H_{g,d}(n_+)).
+\]
+Use $+\sum_{d\ge2} S_d-P$ inside the parentheses of
+\eqref{lg:box} for the contribution of short members in the first
+alternative.  Indeed each step loses at least
+$(S_d-H_{g,d}(n_+))_+$ of its actual regular allowance, while the
+possible pair and the crooked short members cost at most $n_+-1$.
+Thus $P$ takes account of truncation on a band.  If $s$ bounds
+the total short members apart from the ordinary intervals of
+length at least three, one may instead omit the short regular
+allowances entirely and charge $s$.  This gives a gain $P-s$,
+which can be used if positive.  This reasoning also applies with
+$s$ the actual count.  In particular use $s=k$ if there are at
+most $k$ short members.  Conversely if $\alpha,\beta\ge k$ and
+$(\alpha-k+2)(\beta-k+2)>z$, the $\binom k2$ pivot cells of
+length below $k$ are all covered.  At least $\binom k2-e$
+are actual, sometimes forcing more than $k$ short members.
+
+For the single-board comparisons at $k=9$ that price all
+crooked members, let $u$ count the short crooked members and
+$s_0$ the short regular members outside the ordinary intervals
+of length at least three.  Then $u\le n-2$ by the fixed-pair
+bound, and $P-s_0\ge n-2$ by the definition of $P$ and the
+allowance of one pair.  Each short crooked member contributes
+at least one to the clipped cost.  At any clipping level $t\ge1$,
+\[
+ t(P-s_0-u)+u
+  =t\big(P-s_0-(n-2)\big)+(t-1)(n-2-u)+n-2 .
+\]
+Thus one may deduct $n-2$ from the upper bound on that cost
+before dividing by $t$.  If $s_0\le r$ is known, one may
+also deduct $t\big(P-r-(n-2)\big)_+$ before the division.
+Both deductions use the same identity.
+
+In the second and third alternatives the bound of
+Lemma~\ref{lg:witness} already pays for \emph{all} $k$-members.
+Thus one may omit the entire length-$k$ allowance on steps
+$d\ge2$, continuing to measure only crooked members of size at
+least $k+1$.  The ordinary count can be retained unchanged, even
+if this pays for a member twice.
+
+\paragraph{The two choices of reserve.}
+The preceding band allowances also apply for $4\le k\le6$,
+and at a single board size for $k=h=10$ on $91\le n\le149$.
+Write $M(n)$ for the regular allowance of Section~\ref{lg:coverage}
+and put
+\[
+ b_0=\min_{n_-\le n\le n_+}4\bigl(B(n)-M(n)\bigr)-13 .
+\]
+In \eqref{lg:box} the first alternative uses
+$b=b_0+4(\sum_{d\ge2} S_d-P)$.  The other two alternatives
+can use
+\[
+ b=b_0+4\left(\sum_{d\ge2}
+            \bigl(S_d+a_k(b_d(n_-))\bigr)-r\right)
+\]
+with $r$ an upper bound on the total number of $k$-members.
+One may take $r=n_+$ in either case.  In the second alternative
+take also the maximum of the applicable entries
+\[
+ \begin{array}{c|c}
+ h_-=k & 1+k(k-1)\\
+ h_+>k & \lfloor(n_+-1)/(k-1)\rfloor
+ \end{array}
+\]
+and use the smaller bound.  If $h_->k$ one may further
+restrict $r$ to $h_+$.  This follows from Lemma~\ref{lg:witness}.
+For instance when $k=h_-=9$ and $h_+=10$ on a band within
+$210\le n\le257$, the maximum in the table is $73$.
+A deduction requiring $h=k$ throughout the band needs $h_+=k$.
+
+The following joint computation for the last two alternatives uses
+the weaker choice
+\[
+ b=b_0+4\left(\sum_{d\ge2}
+      \bigl(S_d+(a_k(b_d(n_-))-2)_+\bigr)-n_+\right).
+\]
+Here $n_+$ pays for crooked $k$-members.  At each step at most
+two regular $k$-members remain possible, since the positive
+differences of their starts on the common grid must lie in
+$\{1,k-1\}$ and no two such differences sum to another.
+In either choice the measured sizes begin at $k+1$.
+For a joint two-witness bound take the larger cost for
+the two possible overlaps $1,k-1$.  This applies in particular
+to the pairs of boards in \texttt{sixhigh} with $k=5$ and
+fixed $5\le h\le11$.  In \texttt{joint290.trial} on
+$258\le n\le299$ the joint comparison has $k\le h\le15$
+in a single interval, so it uses no bound requiring $h>k$.
+
+\paragraph{A partial intersection.}
+Let $E,F$ be $k$-members with common part $P'$ of size $j\ge2$,
+and suppose a member $Y$ of size at most $k$ meets $P'$ in
+$b$ terms with $1\le b<j$.  Put $u=k-j$, and put $q=k-1$
+for $h>k$ and $q=k$ otherwise.  The cost is at most
+\begin{equation}\label{lg:part150}
+\begin{split}
+ &C_t(h)+(b-1)C_t(q)-q\binom b2\\
+ &\quad +(j-b)C_t(k-b)-(k-b)\left(\binom j2-\binom b2\right)\\
+ &\quad +u C_t(u)-u^2(2j+u-1)/2 .
+\end{split}
+\end{equation}
+Indeed take hits on $P'\cap Y$ first, beginning with $c$ if
+$h>k$.  Every subsequent avoider in this first group then contains
+the excluded $c$.  Next take hits in $P'\setminus Y$ with
+partners in $Y\setminus P'$.  Finally use \eqref{lg:tails}
+on the two disjoint differences.  If the defining members have
+size $j+1$ instead, take $u=1$ in the last line.  This covers
+the common extensions by short members in
+Section~\ref{lg:structured}.  When $h>k$, the first term
+$C_t(h)$ alone pays for the members containing $c$.  The other
+terms apply to the members missing $c$, allowing \eqref{lg:mix}.
+This separation also works in all three configurations there,
+since both intersections in the third configuration contain $c$
+and the additional costs cover misses.
+
+The deduction of \eqref{lg:low-bonus} applies to ordinary
+one- and two-witness costs and also to \eqref{lg:part150}.
+Indeed let $I$ be the central ordinary member used there.
+If $I$ meets $P'\cap Y$ use the avoider of such a hit.
+If $I$ meets $P'$ only outside $Y$, there is a partner in
+$I\cap Y$ outside $P'$.  If $I$ misses $P'$, both differences
+meet $I$.  In every case the list has at most $h$ partners and
+at most $k-1$ previous exclusions before the first hit.
+With two clipping thresholds divide the smaller deduction by
+the larger threshold.  Apply the deduction only once and only
+to an estimate containing the relevant partner list.
+
+In the third alternative with $h=k$, fix $E,F$ with $j=k-1$.
+One may reserve $2k+1$ for the $k$-members if there are at most
+that many.  Otherwise either \eqref{lg:part150} applies or
+every $k$-member contains $P'$ or misses it.  In this last
+case an avoider of a point of $P'$ misses all of $P'$ and must
+contain every extension label.  Thus at most $k$ members of
+size $k$ contain $P'$.  More than $k+1$ miss it, all sharing
+the two defining labels.  They meet pairwise in $k-1$ points,
+so by the extension argument of Section~\ref{lg:structured}
+they extend a common $(k-1)$-set $Q$ disjoint from $P'$.
+For members meeting both parts take first hits on $P'$ with
+partners in $Q$.  A member missing either part contains both
+labels of a defining pair for that part.  This gives
+\[
+ j C_t(j)-j\binom j2+2C_t(1).
+\]
+Take the maximum over these possibilities after adjusting the
+reserve in the first of them.
+
+\paragraph{Classes in the first alternative.}
+Assume at most $k$ short members and none of the three
+configurations of Section~\ref{lg:structured}.  Take one
+$k$-member from each of the $b$ classes defined there, including
+regular members among the choices.  For their incidence
+matrix $A$, the matrix $2AA^{\mathsf T}-3J$ has rank at most
+$n$, since the row sums of $A$ are $k$.  Its diagonal entries
+are $2k-3$ and its other entries have absolute value one.
+Cauchy's inequality on the nonzero eigenvalues gives
+\[
+ b^2 w\le n(bw+b(b-1)),\qquad w=(2k-3)^2 .
+\]
+In particular $b\le\lfloor n(w-1)/(w-n)\rfloor$ for $w>n$.
+If $h>k$ the representatives all contain $c$ and no pair
+outside $c$ is repeated.  They must also hit an $h$-member
+avoiding $c$, and through each of its points their remaining
+$k-2$ terms are disjoint.  Thus
+\[
+ b\le\min\left\{
+ \left\lfloor\frac{(n-1)(n-2)}{(k-1)(k-2)}\right\rfloor,
+ h\left\lfloor\frac{n-2}{k-2}\right\rfloor\right\}.
+\]
+
+Write $m$ for an upper bound on all $k$-members.  First suppose
+every chosen nonsingleton intersection has size $k-1$.
+There are at most three nonsingleton classes.  Indeed between
+any two such defining pairs at least two of the four labels
+belong to the opposite intersection.  If neither label on one
+side does, a label on the other side outside the first
+intersection would have to equal both labels on the first side.
+Since the intersections are disjoint, no label occurrence can
+be used twice in this count.  For $s$ classes this gives
+$2\binom s2\le2s$.  If all classes have size at most $k+1$,
+there are at most $3k$ members beyond the representatives.
+Otherwise the large class consists of extensions, of which
+there are at most $n-k+1$, and there is at most one further
+nonsingleton class of size at most $k+1$ by
+Section~\ref{lg:structured}.  Thus $m=b+n$ suffices here
+as $n\ge3k+1$.  If $h>k$ there is at most one nonsingleton
+class, since all intersections contain $c$, and $m=b+n-k$
+suffices.
+
+Now suppose a chosen intersection has size $k-2$.  The only
+nonsingleton class contains this fixed intersection in every
+member.  All other $k$-members miss the intersection by the
+second exclusion, and must hit both disjoint defining extension
+pairs.  There are four choices of two hits.  The remaining
+$k-2$ terms for any one choice are disjoint among those
+members and avoid the two hits and the intersection.  The
+nonsingleton class has at most $n-2$ crooked members and
+at most three regular members.  Indeed two length-$k$ progressions
+of different steps agree in at most $\lceil k/2\rceil<k-2$
+points, and starts on the same grid differ by at most two
+steps in this class.  Thus here
+\[
+ m=n+1+4\left\lfloor\frac{n-k}{k-2}\right\rfloor
+\]
+suffices.
+
+At each fixed step choose a regular $k$-member from each class
+represented by a regular member of that step.  The chosen starts
+on their common grid differ by $k-2$ or $k-1$ positions, so
+there are at most two choices.  All regular members within
+one class have a common step, and when all its overlaps have
+size $k-1$ their starts differ by at most one.  Thus a bound
+on regular $k$-members of nonunit steps is
+\[
+ r=\sum_{d\ge2}\min\{2,(b_d(n_+)-k+1)_+\}+\epsilon ,
+\]
+where $\epsilon=3$ in the first case, reduced to one for $h>k$,
+and $\epsilon=2$ in the second.
+
+In either case split further according as a partial intersection
+as in \eqref{lg:part150} exists or not.  In its absence take
+$\epsilon=0$.  Indeed three regular members of a fixed step,
+in order of starts, have the third meeting the intersection
+of the first two in a nonempty proper subset.  If $h=k$, the
+$k$-members through a point $x$ have disjoint nonempty traces
+on a smallest member avoiding $x$, which has size at most $k$.
+Indeed a common point of two traces, together with $x$, gives
+an intersection which that avoider meets partially.  Thus at
+most $k$ pass through $x$ and $m=1+k(k-1)$ suffices by counting from one
+$k$-member.  For $h>k$, two $k$-members sharing a point other
+than $c$ would admit its avoider as a partial witness.  So they
+are disjoint off $c$ and $m=h$ suffices.
+
+\paragraph{Using two dependent counts.}
+Set $A_k=\sum_{d\ge2}a_k(b_d(n_-))$.  If $a$ is the actual
+regular count on these steps, increase the gain $P-k$ by
+$A_k-a$.  With $E_i$ an independent upper bound on crooked
+$k$-members of fringe at most $i$, use
+\[
+ \min\{W_i(k),W_i(k+1)+\min(m-a,E_i)\}.
+\]
+One may substitute $r$ for $a$ simultaneously in the gain
+and in this expression, reducing $r$ first to $m$ if desired.
+Indeed the gain decreases by $r-a$, whereas each of the $t-1$
+correction terms decreases by at most $r-a$.  After multiplying
+the gain by $t$ the resulting count bound can only increase.
+This also justifies the corresponding necessary lower bound on
+clipped cost in a conditional test.  Further losses of regular
+members must then begin at length $k+1$ or later.
+
+\paragraph{Large steps with one label.}
+In the case of chosen intersections of size $k-1$ only,
+put $l=k-1$.  At each step with $ld\ge n_+$ and
+$(l-1)d<n_+$ a one-label core of length at least $l$ is
+an entire residue of length $l$.  Their number of distinct
+residues is bounded by
+\[
+ R_d=\min\{n_+-(l-1)d,h_++1\}.
+\]
+Indeed the supports of the members on residue classes have
+size at most two and pairwise intersect, hence form a star
+or lie on a triangle.  In a star with at least two off-centre
+core residues all members on such cores carry a common label
+on the central residue, by intersection across these cores.
+Its avoider must meet every off-centre core residue.
+
+Let $D_d$ be the available separate bound for this step
+before using any matching reduction.  Omit matching edges
+incident with these steps and pay first $\min(D_d,R_d)$
+at each.  Every repeat belongs to a nonsingleton class.
+A class can repeat at only one such step, since removing the
+labels of two members leaves at least $k-3>\lceil(k-1)/2\rceil$
+common core terms.  Their steps therefore agree and their
+full residues coincide.  Order $e_d=(D_d-R_d)_+$ decreasingly
+as $e_1^*,e_2^*,\ldots$, appending zeros.  If all classes
+have size at most $k+1$, add at most
+$\min(3k,e_1^*+e_2^*+e_3^*)$.  With a larger class add at
+most $\min(e_1^*+k,e_1^*+e_2^*)$.  For $h>k$ just $e_1^*$
+suffices in both situations.
+
+\paragraph{An unused regular length.}
+Let $L=k$ in the case with at most $k$ short members and
+one of the three configurations, or $L=k+1$ in the last two
+alternatives of Lemma~\ref{lg:witness}.  Suppose no loss
+has yet been used on nonunit grids at length $L$.
+For $1\le j<L$ find an upper bound $u_j$ on the adjusted
+count assuming two members of size $L$ meet in $j$ terms.
+The two-witness calculation remains valid.  Place $c$ first
+if common, otherwise allow $h$ partners at the first hit
+and $k$ at each further common hit.  The differences have
+size $L-j\le k$, and before any first hit there are at most
+$k$ earlier exclusions outside the partner list.
+
+For any nonempty set $T$ of overlaps, either the bound
+$\max_{j\in T}u_j$ holds or regular starts of length $L$
+at a fixed step avoid all distances $L-j$ for $j\in T$.
+They lie in a block of $a_L(b_d(n_+))$ successive grid
+positions by intersection.  Compute the largest admissible
+subset size $v_d$ by omitting or taking the first available
+position, deleting also its forbidden neighbours if taken,
+and maximizing recursively, with value zero on the empty set.
+In the absence case reduce the previous bound by
+$\sum_{d\ge2}(a_L(b_d(n_-))-v_d)_+$.
+For each $T$ take the larger of the two bounds.  It suffices
+for the computation to try prefixes in increasing order of $u_j$.
+After this deduction any further loss on a nonunit step must
+begin strictly above $L$, so that no missing start is used twice.

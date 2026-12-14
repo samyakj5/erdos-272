@@ -1,0 +1,256 @@
+\subsection{The boards of sizes 22 through 24}\label{tiny:all}
+
+\begin{proposition}\label{prop:tiny}
+Let $22\le n\le24$. Suppose that two distinct points belong to
+every member of $\F$ of size below five. Then $|\F|\le B(n)$.
+In particular this covers all $h\ge k\ge5$.
+\end{proposition}
+\begin{proof}
+We may assume $|\F|\ge B(n)+1$. Use zero-based coordinates and
+reflect to put the pivot $p$ in the range $0\le 2p<n$. We impose
+no reflection condition on the two common points of the short
+members. Here a short member has size below five. By the common-pair
+hypothesis each such member has at least two points.
+
+\paragraph{A short member exists.}
+Choose any minimum member $X$, of size $m\in\{2,3,4\}$.
+In \eqref{eq:weighted-triples} use $H=X$ and $t\in\{3,4\}$.
+For each choice put $b_X=42(B(n)+1)-U$. A counterexample
+requires $S+W+R\ge b_X$ for each choice separately.
+Require each other member to meet $X$ in a nonempty progression.
+In particular this restricts both the crooked candidates and the
+regular intervals eligible for reward in Lemma~\ref{lem:weighted-grid}.
+The restriction applies at every refinement of the grid bound.
+
+For the short contribution $S$, try every pair $D\subseteq X$
+as the common pair. List the sets $Y$ of sizes $m$ through four
+containing $D$ with $p\in[\min Y,\max Y]$, retaining $X$ and
+requiring the stated intersection condition for $Y\ne X$.
+Call $i\in Y\setminus D$ a mark if $D\cup\{i\}$ is crooked.
+Two distinct short members sharing $i$ would then intersect in
+exactly this triple, since their intersection has at most three
+points. Hence a mark can occur in only one short member.
+
+Pay $f(X)$ and all the $f(Y)$ for unmarked $Y\ne X$
+individually, taking the positive part in each deficit. Discard
+other $Y$ using a mark of $X$.
+Divide each remaining $f(Y)$ equally among its one or two marks,
+and add the maximum share at each position, taking zero for an
+empty list. Rounding the sum down preserves the bound since the
+actual sum is integral. Maximize over $D$ to get $\widehat S$.
+
+For $W$ we need only crooked sets with $v<14$. For clarity, the
+enumeration on 24 positions, after translating the least point to
+zero, gives
+\[
+\begin{array}{c|rrr}
+ \text{size} &6&7&8\\ \hline
+ \text{crooked sets tested}&33\,645&100\,944&245\,154\\
+ \text{with }v<14&176&16&0\\
+ \min\{14,\min v\}&6&11&14
+\end{array}
+\]
+One takes all subsets of $\{1,\ldots,23\}$ of the required size
+less one, adjoins zero, skips progressions and tests each triple
+by the gcd rule, stopping at fourteen unspanned triples.
+At size $m$ the number tested is
+$\binom{23}{m-1}-\floor{23/(m-1)}$, since a progression beginning
+at zero is specified by its step. Lemma~\ref{lem:weighted-window}
+also gives the lower bounds at seven and eight and excludes all
+larger sizes. Use every translate that fits the given board.
+For a five-set $Y$ with $v(Y)\ge9$, at most one of
+its ten triples is spanned. Each point therefore belongs to at
+least five unspanned triples. Since $Y$ meets $X$ and $t\ge3$,
+its charge is at least $3\cdot9+3\cdot5=42$. Thus we need only
+the five-sets with $0<v\le8$. In every size retain only positive
+deficits and require that the hull contain $p$.
+
+Apply the joint bound of Section~\ref{sec:weighted-triples} to
+$W+R$ with target $b_X-\widehat S-1$. Try the four choices of
+$(t,\text{level})$ in the order shown. The columns give
+the number of choices $(p,X)$ first excluded at each indicated
+trial and the number still possible. The total is
+\[
+ \sum_{0\le 2p<n}\ \sum_{m=2}^4
+ \left(\binom nm-\binom pm-\binom{n-1-p}m\right).
+\]
+\[
+\begin{array}{c|r|rrrr|r}
+ n&\text{total}&(4,0)&(3,0)&(3,1)&(4,1)&\text{left}\\ \hline
+ 22&64\,757&64\,757&0&0&0&0\\
+ 23&85\,723&85\,616&107&0&0&0\\
+ 24&99\,958&93\,711&5\,888&347&0&12
+\end{array}
+\]
+All twelve remaining $X$ have size four, six at each of $p=10,11$
+on the board of size $24$. Fix one pivot of a hypothetical
+counterexample. Since every minimum member is a possible choice
+of $X$, no member has size two or three. Every short member would
+therefore have size four and appear on the same list of six.
+
+For $t=3$ let $J_i$ denote the computed upper bound on $W+R$
+at level $i$ for the indicated $X$, and put $g_i=b_X-J_i$.
+All twelve choices reached the joint calculation at both levels.
+Only the initial target in that calculation involved $\widehat S$.
+Since a branch omitted using that target already costs at most
+$J_i$, the same $J_i$ remains valid after decreasing the allowance
+for $S$. Here are the two lists.
+\[
+\begin{array}{c|rr@{\qquad}c|rr}
+ X\ (p=10)&g_0&g_1& X\ (p=11)&g_0&g_1\\ \hline
+ \{0,8,9,10\}&274&566&\{0,11,12,13\}&363&534\\
+ \{1,7,12,23\}&223&449&\{1,10,11,12\}&294&557\\
+ \{1,8,9,10\}&281&552&\{2,11,12,13\}&129&559\\
+ \{9,10,17,21\}&184&455&\{9,10,11,22\}&379&529\\
+ \{10,11,12,22\}&281&558&\{11,12,13,22\}&202&559\\
+ \{10,11,12,23\}&392&524&\{11,12,13,23\}&309&549
+\end{array}
+\]
+Since every deficit is at most $42$, we have $S\le6\cdot42=252$.
+Yet $S\ge g_1$ and the two minima of $g_1$ are $449$ and $529$.
+
+The same two lists can also be excluded using $g_0$ alone.
+Let $s$ be the number of short members. For each such $X$,
+the short contribution $S_X$ calculated with $H=X$ satisfies
+\[
+                g_0(X)\le S_X\le 42s.
+\]
+Since $s\le6$, every such $X$ must have $g_0(X)\le252$.
+The only entries meeting this condition have values $223,184$
+at $p=10$ and $129,202$ at $p=11$. Hence $s\le2$ at either
+pivot, giving $g_0(X)\le84$, contrary to $g_0(X)\ge129$.
+
+\paragraph{All members have size at least five.}
+Here we use unit weights on nonprogression triples and charge eight
+per member. Lemma~\ref{lem:weighted-window} gives $v\ge11$ on
+every crooked member of size at least seven. Form a graph on the crooked
+five- and six-sets $Y$ with $v(Y)<8$ whose hull contains $p$.
+Give $Y$ weight $8-v(Y)$ and join distinct vertices if their
+intersection is a nonempty progression. The actual vertices form
+a clique $K$. Write $w(K)$ for its weight, $M$ for the number of
+regular (progression) members and $V$ for the number of distinct nonprogression
+triples they cover. Private triples are outside this union, whence
+\[
+       8|\F|\le N(n)+w(K)+8M-V .
+\]
+
+The possible steps of regular members are $1,\ldots,5$. Use the
+\hyperref[lg:marked-five]{marked grid intervals}, with
+$C(u)=u-1-\mathbf1_{2\mid u}$ for index difference $u>0$.
+Each step uses at most one residue. The residues at steps two and
+three can be specified by a single $a$ modulo six. Step four uses
+either lift of $a\bmod 2$ and step five any residue. If steps two
+and four both occur, their residues agree in parity by intersection.
+If only step four occurs among these two, choose the unused residue
+at step two to agree with it.
+
+For each step $d$, let $V_d$ be the sum of $C(u)$ over its marked
+intervals, hence the number of nonprogression triples covered at
+that step. We omit the deduction for step four. Pairwise overlaps
+between the prime steps cost at most
+\[
+ O=\sum_{\substack{i,j\in\{2,3,5\}\\i<j}} N(\ceil{n/(ij)})=2
+\]
+since a shared triple lies in one residue modulo $ij$.
+For $d=2,3,6$ define $E_d$ by summing $C((z-x)/d)$ over marked
+ordinary intervals $[x,z]$ with $x\equiv z\equiv a\pmod d$.
+This counts all ordinary covered triples on that residue.
+The triples counted by both $E_2$ and $E_3$ are exactly those
+counted by $E_6$. Thus ordinary coverage overlaps coverage at
+steps two or three in at most $E_2+E_3-E_6$ triples.
+
+For step five an overlap with ordinary coverage requires endpoints
+at distance $5u$ in its chosen residue with $u=3$ or $4$, since
+$C(1)=C(2)=0$ and $5u\le23$. At most $C(u)=2$ triples
+are lost per pair. Moving each endpoint inward by $0,\ldots,4$
+independently gives 25 marked ordinary intervals. Their lists
+are disjoint for distinct pairs, since the residue determines
+both original endpoints. The sums $\sum_{i,j=0}^4 C(5u-i-j)$
+are $238$ and $362$ respectively, so the loss is at most
+$\floor{V_1/100}$. In particular
+\[
+ V\ge \tfrac{99}{100}V_1-E_2-E_3+E_6+
+              V_2+V_3+V_5-O .
+\]
+
+For any $L\subseteq K$ allow a regular interval a reward of eight
+if it has at least five terms, its hull contains $p$, and it meets
+each member of $L$ in a nonempty progression. Write $M'$ for the
+number of marked cells eligible for reward. For a fixed residue
+choice maximize
+\[
+ 8M'-\tfrac{99}{100}V_1+E_2+E_3-E_6-V_2-V_3-V_5
+\]
+over collections closed under subintervals on each grid, evaluating
+$V_d,E_d$ on all marked cells. This uses the recurrence following
+Lemma~\ref{lem:weighted-grid}. The actual collections are allowed
+and have $M'\ge M$. Thus five times the maximum over all residue
+choices, rounded down, satisfies $A(L)\ge5(8M-V-O)$, where $A(L)$
+denotes this rounded value. The ordinary grid uses scale 100 and
+its maximum is divided by 20 with downward rounding. The other grids
+use scale five, so this is the same rounding.
+A counterexample requires
+\begin{equation}\label{eq:tiny-clique}
+  5w(K)+A(L)\ge Q,\qquad
+  Q=5\bigl(8(B(n)+1)-N(n)-O\bigr).
+\end{equation}
+
+Start with $L=\varnothing$ and all vertices available. At each
+node test \eqref{eq:tiny-clique} with $K=L$ and report failure
+if it holds. Greedily extract independent classes from the available
+vertices, scanning in decreasing weight, then decreasing degree
+in the original graph, then increasing mask $\sum_{i\in Y}2^i$.
+A clique meets each class at most once. Adding the first weight of each class to
+$w(L)$ thus bounds $w(K)$ for every extension.
+
+At the first level for $n=22,23$ and the first two levels for
+$n=24$, order the available vertices $Y$ by increasing
+$A(L\cup\{Y\})$, preserving extraction order at ties. Use the
+bound from the full colouring for each branch in this order.
+Elsewhere use reverse order of extraction, so the sum through
+the current class suffices for the remaining prefix. Try each
+vertex in turn, deleting it from subsequent choices at this node.
+On choosing $Y$ pass to its remaining neighbours and add $Y$ to $L$.
+A weight bound
+from before this choice already includes $Y$. Discard the branch
+if that bound fails \eqref{eq:tiny-clique} with either the old
+or the new regular allowance. Each extension has a first chosen
+vertex in the order used at the node, which proves exhaustion.
+
+The results below include the root at each pivot. The last column
+counts visited nodes summed over pivots. The limit of
+$5\,000\,000$ visits applies separately at each pivot. No node
+met the failure test, and no search limit was reached.
+\[
+\begin{array}{c|rcrr}
+ n & Q & \text{pivots} & \text{maximum vertices} & \text{nodes}\\ \hline
+ 22 &2\,360&11&1\,185&6\,002\\
+ 23 &2\,140&12&1\,363&71\,270\\
+ 24 &1\,850&12&1\,549&7\,708\,524
+\end{array}
+\]
+This excludes the remaining case.
+\end{proof}
+
+\paragraph{Checking the two calculations.}
+The full check in \texttt{replay\_tiny.py} regenerates the normalized
+forms with \texttt{forms.py}. For each of the $35$ reflected choices
+of $(n,p)$ the short calculation enumerates the possible $X$ in
+\texttt{honey.py}. The routine \texttt{irischeck} in \texttt{iris.cpp}
+uses the intersection with $X$ in both the candidate list and the
+regular grids. A trial exceeding the candidate limit gives no
+exclusion. At $n=24$ the intermediate \texttt{FAIL} records at
+$p=10,11$ each count six unresolved minimum members listed
+on the preceding \texttt{hold} lines.
+Require the joint bounds for those twelve choices and zero survivors
+on both final \texttt{SHORT} lines. The calculation for minimum size at
+least five uses \texttt{value} and \texttt{walk} in \texttt{arched.cpp}
+in one run per board, testing all its reflected pivots. Each pivot
+must return success, including the depth and visit checks.
+The full check compares all $35+3=38$ resulting records and invokes
+\texttt{verify\_tiny.py} to check the counts and the elimination
+of the last twelve choices. Checking stored counts alone leaves
+the weighted and clique searches to be verified. The separate
+\texttt{residual/last.cpp} recomputes $J_0,J_1$ for the twelve
+listed choices using forward maxima for the conditioned grids.
+Completeness of those lists depends on the initial enumeration.

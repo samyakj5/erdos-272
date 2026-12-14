@@ -1,0 +1,23 @@
+PASS 136 136 4 4 4 1 2 0.001 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 136 136 4 4 4 2 2 0.001 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 136 136 4 4 4 3 2 0.001 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 136 136 4 5 5 1 2 0.002 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 136 136 4 5 5 2 2 0.075 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 136 136 4 5 5 3 2 0.075 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 136 136 4 6 6 1 2 0.113 {'boxes': 2, 'descent': 1, 'mix1': 1}
+PASS 136 136 4 6 6 2 2 0.131 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 136 136 4 6 6 3 2 0.132 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 136 136 4 7 7 1 2 0.205 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 136 136 4 7 7 2 3 0.219 {'boxes': 3, 'descent': 2, 'center': 1}
+PASS 136 136 4 7 7 3 2 0.222 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 136 136 4 8 8 1 2 0.304 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 136 136 4 8 8 2 3 0.309 {'boxes': 3, 'descent': 2, 'center': 1}
+PASS 136 136 4 8 8 3 3 0.321 {'boxes': 3, 'descent': 2, 'dice': 1}
+PASS 136 136 4 9 9 1 3 0.426 {'boxes': 3, 'descent': 2, 'dice': 1}
+PASS 136 136 4 9 9 2 4 0.448 {'boxes': 4, 'descent': 3, 'center': 1}
+PASS 136 136 4 9 9 3 4 0.457 {'boxes': 4, 'descent': 3, 'dice': 1}
+PASS 136 136 4 10 10 1 5 0.59 {'boxes': 5, 'descent': 4, 'dice': 1}
+PASS 136 136 4 10 10 2 5 0.618 {'boxes': 5, 'descent': 4, 'dice': 1}
+PASS 136 136 4 10 10 3 4 0.672 {'boxes': 4, 'descent': 3, 'dice': 1}
+common 136 10 0 58 0.672
+imports accel_corr accel_sharp apex9 arc atlas beacon blade bridge cavity cellfight center certplus cloud44 clusters corr corrtest coupling crevice dart dart2 deep detailed dice26 duels economy field flank fleet focused gappair gate hull hunt inside14 joint290 lantern launch lens lensgrid lower march maskgrid mixed mosaic narrow narrowed nested newprice oriented oriented2 peel28 pivot plus plusfleet portal press prism private probe44 probe_lower ranker rates2 reach24 reactor reservoir resonance ribbon rods rungs seated sep80 sharp sharper shield sixty slices slim slotted small_center spectrum spindle step16 stride18 structured sweep tariff terrain tether tether9 tide28 tight tilt tiny toll trio turn twin veil verify_lower witnesses witnesshub fringe hcap highpaired shortboard strong strong_box tworoot crosscuts slotgraph

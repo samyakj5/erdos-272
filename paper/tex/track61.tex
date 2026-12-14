@@ -1,0 +1,84 @@
+\subsection{Using both arms at the distinguished point}
+\label{lg:track}
+
+Here $h>k$ and $r=|c-p|$.  We use the comparison at $q'$
+of Section~\ref{lg:low-computation}.  We record three refinements of
+the position test in Section~\ref{lg:low-endpoints}.
+First, let $a\le b$ be lower bounds on the two arm lengths
+in increasing order, and $u$ a radius of a central ordinary
+member.  For an upper bound $r'$ on $r$, assume
+$\max(r',u)<a$.  A member of size $h$ missing $c$ has a hit
+$y$ in this central member.  To bound the cost at $c,y$
+in \eqref{lg:low-vis} we may use
+\[
+ K=a-\max(r',u),\qquad E=b-\min(r',u),\qquad
+ g'=r'+u .
+\]
+Both points have depth at least $K$ from either end.
+Across the pivot the sum of the depths on the two sides
+is at least $a+b-r'-u=K+E$.  On a single side the same
+bound follows from the one-sided case of \eqref{lg:low-vis}.
+As usual the test requires $KE>z$.  With $C'$ the resulting
+cost at maximum gap $g'$, an upper bound for either clipped
+sum at $c$ is $F_t(L,h-1)-(h-1)+C'$.  Charge $y$ first and
+exclude it at each remaining partner.
+
+Second, let $\mathcal G_o$ consist of the members of
+$\mathcal G$ missing $c$.  Let $V_2$ be the improved upper
+bound on $\sum_{X\in\mathcal G_o}\min(2,f(X))-2\gamma$.
+With $W_1(h)$ as in Section~\ref{lg:low-first}, we have
+\[
+                |\mathcal G_o|-\gamma\le
+                \left\lfloor(V_2+W_1(h))/2\right\rfloor .
+\]
+Indeed these crooked members have size at least $h$, so their
+total shortfall from two per member is at most $W_1(h)$.
+One may take the minimum with the other bounds for the adjusted count
+away from $c$ before adding the separate bound through $c$.
+
+Third, use the full positions when the interval test on $r$
+does not give the result.  Reflect as necessary so that
+$c=p-r$.  In zero-based coordinates the possible $p$ are
+contained in
+\[
+       \big([a-1,n-b]\cup[b-1,n-a]\big)\cap[r,n-1].
+\]
+For each such $p$ and every step $d\ge2$, all actual
+regular members of step $d$ are in the same residue
+$\rho$ modulo $d$.  Also each hull contains $p$.
+An upper bound on the number of those of length at least
+$h$ in residue $\rho$ is therefore
+\[
+ U_d(\rho)=
+ \sum_{\substack{0\le i\le p\\ i\equiv\rho\bmod d}}
+ \left(
+  1+\left\lfloor\frac{n-1-i}{d}\right\rfloor
+      -\max\left(h-1,\left\lceil\frac{p-i}{d}\right\rceil\right)
+ \right)_+ .
+\]
+This is the number of possible last positions, summed over
+the first positions $i$.  Each shorter member must contain
+$c$, so only the residue of $c$ can receive such members.
+At length $s$ with $L\le s<h$, write its first position
+as $c-jd$.  Then
+\[
+ \max\left(0,s-1-\left\lfloor\frac{n-1-c}{d}\right\rfloor\right)
+ \le j\le
+ \min\left(\left\lfloor\frac{c}{d}\right\rfloor,
+                 s-1-\left\lceil\frac rd\right\rceil\right).
+\]
+Let $V_d$ count these choices over the indicated lengths.
+Accordingly a lower bound on the loss at step $d$ is
+\[
+ \sum_{s\ge L} A_s(g_d)
+       -\max\left\{\max_\rho U_d(\rho),\
+                   U_d(c\bmod d)+V_d\right\}.
+\]
+Take the maximum with the current lower loss for each
+step, sum, then minimize over the allowed positions $p$.
+An empty range for $p$ excludes the proposed distance.
+The last refinement is evaluated at individual distances,
+without assuming monotonicity of this minimum.  A failed
+position test uses the previous bound without the extra
+location savings.  Thus it is sufficient to stop at the
+first distance at which the test fails.

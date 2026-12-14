@@ -1,0 +1,2 @@
+PASS 50 50 4 5 5 2 68386 1903.902 {'boxes': 68386, 'descent': 11211, 'split': 28608, 'field': 79, 'fern': 3129, 'railing103': 2355, 'radius': 38, 'center': 113, 'cloud45': 11, 'parity': 3196, 'mason': 18701, 'loss': 729, 'cloud': 46, 'cloud56': 145, 'peeled': 7, 'pivot': 1, 'private': 9, 'bridge': 8}
+Sweep 50 50 4 10 1 1 0 1903.902

@@ -1,0 +1,1256 @@
+\section{Additional estimates on sixty through seventy-nine points}
+\label{lg:low60}
+
+\begin{proposition}\label{lg:low60-result}
+Suppose $60\le n\le79$, $k\in\{5,6\}$ and $k\le h\le10$.
+In the second and third alternatives of
+Lemma~\ref{lg:witness} we have $|\mathcal F|\le B(n)$.
+\end{proposition}
+
+We retain the definitions and comparisons in
+Section~\ref{lg:low80}.  Some estimates also apply to the
+first alternative, which is treated separately in
+Section~\ref{lg:first-ledger}.  We describe the
+strengthenings in an order which permits each to be checked
+separately.  Each of them can be omitted in a comparison
+unless the preceding upper bound is insufficient.  We keep
+the single allowance $P$ of Section~\ref{lg:low-first}
+for members below $L$ and leave the ordinary count $A$
+unchanged, even if it includes some of those members.
+
+\subsection{A third witness}\label{lg:low-third}
+
+Use $R_t,F,K',r$ as in \eqref{lg:low-O}.  In this subsection
+write $E,Q$ for witnesses of sizes at most $u,v$ respectively,
+where $u,v\le k$, and put
+$P'=E\cap Q$ with $|P'|=j$.  Suppose that a member $Y$ of
+size at most $k$ meets $P'$ in $b$ points, $1\le b<j$.
+List $P'\cap Y$ first, starting with $c$ if $h>k$.
+Every member missing the first $b$ points but hitting $P'$
+meets both $P'\setminus Y$ and $Y\setminus P'$.
+A member missing $P'$ meets both $E\setminus P'$
+and $Q\setminus P'$.  Therefore \eqref{lg:low-O} can be
+replaced by
+\begin{equation}\label{lg:low-three}
+ (b-1)F(r)-r\binom b2
+      +D(j-b,k-b,b)+D(u-j,v-j,j)-t\gamma,
+\end{equation}
+where $D(x,y,i)$ denotes the clipped cost of a class of
+members of size at least $K'$ meeting both of two disjoint
+lists of sizes at most $x,y$ after $i$ prior exclusions.
+The two orders of the lists give
+\[
+ D(x,y,i)\le\min\{T(x,y,i),T(y,x,i)\}.
+\]
+If no such $Y$ is in use put $b=j$, with $D(0,y,i)=0$.
+
+Here is an explicit list of the subcases.  In the first
+alternative of Lemma~\ref{lg:witness} use the four lines in
+Section~\ref{lg:structured} as follows.
+\begin{enumerate}
+\item Put the first and third lines in one group with
+$\gamma_0=0$.  Use the choices and credits there if some
+member has size at most $k-2$.  If there are between two
+and $k$ short members, all of size $k-1$, take $\gamma=P-k$
+and choose any two of them.  In the remaining case of
+this group there are more than $k$ short members, all of
+size $k-1$.  Use
+\[
+ \gamma=\max\left(0,P-(n-2)
+       -\max_{1\le g<n}\sum_{d\mid g,\ d>1}(k-1-g/d)_+\right).
+\]
+Choose two with $j\le k-3$ if possible.  Otherwise $j=k-2$
+for every pair.  These sets extend a single $(k-2)$-set.
+Indeed if a third set fails to contain the common part of
+two, it lies in their union and contains both extra points.
+Every other set must then also lie in that union, which
+allows at most $k$ sets.  With more than $k$ extensions
+any member of size at most $k$ hits their common part.
+Avoid a point in it other than $c$ to obtain $Y$ as above.
+\item Start a second group with the second line, with
+$\gamma=\gamma_0=P-1$.  Include the following cases from
+the fourth line, with individual $\gamma=P$.  If $h=k$
+and some two $k$-members with $2\le j\le k-1$ admit $Y$
+of size $k$, choose them and use \eqref{lg:low-three}.
+If $h>k$ and some two meet in $3\le j\le k-2$, choose
+them and use $b=j$.
+\item The rest of the fourth line form a third group with
+$\gamma=\gamma_0=P$.  If $h=k$, no pair with $j\ge2$
+admits the specified $Y$.  There are at most $1+k(k-1)$
+members of size $k$.  To see this, take an avoiding
+$k$-member for each point $x$.  The $k$-members through
+$x$ have disjoint nonempty traces on this avoider, since
+an intersection of traces would give $Y$.  There are
+at most $k$ such members.  Count through a fixed $k$-member
+to obtain the assertion.  We may thus replace $W_1(k)$
+by $\min(W_1(k),W_1(k+1)+1+k(k-1))$.
+Use any witnesses with $2\le j\le k-2$.
+
+If $h>k$, we now have $j=2$ for some pair and the only
+possible overlaps are $1,2,k-1$.  In a given step $d$
+the starts of regular $k$-members, in grid units, have
+pairwise differences in $\{1,k-2,k-1\}$.  They lie in
+$A_k(g_d)$ consecutive positions.  Enumerate subsets of
+these positions with the stated differences.  Subtract
+the greatest attainable size from $A_k(g_d)$ to get a
+lower bound for $\lambda_d$.  Take a maximum with the
+other lower bounds for this step.
+\end{enumerate}
+
+The second alternative of Lemma~\ref{lg:witness} uses
+$j=b=1$ throughout.  In the third use $j=k-1$ and choose
+a pair with a partial witness $Y$ if one exists.  For $h>k$
+one exists, by avoiding a point of $P'$ other than $c$.
+If none exists, $h=k$ and there are at most $k+1$
+members of size $k$.  In fact each such member contains
+or misses $P'$.  Some $k$-member misses $P'$ and contains
+every extension label of $P'$, so there are at most $k$
+extensions.  Two $k$-members missing $P'$ would share
+at least two labels and therefore meet in $k-1$ positions.
+An extension of $P'$ then meets their intersection in
+just its label, a contradiction.  Use $b=j$ and the
+credit $n-k-1$ in this case.  The whole group still
+has $\gamma_0=0$.
+
+There is a second comparison in the third alternative.
+Include all crooked $k$-members in the two-witness or
+three-witness bound, using minimum size $k$ through the
+first point and $\max(k,h)$ thereafter.  If there are
+$m$ members of size $k$, of which $m_1$ are ordinary
+and $m_2$ nonordinary regular, the credit and the costs
+of the extra crooked members save at least
+\[
+ t(n-m+m_1)+m-m_1-m_2
+ \ \ge\ n-\sum_{d\ge2}\min\{2,(g_d-k+1)_+\}.
+\]
+Here $m\le n$ by Lemma~\ref{lg:witness}.  At most two
+regular $k$-members use a given step.  Take the maximum
+of this saving and the earlier $t\gamma$.  The one-label
+term $W_1(k+1)$ still applies to the measured members,
+as does $Z$ in the combined comparison.  The added
+crooked $k$-members were counted only by their minimum
+cost one, so no shortfall on them needs to be paid.
+
+\subsection{Pricing a pair of disjoint lists}\label{lg:low-rays}
+
+We now give a third bound for $D(x,y,i)$ in
+\eqref{lg:low-three}.  It also explains why retaining the
+location of the endpoints improves the finite calculation.
+We need only $x,y\ge1$.  Write $K=K'$ and use clipping at
+$t\in\{1,2\}$.  For each pair between the two lists form an
+edge, ordered by increasing gap, with ties broken arbitrarily.
+Charge a member to the first edge it contains.  At that edge
+exclude the initial $i$ points and all other endpoints of
+earlier edges incident to it.  Thus the sum of the basic
+parts of the costs is
+\[
+ C_* = xy(n-K+t-i)-y\binom x2-x\binom y2.
+\]
+Indeed each pair of incident edges gives a single exclusion
+at the later edge.  We may pad to the stated list sizes by
+using distinct additional points outside all lists and the
+initial exclusions.  A padded assignment still charges
+every member through one edge.
+
+\paragraph{Positive excesses.}
+For each positive excess allowed by the calculation of
+$F_t(K,r)$ in Section~\ref{lg:low-window}, record the gap,
+the generating ideal and all the steps of that ideal, including
+the gap.  Let $U(g)$ be the greatest total positive excess of
+a selection with gaps strictly greater than $g$, no step used
+twice.  This is the disjoint-step maximization on just one
+side of an anchor, with no cardinality restriction.  Compute
+it by accepting or skipping each item, permitting acceptance
+only when all its steps are still available.  Write $U=U(0)$.
+
+For a fixed endpoint and direction the positive excesses used
+on its incident edges have disjoint step sets. Indeed, if two
+edges used the same step, the later class would contain a member
+containing the entire segment at this step to the farther partner.
+It would also contain the nearer partner, contrary to assignment
+to the first edge. This is the ordered first-hit argument
+following \eqref{lg:Ct}, applied to the incident edges.
+For the maximization with a bound on the number of partners
+see Section~\ref{lg:reps}.
+
+Let $Q$ be an interval of the board.  Suppose that every
+edge internal to $Q$ of gap at most $g$ has cost at most
+\[
+                         m_0=n-K+t-i-(x+y-2).
+\]
+There is then no positive excess at such an edge even with
+the largest possible number of prior exclusions.
+If at most $l$ of the list points lie outside $Q$, let
+$v=x+y-1$, $l'=\min(v,l)$.  We may use
+\begin{equation}\label{lg:low-cross}
+                  D(x,y,i)\le C_*+l'U+(v-l')U(g).
+\end{equation}
+Orient internal edges to the right.  Every edge incident to
+the left exterior is oriented from its left endpoint, and
+each remaining edge incident to the right exterior from its
+right endpoint.  At each source the outgoing edges thus go
+in just one direction.  If there is an internal position,
+the last such position is not a source.  Otherwise use the
+first position in the right exterior, or the last in the left
+exterior if the right exterior is empty.  This leaves at most
+$v$ sources.  Only exterior sources need the unrestricted $U$.
+
+For $Q=J_0$ use $l=o$.  Put $s=\min(\alpha,\beta)$.
+For $g<s$ test a pair in one arm with $w'=n-s$ and gap at
+most $g$ in \eqref{lg:low-inflate}.  For a pair across the
+pivot use \eqref{lg:low-vis} with $K_0=s-g$, $E_0=s$ and
+gap at most $g$.  Use \eqref{lg:low-cross} whenever both
+bounds are at most $m_0$.  One may always use $g=0$ with no
+test.  It suffices to try positive $g$ at decreases of $U(g)$.
+
+\paragraph{A mandatory edge.}
+The central saving in Section~\ref{lg:low-visible} still holds
+for \eqref{lg:low-three}.  If a central hit lies in $P'\cap Y$,
+use its avoiding member.  If all these points are outside
+and $P'$ has a central hit, $Y\setminus P'$ has one too.
+If $P'$ is missed, each of the two outside lists has a
+central point.  When $b=j$ this argument simply uses $P'$
+and the two outside lists.  At a simple common hit the
+upper marginal cost before substituting the visible price
+is the increment of $F_t$ for the last partner less the
+number of prior exclusions.  For an edge in $D(x,y,i)$
+one may use
+\[
+   \min(F(x)-F(x-1),F(y)-F(y-1),n-K+t)-i .
+\]
+In the first two costs put the specified edge first in
+its row and charge that row first.  For \eqref{lg:low-cross}
+put the edge first in the entire order.  The sum of the
+exclusions is unchanged, and the disjoint-step rule still
+applies to the remaining edges.  If the required outside
+points lie in padded lists, use the actual central points
+before padding.  For a uniform deduction take the smallest
+of the marginals allowed by all possible layers, witnesses
+and orders.  Deduct only the positive part of the difference
+between that marginal and the central cost.  The first-gap
+calculation can use the weaker common marginal
+\[
+ \min\left\{R_t-F_t(L,h-1),
+       \min_{1\le j\le k}(F(j)-F(j-1)-k+1),n-K+t-k+1\right\}.
+\]
+When the central hit can be chosen first among the common
+points, use the first marginal alone for that layer.
+If $h>k$ and $c$ comes first but is not central,
+choose a central common hit second if available.  This
+permits the marginal $F(k-1)-F(k-2)-1$ there.
+
+\paragraph{Using the position of $c$.}
+When $h>k$ we use a second rooted bound besides the one
+at the end of Section~\ref{lg:low-window}.  If $r=|c-p|$
+is less than $s$, let $j$ be the number of points of
+$J_0$ uncovered with $c$.  They are at the opposite end
+from $c$, so at least $(s-r)j$ uncovered pairs are removed
+on restricting $J_0$ to the union of the ordinary intervals
+through $c$.  For the remaining interior use $z-(s-r)j$.
+In \eqref{lg:marks-bound} take $t=L-2$, with no short
+correction, as only measured members through $c$ are
+being counted.  For $v$ exterior positions precompute
+\[
+ P_L(v)=\max_{I,c}
+ \left\lfloor\frac{1}{t}
+   \sum_{x\notin I}\left(n-2+
+    2\sum_{d\mid |x-c|}\sum_{a=2}^t
+          {\bf1}_{\gcd(a,|x-c|/d)>1}\right)\right\rfloor
+\]
+over all intervals $I\ni c$ in $[n]$ with $|I|=n-v$.
+An upper bound for the measured count through $c$ is
+\[
+              \max_j\{P_L(o+j)+z-(s-r)j\},
+ \qquad 0\le j\le\min(n-o-1,\lfloor z/(s-r)\rfloor).
+\]
+Here \(o,z\) may be upper bounds and \(s\) a lower bound for
+both arms, with \(s>r\).  Omit this test if \(o\ge n\).
+For the actual exterior size \(o_0\le o\) and the actual
+number \(j_0\) of removed partners take
+\(j=\min(j_0,n-o-1)\).  Then
+\[
+ o_0+j_0\le o+j\le n-1,\qquad
+ z-(s-r)j\ge z-(s-r)j_0\ge0.
+\]
+Indeed \(o_0+j_0\le n-1\) since the remaining interval contains
+\(c\).  Also \(P_L(v)\) is nondecreasing up to \(n-1\), by
+shortening a maximizing interval at an end other than \(c\).
+Thus the term for \(j\) suffices.
+Take the smaller of this count and the previously available
+counts before adding the estimate away from $c$.
+
+\subsection{Charging unspanned triples}\label{lg:low-grain}
+
+Write
+\[
+    \rho(w)=\binom w3-\left\lfloor\frac{(w-1)^2}{4}\right\rfloor
+\]
+for the number of nonprogression triples in $w$ consecutive
+positions, with $\rho(0)=0$.  Put $M(w,z)$ equal to the
+sum of the largest $z$ entries of the following multiset,
+using all entries if it has fewer than $z$ elements.  For
+$1\le d<w$ include $w-d$ copies of $d-1-{\bf1}_{2\mid d}$.
+Then
+\begin{equation}\label{lg:low-supply}
+      \sum_{X\in\mathcal G}v(X)
+       \ \le\ N=\rho(n)-\rho(n-o)+M(n-o,z).
+\end{equation}
+Indeed a triple counted on the left cannot lie in any
+other member.  For a triple within the ordinary union
+its two extreme terms must therefore be uncovered.  The
+multiset counts the available third terms by the distance
+of the two extremes.  The bound is nondecreasing in $o$
+and $z$.  In removing a position from an end, the decrease
+of $M$ cannot exceed the sum of all entries removed.
+
+Use the following rates per crooked member, with an exceptional
+allowance $E_L$ given by \eqref{lg:shapeaggregate} at lower
+size $L$.
+\[
+ \begin{array}{c|rrrrr}
+   i&5&6&7&8&\ge9\\ \hline
+   P_1(i)&6&10&15&21&28\\
+   P_2(i)&7&14&21&32&42
+ \end{array}
+\]
+They are the rates in Section~\ref{lg:local} for one
+label and at least two labels, respectively.  In particular
+use the two-label tests on core lengths three and four
+with rates seven and fourteen, and the one-label gap and
+midpoint tests beginning at core length four.  Colour the
+union of exceptions at sizes at least $L$, using the
+deficits in this table.  Thus the sum of the listed rates
+on $\mathcal G$ is at most $N+E_L$.
+
+For $\eta\in\{14,21,32,42\}$ at least $P_2(L)$ define
+\[
+  a_i=(\eta-P_2(i))_+,\quad b_i=(\eta-P_1(i))_+,\quad
+  w_1=\max_{L\le i\le9}(2b_i-a_i),\qquad H=\max(h,L).
+\]
+For a member of size $i$ the shortfall from twice the
+trial rate is bounded by
+$a_i\min(2,f)+w_1{\bf1}_{f=1}$.
+The first list and all later lists have lower sizes $L$
+and $H$.  The latter lists have clipped cost at most
+$O_2+2\gamma$.  Subtracting $2\eta\gamma$ thus leaves
+the term $-2(\eta-a_H)\gamma$, which is at most
+$-2(\eta-a_H)\gamma_0$.  Consequently
+\begin{equation}\label{lg:low-shape}
+ \begin{split}
+ 2\eta(|\mathcal G|-\gamma)
+   \le{}&2(N+E_L)+a_LR_2+a_HO_2\\
+        &+w_1W_1(L)-2(\eta-a_H)\gamma_0 .
+ \end{split}
+\end{equation}
+Here $W_1(L)$ is for \emph{all} one-label members at the
+given threshold.  There is no condition on whether the
+first partner lies in the chosen progression.  Neither the
+central subtraction nor the comparison with the added
+crooked $k$-members is needed in \eqref{lg:low-shape}.
+
+\paragraph{A deduction for other grids.}
+Suppose $\ell_b$ is a lower bound for the unused allowance
+$\lambda_b$ on step $b$, conditional on failure of the
+comparison at level $q$.  Compare the right side of
+\eqref{lg:low-shape} with $2\eta(q+\sum_{b\ge2}\ell_b)$.
+One may first decrease $N$ in this comparison as follows.
+
+For $b\in\{2,3,5,7\}$, consider only actual regular members
+on this step of length at least $L$.  Let $w$ be the width
+of their union in grid positions, zero for the empty union.
+They are intervals of one grid with a common point.  Put
+\[
+ T(u)=\sum_{i\ge L} A_i(u),\qquad
+       D=T(g_b)-T(w),\qquad c_i=i-2-{\bf1}_{2\nmid i}.
+\]
+Let $C_b$ count the nonprogression triples covered by these
+regular members.  For integers $0\le u_i\le A_i(w)$,
+$i\ge L$, with $\sum u_i\ge\ell_b-D$, minimize
+\begin{equation}\label{lg:low-virtual}
+ \rho(w)+\eta D-\sum_{3\le i<L}A_i(w)c_i
+                   +\sum_{i\ge L}u_i(\eta-c_i).
+\end{equation}
+The minimum is a lower bound for $C_b+\eta\lambda_b$.
+Indeed take $u_i$ equal to $A_i(w)$ less the actual count,
+so $\lambda_b=D+\sum_{i\ge L}u_i$.  The claim is immediate
+when $w=0$.  Otherwise every uncovered pair in the grid
+union lies strictly across the common point and its grid
+interval must be absent.
+The number of nonprogression triples with this pair of
+extremes is $c_i$ for interval length $i$.  This proves
+the claim since the missing intervals of length $i\ge L$
+through the common point number at most $u_i$, and for
+$i<L$ we can use $A_i(w)$.  The minimization
+uses all negative coefficients and then enough remaining
+terms in increasing order of coefficient to meet the
+required sum.  Infeasible values of $w$ can be ignored.
+
+Subtract
+\[
+           \rho\big(\min(w,\lceil(n-o)/b\rceil)\big)+\eta\ell_b
+\]
+from \eqref{lg:low-virtual}, minimize over $0\le w\le g_b$
+and take the positive part.  The term with $\rho$ bounds
+every possible overlap with triples covered by ordinary
+members.  Hence the result is at most the additional covered
+triples plus $\eta(\lambda_b-\ell_b)$.  Process the four
+primes in increasing order.  Subtract a further
+$\rho(\lceil n/(bb')\rceil)$ for each earlier prime $b'$
+whose deduction was used.  This bounds the overlap of the
+two covered triple sets by coprimality.  Accept the deduction
+only if it remains positive.
+
+Let $D_{\rm pr}$ be the sum of the accepted deductions.
+Let $C_{\rm pr}$ count the nonprogression triples covered
+by the regular members on the accepted prime steps and
+outside ordinary coverage, counting each triple once.
+Under the assumed bounds $\lambda_b\ge\ell_b$ we have
+\[
+ D_{\rm pr}\le C_{\rm pr}+\eta\sum_{b\ge2}(\lambda_b-\ell_b),
+ \qquad \sum_{X\in\mathcal G}v(X)+C_{\rm pr}\le N .
+\]
+Indeed \eqref{lg:low-supply} bounds the supply of all
+nonprogression triples outside ordinary coverage, and
+none of the newly covered triples can be unspanned.
+Writing $Y(N)$ for the right side of \eqref{lg:low-shape},
+we may therefore use $Y(N-C_{\rm pr})$ there.  Since $N$
+has coefficient two, this gives
+\[
+ 2\eta\Bigl(|\mathcal G|-\gamma-\sum_{b\ge2}\lambda_b\Bigr)
+ \le Y(N-D_{\rm pr})-2\eta\sum_{b\ge2}\ell_b .
+\]
+Use the deduction only in this comparison.  In a box
+use the lower bound for $o$ when bounding overlap and the
+upper bound in \eqref{lg:low-supply}.
+
+\subsection{The grid of step two}\label{lg:low-parity}
+
+Let $V$ be an upper bound for $|\mathcal G|-\gamma$ in a
+group of cases, and suppose that the comparison at $q$ still
+fails after requiring $\lambda_b\ge\ell_b$ for each $b\ge2$.
+By \eqref{lg:strict},
+\begin{equation}\label{lg:low-slack}
+ \lambda_b\le m_b:=\ell_b+V-q-1-\sum_{a\ge2}\ell_a.
+\end{equation}
+This offers a second way of counting one-label members.
+We describe it for members written as $P+y$ where $P$ is
+a progression of step $d$ and length at least $M\ge4$.
+The regular members being used have length at least $L$.
+The two thresholds need not agree since the calculation
+also applies to the collection missing $c$, with $M=h-1$.
+
+Put $g=\lceil n/2\rceil$.  When $m_2<T(g)$, some
+regular members of step two occur, all on one parity.
+Let $u$ be the size of this parity, either $\lfloor n/2\rfloor$
+or $g$.  Identify its positions with $0,\ldots,u-1$ in order.
+For $d=1$ no improvement is needed.  Otherwise treat separately
+the labels on this parity and those on the opposite parity.
+
+\paragraph{Labels on the chosen parity.}
+If $d$ is even and the core is on the other parity, the label
+must belong to every measured regular member of step two.
+Their common interval has size at most the largest $j$ such
+that
+\[
+     T(g)-\sum_{i\ge L}\big(\min(i-j+1,g-i+1)\big)_+
+                  \le m_2 .
+\]
+This follows by counting intervals containing $j$ fixed
+consecutive positions.  It supplies a single allowance common
+to all steps under consideration.
+
+If $d$ is odd and $y$ lies on the residue of its core modulo
+$d$, use at most $\lceil n/(2d)\rceil$ labels.  Indeed all
+members lying wholly on a $d$-residue must share that residue.
+If the eligibility bound for this set of labels is $U$
+in two end intervals, the allowance can also be reduced
+to $\lfloor(U+4d-2)/(2d)\rfloor$ by rounding the two
+endpoint counts upwards.
+
+For all remaining labels on this parity, the projection of
+the core has at least $m$ terms of step $a$, where
+\[
+ (m,a)=
+ \begin{cases}
+     (M,d/2)& 2\mid d,\\
+     (\lfloor M/2\rfloor,d)&2\nmid d .
+ \end{cases}
+\]
+For odd $d$ the label is off this grid, and cannot be the
+midpoint of two consecutive grid terms.  For even $d$ a label
+on the grid cannot be an adjacent extension of the projected
+core.  It would then extend the original core by one term.
+
+For each label position $y$ enumerate the starts $s$ of
+$m$-term consecutive sections of this projected grid.
+Discard $s$ when $s\equiv y\bmod a$ and either $d$ is odd
+or $s-a\le y\le s+ma$.  In the latter case no genuine core
+on that residue containing the section could give such a
+label.  In the ordered union of $y$ and the section, list the
+pairs of extremes of all consecutive triples with unequal
+gaps.  There is always a section for which this list is
+nonempty and its triples are consecutive also in the full
+projection.  For an outside label use the $m$ nearest terms.
+For an internal label take a section including the two
+adjacent terms, extending far enough on one side to see
+the next term in the midpoint case.  Here the midpoint case
+has $m\ge4$.  Every regular member of step two whose projected
+interval contains a listed pair is excluded.  Its intersection
+with the crooked member would have consecutive terms with
+unequal gaps.
+
+Use a common pivot $v$ of the actual grid intervals.  For each
+start add to $T(g)$ the number of excluded intervals through
+$v$ of length at least $L$, and subtract the number of all
+such intervals through $v$.  This is the required loss for the
+start.  These counts can be done by rectangles.  The number
+of such grid intervals with start in $[0,x-1]$ and end in
+$[u-y',u-1]$, before imposing the pivot condition, is
+\[
+ C(x,y')=\tau(b)-\tau(b-x)-\tau(b-y')+\tau(b-x-y'),
+ \quad b=u-L+2,\quad \tau(i)=\binom{\max(0,i)}2.
+\]
+Thus the total through $v$ is $C(v+1,u-v)$.  Each pair
+$(i,j)$ in the list gives a forbidden rectangle of widths
+$\min(i,v)+1$ and $u-\max(j,v)$.  In their given order
+the first widths are nondecreasing and the second
+nonincreasing.  Add only the new strip in the first
+coordinate, by differencing $C$.
+
+For the first retained set count labels admitting a start
+with required loss at most $m_2$.  For the second require
+two such starts with difference a multiple of $a$ at least
+$(m-2)a$ for even $d$, or $(m-1)a$ for odd $d$.  Indeed
+two cores with this label in the same residue intersect
+in at most two terms, with two possible only in the midpoint
+case.  The same bound holds for their sections.  We can
+take the larger of the two individual losses in testing a
+pair, instead of counting their union.  Maximize each count
+over the two parity lengths and the possible pivots, using
+reflection.  A vacuous test may always be replaced by $g$.
+
+\paragraph{Putting the counts together.}
+For the opposite parity at most $\lfloor(U+2)/2\rfloor$
+labels are available, using again the two end intervals.
+Add this to the bound for the chosen parity.  For an edge
+of the cross-step matching use just one opposite-parity
+allowance, with the larger $U$, and one allowance for
+the common intersection of regular intervals.  Add the
+individual bounds for all other terms.  These are upper
+bounds for a union, so one may take their minima with the
+previous allowances.  This procedure uses only the threshold
+$L$ for counting regular intervals, including in a comparison
+where the core lengths are larger.
+
+Use the resulting bounds to decrease $W_1(L)$, $W_1(h)$
+and $Z$ as applicable, repeat the upper estimate and update
+the lower losses $\ell_b$ by the tests of
+Section~\ref{lg:low-window}.  At most three repetitions
+are used here.  Conditional estimates are always capped
+from below at the level of the comparison before being
+reported as unconditional bounds.
+
+\subsection{Simultaneous restrictions from several steps}
+\label{lg:low-alignment}
+
+One can use all the bounds $m_b$ from \eqref{lg:low-slack}
+together, without specifying the residues occupied by the
+different regular families.  For $m_b<T(g_b)$ let $r_b$
+be $b$ times the largest nonnegative integer $i$ with
+\[
+  T(g_b)-\sum_{j\ge L}\max(0,\min(j-i,g_b-j+1))\le m_b .
+\]
+If a point lies in every one of these regular members
+of step $b$, its distance from $p$ is at most $r_b$ by
+the proof of \eqref{lg:low-location}, now applied to all
+lengths $j\ge L$.
+
+Fix a core step $d$, with first eligibility requirement
+$W_1(d)$ from \eqref{lg:labels}.  Use a regular step $b$
+in this calculation if
+\[
+ s>r_b,\qquad (W_1(d)-o)(s-r_b)>z.
+\]
+No eligible label lies within distance $r_b$ of $p$ by
+the missing rectangle.  Consequently each core meets at
+least one of the regular intervals on step $b$.  This fixes
+its residue modulo $\gcd(b,d)$.  With $u$ the least
+common multiple of these gcds, all the cores in question
+use at most $d/u$ residues modulo $d$.  If $u=d$, the
+part $F'$ of the extra cost in Section~\ref{lg:low-label}
+suffices.
+
+Suppose now that the second retained set is necessarily
+empty, as in Section~\ref{lg:low-mask}.  Its upper bound
+must be zero before any matching or joint saving and for
+every choice of retained residue for each label.  Thus each
+label occurs at most once on each core residue, since two
+occurrences there could otherwise be retained.  Put $m=d/u$.
+There are no extra occurrences for $m=1$.  A valid bound
+is two for $m=2$, or $\max(3,m-1)$ for $m\ge3$, by the same proof
+as the limit on the number of core residues in that
+section.  For two core residues this can also be seen
+directly.  Two distinct labels duplicated across the
+residues must both be on the same one of the two residues.
+Otherwise two occurrences on different residues would
+be disjoint.  For three such labels in increasing order
+on one residue, the occurrence of the middle label
+with core on this residue must contain both extremes
+to meet the other two labels' occurrences on the
+opposite residue.  This forces the middle label into
+its own core.  The bounds are applied before the tests for
+further savings on the retained sets.
+
+\input{singular}
+\input{pivotgrid}
+
+\subsection{Selecting pairs of witnesses}\label{lg:low-endpoints}
+
+In the second alternative of Lemma~\ref{lg:witness}
+let $m$ be the number of $k$-members.  Use $2\le m\le P$.
+Indeed, a $k$-member has a point other than $c$, and a
+smallest avoider of that point is a second $k$-member.
+Any two distinct witnesses are available, and their
+intersection consists of one point.  For $h>k$ it
+is always $c$, so their differences form part of a
+collection of $m$ disjoint sets of size $k-1$.  Still
+assuming \(h>k\), choose the two witnesses whose
+\emph{differences from \(\{c\}\)} have the fewest positions
+outside an interval \(Q\).  Their two exterior counts sum
+to at most twice the mean of the \(m\) counts.  By disjointness
+the latter sum to at most \(n-|Q|\).  Thus we may use
+$l=\lfloor 2(n-|Q|)/m\rfloor$ in \eqref{lg:low-cross}.
+For $h=k$ we retain the general exterior bound $l=n-|Q|$.
+
+In either case we have a credit $P-m$.
+The adjusted bound for the lists after the first
+position is therefore the maximum, over $m$, of the
+corresponding $D(k-1,k-1,1)-t(P-m)$.  This strengthens
+$O_t$, with $\gamma_0=0$ unchanged.
+
+Here are precise choices of $Q$ in addition to $J_0$.
+Given a trial gap $g$ and the limit $m_0$ used in
+\eqref{lg:low-cross}, let $w_0$ be the largest $w$
+for which \eqref{lg:low-inflate} or its preceding bound
+with $w'=o+w$ and $g'=g$ gives at most $m_0$.  Ignore
+the trial if there is no such $w$.  Put
+$v=\lfloor z/(w_0+1)\rfloor$.  From the left end of
+$J_0$ remove $v$ positions if the same test using
+$w'=n-\alpha$ fails.  Otherwise no positions need be
+removed there.  Apply the reflected rule on the right.
+This deals with pairs in one arm.  For pairs across the
+pivot choose $1\le u\le s$ for which the bound
+\eqref{lg:low-vis} followed by \eqref{lg:low-inflate}
+or its preceding bound is at most $m_0$, with depths
+$u,\max(u,\alpha+\beta-g-u)$ and maximum gap $g$.
+When $\alpha-g<u$ increase the number removed on the left
+to at least $u-1$, and do the same on the right when
+$\beta-g<u$.  This ensures both depth bounds needed for
+the pair since the sum of its depths is at least
+$\alpha+\beta-g$.  Take $Q$ to be the interval remaining.
+If the removals would exhaust an arm, the argument still
+applies to any surviving pairs.  In a box use lower
+limits on the two arms, upper limits on $o,z$ and thus
+an upper limit on the number of exceptional positions.
+
+\paragraph{Central intervals outside the first point.}
+Assume $h>k$.  Suppose the cases $|c-p|\le r$ have been
+excluded using the earlier separate through and avoiding
+bounds.
+If $c$ is to the left, any ordinary interval contained
+in $[p-r,p+\beta-1]$ misses $c$.  We may thus seek a
+central pair in the lists missing $c$ independently
+of any estimate for members through $c$.  For the layers
+after $c$ we may use the sharper marginal costs proved
+in Section~\ref{lg:low-quotient} below.  They follow from
+the order of the charges and apply in all three alternatives.
+
+In detail, consider intervals $[p-i,p+j]$ in the
+ordinary union.  For $0\le i\le r$, $0\le j<\beta$,
+keep the cell if $(\alpha-i)(\beta-j)>z$.  It must
+be covered.  Every actual such cell contains a central
+pair in one of the layers after $c$, by the proof
+of the mandatory edge above.  In the second alternative
+with $m$ disjoint differences there are $m$ different
+hits, so two lie at gap at most
+$g=\lfloor(i+j)/(m-1)\rfloor$.
+For all other cases use $g=i+j$.  The upper price for
+that pair is given by \eqref{lg:low-vis} and
+\eqref{lg:low-inflate} or its preceding bound using gap
+at most $g$ and depths
+\[
+           K_0=\min(\alpha-i,\beta-j),\qquad
+           E_0=\alpha+\beta-g-K_0.
+\]
+If $E_0<K_0$ use $K_0$ for both.  The choice is valid
+because for a pair across the pivot the sum of the depths
+is at least $\alpha+\beta-g$.  On one side the smaller
+individual depth suffices.  An interval too short to
+accommodate the distinct hits is simply an absent cell.
+
+Sort the prices, using infinity when the test is unavailable.
+Take the $(e+1)$st smallest, again infinity if too few
+prices are available.  At least one of the corresponding
+cells is an actual interval.  Thus the selected price is an
+upper bound for a pair which can be charged at the start of
+its layer.  Repeat with the arms exchanged and use the worse
+bound.  It suffices to use $i\le16$ and $j\le21$, since
+discarding candidate cells only raises the price.
+
+For an interval $r+1\le |c-p|\le r'$ this test uses the
+lower endpoint and can be combined with the upper endpoint
+test of Section~\ref{lg:low-window} for the through count.
+Use the improvements \emph{separately} at the two ends.
+For each $t=1,2$, call the resulting through and adjusted
+away bounds $R'_t,O'_t$.  In constructing $O'_t$ use the
+smaller of the following bounds.  The first uses the
+witness pair already chosen for its exterior price and
+the central interval test with $g=i+j$.  The second uses
+the common size-independent pair cost and the closest
+two hits for each $m$, deducting $t(P-m)$ and maximizing
+over $m$.  Outside the second alternative there is no
+choice of $m$ or additional credit.  Compare
+$R'_1+O'_1$, $(R'_2+O'_2+Z)/2$, and the separate through
+and avoiding counts with the target including the losses
+at the lower endpoint in \eqref{lg:low-location}.  Bisection
+of integer intervals is as in Section~\ref{lg:low-window}.
+If the interval of distances begins at zero omit the
+central improvement on the avoiding part.
+
+For either $h=k$ or $h>k$, the same cell count with
+$g=i+j$ and no restriction on the position of $c$ gives a
+central pair somewhere in the complete calculation.  In
+that use it suffices to count cells in one orientation,
+and to allow the first layer in the minimum of marginals.
+
+For the calculation with a fixed pair of witnesses, the two
+hits used for the central saving need not come from witnesses
+giving the shortest gap among all $m$ hits.  We use the full
+gap $i+j$ in that calculation.  Conversely, when choosing the
+closest hits, we choose their witnesses after choosing an
+actual interval and use a list bound valid for every pair.
+A witness which is itself the actual interval meets it by
+nonemptiness.  An avoider of a central hit is distinct from
+any member containing that hit.
+
+\subsection{Charging the two ends of an edge}\label{lg:low-split}
+
+The following refinement of \eqref{lg:low-cross} requires exact
+arm lengths.  For this comparison the implementation rounds $z$
+upwards to a multiple of eight and only uses $o\le24$.
+Translate all positions by $-1$ so they range from $0$ to
+$n-1$.  The smaller arm can be put on the left by reflection.
+Run through the $o+1$ possible positions of the ordinary union.
+In each placement construct the following finite graph on
+the board positions.
+
+For $x<y$, let $g=y-x$.  Record at $xy$ the possible
+positive excess items for $g$, with their step sets.  Ignore
+the edge if it is internal to the ordinary union and its
+cost is at most $m_0$ of \eqref{lg:low-cross}.  To perform
+this test use the exact two depths in \eqref{lg:low-vis}
+for a pair across the pivot.  For a pair in one arm
+with farther endpoint at depth $u$ from the corresponding
+end of the ordinary union, the number of positions outside
+its covering intervals is bounded by
+\[
+                  o+\min(\beta-1,\lfloor z/u\rfloor)
+\]
+on the left, with $\alpha$ in place of $\beta$ on the right.
+Use \eqref{lg:low-inflate} and its preceding bound with
+$g'=g$.  We only drop positive terms, without charging
+any possible negative excesses.
+
+\paragraph{Truncated lengths by side.}
+At an edge with known positions the following stronger
+version of the calculation of $F_t$ can be used.  The length
+$r_a$ for a group of order $a$ becomes
+\[
+ \min(t,\lfloor x/(g/a)\rfloor)+
+ \min(t,\lfloor(n-1-y)/(g/a)\rfloor).
+\]
+This is the bound on the two truncated reaches separately
+in Lemma~\ref{lem:pairs-clipped}.  The deduction $d_a$
+for $t\le2$ remains valid.  For this additional comparison
+omit the simultaneous deduction across different groups.
+The number of available positions at step $d\mid g$ is
+$1+\lfloor x/d\rfloor+\lfloor(n-1-x)/d\rfloor$, which
+can replace $g_d$ in testing eligibility of an order.
+Use the lesser resulting bound for each ideal, retaining
+its full step set.
+
+\paragraph{A rational weight calculation.}
+Split the price of each item on $xy$ between $x$ and $y$
+in proportions $v_{xy}/256$ and $(256-v_{xy})/256$,
+where $0\le v_{xy}\le256$ is an integer.  At each
+position $x$ compute $L_x$ by maximizing the sum of
+assigned prices from the left with disjoint step sets,
+and compute $R_x$ similarly from the right.  Put
+$B_x=L_x+R_x$ and let $S_j$ be the sum of the $j$
+largest $B_x$.  If the two lists have sizes $a,b$,
+the total excess on them is at most $S_{a+b}$.
+In fact both endpoints obey the one-sided disjointness
+property in the proof of \eqref{lg:low-cross}.  The sum
+of the assigned prices counts the full price precisely once.
+
+We specify the weight trials, although any single trial
+gives a valid inequality.  Initially use
+\[
+      v_{xy}=\left\lfloor
+        \frac{256(n-1-x)}{n-1+y-x}\right\rfloor.
+\]
+At iteration $j$ starting at zero evaluate all the required
+bounds.  Choose ten vertices with greatest $B_x$, breaking
+ties by any fixed ordering.  For each of the two maximizing
+selections at such a vertex, decrease its share on each
+edge used by $\lfloor256/(6+j)\rfloor$ units, increasing
+the opposite share by the same amount.  Clip the share
+of the left end to $[0,256]$ after each change.
+Use the best bounds over twelve trials, or fifteen for
+the repeated-incidence estimate below.  These updates
+are just a way of choosing integer weights.  All the
+resulting bounds can be used separately, since the values
+of the weights have no bearing on their validity.
+When the placement of the ordinary union is unknown take
+the largest of the placement bounds.  Add the resulting
+excess bound to $C_*$ of \eqref{lg:low-cross}.  The earlier
+bounds for $D$ are still available.
+
+\paragraph{Averaging over the witnesses.}
+In the second alternative, average the bound for $D(k-1,k-1,1)$
+over all $\binom m2$ pairs of $k$-members.  The number $m$
+is again in $[2,P]$ and gives the credit $P-m$.
+When $h>k$, each point of the disjoint differences is
+an endpoint in precisely $m-1$ comparisons, so the mean
+excess is at most $2S_{m(k-1)}/m$.
+
+When $h=k$ let $d_x$ be the number of $k$-members containing
+$x$.  We have $d_x\le k$ by using a $k$-member avoiding $x$.
+The number of comparisons involving $x$ as a list endpoint
+is $d_x(m-d_x)$, of sum $2(k-1)\binom m2$ over the board.
+It is at most
+\[
+       M=\min(k,\lfloor m/2\rfloor)
+                 \big(m-\min(k,\lfloor m/2\rfloor)\big).
+\]
+Put $q_0=\lfloor2(k-1)\binom m2/M\rfloor$.  Thus the mean
+excess is at most $2(k-1)S_{q_0}/q_0$.  Indeed one maximizes
+the weighted average of the $B_x$ by using the largest values
+first, filling them to weight $M$ except possibly at the last.
+More precisely, if $2(k-1)\binom m2=M q_0+b_0$, use
+\[
+ \frac{M S_{q_0}+b_0(S_{q_0+1}-S_{q_0})}{\binom m2}
+\]
+with the second term omitted when $b_0=0$.  This formula
+also applies for $h>k$ with $M=m-1$.
+
+Here is a second bound on the total over the comparisons.
+Let $L'_x,R'_x$ be defined by adding at $x$ the largest
+assigned price on each incident edge, using no step
+restrictions.  Every fixed pair of endpoints occurs in
+at most $M'$ comparisons, where
+\[
+  M'=\begin{cases}
+       1 & h>k,\\
+       \min(k^2,M)&h=k .
+     \end{cases}
+\]
+In the second case one can choose the witness through
+each endpoint in at most $k$ ways.  Therefore another
+bound for the mean excess is
+\begin{equation}\label{lg:low-cumulative}
+ \frac{\sum_x\big(
+   \min(M L_x,M'L'_x)+\min(M R_x,M'R'_x)\big)}{\binom m2}.
+\end{equation}
+For this bound the implementation uses the trials numbered
+$2,6,10,14$.  All multiplications are made with the common
+denominator $256$ and all divisions giving final integer
+upper bounds are rounded down.  These mean estimates bound
+the required cost since the best pair is no worse than
+the mean.  The central saving can also be made when using
+the mean, since the same lower saving applies to each
+comparison.  If a smaller gap is obtained by choosing
+the closest two hits, this choice instead uses the
+unaveraged cost.
+
+For the central saving in the split calculation, charge the
+specified edge first and omit it from the excess calculation.
+The remaining edges retain their relative order by gap,
+so the disjointness argument applies at both endpoints.
+The sum of the prior exclusions is unchanged since each
+incident pair of edges still contributes one exclusion.
+The first edge had basic price $n-K+t-i$ before the other
+exclusions.  Replacing this price by the visible cost
+therefore permits the same marginal as in the unsplit array.
+
+\subsection{Sharpening the case of large overlaps}
+\label{lg:low-quotient}
+
+In the third alternative of Lemma~\ref{lg:witness},
+suppose that no pair with overlap $k-1$ admits a partial
+witness.  Necessarily $h=k$.  As proved in
+Section~\ref{lg:low-third}, there is just one $k$-member $Y$
+missing the common set $P'$.  If $m$ is the total number of
+$k$-members then $3\le m\le k+1$, and the $m-1$ extension
+labels form a set $Z_0\subseteq Y$.  Every member hitting
+$P'$ must also hit $Y$.  Every member missing $P'$ contains
+all of $Z_0$.  We may thus replace the sum $R_t+O_t$ for
+this case by
+\[
+        D(k-1,k,0)+D(1,1,k-1)-t(n-k-1).
+\]
+The separated estimates with $R_t,O_t$ require $h>k$, so
+this replacement is used only in estimates involving their
+sum.  In \eqref{lg:low-shape} the coefficients $a_L,a_H$
+are equal.  If adding the crooked $k$-members, use the
+larger saving of Section~\ref{lg:low-third} as before.
+
+In the remaining comparisons of this subsection retain
+$P=n$ and take $\gamma_0=0$.  Use $t(n-k-1)$ when
+there is no partial witness, and otherwise no credit for
+the number of $k$-members.  In the calculation with those
+crooked $k$-members included, take the maximum of this
+credit and that of Section~\ref{lg:low-third}.  In particular
+for $n=61$ and $k=6$ that extra bound is
+$61-(9\cdot 2+2)=41$ in units of the clipped sum.
+
+\paragraph{A separate marginal in each case.}
+The following sharper forms of the central deduction
+apply to the indicated lists in any witness alternative.
+For the very first list the marginal before using the
+central price is
+\[
+             F_t(L,h)-F_t(L,h-1)+h-1 .
+\]
+The last $h-1$ partners have one more excluded position
+apiece after the central partner is charged first.  This
+remains valid when the list must be padded, by the lower
+bound on successive increments of $F_t$.
+If $h>k$ and $c$ is not central, a central common hit
+can be chosen second among the first $b$ points whenever
+one is available.  The marginal there is then
+$F(k-1)-F(k-2)+k-3$.  For $D(x,y,i)$ use
+\[
+       \min\{F(x)-F(x-1)+x-1,\,
+              F(y)-F(y-1)+y-1,\,n-K+t\}-i.
+\]
+For instance in the order with $x$ rows of $y$ partners
+the first row costs at most
+\[
+          C+F(y-1)-(i+1)(y-1)
+\]
+in place of $F(y)-iy$, giving the second increment in
+the minimum.  For the single edge $D(1,1,i)$ the whole
+price of that edge may be replaced by $C$.
+If there is no partial witness and the two lists are
+$P',Y$, the central interval either meets both lists or
+misses $P'$ and contains both chosen extension labels.
+Thus the two relevant marginals are those for
+$D(k-1,k,0)$ and the single edge.
+
+To combine cases at fixed $t$ let their adjusted bounds be
+$A_i$, using the least applicable marginal $b_i$ within
+each case.  For a common central price $C$ every applicable
+estimate is bounded above by
+\[
+     \min\big(\max_i A_i,\ C+\max_i(A_i-b_i)\big).
+\]
+Equivalently for $A=\max_i A_i$ use
+$\min_i(b_i+A-A_i)$ as the marginal for the group.
+It is important here to take the maxima after attaching
+each credit to its case.  The ordinary count and the
+unconditional reserve have not been altered.
+
+\subsection{The configuration on sixty-one points}\label{lg:plane}
+
+The final comparison in the second alternative of
+Lemma~\ref{lg:witness} at $n=61$ and $k=h=6$ uses a
+small incidence argument.  There are $m\le31$ members
+of size six, each two meeting in one point.  Here $P=31$,
+$L=7$, and $\gamma=31-m$.  Write $F(r)=F_2(7,r)$.
+The first seven values, starting with $r=0$, are
+\[
+              0,\ 62,\ 123,\ 177,\ 230,\ 282,\ 333 .
+\]
+
+\begin{lemma}\label{lg:plane-price}
+If $m\ge26$ then $B_2-2(31-m)\le1567$.
+\end{lemma}
+\begin{proof}
+Let $U$ be the union of the six-element members.
+Call them lines.  Each point belongs to at most six
+lines by Lemma~\ref{lg:witness}.  The degrees on each
+line sum to $m+5>30$, so some point has degree six.
+Its six lines cover $U$, since every other line meets
+the six in distinct points.  Thus $|U|=31$.
+
+We complete the lines to a projective plane of order
+five.  With $\ell$ lines so far, put $u=31-\ell$ and
+$\delta_x=6-\deg x$.  Counting incidences and ordered
+pairs of intersecting lines gives
+\[
+ \sum_{x\in U}\delta_x=6u,\qquad
+ \sum_{x\in U}\delta_x(\delta_x-1)=u(u-1).
+\]
+Throughout the construction $\delta_x\ge0$, since the
+lines through $x$ are disjoint off $x$ on $31$ points.
+For $1\le u\le5$ some $\delta_x$ must be one.  Otherwise
+$\delta_x(\delta_x-1)\ge\delta_x$ for every $x$, whereas
+$u(u-1)<6u$.  The five lines through this point cover
+$26$ points.  Take a new line consisting of the point
+itself and the five uncovered points.  This line meets
+every previous one just once, since each line avoiding the
+chosen point meets the five lines through it at five
+distinct points.  Repeat to obtain $31$ lines.  Each pair
+in $U$ now occurs, by counting.  We call the $31-m$ new
+lines added lines.  They need not meet members of $\mathcal G$.
+
+Let $\epsilon_g$ be the largest positive excess at gap
+$g$ in Section~\ref{lg:low-rays}, or zero if there is
+none.  The nonzero entries from the divisor calculation
+are
+\[
+\begin{array}{c|rrrrrrrrrr}
+g&6&10&12&14&15&18&20&24&30&60\\ \hline
+\epsilon_g&4&2&6&1&1&2&1&2&3&2 .
+\end{array}
+\]
+For each $X\in\mathcal G$ put $b_X=\min(2,f(X))$ and
+$S_X=X\cap U$.  Sum the fixed-pair costs over $U$.
+Each gap occurs at most $31$ times.  Hence
+\[
+ \sum_X\binom{|S_X|}2 b_X
+ \le \binom{31}2\cdot56+31\sum_g\epsilon_g=26784.
+\]
+We bound the deficit relative to multiplicity $21$.
+
+A trace $S_X$ meets at least $26$ lines, so has size
+at least five since each point lies on just six lines.
+If its size is $s\in\{5,6\}$, let $r$ be the maximum
+number of its points on a line.  The trace meets at most
+$5r+1+(s-r)(6-r)$ lines.  Indeed the $r$ collinear points
+meet $5r+1$ lines, and each subsequent point adds at
+most $6-r$ lines.  If $r=2$ this can also be bounded by
+$6s-\binom{s}{2}$, since all pair lines are distinct.
+These bounds force $r\ge5$.
+
+If the trace is an original line, it is an arithmetic
+progression, being the intersection of distinct members
+of $\mathcal F$.  There are twelve possible steps.
+At any one step two distinct lines must meet at a common
+endpoint, so at most two lines occur.  Every such double
+occurrence has its common endpoint at $p$, which is in
+both hulls.  Thus at most three steps occur twice by the
+degree bound.  Including the five possible added lines,
+there are at most twenty distinct whole-line traces.
+For each trace charge all members having that trace
+through two fixed points of the line with the $25$
+points of $U$ off the line excluded.  This costs at most
+$F(1)-25=37$.  There is no padding in this use of the
+one-pair inequality.  The basic part decreases by one per
+exclusion and the excess bound still applies.  The deficit
+for each such trace has multiplier $\binom72-\binom62=6$.
+
+Each remaining trace of size five or six contains exactly
+five points of a line $A$, omitting $x\in A$, with at most one
+point off $A$.  At least four of the other five lines
+through $x$ miss this trace and are therefore added lines.
+The omitted point $x$ is unique across all such traces,
+since two distinct points share only one line and at most
+five lines were added.
+\begin{itemize}
+\item If exactly four added lines contain $x$, then $A$
+must be one of the two original lines through $x$.
+Indeed each original line through $x$ other than $A$
+requires a distinct point off $A$.  There is room for
+only one such point, so $A$ is original and the trace
+has size six.
+At a fixed pair on each of the two five-point sets this
+contributes at most $2\cdot6\cdot62$ to the deficit.
+\item If five added lines contain $x$, then $m=26$.
+Write $D$ for the unique original line through $x$.
+For $A=D$ use the maximum deficit multiplier
+$\binom72-\binom52=11$, with cost $62$ at a fixed pair.
+For $A\ne D$ the trace must have six points, with the
+sixth point in $D\setminus\{x\}$.  It therefore excludes
+$x$ and all points of $U$ outside $A\cup D$, or $21$
+exclusions.  Use cost $62-21=41$ at a fixed pair for
+each of these five choices of $A$.
+\end{itemize}
+Put $Q=26784+6\cdot20\cdot37=31224$.  Traces of
+size at least seven contribute no deficit.  The desired
+bound is
+\[
+ B_2-2(31-m)\le
+ \max\left(
+  \left\lfloor\frac{Q+12\cdot62}{21}\right\rfloor,\
+  \left\lfloor\frac{Q+11\cdot62+30\cdot41}{21}\right\rfloor-10
+ \right)=1567 .
+ \qedhere
+\]
+\end{proof}
+\paragraph{Smaller families of six-element members.}
+For $2\le m\le25$ two sharpenings of the averaged
+bound in Section~\ref{lg:low-split} are helpful.  First,
+the $k^2$ in the bound on $M'$ of \eqref{lg:low-cumulative}
+can be replaced by $(k-1)^2$.  A point of degree $k$ has
+all points of positive degree on the $k$ members containing
+it.  If two given points occur together on a $k$-member
+then neither of their chosen witnesses can be this member.
+Otherwise both have degrees at most $k-1$.  Either way the
+number of pairs of witnesses with these two points in the
+opposite differences is at most $(k-1)^2$.
+
+Second, let $21\le m\le25$ and let $I=[p-i,p+j]$ be a
+covered interval used in the central test of
+Section~\ref{lg:low-endpoints}.  If it is an actual member,
+each witness has a hit in it.  Divide $I$ into consecutive
+halves whose sizes differ by at most one and assign each
+witness to a half it meets.  In a half assigned at least
+seven witnesses, every pair of these witnesses can use the
+central test with its two hits in this half.  Indeed if the
+common point lies in the half use it first and take an
+avoiding witness from this group, which exists since the
+degree is at most six.  If the common point is outside the
+half, both differences meet the half.
+
+At least $2/5$ of the $\binom m2$ comparisons can use
+the shorter gap.  If both groups have at least seven
+members, the within-group count is minimized by equal
+sizes up to rounding.  If one group is smaller, the other
+contributes at least $\binom{m-6}2$.  Both bounds give the
+stated fraction for $m\ge21$.  In the calculation for
+the cell let $c_0,c_1$ be the visible costs with gaps
+$i+j$ and $\lfloor(i+j)/2\rfloor$, respectively.  For the
+shorter gap retain the same lower depth
+$\min(\alpha-i,\beta-j)$, replacing the other depth
+as in Section~\ref{lg:low-endpoints}.  Thus we may use
+\[
+ \left\lceil
+ \frac{3c_0+2\min(c_0,c_1)}{5}
+ \right\rceil
+\]
+in the ordered cell test.  Taking an upper integer bound
+for the mean central cost permits the earlier integer
+rounding down of the mean unadjusted cost.  More explicitly
+with marginal $b$ the average saving is at least
+$(b-\bar c)_+$ by convexity, where $\bar c$ is the
+displayed upper bound.  Use the improved test only if it
+decreases the cost $C$, and only in the comparisons with
+$m\ge21$.  When grouping those comparisons one can still
+use $C$ throughout by adding its decrease to the
+corresponding marginals.
+
+For clarity let $H$ be the bound for $D(5,5,1)$
+including \eqref{lg:low-cross}, before deducting the
+central saving.  Let $T_m$ be the upper bound for the
+mean excess from Section~\ref{lg:low-split} with the
+improved multiplicity above.  Use $C_m=C$ for $m<21$
+and the smaller of $C$ and the improved price for
+$m\ge21$.  The base in the five-by-five array is
+$25\cdot55-10\binom52=1275$.  The through-point
+marginal is $333-282+5=56$ and the array marginal
+is $55$.  The resulting upper bound on $B_2-2\gamma$
+is the larger of $1567$ and
+\[
+ \max_{2\le m\le25}
+ \left(333+\min(H,1275+T_m)-2(31-m)-(55-C_m)_+\right).
+\]
+In comparisons omitting the central price omit the last
+deduction as well.  As before only the sum over all
+classes is needed since $h=k$.
+
+\subsection{Verification for the second and third alternatives}
+\label{lg:low60-check}
+
+We use the box search of Section~\ref{lg:low-computation}
+on each of the $20(6+5)2=440$ choices.  In all of them
+$L=k+1$.  In the conditional estimates above, the level
+$q$ of the comparison can be the intermediate level $q'$
+of that search.  The rate $\eta$ in \eqref{lg:low-shape}
+is chosen independently of the level.
+We give the details of how to select the additional
+bounds in that search.  As before, an applicable comparison
+can be omitted or stopped early whenever another bound
+suffices.  In particular a later calculation may rerun only
+the boxes on which an earlier bound does not suffice.
+
+\begin{enumerate}
+\item Form the tables at $t=1,2$ by
+Sections~\ref{lg:low-third} and~\ref{lg:low-rays}.
+Use the combined and, for $h>k$, the separate estimates
+before grid losses as in Section~\ref{lg:low-computation}.
+In the third alternative try also the extra comparison
+charging the crooked $k$-members.  Include the incidence
+and pivot tests, then compute grid losses and the
+conditional location test.
+\item The next calculation adds the supply of triples
+from Section~\ref{lg:low-grain} and the step-two test
+of Section~\ref{lg:low-parity}.  If the computed losses
+do not yet give the bound, try at most three rounds.
+In each round first price the available one-label
+members using the current allowance for the step-two
+loss.  Recompute the count, retaining the previous
+bound if better.  Increase the individual grid losses
+using the new one-label estimate.  Stop on success or
+when neither the count nor the sum of the losses changes.
+Only upper bounds conditional on exceeding $q'$ are
+used in this iteration.  Return at least $q'$ when
+using one of them to bound the count after losses.
+\item We also allow the prime-grid subtraction in
+Section~\ref{lg:low-grain}, the alignment test of
+Section~\ref{lg:low-alignment}, the separate marginals
+of Section~\ref{lg:low-rays} and the choice of witnesses
+of Section~\ref{lg:low-endpoints}.  The comparisons
+located by the distance of $c$ apply only for $h>k$.
+\item In five choices we further use the joint location
+test where applicable, and split the excess as in
+Section~\ref{lg:low-split}.  This last calculation is
+needed only for $t=2$, with $o\le24$ and both $o,u$
+fixed, and only in arrays with $x+y\ge5$.  Round $z_+$
+up to a multiple of eight in the endpoint calculation.
+Both this rounded value and $z_+$ are valid upper
+bounds in the original test of \eqref{lg:low-cross}.
+In the two choices $(61,6,7,3)$ and $(62,6,6,2)$ we use
+the split without the further refinements below.
+\item For $(61,6,6,3)$ we use the individual reach bounds,
+the case analysis of Section~\ref{lg:low-quotient} and
+its marginal rules.  For $(61,6,7,2)$ and $(61,6,6,2)$
+we also use the cumulative bound \eqref{lg:low-cumulative}.
+The last choice uses Section~\ref{lg:plane}.
+For these three choices use \eqref{lg:low-target}
+without the optional subtraction of one.  In particular
+the constants to add to $D_*$ before division by four
+are $1536,1752,1656$, respectively.  For the remaining
+choices use $C_*$ of Section~\ref{lg:low-computation}.
+\end{enumerate}
+
+Here a choice in a displayed tuple refers to
+$(n,k,h,\text{alternative})$.  The seven rows of the
+table record the comparisons above in the order of
+the five items, with the last item separated into its
+three choices.  A box is counted when taken from the
+search, including a return to a box with a smaller
+upper bound for $D$.
+\begin{center}
+\begin{tabular}{c|rr|rr}
+ &\multicolumn{2}{c|}{$60\le n\le69$}
+ &\multicolumn{2}{c}{$70\le n\le79$}\\
+ test & choices & boxes & choices & boxes\\ \hline
+ 1 &133&605396&206&496618\\
+ 2 &57&154468&14&15601\\
+ 3 &25&236960&0&0\\
+ 4 &2&60394&0&0\\
+ 5, first  &1&122272&0&0\\
+ 5, second &1&91334&0&0\\
+ 5, third  &1&185850&0&0\\ \hline
+ total &220&1456674&220&512219
+\end{tabular}
+\end{center}
+For the $440$ choices here \texttt{replay.py} checks the
+assignments and box counts in \texttt{plan.tsv} against
+\texttt{j23plan.txt}.  It calls \texttt{low80.py} separately
+for each choice with the indicated method and version of
+the source. The recorded total for these $440$ comparisons
+is $1\,968\,893$ boxes. These comparisons establish
+Proposition~\ref{lg:low60-result}.

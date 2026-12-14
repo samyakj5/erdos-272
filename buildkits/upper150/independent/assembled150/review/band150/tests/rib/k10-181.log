@@ -1,0 +1,7 @@
+FAIL Thin(N=181, M=181, K=10, U=10, H=10, V=10, through=False, branch=1, pair=False) 8552 (Geo(D=16540, lo=40, hi=40, lz=430, hz=430, le=416, he=416, la=14, ha=14), 16769, (7461, 0, 'rung'))
+PASS 181 181 10 10 10 2 9258 9.41 {'boxes': 9258, 'descent': 4562, 'split': 2349, 'field': 61, 'rung': 2099, 'sixty': 187}
+PASS 181 181 10 10 10 3 7668 12.08 {'boxes': 7668, 'descent': 3804, 'split': 1933, 'field': 27, 'rung': 1780, 'sixty': 124}
+FAIL Thin(N=181, M=181, K=10, U=10, H=11, V=11, through=False, branch=1, pair=False) 3925 (Geo(D=16704, lo=47, hi=47, lz=159, hz=159, le=262, he=262, la=11, ha=11), 17053, (7532, 0, 'rung'))
+PASS 181 181 10 11 11 2 5239 19.0 {'boxes': 5239, 'descent': 2562, 'split': 1338, 'rung': 1184, 'field': 35, 'sixty': 120}
+PASS 181 181 10 11 11 3 1105 19.53 {'boxes': 1105, 'descent': 572, 'split': 266, 'rung': 233, 'field': 5, 'sixty': 29}
+Sweep 181 181 10 11 4 6 2 35747 19.53

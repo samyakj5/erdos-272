@@ -1,0 +1,16 @@
+PASS 63 63 4 9 9 2 5863 18.745 {'boxes': 5863, 'descent': 2079, 'split': 1892, 'fern': 817, 'dice': 532, 'field': 87, 'radius': 18, 'lilac': 131, 'cloud': 106, 'parity': 22, 'tether': 1, 'discount': 1, 'cloud45': 116, 'cloud56': 33, 'peeled': 3, 'away': 22, 'loss': 2, 'private': 1}
+PASS 63 63 4 10 10 1 4467 36.996 {'boxes': 4467, 'descent': 1109, 'split': 1679, 'dice': 830, 'fern': 610, 'lilac': 146, 'field': 7, 'parity': 26, 'cloud': 39, 'cloud45': 8, 'tether': 5, 'clasp': 1, 'clip': 3, 'peeled': 4}
+PASS 63 63 4 10 10 2 6377 66.241 {'boxes': 6377, 'descent': 1685, 'split': 2347, 'field': 41, 'fern': 1121, 'dice': 798, 'radius': 11, 'parity': 27, 'lilac': 190, 'cloud': 7, 'cloud45': 118, 'away': 23, 'cloud56': 1, 'tether': 4, 'seat': 1, 'private': 1, 'loss': 2}
+Sweep 63 63 4 10 3 3 0 66.241
+FAIL 61 4 10 1 6271 (Geo(D=988, lo=6, hi=6, lz=10, hz=10, le=59, he=59, la=2, ha=2), 1341, (574, 0, 'arcade'))
+FAIL 61 4 10 2 8350 (Geo(D=1284, lo=6, hi=6, lz=97, hz=97, le=46, he=46, la=2, ha=2), 1553, (733, 0, 'cloud'))
+PASS 61 61 4 10 10 3 9822 111.194 {'boxes': 9822, 'descent': 2170, 'split': 3827, 'dice': 902, 'field': 20, 'fern': 2367, 'lilac': 316, 'parity': 37, 'mix1': 1, 'cloud': 8, 'cloud45': 146, 'tether': 12, 'radius': 5, 'loss': 1, 'peeled': 1, 'away': 7, 'cloud56': 2}
+Sweep 61 61 4 10 1 3 2 111.194
+FAIL 62 4 6 2 1178 (Geo(D=1637, lo=0, hi=0, lz=300, hz=300, le=67, he=67, la=13, ha=13), 1653, (792, 0, 'arcade'))
+PASS 62 62 4 10 10 1 4774 33.541 {'boxes': 4774, 'descent': 1190, 'split': 1793, 'dice': 772, 'fern': 738, 'field': 15, 'parity': 23, 'tether': 4, 'lilac': 173, 'cloud': 49, 'cloud45': 11, 'clip': 1, 'clasp': 1, 'private': 1, 'peeled': 3}
+PASS 62 62 4 10 10 2 7100 70.523 {'boxes': 7100, 'descent': 1721, 'split': 2690, 'fern': 1377, 'field': 30, 'dice': 849, 'lilac': 231, 'radius': 10, 'cloud': 16, 'parity': 25, 'tether': 5, 'cloud45': 129, 'peeled': 1, 'away': 11, 'cloud56': 2, 'private': 1, 'clip': 1, 'loss': 1}
+Sweep 62 62 4 10 2 3 1 70.525
+PASS 60 60 4 10 10 1 4595 20.38 {'boxes': 4595, 'descent': 1069, 'split': 1763, 'dice': 848, 'fern': 680, 'field': 9, 'parity': 30, 'lilac': 136, 'tether': 5, 'cloud': 41, 'cloud45': 9, 'clasp': 1, 'peeled': 4}
+PASS 60 60 4 10 10 2 6490 58.275 {'boxes': 6490, 'descent': 1687, 'split': 2401, 'field': 41, 'fern': 1245, 'lilac': 131, 'dice': 756, 'parity': 46, 'cloud': 92, 'cloud45': 60, 'radius': 11, 'tether': 2, 'discount': 1, 'away': 11, 'cloud56': 3, 'seat': 1, 'private': 2}
+PASS 60 60 4 10 10 3 6131 76.076 {'boxes': 6131, 'descent': 1527, 'split': 2304, 'fern': 1172, 'lilac': 98, 'parity': 53, 'radius': 21, 'field': 19, 'dice': 805, 'cloud': 83, 'cloud45': 33, 'tether': 5, 'away': 9, 'loss': 1, 'seat': 1}
+Sweep 60 60 4 10 3 3 0 76.076

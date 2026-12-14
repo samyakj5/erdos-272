@@ -1,0 +1,21 @@
+PASS 41 0 8 {'checks': 9, 'nominal': 3, 'raw': 2} None 0.002
+PASS 41 0 9 {'checks': 13, 'nominal': 3, 'raw': 4} None 0.004
+PASS 41 0 10 {'checks': 27, 'nominal': 6, 'raw': 8} None 0.009
+PASS 41 0 11 {'checks': 39, 'nominal': 7, 'raw': 13} None 0.015
+PASS 41 0 12 {'checks': 35, 'nominal': 6, 'raw': 12} None 0.015
+PASS 41 0 13 {'checks': 57, 'nominal': 3, 'calls': 3, 'witness': 3, 'raw': 22, 'root': 1} None 0.112
+PASS 41 0 14 {'checks': 67, 'nominal': 5, 'calls': 5, 'witness': 5, 'raw': 23, 'angle': 1} None 0.204
+PASS 41 0 15 {'checks': 97, 'nominal': 5, 'calls': 12, 'witness': 12, 'root': 3, 'raw': 28, 'angle': 1} None 0.477
+part 41 0 16 100 (34, 67, 0, 67) {'checks': 100, 'nominal': 4, 'calls': 17, 'witness': 17, 'raw': 25, 'angle': 2, 'root': 1} 0.83
+PASS 41 0 16 {'checks': 109, 'nominal': 4, 'calls': 17, 'witness': 17, 'raw': 31, 'angle': 2, 'root': 1} None 0.837
+part 41 0 17 100 (0, 34, 140, 174) {'checks': 100, 'calls': 27, 'witness': 27, 'raw': 13, 'root': 6, 'angle': 3} 1.71
+PASS 41 0 17 {'checks': 115, 'calls': 27, 'witness': 27, 'raw': 20, 'root': 7, 'angle': 4} None 1.72
+part 41 0 18 100 (72, 107, 0, 35) {'checks': 100, 'nominal': 1, 'calls': 26, 'witness': 26, 'raw': 16, 'angle': 3, 'root': 3} 1.75
+PASS 41 0 18 {'checks': 121, 'nominal': 1, 'calls': 26, 'witness': 26, 'raw': 23, 'angle': 3, 'root': 8} None 1.757
+part 41 0 19 100 (73, 91, 0, 54) {'checks': 100, 'calls': 32, 'witness': 32, 'raw': 9, 'angle': 5, 'root': 3} 2.48
+PASS 41 0 19 {'checks': 133, 'calls': 32, 'witness': 32, 'raw': 21, 'angle': 8, 'root': 6} None 2.509
+part 41 0 20 100 (74, 146, 0, 73) {'checks': 100, 'calls': 29, 'witness': 29, 'root': 2, 'raw': 16, 'angle': 2} 2.06
+PASS 41 0 20 {'checks': 145, 'calls': 34, 'witness': 34, 'root': 9, 'raw': 22, 'angle': 8} None 2.828
+part 41 0 21 100 (74, 110, 0, 110) {'checks': 100, 'calls': 36, 'witness': 36, 'raw': 9, 'angle': 4} 3.13
+PASS 41 0 21 {'checks': 139, 'calls': 36, 'witness': 36, 'raw': 23, 'angle': 8, 'root': 3} None 3.16
+total 41 0 8 21 0 13.65

@@ -1,0 +1,44 @@
+\paragraph{Averaging at a point of maximum degree.}
+The variant \texttt{helm6} retains the degree \(D\) in the
+last case at threshold seven. In the singleton-intersection
+case take \(x\) of maximum degree among the six-members.
+Use \(2\le D\le6\) if \(h=6\), and
+\(2\le D\le\min(h,f_6)\) otherwise. At this degree put
+\[
+ m_D=\begin{cases}6D-5&h=6,\\ D&h>6.\end{cases}
+\]
+Thus \(U\le m_D\), by counting intersections with a
+six-member when \(h=6\) and using \(x=c\) otherwise.
+For the alternative with a unique outside member, choose
+the point shared by it and one extension. Use \(D=2\),
+which gives \(m_D=7\) as required.
+
+The \(D\) tails of size five at \(x\) are pairwise disjoint.
+The charge after excluding \(x\) is bounded by the table of
+Section~\ref{mid:witness6} on \emph{any} two of them,
+so we may average each score over all \(D(D-1)\) ordered
+pairs of different tails. For each of the three edge scores
+\(w(y,z)\) at \((e,u,v)=(1,5,5)\) and each \(y\ne x\),
+sum the \(5(D-1)\) largest entries with \(z\ne x,y\),
+giving \(R_y\). Let \(M\) be the sum of the \(5D\)
+largest \(R_y\). Indeed each point of the disjoint union
+meets exactly \(5(D-1)\) other points in this sum of
+ordered cross scores. Thus for a table entry of addition
+\(A\) and divisor \(b\) use
+\[
+     \left\lfloor \frac{M/(D(D-1))+A}{b}\right\rfloor.
+\]
+Take the minimum over scores and with the earlier estimates
+on two tails, including the actual witness estimate when
+available. Call this bound \(J_D\).
+
+Use \(F_x+J_D+2m_D\) for the two-list calculation at
+degree \(D\) and
+\(T_6\le\min(16m_D,10m_D+12f_6)\)
+for the triple calculation at that degree. The bound in the
+unique outside case follows from \(16m_D\) alone on the
+present range of boards. Take the lesser of the resulting
+bounds on \(|\mathcal F|-A\) before maximizing over
+\(D\). In the optional pruning of the witness lists one
+can still use the original degree-independent reserve in
+selecting the cutoff.

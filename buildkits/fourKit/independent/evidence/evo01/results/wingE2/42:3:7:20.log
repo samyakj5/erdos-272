@@ -1,0 +1,23 @@
+PASS 42 3 7 {'checks': 7, 'nominal': 3, 'proj': 1} None 0.001
+PASS 42 3 8 {'checks': 13, 'nominal': 3, 'proj': 4} None 0.003
+PASS 42 3 9 {'checks': 25, 'nominal': 6, 'proj': 7} None 0.023
+PASS 42 3 10 {'checks': 51, 'nominal': 7, 'calls': 20, 'witness': 9, 'angle': 2, 'proj': 8} None 0.605
+PASS 42 3 11 {'checks': 65, 'nominal': 6, 'calls': 42, 'witness': 14, 'angle': 4, 'proj': 9} None 1.633
+PASS 42 3 12 {'checks': 53, 'calls': 53, 'witness': 19, 'proj': 5, 'angle': 3} None 2.971
+part 42 3 13 100 (0, 24, 100, 198) {'checks': 100, 'nominal': 1, 'calls': 137, 'witness': 41, 'angle': 5, 'proj': 2} 8.11
+PASS 42 3 13 {'checks': 119, 'nominal': 1, 'calls': 137, 'witness': 41, 'angle': 6, 'proj': 12} None 8.121
+part 42 3 14 100 (27, 52, 80, 105) {'checks': 100, 'calls': 139, 'witness': 40, 'proj': 5, 'angle': 3} 12.46
+PASS 42 3 14 {'checks': 113, 'calls': 151, 'witness': 43, 'proj': 10, 'angle': 4} None 13.401
+part 42 3 15 100 (28, 55, 154, 194) {'checks': 100, 'calls': 165, 'witness': 43, 'angle': 5} 19.29
+PASS 42 3 15 {'checks': 127, 'calls': 189, 'witness': 49, 'angle': 7, 'proj': 8} None 21.746
+part 42 3 16 100 (0, 57, 58, 115) {'checks': 100, 'calls': 161, 'witness': 42, 'proj': 5, 'angle': 2} 37.4
+PASS 42 3 16 {'checks': 119, 'calls': 181, 'witness': 47, 'proj': 9, 'angle': 4} None 42.028
+part 42 3 17 100 (30, 59, 165, 208) {'checks': 100, 'calls': 172, 'witness': 43, 'angle': 5} 54.38
+PASS 42 3 17 {'checks': 135, 'calls': 208, 'witness': 52, 'angle': 7, 'proj': 9} None 63.088
+part 42 3 18 100 (92, 106, 31, 60) {'checks': 100, 'calls': 176, 'witness': 44, 'proj': 4} 58.35
+PASS 42 3 18 {'checks': 139, 'calls': 213, 'witness': 52, 'proj': 8, 'fail0': 2, 'angle': 10} None 137.156
+part 42 3 19 100 (62, 92, 0, 46) {'checks': 100, 'calls': 188, 'witness': 47, 'angle': 2} 96.71
+PASS 42 3 19 {'checks': 159, 'calls': 250, 'witness': 61, 'angle': 11, 'fail0': 3, 'proj': 8} None 186.328
+part 42 3 20 100 (0, 30, 124, 185) {'checks': 100, 'calls': 88, 'witness': 44, 'proj': 5} 29.09
+PASS 42 3 20 {'checks': 179, 'calls': 141, 'witness': 69, 'proj': 10, 'fail0': 2, 'angle': 11} None 92.041
+total 42 3 7 20 0 569.144

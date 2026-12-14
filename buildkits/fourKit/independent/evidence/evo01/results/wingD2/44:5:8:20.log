@@ -1,0 +1,18 @@
+PASS 44 5 8 {'checks': 3, 'nominal': 1, 'proj': 1} None 0.005
+PASS 44 5 9 {'checks': 5, 'nominal': 1, 'proj': 2} None 0.006
+PASS 44 5 10 {'checks': 15, 'nominal': 3, 'angle': 1, 'proj': 3, 'calls': 3, 'witness': 1} None 0.148
+PASS 44 5 11 {'checks': 29, 'nominal': 3, 'calls': 13, 'witness': 6, 'angle': 3, 'proj': 3} None 0.432
+PASS 44 5 12 {'checks': 55, 'angle': 6, 'calls': 41, 'witness': 16, 'proj': 6} None 1.39
+PASS 44 5 13 {'checks': 47, 'calls': 82, 'witness': 19, 'angle': 3, 'proj': 2} None 3.494
+PASS 44 5 14 {'checks': 81, 'calls': 141, 'witness': 29, 'angle': 7, 'proj': 5} None 6.972
+PASS 44 5 15 {'checks': 79, 'calls': 184, 'witness': 34, 'angle': 3, 'proj': 3} None 12.891
+PASS 44 5 16 {'checks': 69, 'calls': 167, 'witness': 29, 'proj': 2, 'angle': 4} None 15.591
+PASS 44 5 17 {'checks': 91, 'calls': 240, 'witness': 40, 'angle': 5, 'proj': 1} None 29.436
+part 44 5 18 100 (0, 23, 47, 93) {'checks': 100, 'calls': 267, 'witness': 45, 'proj': 3, 'angle': 1} 32.15
+PASS 44 5 18 {'checks': 119, 'calls': 295, 'witness': 49, 'proj': 6, 'angle': 5, 'fail0': 1} None 38.179
+part 44 5 19 100 (24, 35, 132, 166) {'checks': 100, 'calls': 288, 'witness': 48} 36.05
+PASS 44 5 19 {'checks': 165, 'calls': 421, 'witness': 68, 'proj': 9, 'fail0': 4, 'angle': 6} None 64.194
+part 44 5 20 100 (72, 95, 24, 47) {'checks': 100, 'calls': 129, 'witness': 43, 'proj': 5} 12.77
+part 44 5 20 200 (3, 3, 0, 2) {'checks': 200, 'calls': 189, 'witness': 60, 'proj': 21, 'fail0': 4, 'angle': 18} 35.53
+PASS 44 5 20 {'checks': 227, 'calls': 189, 'witness': 60, 'proj': 34, 'fail0': 4, 'angle': 20} None 35.547
+total 44 5 8 20 0 208.282

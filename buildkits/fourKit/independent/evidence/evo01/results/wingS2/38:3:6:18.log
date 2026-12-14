@@ -1,0 +1,21 @@
+PASS 38 3 6 {'checks': 7, 'nominal': 2, 'proj': 2} None 0.001
+PASS 38 3 7 {'checks': 21, 'nominal': 5, 'calls': 6, 'witness': 2, 'proj': 4} None 0.085
+PASS 38 3 8 {'checks': 41, 'nominal': 6, 'calls': 20, 'witness': 9, 'angle': 1, 'proj': 5} None 0.365
+PASS 38 3 9 {'checks': 61, 'nominal': 7, 'calls': 50, 'witness': 15, 'proj': 7, 'angle': 2} None 1.073
+PASS 38 3 10 {'checks': 71, 'calls': 82, 'witness': 28, 'angle': 2, 'proj': 6} None 2.952
+PASS 38 3 11 {'checks': 75, 'calls': 108, 'witness': 30, 'proj': 6, 'angle': 2} None 4.859
+part 38 3 12 100 (25, 49, 137, 173) {'checks': 100, 'nominal': 1, 'calls': 165, 'witness': 44, 'angle': 3} 7.78
+PASS 38 3 12 {'checks': 127, 'nominal': 1, 'calls': 189, 'witness': 50, 'angle': 5, 'proj': 8} None 9.151
+part 38 3 13 100 (53, 65, 0, 26) {'checks': 100, 'calls': 172, 'witness': 45, 'proj': 4} 10.51
+PASS 38 3 13 {'checks': 121, 'calls': 192, 'witness': 50, 'proj': 8, 'angle': 3} None 12.112
+part 38 3 14 100 (28, 54, 151, 190) {'checks': 100, 'calls': 181, 'witness': 46, 'angle': 2} 15.03
+PASS 38 3 14 {'checks': 135, 'calls': 221, 'witness': 56, 'angle': 5, 'proj': 7} None 17.924
+part 38 3 15 100 (71, 84, 29, 56) {'checks': 100, 'calls': 176, 'witness': 43, 'proj': 4, 'fail0': 1, 'angle': 1} 19.05
+PASS 38 3 15 {'checks': 131, 'calls': 216, 'witness': 52, 'proj': 7, 'fail0': 2, 'angle': 7} None 26.003
+part 38 3 16 100 (58, 72, 0, 21) {'checks': 100, 'calls': 196, 'witness': 47, 'fail0': 2, 'angle': 2} 25.27
+PASS 38 3 16 {'checks': 145, 'calls': 240, 'witness': 58, 'fail0': 2, 'angle': 8, 'proj': 7} None 28.112
+part 38 3 17 100 (74, 87, 30, 58) {'checks': 100, 'calls': 180, 'witness': 44, 'proj': 3, 'fail0': 1, 'angle': 1} 20.42
+PASS 38 3 17 {'checks': 137, 'calls': 220, 'witness': 53, 'proj': 6, 'fail0': 2, 'angle': 10} None 28.26
+part 38 3 18 100 (30, 58, 162, 204) {'checks': 100, 'calls': 92, 'witness': 46, 'angle': 2} 10.61
+PASS 38 3 18 {'checks': 139, 'calls': 112, 'witness': 56, 'angle': 8, 'proj': 6} None 12.068
+total 38 3 6 18 0 142.968

@@ -1,0 +1,78 @@
+\paragraph{The interval $16\le h<h_{\min}$ on boards $210$ to $299$.}
+Here $h_{\min}$ is the lower endpoint of the second descent.
+For $4\le k\le h$ put $a=\min(k,13)$ and $r=T_1(a)$.
+The case $a=13$ pools all $k\ge13$ and needs no witness.
+Every member of size below $a$ contains the two distinguished
+points. By Lemma~\ref{lem:pairs-fixed} at most $n-2$ rooted
+crooked members are below this threshold. Take the higher rate
+$q$ of Section~\ref{lg:local} at $K=h$. For either choice
+$v\in\{q,b_2-2\}$ we have $r<v\le q$. Indeed
+$r\le B(13,12)=\max\{\varphi(12),S(12)\}\le\binom{12}2$,
+whereas $103\le b_2-2\le148$ and $q\ge170$.
+Take $\rho_v$ from Lemma~\ref{lg:tariff} by limiting the
+members of length $i<a$ to the intervals containing both points.
+More explicitly, for each possible gap $g=1,\ldots,n-1$ their cap
+at step $d$ is zero unless $d\mid g$, in which case it is
+$\min((i-g/d)_+,a_i(b_d))$. Sum at that gap and take the
+minimum of the sums. Use the primes through $31$.
+
+For an upper bound $D$ on $D_1$ take $W$ at core length $h-1$
+using the multiplicity convention of Section~\ref{lg:local}.
+Use the two separate eligibility counts after \eqref{lg:rect}
+when a repetition is possible, limiting each by
+\eqref{lg:separator} on the full board whenever applicable.
+No joint test between different steps is needed.
+Let $E$ be the avoiding correction at rate $q$, including the
+one-label term with this $W$. We have
+$qU\le \sum_{X\in\mathcal F,\,c\notin X}v(X)+E$.
+Each rooted crooked member
+of size at least $a$ supplies at least $r$ unspanned triples,
+so for the combined count
+\[
+ qU+rR\le \sum_{X\in\mathcal F}v(X)+E+r(n-2).
+\]
+Put $L=L_*+1$ using the greater of $n$ and the floor version
+of \eqref{lg:boost} at $u=120$, $C=0$. Discard the case if
+the ordinary-only upper bound on the sum of unspanned triples
+plus $E$ is below $qL$, using $\binom n3$ when $m_0(n)-D<2$.
+Otherwise \eqref{lg:lines}, after dropping $(v-r)C$, gives
+\[
+ D_1\le
+ \left\lfloor\frac{\mathcal B+E-(q-v)L-r(R_0-n+2)-\rho_v}{v}\right\rfloor
+ -J-1 .
+\]
+Here $\mathcal B$ uses the smaller of the prime-only bound and
+the bound with $H(w)$ in Lemma~\ref{lg:coverage-bound}.
+
+If $a<13$, then $a=k<h$. A smallest member avoiding the
+second distinguished point has size $k$ and contains $c$.
+Apply \eqref{lg:one-witness-bound} and its weight-two version.
+The latter counts $2U-U_1$, where $U_1\le W$ counts the
+one-label members among the avoiders. The divisor-closed sets
+in \eqref{lg:fee} depend on $g$ alone. For fixed $g$ and such
+a set, the fee is nondecreasing in $n$ since each $z_j$ is
+nondecreasing and so is $\nu_j a-F_j(a)$ when $\nu_j>0$.
+Thus it suffices to check the maximum on $299$ positions.
+The enumeration in \texttt{fee.py} gives $\max_g J_2(g)=7$
+there. With $k-1$ hits and at most $k-1$ partners at each,
+the two bounds therefore give
+\[
+ G=(k-1)^2(n-k-1),\qquad
+ U\le H=\min\left(G,\left\lfloor
+       \frac{G+7(k-1)^2+W}{2}\right\rfloor\right).
+\]
+Discard if $H<L$. Since $V_d\ge0$, we have
+$v\sum_{d\ge2}D_d\ge\rho_v$. Thus \eqref{lg:required} gives
+also $D_1\le H-J-1-\lceil\rho_v/v\rceil$. In each test start
+at $D=m_0(n)$ and update to the least upper bound. The program
+\texttt{short.py} checks strict decrease until exclusion.
+The last column counts iterations, including terminal comparisons.
+\[
+\begin{array}{c|c|r|r|r}
+ n&h&\#(n,h)&\#(n,h,a)&\text{iterations}\\ \hline
+210\text{--}219&16\text{--}21&60&600&2255\\
+220\text{--}226&16\text{--}20&35&350&1394\\
+227\text{--}247&16\text{--}19&84&840&3550\\
+248\text{--}299&16\text{--}18&156&1560&7721
+\end{array}
+\]

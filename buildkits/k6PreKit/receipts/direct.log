@@ -1,0 +1,19 @@
+length 1 visited 1 minCrooked 21 split 0 rank 0 copies 0
+length 2 visited 52 minCrooked 21 split 0 rank 0 copies 0
+length 3 visited 1326 minCrooked 21 split 0 rank 0 copies 0
+length 4 visited 22100 minCrooked 21 split 0 rank 0 copies 0
+length 5 visited 270725 minCrooked 21 split 0 rank 0 copies 0
+length 6 visited 2598960 minCrooked 6 split 7468 rank 0 copies 120517
+length 7 visited 881 minCrooked 11 split 18 rank 873 copies 15765
+length 8 visited 79 minCrooked 14 split 0 rank 72 copies 1730
+length 9 visited 16 minCrooked 19 split 0 rank 10 copies 260
+length 10 visited 5 minCrooked 21 split 0 rank 0 copies 0
+length 11 visited 5 minCrooked 21 split 0 rank 0 copies 0
+input 8423
+length 6 visits 2598960 min 6 split 7468 alt 411 364
+length 7 visits 881 min 11 split 18 alt 25 24
+length 8 visits 79 min 14 split 0 alt 0 8
+length 9 visits 16 min 19 split 0 alt 0 0
+length 10 visits 5 min 21 split 0 alt 0 0
+length 11 visits 5 min 21 split 0 alt 0 0
+PASS direct least-progressions list and small-board exception coverage

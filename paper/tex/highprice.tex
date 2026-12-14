@@ -1,0 +1,114 @@
+\paragraph{Rates for the higher first minima.}
+Here are the rates used by the descent \texttt{below}, the contact
+calculation \texttt{pressure} and the calculation \texttt{short}.
+They apply to a subfamily of crooked members of sizes
+$K\le m\le700$. Each rate $q$ is in units of unspanned
+triples, before the allowances below.
+\[
+\begin{array}{c|rrrrrrrrr}
+ K&16&17&18&19&20&21&22&23&24\\ \hline
+ q&170&196&204&249&265&315&337&378&406\\[2pt]
+ K&25&26&27&28&29&30&31&32&33\\ \hline
+ q&466&490&498&510&570&603&660&690&789\\[2pt]
+ K&34&35&36&37&38&39&40&&\\ \hline
+ q&789&879&927&984&1029&1113&1131&&
+\end{array}
+\]
+Use $b=\binom{K-1}2-\lfloor(K-1)/2\rfloor$ at one label,
+paying $q-b$ per such member and the integral correction for
+$b$ above. At two labels put $l=K-2$. All these rates satisfy
+$q\le 2\binom l2-2$. For $K\ge18$ take as minimum nonintegral
+charge the lesser of $\binom l2$ and the individual estimates
+for all $L\ge l$ with $2S(L)<q$ and $L+2\le700$. The test gives
+at least $q/2$. For $K=16,17$ with one nonintegral label, its
+charge is at least
+\[
+ \binom L2-\lfloor L/2\rfloor+(L-1)/2\ge\binom l2-1/2.
+\]
+Indeed a progression containing the single nonintegral label
+and two integers must have that label as its midpoint. A longer
+progression would have two consecutive integral terms and
+therefore integral step. Thus at most $\lfloor L/2\rfloor$
+core pairs are lost, and the integral label allows at most
+one joint completion. With two nonintegral labels the
+bound $2\binom L2-2\lfloor L/2\rfloor-4+L-3$ is increasing
+and gives $175,204$ at the respective minima $l=14,15$.
+Thus in all cases use just the integral allowances for the
+individual half charges above. The allowance on a common
+residue includes the mixed allowance by taking their maximum.
+To verify the table use \texttt{high/prices.py}. In particular
+\texttt{tworoot.py} tests the nonintegral minimum at $K\ge18$
+over all the lengths specified above. For the two-label tables
+the code measures each individual estimate in units of $1/840$
+and the shortfall in units of $1/1680$. Thus for two integral
+labels a lower estimate of $p/840$ at one label incurs a
+shortfall of $(840q-2p)_+$ units there. In the mixed case
+with estimates $p/840$ and $p'/840$ the single shortfall is
+$2(840q-p-p')_+$ units. Take suffix maxima in the gap and
+round the total allowance up after summing.
+
+For $f\ge3$ start with $B(m,L)$ for $K\le m\le700$,
+$2\le L\le m-3$. If $8\le L\le23$, $f\le8$ and
+$B(m,L)<550$, take also the first individual estimate above.
+These tests give the rates except at
+\[
+ (K,m,L)=(16,16,13),(16,16,11),(16,16,10),
+          (17,17,14),(17,17,11).
+\]
+For these entries split off the $r$ labels on
+$\tfrac12\mathbb Z$, for each $0\le r\le f$. Use the
+individual minimum over denominators at least three for
+the remaining $f-r$ labels. Least progressions through
+half-integral coordinates stay on the same half-grid, so for its
+labels we can use the individual rule with $r$ in place of $f$.
+Retain the candidates $t/v$ of denominator $v=1,2$ in the ranges
+of the individual rule, requiring also $t\ge v-r(L-1)$ after
+reflection. Include each candidate and its reflection, counting
+a fixed point of reflection only once. Indeed the step after
+scaling by $v$ is at most $L-1$, and all terms before reaching
+the core are labels on this half-grid. All labels on the half-grid
+outside the candidate list earn the full $\binom L2$ each.
+
+Enumerate the subset $Y'$ of this list actually present, of
+size at most $r$. Charge the $r-|Y'|$ unlisted half-grid labels
+at the full rate $\binom L2$ each and the $f-r$ other labels
+at their individual minimum. Count all the unspanned triples
+certified by the $H_T$ test using $r$ in place of $f$, with
+one term of $Y'$ and two core terms, or with two terms of $Y'$
+and one core term. In the former test any required position missing from
+$Y'$ is also impossible. Indeed its least progression through
+the same core pair lies in the tested progression, making the
+required position a candidate too. Apply this rejection in the
+two-label test only when $|Y'|=r$. Count each rejected triple
+once. These triples lie entirely on the half-grid and involve
+no label outside $Y'$, so they are disjoint from the triples
+charged to the remaining labels. To shorten the enumeration,
+omit a branch if the sum of individual estimates, using the
+cheapest remaining estimates to complete a partial choice,
+already exceeds $q-1$. This suffices because the number of
+unspanned triples is integral. In units of $1/840$, the five
+tests in \texttt{strong.py} check that the lower bound on the
+sum before rounding exceeds $840(q-1)$. The same refinement
+applies to the fixed-pair rates $100,120,150$ at thresholds
+$13,14,15$ respectively.
+
+\paragraph{Multiplicity convention for these rates.}
+Several of the computations use a slightly weaker form of
+\eqref{lg:extras}. At minimum core length $L$ and $b_d\ge L$ put
+$v'=\lfloor(b_d-2)/(L-2)\rfloor$ and $a'=\min(2,v')$.
+Then $v'\ge v$. Indeed $v'\ge1$ when $b_d\ge L$, and for
+$v\ge2$ we have $b_d-2\ge v(L-1)-2\ge v(L-2)$.
+Both $v$ and $v'$ reach two precisely when $b_d\ge2L-2$,
+so the retained multiplicity $a'$ is unchanged.
+For $d=1$ retain $C(j)$. For $d\ge2$ pay
+\[
+ \max\{3a',\ C(j)+\max(2a',(d-1)a')\}+d(v'-a').
+\]
+For $d\ge3$ this covers $3v$ and the common-residue alternative
+in \eqref{lg:extras}, since the count on several other residues
+is at most $(d-1)v'$. For $d=2$ there is no triangle or choice
+of several other residues, and the payment covers $C(j)+2v'$.
+The first eligibility requirement may be lowered to $L-1$ at
+step one and $(L-4)d+2$ otherwise. When $a'=2$, add the
+eligibility count for $(2L-6)d+2$ unseen partners to the first
+count. A weaker option is to pay twice the first count.

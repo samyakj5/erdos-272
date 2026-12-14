@@ -1,0 +1,2 @@
+PASS 65 65 4 10 10 2 6010 25.495 {'boxes': 6010, 'descent': 1575, 'split': 2218, 'lilac': 184, 'fern': 1088, 'dice': 804, 'field': 27, 'parity': 32, 'cloud': 7, 'cloud45': 24, 'cloud56': 25, 'tether': 5, 'radius': 5, 'away': 14, 'clip': 1, 'discount': 1}
+Sweep 65 65 4 10 1 1 0 25.496

@@ -1,0 +1,7 @@
+Joint(N=265, M=265, K=13, U=13, H=13, V=13, through=False, branch=1) 4485 None 5.46
+Joint(N=265, M=265, K=13, U=13, H=14, V=15, through=False, branch=1) 1632 None 6.79
+Joint(N=265, M=265, K=13, U=13, H=13, V=15, through=False, branch=2) 1667 None 7.77
+Joint(N=265, M=265, K=14, U=14, H=14, V=14, through=False, branch=1) 1373 None 8.75
+Joint(N=265, M=265, K=14, U=14, H=15, V=15, through=False, branch=1) 7 None 8.77
+Joint(N=265, M=265, K=14, U=14, H=14, V=15, through=False, branch=2) 6 None 8.95
+Trial 265 265 9170 0 failures 8.95

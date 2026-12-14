@@ -1,0 +1,6 @@
+part 43 6 19 100 (13, 13, 3, 5) {'checks': 100, 'calls': 196, 'witness': 48, 'fail0': 1} 15.09
+part 43 6 19 200 (11, 11, 0, 1) {'checks': 200, 'calls': 396, 'witness': 98, 'fail0': 1} 17.1
+part 43 6 19 300 (0, 0, 12, 12) {'checks': 300, 'calls': 600, 'witness': 149, 'fail0': 1} 19.2
+part 43 6 19 400 (4, 4, 2, 2) {'checks': 400, 'calls': 796, 'witness': 198, 'fail0': 1} 21.16
+PASS 43 6 19 {'checks': 437, 'calls': 868, 'witness': 216, 'fail0': 1, 'proj': 3} None 21.45
+total 43 6 19 19 0 21.45

@@ -1,0 +1,23 @@
+PASS 37 0 5 {'checks': 7, 'nominal': 3, 'raw': 1} None 0.001
+PASS 37 0 6 {'checks': 11, 'nominal': 3, 'raw': 3} None 0.002
+PASS 37 0 7 {'checks': 19, 'nominal': 4, 'raw': 6} None 0.005
+PASS 37 0 8 {'checks': 23, 'nominal': 6, 'raw': 6} None 0.005
+PASS 37 0 9 {'checks': 31, 'nominal': 4, 'raw': 12} None 0.011
+PASS 37 0 10 {'checks': 47, 'nominal': 6, 'calls': 1, 'witness': 1, 'raw': 17} None 0.041
+PASS 37 0 11 {'checks': 53, 'nominal': 5, 'calls': 5, 'witness': 5, 'raw': 17} None 0.155
+PASS 37 0 12 {'checks': 77, 'nominal': 4, 'calls': 8, 'witness': 8, 'raw': 27} None 0.317
+part 37 0 13 100 (65, 97, 0, 64) {'checks': 100, 'nominal': 4, 'calls': 21, 'witness': 21, 'raw': 22, 'angle': 2} 0.98
+PASS 37 0 13 {'checks': 119, 'nominal': 4, 'calls': 21, 'witness': 21, 'raw': 33, 'angle': 2} None 0.987
+part 37 0 14 100 (34, 67, 102, 135) {'checks': 100, 'nominal': 1, 'calls': 25, 'witness': 25, 'raw': 19, 'angle': 3} 1.23
+PASS 37 0 14 {'checks': 111, 'nominal': 1, 'calls': 25, 'witness': 25, 'raw': 27, 'angle': 3} None 1.235
+part 37 0 15 100 (70, 104, 105, 139) {'checks': 100, 'calls': 30, 'witness': 30, 'raw': 17, 'angle': 1} 1.87
+PASS 37 0 15 {'checks': 135, 'calls': 35, 'witness': 35, 'raw': 29, 'angle': 4} None 2.502
+part 37 0 16 100 (36, 71, 198, 250) {'checks': 100, 'calls': 31, 'witness': 31, 'raw': 11, 'angle': 6} 2.51
+PASS 37 0 16 {'checks': 123, 'calls': 31, 'witness': 31, 'raw': 24, 'angle': 7} None 2.525
+part 37 0 17 100 (128, 145, 92, 109) {'checks': 100, 'calls': 33, 'witness': 33, 'raw': 13, 'angle': 1} 2.7
+PASS 37 0 17 {'checks': 145, 'calls': 40, 'witness': 40, 'raw': 26, 'angle': 7} None 3.844
+part 37 0 18 100 (111, 120, 28, 55) {'checks': 100, 'calls': 36, 'witness': 36, 'raw': 10, 'angle': 2} 3.66
+PASS 37 0 18 {'checks': 139, 'calls': 38, 'witness': 38, 'raw': 26, 'angle': 6} None 4.077
+part 37 0 19 100 (0, 36, 259, 295) {'checks': 100, 'calls': 40, 'witness': 40, 'raw': 6, 'angle': 2} 3.45
+PASS 37 0 19 {'checks': 169, 'calls': 48, 'witness': 48, 'raw': 27, 'angle': 10} None 4.819
+total 37 0 5 19 0 20.529

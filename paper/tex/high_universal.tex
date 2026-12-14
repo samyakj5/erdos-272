@@ -1,0 +1,588 @@
+\subsection{The high thresholds on boards of size 70 through 149}
+\label{lg:universal-high}
+
+We specify the two preliminary descents and the common line test
+in the first three rows of the table in Section~\ref{lg:high-method}.
+This part treats $h\geq11$, with $k\geq7$ when $n<120$ and
+$k\geq4$ otherwise.  The cases $k=4,5,6$ below $120$ require
+the placement calculations of Sections~\ref{lg:attic-lanes}
+and~\ref{lg:long79}.  Take $\mathcal P$ to be all primes
+through $31$, and put $H_n=1+\lfloor n/2\rfloor$.
+At an upper bound $D$ on $D_1$ use $A_-=m_0(n)-D$ as a
+lower bound on $A$.  For the budget $\mathcal B$ use the
+part of \eqref{lg:capacity} preceding $\sum V_d$, maximized over
+the widths under consideration and bounded also by $\binom n3-K$.
+Here $K$ is the prime-grid correction in Lemma~\ref{lg:coverage-bound}.
+The descents may omit the $7B_*/40$ refinement.  At $A_-=0$
+the estimate $\binom n3-K$ alone suffices.
+
+\paragraph{Scaled lower bounds.}
+For these descents and line tests take $L_*$ to be the largest
+of $n-1$ and the integers
+\[
+ n+\lfloor N/4\rfloor-1+
+ \left\lfloor\frac{(u-100)\binom{N-h}2-E(u)}u\right\rfloor,
+ \qquad u\in\{115,118,120,122,125,128,130\}.
+\]
+This follows from \eqref{lg:boost}.  In \eqref{eq:pairs-budget}
+take $m=h$, so every blocker is at most $\lfloor N/(h-1)\rfloor
+\leq14$.  Use the two choices of the alignment flag, and the
+unrestricted through bound or the reach-one bound accordingly.
+For $w=\lfloor N/d\rfloor$ use $u f(h,w+1)$ on blocked steps.
+On an unblocked step with positive flag and $w\geq h$, include
+the possibility of an aligned avoider by taking the smaller
+of the reach-one bound plus $u f(h,w)$ and the following bound.
+Retain also the reach-one bound alone for the empty choice.
+
+In \eqref{eq:pairs-window} set $g=i$ and require
+$j-\alpha+1,\beta-i+1\geq h$, $\beta\leq w$.  If
+$p=(h-(j-i+1))_+$ then exactly $\binom{p+1}2$ cells have length
+below $h$.  Indeed a cell $[i-x,j+y]$ is short precisely for
+$x+y<p$, and both available side lengths suffice.  Each such
+absent cell can still pay for one missing-pair injection.  Thus
+deduct $(u-100)\binom{p+1}2$ from the displayed window estimate.
+In finding $Z_y$ the condition $x+y\leq w$ can be relaxed to
+$x+y\leq w'$ with $w'$ the least entry at least $w$ in
+\[
+ 16,\ 24,\ 32,\ 40,\ 50,\ 60,\ 67,\ 74,\ 125,\ 135,\ 148 .
+\]
+This is the tabulation in \texttt{boost.go}.
+
+\paragraph{Additional local rates.}
+We give the conventions for two uses of Section~\ref{lg:local}.
+The preliminary test uses threshold $12$ and rate $78$.
+The line test at threshold $h$ uses
+\[
+\begin{array}{c|rrrrrrr|c}
+ h&11&12&13&14&15&16&17&18\leq h\leq60\\ \hline
+ q&80&99&120&120&150&170&196&
+ \min\{T_3(h),2\binom{h-2}2-2\}.
+\end{array}
+\]
+For $11,12,13$ in the line test use the single-threshold
+corrections of Section~\ref{lg:local}, including its exceptional
+shapes.  For the other entries, and for the preliminary test,
+write $l$ for the threshold minus two and $\eta$ for the rate
+on one-label members before the gap correction.  Take
+$\eta=\binom{l+1}2$ except in the preliminary test, where
+$\eta=\binom{11}2-5=50$.  Charge $q-\eta$ per one-label member,
+plus the following common correction $G$.
+
+Use the one-label sum in Section~\ref{lg:local} with core
+length $l+1$ and rate $\eta$ for integral labels.  For two
+labels use its individual half charges at gaps $1,\ldots,l-2$,
+minimizing over actual core lengths $L\geq l$ with $2S(L)<q$.
+Let $I_a$ be the resulting lower charge on an integral label at
+gap $a$ when both are integral, and $I'_a$ the corresponding
+charge when just one is integral.  Include $\binom l2$ as a
+candidate in each minimum.  In the latter case the nonintegral
+one earns at least
+\[
+ \binom L2-\lfloor L/2\rfloor+(L-1)/2\ \geq\ \binom l2-1/2
+\]
+by the midpoint bound and at most one joint completion.  Use
+suffix maxima starting at $a$ of the respective lists
+\[
+ B_a=\left(q-I'_a-\binom l2+1/2\right)_+,\qquad
+ H_a=\max\{B_a,q/2-I_a\}.
+\]
+The far gaps have no loss since $q\leq2\binom l2-2$.
+Write $\mathcal L_d$ for the cumulative sum for integral
+charges in Section~\ref{lg:local} with $L_0=l$, using the first
+two bounds there, the first alone if $A_-=0$.  At $d=1$ use
+$\mathcal L_d(H)$.  For $d\geq2$, $b_d\geq l$, add
+\[
+ \max\left\{
+  \mathcal L_d(H)+\max\left(\mathcal L_d(B),
+    (d-1)\left\lfloor\frac{b_d-3}{l-3}\right\rfloor B_1\right),
+  \ 3\mathbf1_{d\geq3}\mathcal L_d(B)\right\}.
+\]
+This is the common-residue or triangle estimate for mixed
+members.  The fractional prices may be accumulated in units
+of $1/1680$, rounding up once at the end.
+
+For the preliminary test the nonintegral losses are already
+covered since
+\[
+ A_2(L)=2\binom L2-2\lfloor L/2\rfloor-4+L-3
+\]
+is at least $78$ at $L=10$.  For the remaining rates in this
+calculation, at each even $d$ with $b_d\geq l$ add, with
+$B'=b_{d/2}$,
+\[
+ \mathbf1_{dl<n}\left(B'+
+       \sum_{i=1}^{\lfloor(l+1)/2\rfloor}(B'-2(2i-1))_+\right)
+       +(q-A_2(l))_+B'.
+\]
+For a single nonintegral label a loss requires $L=l+1$ and
+an internal midpoint.  To have $i$ midpoint pairs requires
+$2i-1$ spaces on each side on the half-step grid.  At a
+repeated midpoint the two cores can share only the bracketing
+terms, so the extra occurrence costs at most one.  For two
+nonintegral labels a loss requires $L=l$ and two internal
+midpoints, since $A_2(l+1),A_2(l)+\lfloor l/2\rfloor\geq q$.
+At a fixed midpoint their cores overlap in at most three terms.
+Each extends by at least two terms on one side of the
+bracketing pair, so at most two members use it.  Each uses
+two midpoints and the contributing members lie on a common
+half-step residue by intersection.  Thus $B'$ members suffice.
+
+\paragraph{The finite half-grid test.}
+At three or more labels the rate for $h\geq18$ follows from
+$T_3(h)$.  For $h=11,12,13$ in the line test apply the
+exceptional shapes and the larger-size comparisons of
+Section~\ref{lg:local}.  For the preliminary test at rate $78$
+and the line tests with $14\le h\le17$, use $B(m,L)$ and
+the first rule in Section~\ref{lg:local}.  In these latter
+tests the two bounds suffice at sizes strictly above the
+threshold.  Here is the remaining test in \texttt{strong.py} and
+\texttt{nextcheck.py}.  Normalize the core to $1,\ldots,L$.
+For $f=m-L$ labels let $r$ of them lie in $\tfrac12\mathbb Z$.
+Use the first-rule minimum for reduced denominators $3$ through
+$f+1$, or the full $\binom L2$ outside the search range, on the
+$f-r$ other labels.  A least progression through three half-grid
+terms stays on that grid, so the first rule on it uses $r$
+rather than $f$ as label allowance.
+
+List coordinates $t/v$ for $v=1,2$ in lowest terms together
+with their reflections, imposing
+\[
+ v-r(L-1)\leq t\leq v(L+1)/2,\qquad
+ t<0\ \ (v=1),\qquad t\geq v-(L-1)^2\ \ (v=2).
+\]
+A half-grid label outside this list earns $\binom L2$.
+Indeed a progression through two core terms and the label
+has step at most $L-1$ in these scaled coordinates by
+coprimality, and reaches the core after at most $r$ exterior
+terms.  For $v=1$ adjacent extensions are forbidden.
+For each $0\leq j\leq r$ choose $j$ distinct listed positions
+$Y'$ and allow $r-j$ omitted positions earning the full price.
+For every triple with one term in $Y'$ and two core terms count
+one if its least progression is impossible or needs a noncore
+term outside $Y'$.  Such a required term could not be an omitted
+position, since it would lie on a progression with those same
+two core terms.  Also count impossible triples with two terms
+in $Y'$ and one core term, testing for absent positions here
+only when $j=r$.  Add the fixed charges of the remaining labels.
+The triples counted exactly are disjoint from those used by
+the fixed charges.  A partial choice can stop when the sum of
+the fixed charges, the first-rule charges already chosen, and
+the cheapest remaining charges needed to finish exceeds $q-1$.
+At a leaf the lower bound must likewise exceed $q-1$ by
+integrality. In \texttt{strong.py} the pruning threshold starts
+at $q$ and decreases to the smallest bound seen if this is
+smaller. A branch whose bound already reaches this threshold
+cannot decrease the minimum. For rate $78$ the two remaining $(L,f)$ are
+$(9,3),(8,4)$, with $14$ and $1\,037$ completed choices in
+the recorded search. For the fixed-pair descent on the larger
+boards at threshold $13$ and rate $100$, the remaining $(L,f)$
+are $(10,3),(9,4),(8,5)$, with $4$, $716$ and $23\,216$ completed
+choices respectively. The same test gives $120,150,170,196$ at thresholds
+$14,15,16,17$.
+
+\paragraph{The preliminary descents.}
+In each descent start with $D=m_0(n)$ and demand strict decrease
+at every update until the new bound is negative or the case
+is rejected.  First suppose $k\geq12$.  All members of size
+below $12$ have two points in common and at most $n-2$ of
+them are crooked.  Ignore their triples, and write
+$J'=Y-M-(n-2)$.  At $s=q=78$ evaluate a lower bound $\rho_s$
+for the nonordinary sum in Section~\ref{lg:high-method}.
+Minimize over the gap $1\leq g\leq N$ of the common points.
+For $i<12$ at step $d$ the interval count at width $w$ is
+at most $\min\{a_i(w),(i-g/d)_+\}$ if $d\mid g$, and zero
+otherwise.  This follows by requiring both points among the
+$i$ successive terms.  Use these caps in Lemma~\ref{lg:tariff}
+and leave longer intervals unrestricted.  Let $W$ bound the
+one-label members of size at least $12$ as below.  The update is
+\[
+ D\ \longleftarrow\
+ \left\lfloor\frac{\mathcal B+G+28W-\rho_{78}}{78}\right\rfloor
+ -J'-1 .
+\]
+Indeed there are at least $J'+1+\sum_d D_d$ priced members.
+This is the test in \texttt{prelim79}, \texttt{prelim119}
+and \texttt{pre149}.
+
+For the use of this descent in Section~\ref{lg:high-method}
+on $150\le n\le299$, take the stated threshold $K$ in place
+of $12$. At $K=12,13,14,15$ the corresponding pairs $(q,\eta)$
+are $(78,50),(100,60),(120,72),(150,84)$. For one nonintegral
+label $\eta=\binom{K-1}2-\lfloor(K-1)/2\rfloor$ allows all
+midpoint pairs. For two nonintegral labels $A_2(K-2)\ge q$
+in each case. The mixed payments remain in $G$, so no separate
+half-step payment is needed. The coefficient of $W$ is $q-\eta$.
+In particular on $245\le n\le299$, the test at
+$K=15$ uses $66W$ and $q=150\ge b_2-2$, independently of $h$.
+In the subsequent geometric comparisons at smaller rates one
+must retain the subtraction $\binom{(w-q)_+}3$ in
+\eqref{lg:tariff-formula} when $q<b_2-2$.
+
+For $120\leq n\leq149$ and $31\leq h\leq H_n$, set
+\[
+ q=\min\{T_2(h),\binom{h-1}2-\lfloor(h-1)/2\rfloor\},
+ \qquad s_0=b_2-2 .
+\]
+Here $q\geq s_0$.  Let $E$ be the one-label gap sum of
+Section~\ref{lg:local} at this rate, using the same sum also
+for $h>62$.  Reject if the ordinary-only upper bound of
+Section~\ref{lg:high-method} at $A_-$, plus $E$, is less than
+$q(L_*+1)$.  For $A_-<2$ one may use $\binom n3$ as this
+upper bound.  Otherwise put $Z=\mathcal B+E$ and update
+\[
+ D\ \longleftarrow\
+ \min\left\{\left\lfloor Z/q\right\rfloor,
+ \left\lfloor\frac{Z-(q-s_0)(L_*+1)}{s_0}\right\rfloor
+ \right\}-J-1 .
+\]
+This follows from \eqref{lg:lines} at $r=0$, using
+nonnegativity of all nonordinary terms.  The recorded
+calculations pass all $80$ second-minimum tests and all
+$1\,140$ first-minimum tests.
+
+\paragraph{Witness records for the line test.}
+For a remaining $k$ use every minimum member size $2\leq a\leq k$.
+A record specifies $\ell$, a bound $b$ on the rooted crooked
+members below $\ell$, and a bound $b_1$ on those among them
+in $R_1$.  By default $b_1=b$.  It may also specify $z_0,z_1$,
+upper bounds for the numbers of regular members of steps at
+least two below $k$ and at $k$, respectively.  Omitted bounds
+are unrestricted.  Write $F(t)=\mathcal J_2(t)$, using the
+ordered estimate of \eqref{lg:Ct} and the duplicated gap list
+alone when $t>\lfloor2n/25\rfloor$.
+
+For bounds on $(U,2U-U_1)$ define
+\[
+ \mathcal A(u,t)=(x,x+uF(t)),\qquad
+ x=ut(2n-4-u-t)/2 .
+\]
+This counts $u$ ordered first hits with at most $t$ partners
+each, excluding $c$ from the outset.  Always use
+$\mathcal A(a-\mathbf1_{a<h},k-\mathbf1_{k<h})$ by taking
+a smallest member.  Even if this member is counted in $U$,
+it meets itself.  For two witnesses through $c$ of sizes at
+most $u,v$ meeting in $j$ points, let
+$s=j-1$, $x=u-j$, $y=v-j$ and put
+\[
+ \mathcal D(u,v,j,t)=\mathcal A(s,t)+(z,z+xF(y)),
+ \qquad z=xy(2n-4-2s-x-y)/2 .
+\]
+Here $t=k-1$ by default, or $t=h$ in a tie.  The second
+summand counts hits of the two disjoint differences after
+missing the common part, by \eqref{lg:tails}.  These lists each
+have at most eleven entries
+and at most eleven preceding exclusions outside them.
+A single rooted list has at most $H_n$ entries.  Thus all
+padding allowances are nonnegative.  The same witness estimates
+apply on larger boards with $k\le11$ under the same padding
+conditions and the indicated restrictions on $h$.
+
+We may use the intersection of two members extending it by
+one point each as a witness.  A member missing this intersection
+must contain the two distinct added points.  Add one allowance
+$(n-3,n-3+F(1))$ for such misses by \eqref{lg:Ct}, excluding
+$c$.  With two such witnesses add two allowances.  In the
+following cases take componentwise minima of simultaneous
+bounds and componentwise maxima over the indicated ranges of
+intersections.  The default is $\ell=k$ and $b=n-2$ if $a<k$,
+$b=0$ otherwise.  This is sufficient when $k\leq4$, $a<k-2$,
+or $k\leq6$ and $a=k-2$.
+
+\paragraph{Ties.}
+If $k=h$ then $k=11$.  Keep the default except at $a=k-2,k-1$.
+If just one member is smaller than $k$, take $b=z_0=1$.
+Otherwise the smaller members share $c$ and a second point.
+For $a=k-2$ choose a smallest witness.  A smaller-than-$k$
+member meeting it in $2\leq j<a$ gives
+$\mathcal D(a,k-1,j,h)$.  If none exists they all contain
+the witness, so $z_0=3$ by the end-extension argument below.
+For $a=k-1$ use $\mathcal D(a,a,j,h)$ if two meet in
+$2\leq j\leq a-2$.  Otherwise all distinct smaller members
+meet in $a-1$ points.  Use $\mathcal D(a,a,a-1,h)$.
+Fix two of them, with intersection $P$.  If every such member
+contains $P$, use $b=n-a+1$, $z_0=2$.  Otherwise one misses
+a point of $P$ and contains both added points.  Any third
+extension of $P$ would meet this member in only $a-2$ points.
+Hence all are inside the union of the defining two and
+$b=z_0=k$ suffices.
+
+\paragraph{A witness of size $k-2$ when $k<h$.}
+For $k=5,6$ and two members of size $a=k-1$ use
+$\mathcal D(a,a,j,k-1)$ for $2\leq j<a$.  Now suppose
+$k\geq7$.  At $a=k-2$ use a smallest member $X$.  At $a=k-1$
+with two such members use their pair bound for intersection
+$2$ through $k-3$, or take their intersection $X$ of size
+$u=k-2$.  In the latter case pay one miss allowance throughout
+the following argument.  If a member of size at most $k$
+meets $X$ in $2\leq j<u$, use $\mathcal D(u,k,j,k-1)$.
+Otherwise every member below $k$ contains $X$, and the
+$k$-members outside this class meet $X$ just at $c$.
+If two of these meet in $4\leq j\leq k-1$, use
+$\mathcal D(k,k,j,u-1)$ on members meeting $X$.  At a first
+common hit off $c$ the partners can be taken in $X\setminus\{c\}$.
+
+In the remaining case use $\mathcal A(u-1,k-1)$.
+Here and in the next paragraph put $t_i=\lfloor N/(k-i)\rfloor$
+for $i=1,2$.  Take
+\[
+\begin{split}
+ \ell&=k+1,\qquad
+ b=n-2+\left\lfloor\frac{\binom{n-u}2}
+    {\binom{k-1}2-\lfloor3(k-1)/2\rfloor}\right\rfloor,\\
+ b_1&=n-2+2t_2,\qquad z_0=3,\qquad z_1=3+2t_1 .
+\end{split}
+\]
+The members below $k$ contain the two distinguished points,
+so both belong to $X$.  Lemma~\ref{lem:pairs-fixed} allows
+at most $n-2$ crooked members containing $X$.
+In the other class a reused pair off $c$ must form a three-term
+progression with $c$, since intersections have size at most
+three.  Relative to $c$ the possible neighbours of $x$ are
+$-x,2x,x/2$, so at most $\lfloor3(k-1)/2\rfloor$ pairs in
+each member can be reused.  All its other pairs are unique
+on the $n-u$ available points.  For cost one, cores of length
+$k-1$ at one step through $c$ have overlap at most three.
+Three starts would span at least $2(k-4)>k-2$ steps.  There
+are thus at most two per step, also for regular $k$-members.
+For regular members containing $X$, either $X$ is an
+intersection or it is an actual member contained in a regular
+one.  In either case it is a progression.  Refining its step
+would take at least $2(k-3)+1>k$ terms.  Only end extensions
+are possible, with at most one, two and three choices at
+sizes $k-2,k-1,k$.
+
+\paragraph{The remaining cases when $k<h$.}
+Here $k\geq5$ and either $a=k$ or there is a unique member
+of size $k-1$ and none smaller.  Put $\epsilon=\mathbf1_{a<k}$
+and $z_0=\epsilon$.  In the next three configurations use
+$\ell=k$, $b=\epsilon$, paying the miss allowances as above.
+\begin{itemize}
+\item Two $k$-members meet in $3\leq j\leq k-2$.
+Use $\mathcal D(k,k,j,k-1)$.
+\item An intersection $P$ of two $k$-members of size $|P|+1$
+meets a member of size at most $k$ in $2\leq j\leq k-2$.
+Use $\mathcal D(k-1,k,j,k-1)$.
+\item Two such intersections meet only at $c$.
+Use $\mathcal D(k-1,k-1,1,k-1)$.
+\end{itemize}
+If none occurs, equality or intersection in $k-1$ points
+is an equivalence relation on the $k$-members.  Two successive
+intersections of size $k-1$ force at least $k-2\geq3$ common
+points.  Every nonsingleton class consists of extensions of
+a single $P$, since a further member in that class missing a
+point of $P$ would meet $P$ in $k-2$ points.  Every other
+$k$-member meets $P$ only at $c$, so at most one nonsingleton
+class exists.
+
+Set $\ell=k+1$.  If two $k$-members meet in exactly two
+points, use $\mathcal D(k,k,2,k-1)$ and take
+\[
+\begin{split}
+ b&=\epsilon+\max\left\{
+ \left\lfloor\frac{\binom{n-1}2}{\binom{k-1}2}\right\rfloor,
+ n-2+\left\lfloor\frac{\binom{n-k+1}2}{\binom{k-1}2}\right\rfloor
+ \right\},\\
+ b_1&=\epsilon+2t_2+\min(n-2,Z_P),\qquad z_1=2+2t_1 .
+\end{split}
+\]
+Pairs off $c$ are disjoint as lists among the singleton classes.
+In the presence of $P$ their points are outside $P$.
+The two-per-step argument for singleton classes now uses
+$2(k-3)>k-2$.  At most two regular extensions of $P$ occur.
+Each crooked extension has a distinct label on that same
+core, so $Z_P$ can be taken to be the largest first-label
+bound at core length $k-1$, over all possible steps.  This
+count uses the representation with core $P$ independently
+of the representation prescribed by a first hit in $R_1$.
+If all classes are singletons omit the nonsingleton contribution
+or use the same upper bound.
+
+Otherwise $k$-members meet in one or $k-1$ points.  The
+Gram bound of Lemma~\ref{lg:witness} gives at most $n$ such
+members.  Regular starts differ by one or $k-1$ steps,
+precluding three at one step, so $z_1=2t_1$ suffices.
+For $\epsilon=1$ use $b=n+1$.  For $\epsilon=0$ and singleton
+classes alone, disjointness off $c$ gives $b=t_1$ and the same
+cap on $z_1$ (the calculation allows $\max(k+1,t_1)$).
+Otherwise, with $\epsilon=0$, there is a class outside the
+extensions of $P$, or all members of size at most $k$ would
+share a second point, contradicting the definition of $k$.
+Use $b=n$ and $\mathcal D(k-1,k,1,k-1)$ with one miss allowance.
+
+\paragraph{Widths and joint one-label counts.}
+For $A_->0$ divide the widths from
+$\lfloor\sqrt{4A_-+11}\rfloor$ through $n$ into consecutive
+blocks $[w_-,w_+]$ of length $12$, shortening the last as
+needed.  For $A_-=0$ use $[0,n]$ without a width restriction.
+Use length three instead of twelve when $h=11$ and
+\[
+ n\in[106,119]\cup\{121,122,123,127,129\}.
+\]
+Call this the refined calculation.  In each block apply the
+separator bounds at $w_+$, the eligibility tests and the
+disjoint pairs of label sets of Section~\ref{lg:one}.  At
+guaranteed core length $L$ the ordinary first requirement at
+$d>1$ can be weakened to $(L-4)d+2$.  In the refined calculation
+use \eqref{lg:labels} instead.  For the second requirement
+use $(2L-6)d+2$ in the unions and in the ordinary individual
+test.  In the refined calculation
+also use $(2L-5)d+2$ for the individual set, allowing the three
+exceptional midpoint positions at even steps.  When $b_d<2L-1$
+only those exceptions can occur.  In this refined calculation,
+for any requirement $H$ with $w_->0$ set $O=n-w_-$, $t=H-O$,
+$Z=m_0(w_+)-A_-$.  If $t>0$, \eqref{lg:rect} gives the
+additional cap
+\[
+ O+\begin{cases}
+ t+\lfloor Z/t\rfloor,& Z\geq t^2,\\
+ 2t-\lceil2\sqrt{t^2-Z}\rceil,&Z<t^2 .
+ \end{cases}
+\]
+This uses the largest possible exterior and the largest possible
+deficit separately.  The estimate $Z_P$ uses only the ordinary
+first requirement and the separator, without the refined test.
+
+For clarity, the following looser excess over the leading sets
+also applies.  Put $B=b_d$, $\nu=\lfloor(B-2)/(L-2)\rfloor$,
+$\alpha=\min(2,\nu)$ and $j=\lfloor(B-1)/(L-1)\rfloor$.
+At $d=1$ use $C(j)$ as in Section~\ref{lg:one}.  Otherwise use
+\[
+ \max\{C(j)+\max(2\alpha,(d-1)\alpha),3\alpha\}
+       +d(\nu-\alpha).
+\]
+Indeed the common-residue argument loses at most two duplicated
+labels when there is one other residue, or one per other residue
+when there are several.  A triangle loses at most three.
+Each residue needs at most $\nu-\alpha$ further off-residue
+occurrences.  In the preliminary descent use just this excess
+and the two individual eligibility tests at $L=11$, without
+separators or paired deductions.  In the line test $W$ is the
+unrestricted bound at $L=h-1$, using also \eqref{lg:extras}
+and taking the smaller total.
+
+For $V$ use $L=\ell-1$ when $\ell\geq5$.  For smaller $\ell$
+leave $V$ unrestricted.  Here at most two cores for a given
+label on a residue can be rooted, as all contain $c$.
+The start argument works even for $L=4$, when the third start
+is at least two steps past the penultimate term of the first.
+Thus when $B<h-1$ there is only the residue of $c$ and no
+excess.  Otherwise in the looser formula replace $j$ by
+\[
+ \min\left\{j,2+\left\lfloor
+ \frac{(B-1-2(L-1))_+}{h-2}\right\rfloor\right\}
+\]
+and replace $d(\nu-\alpha)$ at $d>1$ by
+\[
+ (\nu_c-\alpha)_++(d-1)(\nu_o-\alpha)_+,\qquad
+ \nu_c=\min\left\{\nu,2+\left\lfloor
+ \frac{(B-2-2(L-2))_+}{h-3}\right\rfloor\right\},\quad
+ \nu_o=\left\lfloor\frac{B-2}{h-3}\right\rfloor .
+\]
+These follow by summing the core lengths less one or two per
+core according to the possible overlaps.  Only at the residue
+of $c$ may two cores be shorter than $h-1$.  Use the smaller
+total from these mixed bounds and the unrestricted
+\eqref{lg:extras}.  In $v_0$ of Section~\ref{lg:high-method}
+replace $b$ by $b_1$, since the joint bound concerns only $R_1$.
+
+\paragraph{The short interval allowances.}
+Use $s=q,b_2-2$.  For a selected prime put
+$f_i(d)=s-i+2$, otherwise put $f_i(d)=s$.  All are
+nonnegative on their grids.  Write $P_s^0(k)$ for the sum of
+the lower bounds in Lemma~\ref{lg:tariff} with intervals below
+$k$ absent and no other restrictions.  At gap $g$ of the two
+fixed points, every interval of length $i<k$ must contain
+both.  Consequently the allowance
+\[
+ R_s=\min\left\{s z_0,\ 
+ \max_{1\leq g\leq N}
+ \sum_{\substack{d\mid g\\d\geq2}}\ 
+ \sum_{i=\max(3,a)}^{k-1}
+ f_i(d)\min\{a_i(b_d),(i-g/d)_+\}\right\}
+\]
+suffices for all such actual intervals.  Only $i\leq b_d$
+is needed in the sum.  Use $\rho_s=P_s^0(k)-R_s$.
+If $\ell=k+1$ also take the maximum with
+$P_s^0(k+1)-R_s-s z_1$.  For $\Delta$ in the unweighted
+count use the same procedure with all weights one and
+$P^0(k)=\sum_{d\geq2}\sum_{3\leq i<k}a_i(b_d)$.
+These deductions are valid by keeping the actual width in
+\eqref{lg:tariff-formula} before minimizing over widths.
+
+\paragraph{Applying the lines.}
+For an ordinary deficit block $[d_0,D]$ put
+$p=T_1(\max(3,a))$, $\lambda=q-\binom{h-1}2$.  In the line
+test $\lambda\geq0$.  For each $s$ use the rooted rate
+$r=T_1(\ell)$, and also the rate
+\[
+ r'=\min\{T_2(\ell),\binom{\ell-1}2-\lfloor(\ell-1)/2\rfloor\}
+ \quad\hbox{if }r<r'<s .
+\]
+At a chosen rate $r_*$ use
+$E'=G+(r_*-p)b$ plus the one-label gap sum of
+Section~\ref{lg:local} if $r_*=r'$.  The gap sums may be
+added since each bounds its own subfamily.  When $\ell=h$,
+use $W$ for all one-label members of size at least $h$,
+including those containing $c$.  Applying
+the rate $q$ once to all crooked members of size at least $h$
+gives the further line
+\[
+ P_q\leq\mathcal B+G+\lambda W+(q-p)b
+       -q(J+d_0+R_0+1)+qC .
+\]
+Indeed at most $b$ smaller members remain, each paying at
+least $p$.  Use the intersection of the lines in
+Section~\ref{lg:high-method} with the same $C$ at both rates.
+One may first use the ordinary-only estimate or a maximum of
+$\mathcal B+\lambda W$ over the width blocks to reject a case
+before separating the widths.
+
+\paragraph{The checks below 120.}\label{lg:over119}
+The ranges and initial numbers of consecutive deficit values in
+a block are as follows.  The refined calculation always uses
+$112$ instead.
+\[
+\begin{array}{l|c|c|c|r}
+ &n&h&k&\text{block length}\\\hline
+ \texttt{over79}&70\text{--}79&11\text{--}H_n&7\text{--}11&210\\
+ \texttt{over119}&80\text{--}119&11\text{--}H_n&7\text{--}11&310\\
+ \texttt{gate149}&120\text{--}149&11\text{--}18&3\text{--}11&140\\
+ \texttt{gate149}&120\text{--}149&19\text{--}30&3\text{--}11&600
+\end{array}
+\]
+Partition $[0,m_0(n)]$ and bisect each surviving block at
+$\lfloor(d_0+D)/2\rfloor$ when $D-d_0\geq35$, or $\geq7$
+in the refined calculation.  Repeat over the full width and
+witness ranges on both children.  The first two rows give
+$280$ and $1\,620$ pairs $(n,h)$ respectively, with no remaining
+targets.  The last two include a redundant check at $k=3$.
+
+\paragraph{The checks from 120 to 149.}\label{lg:gate149}
+Of the $600$ pairs $(n,h)$ in the last two rows, the surviving
+blocks give $3\,234$ contact tests.  For each fixed $n,h,k$
+and block, let $U_s'$ be the upper bound on $P_s$ for a given
+alternative.  For each rate separately take the largest target
+$U_s'+R_s+1$ over surviving alternatives.  The contact test
+uses $k$ even when $\ell=k+1$, so only $R_s$ for lengths
+strictly below $k$ is restored.
+
+To reproduce \texttt{pivot.go} use Lemma~\ref{lg:contacts}.
+With no short interval at the step, take the lower bound
+with all lengths below $h$ absent.  Otherwise fix the common
+pivot $r'$ there.  For each admissible width $3\leq w\leq S$
+at selected primes use \eqref{lg:tariff-formula} with lengths
+below $h$ absent and the long-length cap through $r'$.
+At unselected steps use $w=b_d$ and the unselected-step
+formula.  Minimize over widths, then subtract the permitted
+contact counts at lengths $k\leq i<h$ with weights $f_i(d)$.
+One may truncate this bound below at zero before allowing
+lengths below $k$.  Indeed at the original width the actual counts
+at $k\leq i<h$ are at most $a_i(w)$, even if their contact
+caps were larger.  Each term for $i<k$ is still fully charged
+before that allowance, and the width-only part is nonnegative
+for $s\geq b_d-2$.
+Minimize over the pivots.  At every centre or range of
+centres it suffices to reach the target at either rate using
+nonnegative multipliers in Lemma~\ref{lg:contacts}.  The
+recorded calculation used $20\,046$ queries and $215\,489$
+iterations, with no failed block.

@@ -1,0 +1,8 @@
+file	argument	proof	task
+supplement.py	-	large-tables.tex 577,999,1047	Local rates, nine-term exceptions and gap charges
+small_threshold.py	-	large.tex 2193-2358	Fixed pair and one additional avoidance condition
+check_rates.py	middleCore	seven.tex 408-466	Private rates at 21 and 32
+check_price7.py	middleCore	large-tables.tex 614-828	Residual allowances at 23 and 24
+price_links.py	-	large-tables.tex 886,1000	Lower bound 121 and additional short counts
+check_mixed.py	middleCore	interior.tex 274-284	Raw minima and the table at 72
+check_extreme.py	-	large-tables.tex 2927-3105	Combined prices in both thresholds for 468 choices

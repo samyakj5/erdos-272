@@ -1,0 +1,13 @@
+done 30 12 6 12 PASS {'native': 1, 'pass': 1} () 1.641
+done 30 12 6 11 PASS {'native': 1, 'pass': 1} () 1.958
+done 30 12 6 10 PASS {'native': 3, 'miss0': 1, 'pass': 2} () 1.481
+done 30 12 6 9 PASS {'native': 3, 'miss0': 1, 'pass': 2} () 1.463
+done 30 12 6 8 PASS {'native': 1, 'pass': 1} () 1.889
+done 30 12 6 7 PASS {'native': 1, 'pass': 1} () 1.555
+done 30 12 6 6 PASS {'native': 1, 'pass': 1} () 0.214
+done 30 12 6 5 PASS {'native': 1, 'pass': 1} () 0.17
+done 30 12 6 4 PASS {'native': 1, 'pass': 1} () 0.069
+done 30 12 6 3 PASS {'native': 1, 'pass': 1} () 0.042
+done 30 12 6 2 PASS {'native': 1, 'pass': 1} () 0.022
+done 30 12 6 1 PASS {'native': 1, 'pass': 1} () 0.015
+total 30 12 6 6 PASS 12 0 10.52

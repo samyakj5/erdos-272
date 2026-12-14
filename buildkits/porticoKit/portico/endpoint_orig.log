@@ -1,0 +1,13 @@
+Size 6 core 4 supports 42 completions checked 28 14
+n,h,reserve,total,crt,weakmin,finalmin 37 7 2424 703 56 -359 1
+central (50, 5, 18)
+failed Counter() (37, 7, 2, 16, 1, 1)
+reflected failures []
+n,h,reserve,total,crt,weakmin,finalmin 48 8 4095 1152 136 -864 -61
+central (67, 10, 23)
+failed Counter({25: 1}) (48, 8, 10, 25, -864, -61)
+reflected failures [22]
+n,h,reserve,total,crt,weakmin,finalmin 59 9 6380 1770 44 -737 38
+central (223, 11, 29)
+failed Counter() (59, 9, 10, 32, 38, 38)
+reflected failures []

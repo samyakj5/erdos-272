@@ -1,0 +1,7 @@
+PASS 31 19 1 {'checks': 1, 'calls': 5, 'witness': 1} None 0.066
+PASS 31 19 2 {'checks': 1, 'calls': 11, 'witness': 1} None 0.278
+PASS 31 19 3 {'checks': 1, 'calls': 14, 'witness': 1} None 0.454
+PASS 31 19 4 {'checks': 3, 'calls': 26, 'witness': 2} None 1.245
+PASS 31 19 5 {'checks': 5, 'calls': 40, 'witness': 3} None 1.827
+PASS 31 19 6 {'checks': 5, 'calls': 43, 'witness': 3} None 2.258
+total 31 19 1 6 0 6.128

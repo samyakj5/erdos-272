@@ -1,0 +1,7 @@
+FAIL Slender(N=217, M=217, K=11, U=11, H=11, V=11, through=False, branch=1, pair=False) 8154 (Geo(D=17856, lo=39, hi=39, lz=115, hz=115, le=478, he=478, la=1, ha=1), 17861, (9212, 3, 'pack'))
+PASS 217 217 11 11 11 2 7018 10.24 {'boxes': 7018, 'descent': 3755, 'split': 1632, 'center': 1318, 'field': 275, 'exact': 38}
+PASS 217 217 11 11 11 3 4852 11.4 {'boxes': 4852, 'descent': 2648, 'split': 1102, 'center': 878, 'field': 196, 'exact': 28}
+PASS 217 217 11 12 12 1 11503 20.37 {'boxes': 11503, 'descent': 7113, 'split': 2196, 'field': 540, 'light': 158, 'power': 108, 'center': 680, 'sixty': 344, 'high63': 262, 'exact': 74, 'pack': 28}
+PASS 217 217 11 12 12 2 6844 23.52 {'boxes': 6844, 'descent': 3660, 'split': 1593, 'field': 271, 'center': 1277, 'exact': 42, 'pivot': 1}
+PASS 217 217 11 12 12 3 1178 24.04 {'boxes': 1178, 'descent': 645, 'split': 266, 'center': 185, 'field': 73, 'exact': 9}
+Sweep 217 217 11 12 5 6 1 39549 24.04

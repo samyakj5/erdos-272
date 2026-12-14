@@ -1,0 +1,5 @@
+FAIL 61 4 5 1 313 (Geo(D=1080, lo=0, hi=0, lz=186, hz=186, le=84, he=84, la=0, ha=0), 1117, (518, 0, 'arcade'))
+FAIL 61 4 5 2 674 (Geo(D=1444, lo=0, hi=0, lz=301, hz=301, le=51, he=51, la=6, ha=6), 1477, (719, 0, 'arcade'))
+FAIL 61 4 6 2 1600 (Geo(D=1600, lo=3, hi=3, lz=245, hz=245, le=58, he=58, la=5, ha=5), 1689, (771, 0, 'arcade'))
+PASS 61 61 4 6 6 3 8292 83.667 {'boxes': 8292, 'descent': 4210, 'split': 2041, 'field': 65, 'fern': 1219, 'radius': 71, 'parity': 47, 'cloud45': 67, 'lilac': 2, 'cloud': 88, 'cloud56': 412, 'center': 14, 'dice': 15, 'loss': 11, 'private': 12, 'bridge': 3, 'peeled': 15}
+Sweep 61 61 4 10 1 4 3 83.667

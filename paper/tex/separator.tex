@@ -1,0 +1,25 @@
+\paragraph{A shorter side of the endpoint matrix.}
+Let $w'$ be an upper bound on the width of the ordinary union.
+Assume $2d\le w'+1$ and $A>\max\{4d^2,d(w'+1-d)\}$, and set
+$Q=A-d(w'+1-d)$.  The same union of possible labels has size at most
+\[
+ \max\left\{
+ n+2-2d-\left\lceil2\sqrt Q\right\rceil,\quad
+ n+w'+2-2d-\left\lceil A/d\right\rceil\right\}.
+\]
+Indeed $l+r\le w'+1$ and $lr\ge A$ give $l,r>d$, and at least one
+of $l,r$ exceeds $2d$.  If both do, the preceding charges still apply.
+In this case $lr-A\le(l-d)(r-d)-Q$ gives
+$u<l-d$, $v<r-d$ and $(l-d-u)(r-d-v)\ge Q$, so the first
+bound follows.  Otherwise reflect to take $l\le 2d<r$.
+The right-hand charges require only $r>2d$, hence $v(l-d)\le lr-A$.
+Allow all $l-1$ positions on the left.  Including the common
+intersection and the exterior, we get at most
+\[
+ n+1-r+\frac{lr-A}{l-d}
+ = n+1-\frac{A-dr}{l-d}
+ \le n+1-d-\frac{Q}{l-d}
+ \le n+w'+2-2d-\frac{A}{d}.
+\]
+Taking the integer part gives the second bound.  This estimate and
+\eqref{lg:separator} may each use a lower bound on $A$ throughout.

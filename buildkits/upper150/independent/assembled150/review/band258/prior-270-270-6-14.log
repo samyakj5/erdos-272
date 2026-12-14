@@ -1,0 +1,33 @@
+Joint(N=270, M=270, K=6, U=6, H=6, V=8, through=False, branch=1) 6 None 0.14
+Joint(N=270, M=270, K=6, U=6, H=9, V=15, through=False, branch=1) 38 None 0.25
+Joint(N=270, M=270, K=6, U=6, H=6, V=15, through=False, branch=2) 48 None 0.31
+Joint(N=270, M=270, K=7, U=7, H=7, V=9, through=False, branch=1) 27 None 0.36
+Joint(N=270, M=270, K=7, U=7, H=10, V=15, through=False, branch=1) 76 None 0.55
+Joint(N=270, M=270, K=7, U=7, H=7, V=15, through=False, branch=2) 182 None 0.75
+Joint(N=270, M=270, K=8, U=8, H=8, V=10, through=False, branch=1) 145 None 1.03
+Joint(N=270, M=270, K=8, U=8, H=11, V=15, through=False, branch=1) 175 None 1.53
+Joint(N=270, M=270, K=8, U=8, H=8, V=15, through=False, branch=2) 310 None 1.81
+Joint(N=270, M=270, K=9, U=9, H=9, V=9, through=False, branch=1) 235 None 2.22
+Joint(N=270, M=270, K=9, U=9, H=10, V=11, through=False, branch=1) 307 None 2.8
+Joint(N=270, M=270, K=9, U=9, H=12, V=15, through=False, branch=1) 463 None 3.83
+Joint(N=270, M=270, K=9, U=9, H=9, V=15, through=False, branch=2) 799 None 4.42
+Joint(N=270, M=270, K=10, U=10, H=10, V=10, through=False, branch=1) 961 None 5.74
+Joint(N=270, M=270, K=10, U=10, H=11, V=12, through=False, branch=1) 1257 None 7.61
+Joint(N=270, M=270, K=10, U=10, H=13, V=15, through=False, branch=1) 933 None 16.69
+Joint(N=270, M=270, K=10, U=10, H=10, V=15, through=False, branch=2) 2350 None 18.25
+Joint(N=270, M=270, K=11, U=11, H=11, V=11, through=False, branch=1) 2504 None 21.75
+Joint(N=270, M=270, K=11, U=11, H=12, V=13, through=False, branch=1) 2955 None 25.3
+Joint(N=270, M=270, K=11, U=11, H=14, V=15, through=False, branch=1) 2042 None 27.22
+Joint(N=270, M=270, K=11, U=11, H=11, V=15, through=False, branch=2) 6035 None 29.17
+Joint(N=270, M=270, K=12, U=12, H=12, V=12, through=False, branch=1) 5632 None 33.19
+Joint(N=270, M=270, K=12, U=12, H=13, V=14, through=False, branch=1) 5962 None 37.75
+Joint(N=270, M=270, K=12, U=12, H=15, V=15, through=False, branch=1) 425 None 38.15
+Joint(N=270, M=270, K=12, U=12, H=12, V=15, through=False, branch=2) 13139 None 42.2
+Joint(N=270, M=270, K=13, U=13, H=13, V=13, through=False, branch=1) 15509 None 50.15
+Joint(N=270, M=270, K=13, U=13, H=14, V=15, through=False, branch=1) 9728 None 55.85
+Joint(N=270, M=270, K=13, U=13, H=13, V=15, through=False, branch=2) 28364 None 62.17
+Joint(N=270, M=270, K=14, U=14, H=14, V=14, through=False, branch=1) 30248 None 75.23
+Joint(N=270, M=270, K=14, U=14, H=15, V=15, through=False, branch=1) 11 None 75.24
+Joint(N=270, M=270, K=14, U=14, H=14, V=15, through=False, branch=2) 7 None 75.26
+Trial 270 270 130873 0 failures 75.26
+Checked prior 270 270 6 14 15 130873

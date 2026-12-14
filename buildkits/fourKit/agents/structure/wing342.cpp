@@ -1,0 +1,1214 @@
+#include "cover340.hpp"
+// k=h=4. Average compulsory interval costs and enumerate possible 4-witnesses.
+namespace {
+using M=unsigned long long;
+inline M bit(int x){return 1ULL<<x;}
+inline int mn(int a,int b){return a<b?a:b;}
+inline int mx(int a,int b){return a>b?a:b;}
+inline int pop(M a){return __builtin_popcountll(a);}
+inline int low(M a){return __builtin_ctzll(a);}
+inline int high(M a){return 63-__builtin_clzll(a);}
+int omega(int x){int r=0;for(int d=2;d<=x;d++)if(!(x%d)){r++;do x/=d;while(!(x%d));}return r;}
+struct AP{M m;int step;};
+struct Witness{M m;int loss;};
+struct Edge{int j,k,l,ind;};
+const int NW=430000;
+struct Filter{
+ int n,A,T,z,e,L,P,R,o,B,target,reg,Q,goal;
+ int fee[64][64],length[64][64];
+ int cap[64][64],u[64][64];bool open[64][64];
+ int raw[64],star[64],partial[64][64],whole[64][64];
+ int alt[64][64],top[64][64]; 
+ int maxcost;int allowance[64];M groups[64];AP ap[10000];int t;
+ int share[64][64];Witness w[NW];int m;
+ Edge list[2016];
+ int ord(int x,int y){return x<0||y>=n?0:cap[x][y];}
+ int moment(int w,int g){
+   int b=0;
+   for(int h=1;h<g;h++)if(!(g%h))b+=omega(g/h);
+   return (b?b-1:0)*mn(2,n-w);
+ }
+
+ int common[60][60],gcd[60][60],tau[60],om[60],multi[60];
+ int gcdcalc(int x,int y){while(y){int u=x%y;x=y;y=u;}return x;}
+ void init(){
+   for(int x=1;x<n;x++){
+      for(int y=0;y<n;y++)gcd[x][y]=gcdcalc(x,y);
+      tau[x]=multi[x]=0;om[x]=omega(x);
+      for(int y=1;y<=x;y++)if(!(x%y)){tau[x]++;multi[x]+=(om[y]>1);}
+   }
+ }
+ int feeall(int x,int y){
+    int g=y-x,v=multi[g];
+    for(int d=2;d<=g;d++)if(!(g%d))v+=om[d]*((x>=d)+(n-y>d));
+    return v;
+ }
+ int bridge(int x,int y,int a,int b,int i,int j){
+   // Central interval [i,j], ordinary guaranteed to cover [a,b].
+   if(i<=x&&x<=j||i<=y&&y<=j||i<a||j>b)return n;
+   int g=y-x,k=0;
+   M used=0;
+   for(int v=i;v<=j;v++){
+       int d=gcd[g][x<v?v-x:x-v];
+       if(!((v-d>=a&&x<v)||(v+d<=b&&y>v)))return n;
+       if(used&bit(d))continue;
+       used|=bit(d);
+       k+=tau[d]-1;
+   }
+   return n-(b-a+1)+(j-i+1)+k+feeall(x,y);
+ }
+ void apply(int i,int j,int a,int b){
+    if(i<a||j>b)return;
+    for(int x=0;x<n;x++)if(x<i||x>j)for(int y=x+1;y<n;y++)if(y<i||y>j){
+        int v=cap[x][y];
+        if(v<=n-(b-a+1)+(j-i+1))continue;
+        if(y<i)v=mn(v,mx(j-i+1,n-2-(i-y)/(y-x)));
+        if(x>j)v=mn(v,mx(j-i+1,n-2-(x-j)/(y-x)));
+        v=mn(v,bridge(x,y,a,b,i,j));
+        cap[x][y]=cap[y][x]=v;
+    }
+ }
+ void setup(){
+    init();
+    int va=0,vb=n,vw=0;
+    for(int x=0;x<A;x++){
+       int y=z/(x+1);
+       if(y<T&&n-o-x-y>vw){va=L+x;vb=R-y;vw=n-o-x-y;}
+    }
+    if(!vw)return;
+    int li=0,lj=0,m=n;
+    for(int i=1;i<=A;i++){
+       int j=e/i+1;
+       if(j>T||(A-i+1)*(T-j+1)<=z)j=(z+e)/i+1;
+       if(j<=T&&i+j-1<m&&P-i+1>=va&&P+j-1<=vb){li=i;lj=j;m=i+j-1;}
+    }
+    if(m==n)return;
+    apply(P-li+1,P+lj-1,va,vb);
+    int prev=T+1;
+    for(int i=1;i<=A;i++){
+       int j=e/i+1;
+       if(j>T||(A-i+1)*(T-j+1)<=z)j=(z+e)/i+1;
+       if(j>=prev||P-i+1<va||P+j-1>vb)continue;
+       prev=j;
+       if(i!=li||j!=lj)apply(P-i+1,P+j-1,va,vb);
+    }
+ }
+
+ int conditional5[60][60],cap5[60][60],body5[60][60],body[60][60],single[60][60];
+
+ int savings(int x,int y,int a,int b){
+   int g=y-x,fees=0;
+   for(int d=2;d<=g;d++)if(!(g%d)){
+      if(x>=d&&x%d<a)fees+=2*om[d]-1-(x-d<a);
+      if(n-1-y>=d&&(n-1-y)%d<n-1-b)fees+=2*om[d]-1-(y+d>b);
+   }
+   return fees;
+ }
+ int middle(int x,int y,int a,int b,int v,int d,int *hi,int* lower,int *upper){
+    int g=y-x;
+    int j=mx(a,mn(x,v)),k=mn(b,mx(y,v));
+    int first=j+(x-j+n*d)%d,last=k-(k-x+n*d)%d;
+    if(first+d>last)return 0;
+    for(int s=1;s<d;s++)if(!(d%s)){
+       int q=0;
+       for(int i=first;i<=last&&q<=1;i+=s)
+           q+=gcd[g][x<i?i-x:x-i]==s;
+       if(q<2){
+          hi[s]=mx(hi[s],2-q);lower[s]=mx(lower[s],first);upper[s]=mx(upper[s],n-last);
+       }
+    }
+    return 1;
+ }
+
+ int pin[60][60];
+ void windows(){
+    for(int i=0;i<=A;i++)for(int j=0;j<=T;j++){
+       int q=n;
+       if(i)q=mn(q,pin[i-1][j]);
+       if(j)q=mn(q,pin[i][j-1]);
+       int paid=(A-i+1)*(T-j+1)>z?e:e+z;
+       if(i*j>paid){
+          int bound=0;
+          for(int r=0;r<i;r++){
+            if(r*j>paid)break;
+            bound=mx(bound,1+r+(paid-r*j)/(i-r));
+          }
+          q=mn(q,bound);
+       }
+       pin[i][j]=q;
+    }
+ }
+ int marked(int x,int y,int a,int b){
+    int g=y-x;
+    int t=multi[g];
+    for(int d=2;d<=g;d++)if(!(g%d)){
+       if(x>=d)t+=2*om[d]-1-(x-d<a||x-d>b);
+       if(n-1-y>=d)t+=2*om[d]-1-(y+d<a||y+d>b);
+    }
+    return t;
+ }
+
+ // Pair witnesses against mandatory hits.  If a large hull is present then
+ // occupied slots outside the reserved marks reduce the private budget.
+ int gate[60][60],forced[60][60],forceWidth[60][60];
+ M reserve(int x,int y){
+    int g=y-x;
+    M s=bit(x)|bit(y);
+    int first=0,second=0,third=0;
+    for(int d=2;d<=g;d++)if(g%d==0){
+       if(x>=d)s|=bit(x-d);
+       if(n-1-y>=d)s|=bit(y+d);
+       if(om[d]==1){
+          if(!first)first=d;
+          else if(d%first){
+             if(!second)second=d;
+             else if(d%second&&!third)third=d;
+          }
+       }
+    }
+    if(om[g]==2){
+       for(int t=2;t<=g;t++)if(g%t==0&&om[t]==2)s|=bit(x+g/(t/first));
+    }
+    if(om[g]==3){
+       s|=bit(x+g/first)|bit(x+g/second)|bit(x+g/third)|bit(x+g/(first*second));
+    }
+    return s;
+ }
+ void forcedWindows(){
+    int tri[60][60]={},covered[60][60]={};
+    for(int i=0;i<=A;i++)for(int j=0;j<=T;j++)gate[i][j]=n;
+    for(int len=1;len<=n;len++){
+       for(int i=1;i<=A;i++)for(int j=1;j<=T;j++){
+           int h=len-i+1;
+           tri[i][j]=tri[i-1][j]+mn(j,mx(0,h));
+           int lock=mx(0,T-z/(A-i+1));
+           covered[i][j]=covered[i-1][j]+mn(j,mn(lock,mx(0,h)));
+           if(tri[i][j]>e+z||covered[i][j]>e)gate[i][j]=mn(gate[i][j],len);
+       }
+    }
+    for(int x=0;x<n;x++)for(int y=x+1;y<n;y++){
+       forced[x][y]=0;forceWidth[x][y]=n;
+       int best=cap[x][y];
+       if(best<=n/3)continue;
+       M exempt=reserve(x,y);
+       M add[60]={},obstacle=bit(x)|bit(y);
+       int end=0;
+       for(int v=0;v<n;v++)if(v!=x&&v!=y){
+          int k=pop(prog(x,y,v)&~exempt);
+          end=mx(end,k);
+          add[k]|=bit(v);
+       }
+       int overhead=0;
+       for(int d=2;d<=y-x;d++)if((y-x)%d==0)
+         overhead+=(om[d]-1)*((x>=d)+(n-1-y>=d));
+       for(int q=1;q<=end;q++){
+          obstacle|=add[q-1];
+          int width=gate[left(obstacle)][right(obstacle)];
+          if(width>=n)break;
+          best=mn(best,mx(width,n-2-q+overhead));
+          if(width<=(n-2)/2||!forced[x][y]){
+             forced[x][y]=q;forceWidth[x][y]=width;
+          }
+       }
+       cap[x][y]=cap[y][x]=best;
+    }
+ }
+ void dual(){
+    windows();
+    for(int x=0;x<n;x++)for(int y=x+1;y<n;y++){
+       int g=y-x;
+       int best=cap[x][y],best5=best;
+       body[x][y]=body[y][x]=2*(n-2);single[x][y]=single[y][x]=-1;
+       if(best*2<=n-2){cap5[x][y]=cap5[y][x]=best;continue;}
+       int prev=T;
+       for(int left=0;left<A;left++){
+          int right=z/(left+1);
+          if(right>=prev)continue;
+          prev=right;
+          int a=L+left,b=R-right;
+          int avail=n-(b-a+1)-(x<a||x>b)-(y<a||y>b);
+          int total=n-2+avail+savings(x,y,a,b);
+          
+          if(n-2+avail>=best*2)continue;
+          int bad=0,thin=-1;M used=0,obstacle=bit(x)|bit(y);int charges=0;
+          int costs[64]={},lower[64]={},upper[64]={};
+          for(int v=0;v<n;v++)if(v!=x&&v!=y){
+             int d=gcd[g][v<x?x-v:v-x];
+             if(!middle(x,y,a,b,v,d,costs,lower,upper)){thin=v;bad++;obstacle|=bit(v);continue;}
+             if(!(used&bit(d))){used|=bit(d);charges+=tau[d]-1;}
+          }
+
+          int j=0,k=0;
+          for(int s=1;s<g;s++)if(costs[s]){
+             if(lower[s]+s+upper[s]>n){j=n*n;break;}
+             j++;k+=costs[s]==2;
+          }
+          int value=n-2+avail+marked(x,y,a,b)+mn(j,charges);
+          if(!bad)value=mn(value,total+j+mn(k,multi[g]));
+          int v4=value+(bad?pin[this->left(obstacle)][this->right(obstacle)]:0);
+          best=mn(best,v4/2);
+          if(forced[x][y])best=mn(best,mx(forceWidth[x][y],(v4-forced[x][y])/2));
+          if(v4<body[x][y])body[x][y]=body[y][x]=v4;
+          if(bad>=2)continue;
+          if(value/2<best5){
+             best5=value/2;
+             single[x][y]=single[y][x]=thin;
+          }
+       }
+       cap[x][y]=cap[y][x]=best;
+       cap5[x][y]=cap5[y][x]=mn(best5,best);
+    }
+ }
+
+ void cover(){
+   namespace c=covering340;
+   c::init(n);c::highlen=false;
+   int tax[64*64]={};
+   for(int x=0;x<n;x++)for(int y=x+1;y<n;y++){
+      int b=0;
+      for(int j=0;j<c::cz[x][y];j++){
+         auto v=c::charge[x][y][j];
+         b=mx(b,v.bonus-pop(v.m));
+      }
+      tax[x*n+y]=b;
+   }
+   c::Mark ar[64][64],au[64][64];
+   c::marked(n,P,L,R,z,e,4,5,tax,ar,au);
+   for(int x=0;x<n;x++)for(int y=x+1;y<n;y++){
+       conditional5[x][y]=conditional5[y][x]=cap5[x][y];
+       cap[x][y]=cap[y][x]=mn(cap[x][y],ar[x][y].cap);
+       cap5[x][y]=cap5[y][x]=mn(cap[x][y],mn(cap5[x][y],au[x][y].cap));
+       body[x][y]=body[y][x]=mn(body[x][y],ar[x][y].second);
+       body5[x][y]=body5[y][x]=mn(body[x][y],au[x][y].second);
+   }
+ }
+
+ int tied(int x,int y,M avoid){
+    auto &b=covering340::tr[mn(x,y)][mx(x,y)];
+    return mn(cap[x][y],mn(n-2-pop(avoid),b.fee(avoid,b.labels)));
+ }
+ int addcost(int x,M W,M avoid){
+    int sum=0;
+    for(;W;W&=W-1){
+       int y=low(W);
+       sum+=tied(x,y,avoid);
+       avoid|=bit(y);
+    }
+    return sum;
+ }
+ int joincost(M D,M E,M avoid){
+    int a=0,b=0;
+    M e=avoid;
+    for(M s=D;s;s&=s-1){
+       int x=low(s);a+=addcost(x,E,e);e|=bit(x);
+    }
+    e=avoid;
+    for(M s=E;s;s&=s-1){
+       int x=low(s);b+=addcost(x,D,e);e|=bit(x);
+    }
+    return mn(a,b);
+ }
+ void grid(){
+   for(int x=0;x<n;x++)for(int y=x+1;y<n;y++){
+     int w=0;
+     if(x>=L&&y<=R){
+       int a=mn(P,x)-L+1,b=R-mx(P,y)+1;
+       if(y<=P)w=n-o-mn(T-1,z/a);
+       else if(x>=P)w=n-o-mn(A-1,z/b);
+       else if(a*b>z){
+         w=n;
+         for(int i=0;i<a&&i*b<=z;i++){
+           int j=mn(b-1,(z-i*b)/(a-i));
+           w=mn(w,n-o-i-j);
+         }
+       }
+     }
+     int g=y-x;
+     length[x][y]=length[y][x]=w;
+     int k=mn(n-2,n-w+moment(w,g));
+     cap[x][y]=cap[y][x]=k;
+   }
+ }
+ int art(M a){
+    if(pop(a)<=2)return true;
+    int x=low(a);a^=bit(x);
+    int d=low(a)-x;
+    while(a){
+     int y=low(a);if(y-x!=d)return false;
+     x=y;a^=bit(y);
+    }
+    return true;
+ }
+
+ struct Residue {
+   M cover[60][4];
+   int nwin,words;M shortap[4];
+ };
+ struct Step {
+   Residue residue[20];
+   int allowance;
+ } step[20];
+ int S(int x,M a,int k=0){
+    int pr[4]={};int t=0;
+    while(a){
+       int y=low(a);a^=bit(y);
+       int v=cap[x][y],i=t++;
+       while(i&&pr[i-1]>v){pr[i]=pr[i-1];i--;}
+       pr[i]=v;
+    }
+    int total=0;
+    for(int i=0;i<t;i++)total+=mn(pr[i],n-2-k-i);
+    return total;
+ }
+ int pair(int i,int j,M a,int k){
+    int r=S(i,a,k)+S(j,a,k+1);
+    r=mn(r,S(j,a,k)+S(i,a,k+1));
+    int f=low(a),s=high(a);
+    return mn(r,mn(S(f,bit(i)|bit(j),k)+S(s,bit(i)|bit(j),k+1),S(s,bit(i)|bit(j),k)+S(f,bit(i)|bit(j),k+1)));
+ }
+ void regular(){
+    reg=0;
+    for(int d=2;3*d<n;d++){
+      int best=0;
+      for(int j=0;j<d;j++){
+        auto &r=step[d].residue[j];
+        for(int x=0;x<n;x++)for(int w=0;w<4;w++)r.cover[x][w]=0;
+        int c=0;for(int k=0;k<4;k++)r.shortap[k]=0;
+        for(int x=j;x<=P;x+=d)for(int y=x+3*d;y<n;y+=d)if(y>=P){
+            if(y==x+3*d)r.shortap[c/64]|=bit(c%64);for(int u=x;u<=y;u+=d)r.cover[u][c/64]|=bit(c%64);
+            c++;
+        }
+        r.words=(c+63)/64;r.nwin=c;
+        if(c&&!vac(mn(A,(P-j+n*d)%d),mn(T,(j-P+n*d)%d)))r.nwin=0;
+        best=mx(best,c);
+      }
+      step[d].allowance=best;reg+=best;
+    }
+    B=n*(n-1)/2+(n+3)/4;
+ }
+ static inline M ok(const Residue&r,M g,int k){
+   M hit=0;
+   while(g){int x=low(g);g&=g-1;hit|=r.cover[x][k];}
+   return hit;
+ }
+ template<int q> int loss(M a,M b=0,M c=0,int bound=100000){
+    int v=0;
+    for(int d=2;3*d<n;d++){
+       int best=0;
+       for(M tmp=a;tmp;tmp&=tmp-1){
+          int j=low(tmp)%d;
+          auto &r=step[d].residue[j];
+          if(r.nwin<=best)continue;
+          int hits=0;
+          for(int k=0;k<r.words;k++){
+             M p=ok(r,a,k);
+             if(q>=2)p&=ok(r,b,k);
+             if(q>=3)p&=ok(r,c,k);
+             hits+=pop(p);
+          }
+          best=mx(best,hits);
+       }
+       v+=step[d].allowance-best;
+       if(v>=bound)return v;
+    }
+    return v;
+ }
+ int left(M u){
+   M t=u&((bit(P)<<1)-1);return t?mn(A,P-high(t)):A;
+ }
+ int right(M u){
+   M t=u&~(bit(P)-1);return t?mn(T,low(t)-P):T;
+ }
+ int vac(int i,int j){
+   int shortabs=0;
+   for(int a=0;a<A&&a<2;a++)for(int b=0;b<T&&a+b<2;b++)if((a>=i||b>=j)&&(A-a)*(T-b)>z)shortabs++;
+   int empty=i*j;
+   if(empty+shortabs>z+e||shortabs>e)return 0;
+   if(empty+shortabs<=e)return 1;
+   if(length[P-i+1][P+j-1])return 0;
+   int missing=mx(0,i*j+shortabs-e);
+   // If D missing even inside i by j, cost at least added tails by Ferrers.
+   if((A-i+1)*(T-j+1)>z)return 0;
+   int req=n*n;
+   for(int h=1;h<=i;h++){
+      int d=(missing+h-1)/h;
+      if(d<=j)req=mn(req,(A-i)*(T-j)+(A-i)*d+(T-j)*h+missing);
+   }
+   if(z<req)return 0;
+   return 1;
+ }
+ int chart(int a,int b,int c,int d){
+   return vac(mn(A,P-(c<=P?c:b<=P?b:a)),mn(T,(a>=P?a:b>=P?b:c>=P?c:d)-P));
+ }
+
+ template<int K> int phase(M a,M b=0){
+    int add=0,pr[12]={};
+    int ia=left(a),ja=right(a);
+    int ix=(K==2?left(b):0),jx=(K==2?right(b):0);
+    for(int d=2;3*d<n;d++){
+       int f=gcd[d][12],ar[12]={},seen=0;
+       for(M r=a;r;r&=r-1){
+          int j=low(r)%d;
+          if(seen&(1<<j))continue;seen|=1<<j;
+          auto &w=step[d].residue[j];
+          if(w.nwin<=ar[j%f])continue;
+          int score=0,ns=0;
+          int u=mn(A,(P-j+n*d)%d),v=mn(T,(j-P+n*d)%d);
+          if(u*v+ia*ja-mn(ia,u)*mn(ja,v)>z+e)continue;
+          if(K==2&&u*v+ix*jx-mn(ix,u)*mn(jx,v)>z+e)continue;
+          for(int t=0;t<w.words;t++){
+             M hit=strict(w,a,t);if(K==2)hit&=strict(w,b,t);
+             score+=pop(hit);
+          }
+          ar[j%f]=mx(ar[j%f],score-0);
+       }
+       if(f==1)add+=ar[0];
+       else for(int h=0;h<12;h+=f)for(int t=0;t<f;t++)pr[h+t]+=ar[t];
+    }
+    int highest=0;for(int j=0;j<12;j++)highest=mx(highest,pr[j]);
+    return reg-add-highest;
+ }
+ void generate(){
+   m=0;
+   for(int a=0;a<=P;a++)for(int b=a+1;b<n;b++)for(int c=b+1;c<n;c++){
+     if(length[a][c]&&a+c!=2*b)continue;
+     for(int d=mx(P,c+1);d<n;d++){
+       if(length[b][d]&&b+d!=2*c)continue;
+       if(!chart(a,b,c,d))continue;
+       M u=bit(a)|bit(b)|bit(c)|bit(d);
+       int v=phase<1>(u);
+       if(maxcost<=goal+v)continue;
+       w[m++]={u,v};
+     }
+   }
+ }
+ struct Price{short first,next;};
+ Price tbl[60][NW];
+ int hlist[60][60]; int indlist[60][60][1600];
+ int opt[60],part[60][60],part0[60][60];
+ int base[60][60],bestp[60][60],pre[60][60],post[60][60];
+
+ int peak[60][60][60],net[60][60][60],ne[60],indexed[60][30000];
+ int boundary(int a,M D,M E,int *fee){
+    int best=0,y=0;
+    for(M r=D;r;r&=r-1)for(M s=E;s;s&=s-1){
+       int x=low(r),v=low(s);
+       best=mx(best,peak[a][x][v]);y=mx(y,net[a][x][v]);
+    }
+    *fee=y;
+    return best;
+ }
+ void assess(){
+    for(int a=0;a<n;a++){
+        int v=0,best=0;
+        ne[a]=0;
+        for(int b=0;b<n;b++)for(int c=0;c<n;c++)peak[a][b][c]=net[a][b][c]=0;
+        for(int b=0;b<n;b++)part[a][b]=part0[a][b]=hlist[a][b]=0;
+        for(int i=0;i<m;i++){
+           M r=w[i].m;
+           if(r&bit(a)){
+              indexed[a][ne[a]++]=i;
+              for(M u=r&~(bit(a)-1);u;u&=u-1){
+                int b=low(u);
+                if(b>a)indlist[a][b][hlist[a][b]++]=i;
+              }
+              continue;
+           }
+           int y=S(a,r),l=w[i].loss;
+           int q=S(a,r,1);
+           tbl[a][i]={(short)y,(short)q};
+           best=mx(best,y);v=mx(v,y-l);
+           for(;r;r&=r-1){
+             int b=low(r);int t=S(a,w[i].m^bit(b),1);
+             for(M g=r&(r-1);g;g&=g-1){
+                int x=low(g);
+                if(y>peak[a][b][x])peak[a][b][x]=peak[a][x][b]=y;
+                if(y-l>net[a][b][x])net[a][b][x]=net[a][x][b]=y-l;
+             }
+             part[a][b]=mx(part[a][b],t-l);
+             part0[a][b]=mx(part0[a][b],t);
+           }
+        }
+        star[a]=best;opt[a]=v;
+    }
+ }
+
+ int rawstar[60],raystar[60][256],jointscore[60][60];
+ void rootDiscount(){
+    for(int x=0;x<n;x++){
+       int limit=star[x];
+       int totals[256]={};
+       int prefix[65]={};
+       for(int y=0;y<n;y++)prefix[y+1]=prefix[y]+cap[x][y];
+       int cover[256]={},any[256]={};
+       for(int a=L;a<=P;a++)for(int b=mx(P,a+2);b<=R;b++){
+           if(a<=x&&x<=b)continue;
+           int t=prefix[b+1]-prefix[a];
+           if(t>=limit)continue;
+           any[t]++;
+           if((a-L+1)*(R-b+1)>z)cover[t]++;
+       }
+       int i=0,j=0;
+       for(int v=0;v<limit;v++){
+           i+=any[v];j+=cover[v];
+           if(i>z+e||j>e){limit=v;break;}
+       }
+       star[x]=limit;
+       for(int d=2;3*d<n;d++){
+          int best[256]={};
+          for(int u=0;u<d;u++){
+             auto &r=step[d].residue[u];
+             if(!r.nwin)continue;
+             int h[256]={},s[256]={};
+             for(int a=u;a<=P;a+=d){
+                int v=0;
+                for(int b=a;b<n;b+=d){
+                   v=(b==x?limit:mn(limit,v+cap[x][b]));
+                   if(b>=P&&b>=a+3*d){
+                      if(b==a+3*d)s[v]++;else h[v]++;
+                   }
+                }
+             }
+             int used=0,shorts=0;
+             for(int t=limit;t>=0;t--){
+                used+=h[t];shorts+=s[t];
+                best[t]=mx(best[t],used+shorts);
+             }
+          }
+          for(int t=0;t<=limit;t++)totals[t]+=best[t];
+       }
+       int v=0,last=0;
+       for(int t=0;t<=limit;t++){
+          int loss=reg-totals[t];
+          v=mx(v,t-loss);
+          while(last<loss&&last<256){raystar[x][last]=mx(0,t-1);last++;}
+       }
+       for(;last<256;last++)raystar[x][last]=limit;
+       opt[x]=mn(opt[x],v);
+       for(int y=0;y<n;y++){
+          part[x][y]=mn(part[x][y],opt[x]);
+          part0[x][y]=mn(part0[x][y],star[x]);
+       }
+    }
+    for(int x=0;x<n;x++)for(int y=x+1;y<n;y++){
+       int best=mx(0,star[x]+star[y]-256);
+       for(int t=0;t<256;t++){
+          int v=raystar[x][t]+raystar[y][t];
+          best=mx(best,v-t);
+          if(v==star[x]+star[y])break;
+       }
+       jointscore[x][y]=jointscore[y][x]=best;
+    }
+ }
+ void through(int a,int b,M p,int threshold,int &ab,int &ab0){
+      ab=0;ab0=0;
+      for(int x=0;x<n;x++)for(int y=x+1;y<n;y++)base[x][y]=base[y][x]=bestp[x][y]=bestp[y][x]=0;
+      for(int i=0;i<m;i++){
+         M v=w[i].m;
+         if(v&p)continue;
+         auto A=tbl[a][i],B=tbl[b][i];
+         int z=mn(A.first+B.next,A.next+B.first);
+         ab0=mx(ab0,z);int q=z-w[i].loss;
+         ab=mx(ab,q);
+         if(q<=threshold)continue;
+         for(M r=v;r;){
+            int x=low(r);r^=bit(x);
+            for(M s=r;s;s&=s-1){
+               int y=low(s);
+               if(q>base[x][y])base[x][y]=base[y][x]=q;
+               if(z>bestp[x][y])bestp[x][y]=bestp[y][x]=z;
+            }
+         }
+      }
+ }
+
+
+ M prog(int x,int y,int v){
+    if(x>y){int t=x;x=y;y=t;}
+    int d=gcd[y-x][x<v?v-x:x-v];
+    M g=0;
+    for(int i=mn(x,v);i<=mx(y,v);i+=d)g|=bit(i);
+    return g;
+ }
+ M strict(const Residue &r,M g,int k){
+    M mask=ok(r,g,k);
+    if(!mask||art(g))return mask;
+    for(M h=g;h;h&=h-1){
+       M t=pop(g)==4?g^bit(low(h)):g;
+       if(!art(t)){
+          M a=mask;
+          for(M s=t;s;s&=s-1)a&=r.cover[low(s)][k];
+          mask^=a;
+       }
+       if(pop(g)==3||!mask)break;
+    }
+    return mask;
+ }
+ struct Order {
+    M W[4],support,U;
+    int nw,k,point[12],dp[4096];
+    Filter *f;
+    int price(int x,int y,M avoid){
+        M pair=bit(x)|bit(y),block=avoid;
+        int exceptional=0;
+        for(int i=0;i<nw;i++)if(!(pair&~W[i])&&!f->art(W[i])){
+           M free=W[i]&~(pair|avoid);
+           if(!(W[i]&avoid))exceptional++;
+           for(;free;free&=free-1){
+              M q=bit(low(free))|pair;
+              if(!f->art(q))block|=q^pair;
+           }
+        }
+        int board=f->n-pop(block);
+        int r=board-2;
+        int b=pop(avoid);
+        int clipped=mn(f->cap[x][y],(f->body[x][y]-b)/2);
+        int t=f->single[x][y];
+        if(t>=0&&f->conditional5[x][y]<clipped){
+           if(bit(t)&avoid)clipped=f->conditional5[x][y];
+           else{
+              M q=pair|bit(t);
+              for(int i=0;i<nw;i++){
+                if(!(q&W[i]))clipped=mn(clipped,f->conditional5[x][y]+(pop(W[i]&~avoid)+1)/2);
+              }
+           }
+        }
+        for(int i=0;i<nw;i++)if(!(pair&W[i])){
+           M common=~0ULL;
+           int options=0;
+           for(M t=W[i]&~block;t;t&=t-1){
+              int v=low(t);M p=f->prog(x,y,v);
+              if(p&block)continue;
+              bool good=true;
+              for(int j=0;j<nw;j++)if(!f->art(W[j]&p)){good=false;break;}
+              if(!good)continue;
+              common&=p;options++;
+           }
+           int partners=pop(W[i]&~block);
+           int via=options?board-pop(common):0;
+           if(options&&pop(common)>2){
+               int keep=f->n;
+               for(M a=common;a;a&=a-1)for(M b=a&(a-1);b;b&=b-1)
+                   keep=mn(keep,f->cap[low(a)][low(b)]);
+               via=mn(via,keep+partners);
+           }
+           r=mn(r,mx(partners,via));
+        }
+        auto &g=covering340::tr[mn(x,y)][mx(x,y)];
+        M labels=g.labels;
+        for(int i=0;i<nw;i++)if(!(pair&W[i])){
+            M reach=W[i];
+            for(M h=W[i];h;h&=h-1)reach|=g.reach[low(h)];
+            labels&=reach;
+        }
+        clipped=mn(clipped,g.fee(avoid,labels));
+        return mn(clipped,mn(f->n-2-pop(avoid),r+exceptional));
+    }
+    int score(int x,M avoid){
+       int v=mn(((pop(W[0])==3&&!(W[0]&bit(x)))||(pop(W[1])==3&&!(W[1]&bit(x))))?4*f->n:f->star[x],4*(f->n-pop(avoid))-14);
+       for(int i=0;i<nw;i++)if(!(W[i]&bit(x))){
+          M partners=W[i]&~avoid;
+          int t=0;
+          for(M j=partners;j;j&=j-1)t+=price(x,low(j),avoid);
+          v=mn(v,mn(t,f->S(x,partners,pop(avoid))));
+       }
+       return v;
+    }
+
+    int charged(int x,M t,M b){
+       int total=0;
+       for(M y=t&~b;y;y&=y-1){
+          int a=low(y);
+          total+=price(x,a,b);
+          b|=bit(a);
+       }
+       return total;
+    }
+    int direct(int x,M avoid){
+       int t=((pop(W[0])==3&&!(W[0]&bit(x)))||(pop(W[1])==3&&!(W[1]&bit(x))))?4*f->n:f->star[x];
+       for(int i=0;i<nw;i++)if(!(W[i]&bit(x)))t=mn(t,charged(x,W[i],avoid));
+       return t;
+    }
+    bool standard(Filter*p,M a,M b,M c,int target,M extra=0){
+       f=p;W[0]=a;W[1]=b;W[2]=c;W[3]=extra;nw=extra?4:3;
+       M common=a&b&c;
+       for(int k=0;k<nw;k++)for(int j=0;j<k;j++){
+          M P=W[j]&W[k],D=W[j]^P,E=W[k]^P;
+          int baseline=0;
+          M B=0;
+          for(M z=P;z;){
+             int x=low(z&common?z&common:z);
+             baseline+=direct(x,B);B|=bit(x);z^=bit(x);
+          }
+          for(int flip=0;flip<2;flip++){
+             int t=baseline;
+             M r=B;
+             for(M s=D;s&&t<=target;s&=s-1){
+                int x=low(s);
+                t+=charged(x,E,r);
+                r|=bit(x);
+             }
+             if(t<=target)return true;
+             M u=D;D=E;E=u;
+          }
+       }
+       return false;
+    }
+    int run(int b,M avoid){
+       for(int i=0;i<nw;i++)if(!(W[i]&~avoid))return 0;
+       if(dp[b]>=0)return dp[b];
+       int best=10000;
+       for(int i=0;i<k;i++)if(!(b&(1<<i))){
+          int x=point[i];
+          int after=run(b|(1<<i),avoid|bit(x));
+          if(after<best)best=mn(best,after+score(x,avoid));
+       }
+       return dp[b]=best;
+    }
+    int eval(Filter *p,M a,M b,M c,M d=0){
+       f=p;
+       W[0]=a;W[1]=b;W[2]=c;W[3]=d;nw=d?4:3;
+       U=a|b|c|d;k=0;
+       for(M s=U;s;s&=s-1)point[k++]=low(s);
+       if(k>12)return 10000;
+       for(int i=0;i<(1<<k);i++)dp[i]=-1;
+       return run(0,0);
+    }
+ };
+ int tight(M a,M b,M c,M twin,M extra=0){
+    int prices[60]={};
+    for(int d=2;3*d<n;d++){
+       int g=gcdcalc(d,60);
+       int v[20]={};
+       for(M here=a;here;here&=here-1){
+          int j=low(here)%d;
+          auto &r=step[d].residue[j];
+          if(r.nwin<=v[j%g])continue;
+          int score=0;
+          for(int t=0;t<r.words;t++){
+             M val=strict(r,a,t)&strict(r,b,t)&strict(r,c,t);
+             if(extra)val&=strict(r,extra,t);
+             if(twin)val&=~(r.shortap[t]&(r.cover[low(twin)][t]^r.cover[high(twin)][t]));
+             score+=pop(val);
+          }
+          v[j%g]=mx(v[j%g],score);
+       }
+       for(int j=0;j<60;j++)prices[j]+=v[j%g];
+    }
+    int mxr=0;for(int j=0;j<60;j++)mxr=mx(mxr,prices[j]);
+    return reg-mxr;
+ }
+ int dpchecks,scan;
+ bool compatible(M a,M b,M c,M v=0){
+    M W[4]={a,b,c,v};int k=v?4:3;
+    int l[4],r[4];
+    for(int t=0;t<k;t++){l[t]=left(W[t]);r[t]=right(W[t]);}
+    int Mct=0,need=0,lower=0;
+    for(int i=0;i<A;i++){
+       int gap=mn(T,mx(0,(pop(a)==3?2:3)-i));
+       for(int j=0;j<k;j++)if(l[j]>i)gap=mx(gap,r[j]);
+       int locked=mx(0,T-z/(A-i));
+       Mct+=gap;need+=mn(gap,locked);
+       if(need>e||Mct>e+z)return false;
+    }
+    for(int i=0;i<k;i++){
+       M r=W[i];
+       if(pop(r)==3){
+          if(!art(r)&&length[low(r)][high(r)])return false;
+          continue;
+       }
+       int a=low(r);r&=r-1;int b=low(r);r&=r-1;int c=low(r);r&=r-1;int d=low(r);
+       int width=0;
+       if(a>=L&&d<=R){
+          if(a+c!=2*b)width=mx(width,(mn(P,a)-L+1)*(R-mx(c,P)+1));
+          if(b+d!=2*c)width=mx(width,(mn(P,b)-L+1)*(R-mx(d,P)+1));
+       }
+       lower=mx(lower,width);
+    }
+    return lower<=z;
+ }
+ 
+ bool survives(M a,M b,M c,M twin,int limit){
+    
+    if(!compatible(a,b,c))return false;
+    int loss=tight(a,b,c,twin);
+    if(limit<=goal+loss||cheap(a,b,c,goal+loss))return false;
+    Order o;
+    if(o.standard(this,a,b,c,goal+loss))return false;
+    if(++dpchecks>10000)return true;
+    if(o.eval(this,a,b,c)<=goal+loss)return false;
+    M h=a&b&c;
+    if(!h)return true;
+    int x=low(h);
+    int fixed=limit-star[x];
+    for(int i=0;i<m;i++){
+        M v=w[i].m;
+        if(v&h)continue;
+        int count=fixed+tbl[x][i].first;
+        if(count<=goal+mx(loss,w[i].loss))continue;
+        if(!(v&a)||!(v&b)||!(v&c)||!art(v&a)||!art(v&b)||!art(v&c))continue;
+        if(!compatible(a,b,c,v))continue;
+        if(++scan>12000)return true;
+        int charged=tight(a,b,c,twin,v);
+        if(count<=goal+charged||cheap(a,b,c,goal+charged,v))continue;
+        if(o.standard(this,a,b,c,goal+charged,v))continue;
+        if(o.eval(this,a,b,c,v)>goal+charged)return true;
+    }
+    return false;
+ }
+
+ int cheap(M a,M b,M c,int target,M extra=0){
+    M W[4]={a,b,c,extra};int k=extra?4:3;
+    for(int h=0;h<k;h++){
+       M R=W[h],common=R;
+       for(int i=0;i<k;i++)common&=W[i];
+       int total=0;
+       M B=0;
+       while(R){
+          int x=low(R&common?R&common:R);
+          int t=((pop(W[0])==3&&!(W[0]&bit(x)))||(pop(W[1])==3&&!(W[1]&bit(x))))?4*n:star[x];
+          for(int i=0;i<k;i++)if(!(W[i]&bit(x))){
+             int c=0;
+             for(M y=W[i]&~B;y;y&=y-1)c+=cap[x][low(y)];
+             t=mn(t,c);
+          }
+          total+=t;
+          if(total>target)break;
+          B|=bit(x);R^=bit(x);
+       }
+       if(total<=target)return 1;
+    }
+    return 0;
+ }
+ int twinCost(int x,int other,M v,int before){
+    int ar[4]={},h=0;
+    for(;v;v&=v-1){
+        int y=low(v);
+        int u=mn(cap[x][y],mn((body[x][y]-before)/2,n-2-before));
+        if(before)u=mn(u,cap5[x][y]);
+        else if(single[x][y]!=other)u=mn(u,conditional5[x][y]+1);
+        int j=h++;while(j&&ar[j-1]>u){ar[j]=ar[j-1];j--;}ar[j]=u;
+    }
+    int r=0;
+    for(int i=0;i<h;i++)r+=mn(ar[i],n-2-before-i);
+    return r;
+ }
+ int calls=0, witness=-1;
+ int exact(int a,int b,M p,M D,M E,int h,int threshold){
+     for(M rd=D;rd;rd&=rd-1)for(M re=E;re;re&=re-1){
+        int x=low(rd),y=low(re);
+        if(x>y){int t=x;x=y;y=t;}
+        if(base[x][y]<=threshold||bestp[x][y]<=threshold+h)continue;
+        int *li=indlist[x][y];
+        for(int k=0;k<hlist[x][y];k++){
+           int i=li[k];
+           M g=w[i].m;
+           if(g&p)continue;
+           auto A=tbl[a][i],B=tbl[b][i];
+           int z=mn(A.first+B.next,A.next+B.first);
+           if(z<=threshold+mx(h,w[i].loss))continue;
+           int alt=mn(twinCost(a,b,g,0)+twinCost(b,a,g,1),twinCost(a,b,g,1)+twinCost(b,a,g,0));
+           z=mn(z,alt);
+           if(z<=threshold+mx(h,w[i].loss))continue;
+           int j=loss<3>(p|D,p|E,g,z-threshold);
+           if(++calls>12000000)return 100000;
+           if(z>threshold+j&&survives(p|D,p|E,g,p,z+goal-threshold)){witness=i;return z-j;}
+        }
+     }
+     return 0;
+ }
+ int exactpartial(int a,int b,M D,M E,int h,int threshold){
+   int adjusted=0;
+   int raw=boundary(b,D,E,&adjusted);
+   raw=mn(star[b],mx(cap[b][a]+part0[b][a],raw));
+   adjusted=mn(opt[b],mx(cap[b][a]+part[b][a],adjusted));
+   if(mn(raw+part[a][b],adjusted+part0[a][b])<=threshold||raw+part0[a][b]<=threshold+h)return 0;
+   if(mn(star[b]+part[a][b],opt[b]+part0[a][b])<=threshold)return 0;
+   if(star[b]+part0[a][b]<=threshold+h)return 0;
+   M p=bit(a)|bit(b);
+   for(int ix=0;ix<ne[b];ix++){
+      int i=indexed[b][ix];
+      M g=w[i].m;
+      if(g&bit(a))continue;
+      M r=g^bit(b);
+      if(pop(r&D)==2&&!art(bit(b)|D))continue;
+      if(pop(r&E)==2&&!art(bit(b)|E))continue;
+      int v=mn(S(a,r,1),addcost(a,r,bit(b)));
+      if(raw+v<=threshold+mx(h,w[i].loss)||adjusted+v<=threshold)continue;
+      int j=loss<3>(p|D,p|E,g,raw+v-threshold);
+      if(++calls>12000000)return 100000;
+      if(raw+v>threshold+j&&survives(p|D,p|E,g,0,star[b]+v+goal-threshold)){witness=i;return star[b]+v-j;}
+   }
+   return 0;
+ }
+
+ int scarce(int a,int b,M p,int budget){
+    // Two common roots, actual pair or >1 actual triple.
+    if(goal<7*n-22){
+       int price=cap[a][b]+part0[a][b]+part0[b][a]+4;
+       if(price>goal&&a<=P&&b>=P&&vac(mn(A,P-a),mn(T,b-P))&&price>goal+loss<1>(p))return -1;
+    }
+    int v=mn(jointscore[a][b],mx(mn(star[b]+part[a][b],opt[b]+part0[a][b]),mn(star[a]+part[b][a],opt[a]+part0[b][a])));
+    int v0=mx(star[b]+part0[a][b],star[a]+part0[b][a]);
+    int v1=0,v2=0;
+    if(star[a]+star[b]+n-4+3<=goal)return 1;
+    through(a,b,p,goal-(n-4)-3,v1,v2);
+    int score=mx(v,v1);
+    if(score+n-4+3<=goal)return 1;
+    int t[60],h=0;
+    for(int x=0;x<n;x++)if(x!=a&&x!=b&&mn(x,a)<=P&&mx(x,b)>=P){
+       M q=p|bit(x);
+       if(!vac(left(q),right(q)))continue;
+       for(int j=0;j<h;j++){
+          int y=t[j];
+          int off=mn(n-4,cap[x][y])+3;
+          int val=mx(v,base[x][y]);
+          if(val+off<=goal)continue;
+          int l=loss<2>(q,p|bit(y));
+          if(mx(v0,bestp[x][y])+off<=goal+l)continue;
+          return -2;
+       }
+       t[h++]=x;
+    }
+    return 1;
+ }
+ // Case of a unique triple meeting a four-witness in two positions.
+ int twotriple(int a,int b,M p,int h){
+    int threshold=goal-2*n+9;
+    int v=mn(jointscore[a][b],mx(mn(star[b]+part[a][b],opt[b]+part0[a][b]),mn(star[a]+part[b][a],opt[a]+part0[b][a])));
+    int v0=mx(star[b]+part0[a][b],star[a]+part0[b][a]);
+    int v1=0,v2=0;
+    if(star[a]+star[b]<=threshold)return 1;
+    through(a,b,p,threshold,v1,v2);
+    if(mx(v,v1)<=threshold)return 1;
+    for(int j=0;j<h;j++){
+       M t=w[indlist[a][b][j]].m,g=t^p;
+       int y=low(g),z=high(g);
+       for(int x=0;x<n;x++)if(!(t&bit(x))&&mn(x,a)<=P&&mx(x,b)>=P){
+          int off=mn(S(x,g,2),addcost(x,g,p));
+          int val=mx(v,mx(base[x][y],base[x][z]));
+          if(val+off<=goal)continue;
+          M q=p|bit(x);
+          if(!vac(left(q),right(q)))continue;
+          int l=loss<2>(q,t);
+          if(mx(v0,mx(bestp[x][y],bestp[x][z]))+off<=goal+l)continue;
+          if(!art(q)&&length[low(q)][high(q)])continue;
+          int H=goal-off;
+          if(mn(v,v0-l)>H){
+             if(exactpartial(a,b,bit(x),g,l,H)>H||exactpartial(b,a,bit(x),g,l,H)>H)return -3;
+          }
+          if(mx(base[x][y],base[x][z])>H&&exact(a,b,p,bit(x),g,l,H)>H)return -3;
+       }
+    }
+    return 1;
+ }
+ int onetriple(){
+    if(goal>=10*n-40)return 1;
+    for(int i=0;i<m;i++){
+       M g=w[i].m;int l=w[i].loss;
+       if(goal+l>=10*n-40)continue;
+       for(M r=g;r;r&=r-1){
+          int a=low(r);M E=g^bit(a);
+          int u=mn(star[a]-l,opt[a]);
+          if(u+6*n-27<=goal)continue;
+          int k=0,labels[60],values[60],next[60];
+          for(int y=0;y<n;y++)if(!(g&bit(y))){
+             int val=S(y,E,1);
+             if(u+val+3*n-15<=goal)continue;
+             int rest=S(y,E,2);
+             for(int t=0;t<k;t++){
+                 int x=labels[t];
+                 if(mn(x,a)>P||mx(y,a)<P)continue;
+                 int off=mn(values[t]+rest,next[t]+val);
+                 if(u+off<=goal)continue;
+                 off=mn(off,joincost(bit(x)|bit(y),E,bit(a)));
+                 if(u+off<=goal)continue;
+                 M p=bit(a)|bit(x)|bit(y);
+                 if(!vac(left(p),right(p)))continue;
+                 if(!art(p)&&length[low(p)][high(p)])continue;
+                 int fee=loss<2>(p,g);
+                 int H=goal-off;
+                 if(star[a]<=H+fee)continue;
+                 M D=bit(x)|bit(y);
+                 int adjusted=0,raw=boundary(a,D,E,&adjusted);
+                 if(raw<=H+fee||adjusted<=H)continue;
+                 for(M hit=D;hit;hit&=hit-1)for(M pos=E;pos;pos&=pos-1){
+                    int b=mn(low(hit),low(pos)),c=mx(low(hit),low(pos));
+                    if(peak[a][b][c]<=H+fee||net[a][b][c]<=H)continue;
+                    for(int j=0;j<hlist[b][c];j++){
+                       int index=indlist[b][c][j];
+                       M V=w[index].m;
+                       if(V&bit(a)||pop(V&D)>1)continue;
+                       int value=tbl[a][index].first;
+                       if(value<=H+mx(fee,w[index].loss)||!art(V&g))continue;
+                       if(++calls>12000000)return -4;
+                       if(loss<3>(p,g,V,value-H)>=value-H)continue;
+                       if(survives(p,g,V,0,value+off))return -4;
+                    }
+                 }
+             }
+             labels[k]=y;values[k]=val;next[k++]=rest;
+          }
+       }
+    }
+    return 1;
+ }
+ int shortrows(int *out){
+    if(goal>=10*n-40)return 1;
+    for(int a=0;a<n;a++)for(int b=a+1;b<n;b++){
+       M p=bit(a)|bit(b);
+       int v=1;
+       
+       if(v>0&&hlist[a][b])v=twotriple(a,b,p,hlist[a][b]);
+       if(v<0){out[4]=a;out[5]=b;return v;}
+    }
+    return onetriple();
+ }
+
+ int wide[60][60];
+ bool anywide[60][60];
+ int partialside(int x,int y){
+    int best=0;
+    for(int i=0;i<ne[y];i++){
+       M z=w[indexed[y][i]].m;
+       if(z&bit(x))continue;
+       int v=mn(S(x,z^bit(y),1),addcost(x,z^bit(y),bit(y)));
+       best=mx(best,v);
+    }
+    return mn(best,part0[x][y]);
+ }
+ int narrow(int a,int b,int *out){
+    M p=bit(a)|bit(b);
+    int t=partialside(a,b)+partialside(b,a)+wide[a][b];
+    if(t+4>goal&&a<=P&&b>=P&&vac(mn(A,P-a),mn(T,b-P))&&t+4>goal+loss<1>(p))return -1;
+    int h=0,labels[60],regulars=0;
+    for(int x=0;x<n;x++)if(!(p&bit(x))&&mn(a,x)<=P&&mx(b,x)>=P){
+       M q=p|bit(x);
+       if(!vac(left(q),right(q)))continue;
+       if(!art(q)&&length[low(q)][high(q)])continue;
+       labels[h++]=x;
+       if(art(q))regulars++;
+    }
+    if(h<2)return 1;
+    int shortfee=mn(h,4);
+    if(t+regulars+n-4<=goal&&jointscore[a][b]+n-4+shortfee<=goal)return 1;
+    for(int i=0;i<h;i++)for(int j=0;j<i;j++){
+       int x=labels[j],y=labels[i];
+       M A=p|bit(x),B=p|bit(y);
+       int off=tied(x,y,p);
+       if(t+regulars+mn(cap5[x][y],off)<=goal&&jointscore[a][b]+off+shortfee<=goal)continue;
+       int lv=phase<2>(A,B);
+       if(t+regulars+mn(cap5[x][y],off)>goal+lv){
+           out[6]=x;out[7]=y;out[8]=t;out[9]=off;out[10]=lv;return -20;
+       }
+       if(jointscore[a][b]+off+shortfee<=goal)continue;
+       for(int ix=0;ix<hlist[x][y];ix++){
+           int k=indlist[x][y][ix];
+           M V=w[k].m;if(V&p)continue;
+           int total=mn(tbl[a][k].first+tbl[b][k].next,tbl[a][k].next+tbl[b][k].first)+off+shortfee;
+           if(total<=goal+mx(lv,w[k].loss))continue;
+           int g=tight(A,B,V,0);
+           if(total<=goal+g)continue;
+           Order test;
+           if(test.standard(this,A,B,V,goal+g-shortfee))continue;
+           if(test.eval(this,A,B,V)<=goal+g-shortfee)continue;
+           out[6]=x;out[7]=y;out[8]=total;out[9]=off;out[10]=g;return -21;
+       }
+    }
+    return 1;
+ }
+ int run(int wanted,int *out,int mode){
+   grid();setup();regular();forcedWindows();
+   goal=B-reg-A*T+wanted;
+   maxcost=12*n-52;
+   if(maxcost<=goal)return 1;
+   generate();
+   out[0]=m;out[1]=reg;out[2]=goal;
+   if(!m)return 1;
+   if(mode!=1&&goal<9*n-33){
+      assess();rootDiscount();
+      for(int a=0;a<n;a++)for(int b=a+1;b<n;b++){
+         int v=scarce(a,b,bit(a)|bit(b),goal);
+         anywide[a][b]=v<0;wide[a][b]=cap[a][b];
+      }
+   }
+   dual();cover();
+   assess();rootDiscount();
+   if(mode!=1){
+      if(goal<9*n-33){
+         for(int a=0;a<n;a++)for(int b=a+1;b<n;b++)if(anywide[a][b]){
+            int v=narrow(a,b,out);
+            if(v<0){out[4]=a;out[5]=b;return v;}
+         }
+      }
+      calls=dpchecks=scan=0;
+      goal--;
+      int v=shortrows(out);
+      goal++;
+      if(v<0||mode==2){out[14]=dpchecks;out[15]=calls;return v;}
+   }
+   int nd=0,nt=0;calls=0;dpchecks=scan=0;
+   int lim=goal-4*n+20;
+   for(int a=0;a<n;a++)for(int b=a+1;b<n;b++){
+      int h=hlist[a][b];if(h<2)continue;
+      int coarse=mn(jointscore[a][b],mn(opt[a]+star[b],opt[b]+star[a]));
+      if(coarse<=lim)continue;
+      M p=bit(a)|bit(b);
+      int AB=0,AB0=0;
+      int ph=mx(mn(star[b]+part[a][b],opt[b]+part0[a][b]),mn(star[a]+part[b][a],opt[a]+part0[b][a]));
+      int ph0=mx(star[b]+part0[a][b],star[a]+part0[b][a]);
+      through(a,b,p,lim,AB,AB0);
+      int v=mn(jointscore[a][b],mx(ph,AB));
+      if(v<=lim)continue;
+      nd++;
+      for(int i=0;i<h;i++){
+         int t=indlist[a][b][i];M r=w[t].m^p;
+         list[i]={::low(r),high(r),w[t].loss,t};
+      }
+      for(int i=0;i<h;i++)for(int j=0;j<i;j++){
+         Edge D=list[i],E=list[j];
+         M f=bit(E.j)|bit(E.k),g=bit(D.j)|bit(D.k);
+         if(f&g)continue;
+         int F=pair(D.j,D.k,f,2);
+         int H=goal-F;
+         if(v<=H)continue;
+         F=mn(F,joincost(f,g,p));
+         H=goal-F;
+         if(v<=H)continue;
+         int v0=mn(AB,mx(mx(base[D.j][E.j],base[D.j][E.k]),mx(base[D.k][E.j],base[D.k][E.k])));
+         int l=mx(D.l,E.l);
+         int sv=mx(mx(bestp[D.j][E.j],bestp[D.j][E.k]),mx(bestp[D.k][E.j],bestp[D.k][E.k]));
+         if(sv<=H+l)v0=0;
+         if(v0<=H&&ph<=H||mx(AB0,ph0)<=H+l)continue;
+         nt++;
+         l=loss<2>(p|f,p|g,0,mx(AB0,ph0)-H);
+         if(mx(AB0,ph0)<=H+l)continue;
+         l=phase<2>(p|f,p|g);
+         v0=mn(v0,sv-l);
+         int v1=mn(ph,ph0-l);
+         if(v0>H){
+           
+           v0=exact(a,b,p,f,g,l,H);
+         }
+         if(v1>H)v1=mx(exactpartial(a,b,f,g,l,H),exactpartial(b,a,f,g,l,H));
+         if(mx(v0,v1)>H){
+           out[3]=nd;out[4]=a;out[5]=b;out[6]=D.j;out[7]=D.k;out[8]=E.j;out[9]=E.k;
+           out[10]=v0;out[11]=v1;out[12]=F;out[13]=l;out[14]=dpchecks;out[15]=calls;
+           return 0;
+         }
+      }
+   }
+   out[3]=nd;out[14]=dpchecks;out[15]=calls;
+   return 1;
+ }
+};
+Filter q;
+}
+extern "C" int wing342(int n,int A,int T,int z,int e,int l,int wanted,int mode,int *out){
+ q.n=n;q.A=A;q.T=T;q.z=z;q.e=e;q.L=l;q.P=l+A-1;q.R=q.P+T-1;q.o=n+1-A-T;
+ return q.run(wanted,out,mode);
+}
+
+extern "C" void wing342cap(int *data){
+for(int i=0;i<q.n;i++)for(int j=0;j<q.n;j++)data[64*i+j]=q.cap[i][j];if(q.witness>=0){M v=q.w[q.witness].m;for(int i=0;i<4;i++){data[4096+i]=low(v);v&=v-1;}}
+}

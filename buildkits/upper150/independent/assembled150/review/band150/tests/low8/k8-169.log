@@ -1,0 +1,13 @@
+PASS 169 169 8 8 8 1 3709 6.23 {'boxes': 3709, 'descent': 2020, 'split': 844, 'field': 254, 'trio': 27, 'tielight': 7, 'farstrip': 431, 'private': 39, 'raise': 74, 'bank': 2, 'bridge': 10, 'breaklight': 1}
+PASS 169 169 8 8 8 2 2903 8.3 {'boxes': 2903, 'descent': 1710, 'split': 596, 'rung': 296, 'field': 81, 'tielight': 3, 'private': 40, 'farstrip': 168, 'bridge': 8, 'hull': 1}
+PASS 169 169 8 8 8 3 2734 9.41 {'boxes': 2734, 'descent': 1669, 'split': 532, 'rung': 294, 'field': 64, 'tielight': 1, 'farstrip': 137, 'bridge': 6, 'private': 30, 'exact': 1}
+FAIL Thin(N=169, M=169, K=8, U=8, H=9, V=9, through=False, branch=1, pair=False) 1215 (Geo(D=6408, lo=8, hi=8, lz=601, hz=601, le=333, he=333, la=4, ha=4), 6461, (4303, 2, 'raise'))
+PASS 169 169 8 9 9 2 3355 13.78 {'boxes': 3355, 'descent': 1999, 'split': 678, 'field': 92, 'rung': 360, 'tielight': 2, 'private': 47, 'bridge': 5, 'farstrip': 171, 'hull': 1}
+PASS 169 169 8 9 9 3 942 14.32 {'boxes': 942, 'descent': 521, 'split': 210, 'field': 25, 'rung': 75, 'farstrip': 97, 'private': 13, 'hull': 1}
+PASS 169 169 8 10 10 1 3674 19.83 {'boxes': 3674, 'descent': 2235, 'split': 719, 'field': 226, 'trio': 87, 'discount': 77, 'farstrip': 233, 'away': 85, 'exact': 4, 'tielight': 4, 'private': 2, 'bridge': 2}
+PASS 169 169 8 10 10 2 6008 25.98 {'boxes': 6008, 'descent': 3615, 'split': 1196, 'rung': 706, 'field': 157, 'tielight': 9, 'private': 82, 'farstrip': 225, 'exact': 13, 'bridge': 5}
+PASS 169 169 8 10 10 3 1433 27.35 {'boxes': 1433, 'descent': 818, 'split': 307, 'field': 39, 'rung': 131, 'farstrip': 118, 'exact': 2, 'private': 16, 'bridge': 2}
+PASS 169 169 8 11 11 1 1044 28.73 {'boxes': 1044, 'descent': 623, 'split': 210, 'field': 87, 'trio': 21, 'discount': 46, 'farstrip': 40, 'exact': 14, 'away': 3}
+PASS 169 169 8 11 11 2 1421 29.89 {'boxes': 1421, 'descent': 866, 'split': 277, 'rung': 183, 'tielight': 1, 'field': 45, 'farstrip': 32, 'exact': 16, 'away': 1}
+PASS 169 169 8 11 11 3 528 30.28 {'boxes': 528, 'descent': 303, 'split': 112, 'rung': 66, 'field': 16, 'farstrip': 23, 'exact': 8}
+Sweep 169 169 8 11 11 12 1 28966 30.28

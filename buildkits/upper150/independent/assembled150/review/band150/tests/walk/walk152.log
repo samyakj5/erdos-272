@@ -1,0 +1,2 @@
+PASS 152 4438 19.0 {'boxes': 4438, 'descent': 3590, 'split': 424, 'corridor': 44, 'many': 375, 'empty': 5} None
+Sweep 152 152 0 4438 19.0

@@ -1,0 +1,13 @@
+PASS 170 170 8 8 8 1 1428 3.02 {'boxes': 1428, 'descent': 729, 'split': 349, 'field': 96, 'trio': 11, 'tielight': 7, 'farstrip': 199, 'private': 16, 'hull': 1, 'raise': 13, 'bridge': 5, 'breaklight': 2}
+PASS 170 170 8 8 8 2 1688 4.07 {'boxes': 1688, 'descent': 961, 'split': 363, 'rung': 159, 'field': 47, 'tielight': 1, 'farstrip': 129, 'private': 23, 'bridge': 5}
+PASS 170 170 8 8 8 3 1653 4.64 {'boxes': 1653, 'descent': 964, 'split': 344, 'field': 45, 'rung': 169, 'farstrip': 109, 'private': 18, 'hull': 1, 'tielight': 1, 'bridge': 2}
+PASS 170 170 8 9 9 1 1998 7.94 {'boxes': 1998, 'descent': 1073, 'split': 462, 'field': 137, 'trio': 35, 'tielight': 7, 'farstrip': 234, 'private': 26, 'bridge': 8, 'raise': 15, 'breaklight': 1}
+PASS 170 170 8 9 9 2 1970 9.46 {'boxes': 1970, 'descent': 1101, 'split': 434, 'field': 53, 'rung': 215, 'tielight': 5, 'private': 33, 'farstrip': 123, 'bridge': 6}
+PASS 170 170 8 9 9 3 599 9.84 {'boxes': 599, 'descent': 334, 'split': 132, 'field': 14, 'rung': 52, 'farstrip': 64, 'bridge': 2, 'private': 1}
+PASS 170 170 8 10 10 1 2144 13.12 {'boxes': 2144, 'descent': 1283, 'split': 430, 'field': 135, 'trio': 50, 'discount': 39, 'farstrip': 169, 'away': 27, 'private': 2, 'bridge': 1, 'tielight': 3, 'exact': 5}
+PASS 170 170 8 10 10 2 3249 16.27 {'boxes': 3249, 'descent': 1940, 'split': 654, 'rung': 355, 'field': 88, 'tielight': 4, 'private': 33, 'bridge': 8, 'farstrip': 159, 'exact': 8}
+PASS 170 170 8 10 10 3 935 16.88 {'boxes': 935, 'descent': 528, 'split': 203, 'field': 20, 'rung': 77, 'farstrip': 95, 'private': 7, 'bridge': 3, 'exact': 2}
+PASS 170 170 8 11 11 1 686 17.67 {'boxes': 686, 'descent': 405, 'split': 140, 'field': 59, 'trio': 10, 'discount': 32, 'farstrip': 27, 'exact': 10, 'away': 3}
+PASS 170 170 8 11 11 2 911 18.32 {'boxes': 911, 'descent': 548, 'split': 181, 'rung': 121, 'field': 26, 'farstrip': 26, 'exact': 9}
+PASS 170 170 8 11 11 3 381 18.57 {'boxes': 381, 'descent': 224, 'split': 78, 'rung': 50, 'field': 8, 'farstrip': 17, 'exact': 4}
+Sweep 170 170 8 11 12 12 0 17642 18.57

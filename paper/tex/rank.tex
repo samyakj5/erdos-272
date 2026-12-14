@@ -1,0 +1,402 @@
+\subsection{Private triples after the incidence bound}\label{mid:rank}
+Here is the calculation for the complementary six-member case.
+We give the smaller five-member calculation in the same notation.
+Write $N(n)=\binom n3-\lfloor(n-1)^2/4\rfloor$ as in
+Section~\ref{lg:large}. Only nonprogression triples will be counted.
+Let $\mathcal R$ consist of the progression members of size at least
+$s$, and let $P(\mathcal R)$ count distinct triples in their union
+of triple sets. We count a triple only when one progression member
+contains all three of its terms. Write
+\[
+            T=q|\mathcal R|-P(\mathcal R).
+\]
+
+Suppose first the minimum size is six, $35\le n\le53$, and the
+six-members satisfy the hypothesis of Lemma~\ref{lem:compressed}.
+Take $s=7$, $q=21$ and
+\[
+ S_6=15n+12\floor{(n-1)/5},\qquad
+ E=\sum_{\substack{|X|\ge7\\X\text{ crooked}}}\pp{21-v(X)} .
+\]
+The six-member contribution $\sum_{|X|=6}(21-v(X))$ is at most
+$S_6$ by the calculation following that lemma. Each triple
+counted by $v(X)$ for $X\notin\mathcal R$ is private. Indeed,
+if another member contained it, the intersection would contain
+its least progression. Thus the total of these $v(X)$ is at
+most $N(n)-P(\mathcal R)$. Consequently
+\begin{equation}\label{mid:rankgoal}
+     21|\F|\le N(n)+S_6+T+E.
+\end{equation}
+All quantities are integral. The test on the right is
+$T+E\le q(B(n)+1)-N(n)-S_6-1$. In the implementation for this case
+multiply every term in the count by three before testing integrality,
+so that an upper bound at most
+$3q(B(n)+1)-3N(n)-3S_6-1$ on $3(T+E)$ suffices.
+
+For the five-member calculation take $s=6$, $q=14$ or $15$, and
+assume the minimum size is at least five and there are at most $n$
+five-members. For each of them use
+$q-v(X)\le q-r+\pp{r-v(X)}$. Since $q\ge r$ in the tests
+below, replace $S_6$ by $(q-r)n$ and take
+\[
+ E=\sum_{|X|=5}\pp{r-v(X)}
+       +\sum_{\substack{|X|\ge6\\X\text{ crooked}}}\pp{q-v(X)}.
+\]
+Now $q|\F|\le N(n)+(q-r)n+T+E$. It suffices to prove
+\[
+ T+E\le b_5,\qquad b_5=q(B(n)+1)-N(n)-(q-r)n-1 .
+\]
+For $25\le n\le35$ take $r=0$ and try $q=14$ first.
+At $n=34,35$ also try $q=15$ if needed.
+These tests impose no condition on the mutual intersections of
+five-members beyond the original hypothesis. For $n=36$ take
+$q=15$, $r=6$ and require that distinct five-members meet in one
+or four positions.
+
+\paragraph{Enumerating all positive terms of $E$.}
+Translate the least term of a set to zero. Append a new greatest
+term $z$ to a prefix of length $k$. This cannot change whether a
+triple of the prefix is spanned. To update $v$, start with
+$\binom k2$ new triples. For each $z-d$ in the prefix determine the
+longest run $z-d,z-2d,\ldots,z-ld$ present. Subtract
+$\sum_{j=2}^l\varphi(j)$, where $\varphi$ is Euler's function.
+Indeed a spanned triple ending at $z$ has least progression of some
+step $d$ with first term $z-jd$, and its middle term is $z-id$ with
+$1\le i<j$ coprime to $j$. This counts it exactly once.
+Stop the branch as soon as $v\ge21$.
+The numbers for the board $[0,52]$, with no division by a common
+factor, are as follows. The last column includes only crooked sets
+with $v<21$.
+\[
+\begin{array}{rrrr}
+ \toprule
+ |X|&\text{Prefixes with }v<21&\text{Crooked prefixes}&\min v\\
+ \midrule
+ 6&2\,598\,960&2\,598\,950&6\\
+ 7&881&873&11\\
+ 8&79&72&14\\
+ 9&16&10&19\\
+ 10&5&0&\text{--}\\
+ 11&5&0&\text{--}\\
+ \bottomrule
+\end{array}
+\]
+At size six every prefix has $v\le\binom63=20$. There are
+$\binom{52}5$ prefixes and exactly ten progressions, one for each
+step from one to ten. The separate list of $7\,468$ crooked
+six-sets retains only those with $v<10$ when deletion of one
+term gives a progression and $v<16$ otherwise.
+
+On this board no crooked set of size at least eleven can have
+$v<21$. Every consecutive block of eleven of its terms would
+have $v<21$, hence would be a progression. Overlapping blocks
+force a single step throughout. This uses the fact that terms
+outside a consecutive block in the ordered set cannot span a
+triple inside the block.
+
+The prefix calculation is in \texttt{shape\_check.cpp}.
+In \texttt{independent.cpp} a second enumeration adds one for
+each pair $x<y$ of earlier terms for which the progression
+from $x$ to $z$ of step $\gcd(y-x,z-y)$ has a missing term.
+For every crooked prefix of size at least six reached with
+$v<21$, compare its membership in the output list and, when
+listed, its individual value of $v$. At size six apply the two
+cutoffs above, and from size seven include every such prefix.
+The two lists agree.
+
+The second enumeration also checks the following truncations
+on \emph{all} visited crooked prefixes of size $m\ge6$, including
+six-sets omitted from the output. On $[0,34]$ every such set
+with $v<14$ contains a progression of size $m-2$. On $[0,35]$
+the same holds for $m\ge7$ with $v<15$. For each test, try
+each first term $x$ in the prefix and every positive step $d$
+with $x+(m-3)d$ on the board, checking membership of all
+$m-2$ terms. The table and the consecutive block argument
+exclude all larger sizes $m\ge10$ at either price.
+
+There is also a direct explanation for the two insertion limits.
+If $m\ge6$ and the longest progression has at most $m-3$ terms,
+Lemma~\ref{lg:denominator} gives
+\[
+ v(X)\ge 3\varphi(m-3)+2\varphi(m-2)+\varphi(m-1)
+\]
+by keeping just the last three terms of the sum. For
+$m=6,7,8,9$ these bounds are $14,16,22,22$, respectively.
+In particular this argument for six-sets suffices at price
+$14$ and leaves open the value $v=14$ at price $15$.
+
+Thus for these two truncations it suffices to generate the
+crooked sets of the indicated sizes up to nine by adjoining
+one or two positions to a progression. In addition, at price
+$15$ the routine in
+\texttt{ap411.cpp} loops over all six-subsets and retains every
+crooked one with $v<16$, removing duplicates before pricing.
+This includes sets with a five-term progression and $10\le v<15$.
+For example $\{0,1,2,3,4,20\}$ has $v=10$ since its ten triples
+through $20$ are all unspanned. The separate list of $7\,468$
+would miss this set. Both \texttt{ap407.cpp} and
+\texttt{ap411.cpp} enumerate the five-sets directly, keeping
+those with $v<9$ before testing
+$r-v>0$. Use every allowable translate of a retained shape
+whose hull contains the pivot $p$.
+
+\paragraph{Charging the progression members.}
+A nonprogression triple $i<j<k$ is worth one. Distribute its value
+in nonnegative shares among steps dividing $\gcd(j-i,k-j)$ for
+which the grid through $i$ on the board has length at least $s$.
+The step one is always available. For a fixed step all progression
+members of that step have one residue, since distinct residues
+are disjoint. In the chosen residue mark every interval on its grid
+contained in at least one member of $\mathcal R$ of that step.
+For every marked cell with endpoints $i,k$ subtract the shares
+on this step of all triples with these endpoints. Add $q$ for
+each marked cell which could be a member of $\mathcal R$.
+The sum over the steps is an upper bound on $T$. Indeed an actual
+progression is credited, and a triple can be charged only if it
+occurs in a progression member, and then by at most one in total.
+We may mark singleton cells for free.
+
+Concretely, number the points on a grid from $0$ to $m-1$ and
+let $L(x,y)$ be the sum of cell scores in row $x$ from $x$ to
+$y$. The last marked endpoints $y_x\ge x$ are nondecreasing,
+since every subinterval of a marked interval is marked.
+Conversely, any such sequence marks a collection closed under
+subintervals by marking precisely $[x,y]$ with $x\le y\le y_x$.
+Writing $G_m(b)=0$, the recurrence
+\[
+        G_x(b)=\max_{y\ge\max(b,x)}
+               \{L(x,y)+G_{x+1}(y)\},\qquad y<m,
+\]
+bounds the contribution of the residue by $G_0(0)$. Every eligible
+member must contain $p$ in its hull. If an exceptional row $X$
+is required, withhold the credit on any cell meeting $X$ in the
+empty set or in a nonprogression. The cell may still be marked.
+Take a maximum over residues on each step. The empty choice has
+value zero. The condition on $X$ permits a different upper bound for
+each possible exceptional row.
+
+The allocation may be changed between complete evaluations. Start
+with $3m_0$ units of $1/(3m_0)$ per triple, where $m_0=16$ for
+\eqref{mid:rankgoal} and $m_0=256$ for the five-member calculation.
+Put half on step one and the rest on the least other eligible step,
+or all on step one if it is the only choice. On round $i$, starting
+at zero, choose a maximizing marked list on each step. Break ties
+by the least residue, then the smallest $y_0$, then successively
+the largest possible $y_x$ for $x>0$.
+If the endpoint cell of a triple is marked on some but not all
+of its available steps, remove from each unmarked step the lesser
+of its allocation and
+\[
+ \Delta_i=\begin{cases}
+ 16 & (m_0=16),\\
+ \max(1,\lfloor 8m_0/(8+i)\rfloor) & (m_0=256).
+ \end{cases}
+\]
+Distribute the sum evenly among the marked steps, giving the
+remaining units in increasing step order. Keep the earliest
+allocation attaining the least unconditional bound in $20$ rounds
+for \eqref{mid:rankgoal} and $64$ rounds for the five-member
+calculation. One may stop if the allocation does not change.
+Every round preserves nonnegativity and the total per triple,
+so any of these allocations suffices for validity.
+
+In the six-member calculation also fix the left and right extents
+$l,r$ of the union of the ordinary members in $\mathcal R$ about $p$.
+Use $l=r=0$ if there are none. A box
+$l_0\le l\le l_1,\ r_0\le r\le r_1$ has the following consequences.
+\begin{enumerate}
+\item All triples in either $[p-l_0,p]$ or $[p,p+r_0]$ are already
+covered. Charge their entire values immediately and set those shares
+to zero. Every exceptional row has empty or progression trace on
+each of these two arms and each shorter arm. Indeed each nontrivial
+arm is contained in an actual ordinary member.
+\item Restrict the ordinary cells to $[p-l_1,p+r_1]$. Transfer the
+ordinary shares of triples extending outside this interval to the
+least other eligible step if one exists. If none exists, the unused
+share is simply lost. When $l_0+r_0>0$, any member disjoint from
+the larger interval is impossible.
+\item Combine residue maxima using an integer $t$ modulo $12$.
+For steps $2,3,4,6$ require the residue of $t$ modulo the step.
+For step eight take the better of the two residues congruent to
+$t$ modulo four. Steps five and seven are unrestricted and larger
+steps do not occur since $6d\le52$. To see that this suffices, the
+residue conditions on the actual steps agree modulo their pairwise
+greatest common divisors by intersection. Hence they admit a joint
+integer solution. A step with no members needs no residue constraint
+as its contribution is zero. Maximize over $t$.
+\end{enumerate}
+In the six-member calculation \texttt{grid.py} first tests
+$[0,p]\times[0,n-1-p]$ in zero-based coordinates. On an unresolved
+box at depth at least four, or on any unresolved singleton, try
+also the test with a fixed last candidate described below.
+An unresolved singleton fails the test. In any other
+unresolved box split a longest coordinate range $[u,v]$ at
+$\lfloor(u+v)/2\rfloor$, beginning the second part at the
+next integer. Break ties in favour of the left coordinate.
+
+Let $P_0$ count the nonprogression triples prepaid on the two
+compulsory arms. These two collections are disjoint, and the
+prepaid triples have both endpoints inside the larger interval
+so none of their shares is transferred. Prepayment removes
+$3m_0P_0$ units from the allocation. The bound to test becomes
+\[
+  3(T+P_0+E)\le 63(B(n)+1)-3N(n)-3S_6-1+3P_0 .
+\]
+Each regular credit is $63m_0$ units and a crooked candidate
+has weight $3m_0(21-v(X))$ units. For a bound on $3(T+P_0)$
+divide the total in these units by $m_0$ and round down, since
+$3(T+P_0)$ is integral. The same rule applies to the joint bound
+including $3E$.
+
+\paragraph{Combining the exceptional rows.}
+Join two distinct exceptional candidates when their intersection
+is a nonempty progression. At $n=36$, if both candidates have
+size five, require this intersection to have size one or four.
+The chosen candidates form a clique of weight $E$.
+In nonincreasing weight order, select the first remaining
+vertex and greedily extend it to an independent set, taking a new
+vertex only if it has no neighbour in the class. Remove that class
+and repeat. The sum of the first weights in the classes is an upper
+bound on $E$. This order for colouring is independent of the order
+of branching.
+
+For a pair of required rows $X,Y$, the lesser of their conditional
+bounds at each step gives a valid bound when summed. With residue
+conditions one may also take the lesser of their totals for each $t$
+and then maximize over $t$. Do all additions before rounding down
+in the relevant units. The following rules are useful for a target
+$T+E\le b$, or for its scaled version.
+\begin{enumerate}
+\item Given a bound $e$ for the exceptional weights, a violation
+requires regular score at least $b+1-e$. Delete vertices and edges
+whose conditional regular bounds are smaller than this. Recolour
+and repeat whenever the required score increases. An early exit
+from colouring is used only to decline a proposed improvement.
+\item One can instead charge $X$ and colour its neighbours, bounding
+the weight of a clique containing $X$. Use this bound in the preceding
+test for $X$ or for pairs involving $X$. This gives the vertex
+and edge eliminations at price $15$ on $34\le n\le36$.
+\item The empty clique is handled by the unconditional grid bound.
+Order the candidates by decreasing conditional grid bound. For
+each possible last candidate $X$, its companions lie among its
+earlier neighbours. Charge $X$ and colour those remaining candidates.
+Repeat the pair deletions and the colouring for this branch. A block
+of consecutive choices of $X$ may be handled together by taking all
+candidates up to its last index and the largest conditional regular
+bound in the block.
+\end{enumerate}
+Each elimination preserves every choice that could violate the
+target. A bound obtained on a larger set of candidates can always
+be retained on a subset.
+
+For the five-member calculation the routine \texttt{seek} in
+\texttt{grid407.hpp} uses the last candidate at price $14$.
+It starts with the unconditional grid bound and raises the
+current bound whenever a branch needs a larger one. At price
+$15$, \texttt{grid411.hpp} starts with the greater of the
+unconditional grid bound and $b_5$. In each pass it tests
+every remaining vertex with its current neighbours, deleting
+vertices and edges as above. If no vertices remain it returns
+the starting bound. A pass leaving the same positive number
+of vertices returns a value above that bound, as does reaching
+the limit of $35$ passes with vertices left. Neither exit can
+certify the required inequality. Both programs require the
+returned value to be at most $b_5$. In particular a successful
+return of $b_5$ at price $15$ certifies the threshold without
+determining the largest attainable score.
+
+\paragraph{A joint bound on the remaining branches.}
+In the six-member calculation some branches at $n=53$ require one
+more estimate. Fix their last candidate $X$. In each step and residue
+make one vertex for each endpoint pair $i<j$ in the grid. Supply that
+vertex with the allocated value of the triples having these endpoints.
+Draw directed arcs to the intervals obtained by extending by one grid
+point at either end. Allow a payment of at most $q$ to an eligible
+progression at the corresponding vertex. Omit the other payments.
+Use ordinary integral flow in the scaled units, with a source giving
+the supplies and a sink receiving the payments. The program uses the
+distinct indices $2+64i+j$ for endpoints in $[0,52]$, reserving
+$0,1$ for source and sink.
+The total supply is at most $48N(53)=1\,092\,000$ units, so
+capacity $999\,999\,999$ on each extension arc suffices. A network
+uses at most $\binom{53}2$ endpoint pairs with at most four
+forward arcs per pair, including supply and payment arcs. The
+number of eligible progression intervals across all steps and
+residues for this box and fixed $X$ is at most
+\[
+  \sum_{d=1}^{8}\ \sum_{j=6}^{\lfloor52/d\rfloor}(53-jd)
+  =2\,029 .
+\]
+
+If an eligible progression receives $a$ units of flow, give it
+residual weight $q-a/(3m_0)$. Decompose the flow into paths.
+Each payment to an actual progression comes from a triple in
+that progression, since each extension preserves containment.
+The prepaid triples supply nothing and the other triples supply
+at most $3m_0$ units apiece across all grids. Hence the payments
+to the actual members of $\mathcal R$ total at most
+$3m_0(P(\mathcal R)-P_0)$ units. The sum of their residual
+weights therefore bounds $T+P_0$ from above for any feasible flow.
+
+In fact a maximum flow recovers the grid recurrence exactly
+for a fixed step and residue. For each cell $I$ let $s_I,c_I$
+be its supply and payment capacity in units of $1/(3m_0)$.
+No minimum cut can cross an extension arc in the forward
+direction, since cutting all supply arcs costs less. Thus
+the cells $D$ on the sink side are closed under taking
+subintervals of at least two terms. Conversely every such
+$D$ gives a cut of capacity
+\[
+  \sum_{I\in D}s_I+\sum_{I\notin D}c_I .
+\]
+By the max-flow min-cut theorem, the total residual
+weight in scaled units is $\max_D\sum_{I\in D}(c_I-s_I)$.
+This is the grid optimum, since singleton cells have zero
+score. The program checks equality after maximizing both
+bounds over the residues of each step with $X$ fixed.
+
+For each step lay out the positive residual weights consecutively
+on a separate line for each residue, starting at zero on every
+line. Cut at all endpoints. In the interior of a resulting segment
+the progression candidates present on the lines are mutually
+incompatible, since at most one is present per residue and the
+residues differ. Add to this class any independent set of remaining
+exceptional candidates incompatible with \emph{all} those progressions.
+Pay the segment length once for the entire class and subtract the
+length from the outstanding weight of each added candidate, stopping
+at zero. Finish by colouring the remaining positive debts, paying the
+largest debt per class. This bounds the joint charge, since every
+class meets an actual family at most once. Add the separate weight
+of $X$.
+
+The same residual weights give further permissible deletions.
+Keep the independent bound on exceptional weight from colouring.
+Subtracting a regular upper bound from the joint bound would
+not in general give an upper bound on exceptional weight.
+For a required candidate $Y$, discard incompatible residual
+progressions, then sum the largest remaining residue total on each
+step. If this plus the separate exceptional bound, including
+$X$, is insufficient, omit $Y$.
+For a required progression colour only the exceptional candidates
+compatible with it and retain the previous regular bound. If this
+cannot violate the target the progression may be omitted as well.
+The remaining lists may be reordered and the joint estimate repeated.
+
+\paragraph{Checks.}
+The recorded calculations \texttt{sweep429.py} and
+\texttt{sweep411.py}
+give the bound for the $168$ reflected pivots at $25\le n\le35$
+with $r=0$ and for the $18$ pivots at $n=36$ with $r=6$,
+respectively. The latter uses the one-or-four condition on
+five-member intersections.
+For \eqref{mid:rankgoal} the full calculation
+\texttt{rank/replay.sh} tests $423$ distinct $(n,p)$ on
+$35\le n\le53$. There are $583$
+arm boxes including $503$ leaves. The flow refinement is reached
+$46,18,11$ times respectively for $n=53$ and $p=26,25,24$ in
+zero-based coordinates, and nowhere else. The shape-list comparison
+is \texttt{rank/independent.sh}. The six-member test uses the
+incidence hypothesis. It imposes no condition on the splitting
+of a five-term intersection. The case of a smaller member or a
+split of an intersection of size two through four is treated
+separately in Section~\ref{mid:ledger6}.

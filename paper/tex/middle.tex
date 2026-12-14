@@ -1,0 +1,340 @@
+\section{The second avoidance sizes five and six}\label{sec:middle}
+In this section write $K$ for the minimum size of a member that we
+charge directly. Put $K=5$ or $6$ and call smaller members short. We
+begin with $h=k=K$. Every short member contains $c,d$, and every
+position has an avoiding member of size at most $K$. In particular an
+avoider of any point common to all short members may be chosen of
+size exactly $K$.
+
+\subsection{Combining the two counts}
+Let $S$ count short members. Among the others let $A$ count intervals
+of consecutive integers, and $R$ count the other progressions. For a
+crooked member $X$ let $L(X)$ be the largest size of a progression
+contained in $X$, and put $b(X)=\min(2,|X|-L(X))$. Let $W$ count
+the crooked members of size at least $K$ with $b(X)=1$. Set
+\[
+ \chi=2R+W,\qquad
+ \beta=2S+\sum_{\substack{X\text{ crooked}\\ |X|\ge K}} b(X).
+\]
+Each member outside the intervals counted by $A$ contributes exactly
+two to $\chi+\beta$, so
+\begin{equation}\label{eq:midbill}
+       |\F|= A+(\chi+\beta)/2.
+\end{equation}
+The useful feature of this identity is that $\chi$ only sees progressions
+and sets consisting of a progression with one additional point.
+For $\beta$ we instead use ordered first hits on small witnesses.
+
+For example, with two prescribed members $U,V$, take first the groups
+through one point of $U\cap V$, in any fixed order. Each remaining
+member meets both $U\setminus V$ and $V\setminus U$. Assign it to its
+first hit on each of these two sets. Every earlier hit in each list is
+now forbidden. A group through just one prescribed point $x$ can
+be further split by the first hit on an avoider of $x$. This reduces
+both parts of the count to groups with two prescribed positions. For a
+third witness $Z$ splitting $U\cap V$, the positions in $U\cap V$
+missed by $Z$ can use $Z$ itself as their avoider. This saves the cost
+of hits already forbidden by the preceding groups.
+
+\input{anchors}
+
+\subsection{Counting short members}
+Here is a finite reduction for $K=6$. Write the two common points in
+increasing order and normalize them to $0,6$. Two distinct short
+members intersect in a progression of at most four terms through
+both. Every point in such an intersection belongs to
+\[
+       P=\{-12,-6,-3,0,2,3,4,6,9,12,18\}.
+\]
+Indeed, the index difference of the anchors is $j\in\{1,2,3\}$,
+and the positions have the form $6i/j$ with $j-3\le i\le3$.
+If $D$ is the part of $P$ on the normalized board, at most $n-|D|$
+short members use any other position. Such a position occurs in at
+most one short member. If the original anchor gap is $g$, integrality
+of a normalized position $x$ requires $6\mid gx$. Thus it suffices
+to use the four possible values of $\gcd(6,g)$ and truncate on the
+left and right, retaining the anchors.
+
+For a minimum member size $s<6$, make a graph on the subsets of $D$
+of sizes $s$ through five containing the anchors. Join two distinct
+subsets if their intersection is a progression. Writing $\omega_s(D)$
+for its clique number, we have
+\[
+       S\le n+\max_D\bigl(\omega_s(D)-|D|\bigr).
+\]
+One can use the exact recursion
+$\omega(V)=\max(\omega(V\setminus\{v\}),1+\omega(V\cap N(v)))$
+starting from $\omega(\varnothing)=0$. A partition into independent
+classes gives an upper bound at any node. The bounds used for
+$s=2,3,4,5$ are respectively $n+7,n+6,n+3,n-2$.
+
+Here is a direct check of these four bounds. Call the points of
+a short member other than $0,6$ its support. If any support point
+lies on no progression of at most four terms through the anchors
+in that member, assign it to the member and set the member aside.
+Such a point is private among short members. In the remaining
+supports $-12,-3,9,18$ require $-6,3,3,12$, respectively, and
+$2,4$ require each other, by the same index calculation.
+At most one support contains $\{-6,3\}$, since two such supports
+would meet in just those points, which with the anchors do not form
+a progression. The same holds for $\{3,12\}$. Set aside these
+at most two exceptional supports for now.
+
+The remaining three-point supports and a choice of distinct
+representatives are
+\[
+\begin{array}{c|r@{\qquad}c|r}
+ \{-12,-6,12\}&-12&\{-6,12,18\}&18\\
+ \{-3,3,9\}&-3&\{-6,2,4\}&2\\
+ \{2,3,4\}&3&\{2,4,12\}&4 .
+\end{array}
+\]
+For $s=5$ represent the exceptional supports by $-6$ and $12$,
+respectively, choosing one if the same support contains both
+pairs. This represents all short members. For $s\le4$ the
+remaining two-point supports are among
+\[
+      \{-6,12\},\ \{-12,-6\},\ \{-3,3\},\
+      \{3,9\},\ \{12,18\},\ \{2,4\}.
+\]
+Represent the second, fourth and fifth by $-6,9,12$, respectively,
+whenever present. This leaves at most five unrepresented supports
+of size at least two, including the exceptional ones. At $s=3$
+allow also the three possible singletons $-6,3,12$, and at $s=2$
+the empty support as well. The distinct representatives avoid
+the anchors, giving the four bounds.
+
+For $K=5$ the analogous reduction needs only intersections of length
+at most three. The normalized positions for anchors $0,2$ are
+$-2,0,1,2,4$. The same private-position argument applies.
+
+\input{overlap}
+
+\subsection{The incidence bound}
+\begin{lemma}\label{lem:compressed}
+Let $\mathcal G$ be a family of $l$-sets, $l\ge5$, on an interval of
+$n$ points with nonempty progression intersections. Suppose no member
+meets an intersection of two distinct members of size $2$ through
+$l-2$ in a proper nonempty subset of that intersection. Let $u$ count
+the steps with three progression members, and $R_l$ the number of
+progression members. Then
+\[
+ |\mathcal G|\le n-(l-3)u,\qquad
+ R_l\le2\floor{(n-1)/(l-1)}+u .
+\]
+\end{lemma}
+\begin{proof}
+Discard unused positions and identify positions having identical
+incidence columns. Write $t(X)$ for the number of classes in $X$.
+Every intersection of two distinct members with at least two classes
+has size $l-1$. Let $\mathcal H$ be the set of these intersections,
+and let $v_I$ be the column indicating members containing $I$.
+The Gram matrix of the compressed incidence rows is
+\[
+ {\bf1}{\bf1}^{\mathsf T}
+   +\sum_{I\in\mathcal H}(t(I)-1)v_Iv_I^{\mathsf T}
+   +\operatorname{diag}(d_X),\qquad
+ d_X=t(X)-1-\sum_{\substack{I\in\mathcal H\\I\subset X}}(t(I)-1).
+\]
+The off-diagonal entries follow because two different rows containing
+the same $(l-1)$-set intersect in precisely that set. We may assume
+there are at least two rows. Each has at least two classes since
+otherwise another row meeting it must contain it. Thus $d_X\ge1$
+when there is no $I\subset X$ in $\mathcal H$, and $d_X=1$ when
+there is just one.
+
+Two progressions of length $l-1$ in $X$ have $l-2$ common terms.
+Removing one term from a progression of length at least four leaves
+two consecutive terms somewhere, so the minimum spacing of the
+common terms gives both steps. The two progressions are the two
+consecutive windows $A,B$ of a progression $X$ of length $l$.
+There is no third such window. Put $C=A\cap B$. There are other
+members $A+x,B+y$ with $x,y$ outside $X$. If $x=y$, their
+intersection is a third progression of length $l-1$ extending $C$.
+Since $|C|\ge3$, such an extension must add one endpoint, a
+contradiction. Thus these members meet in $C$. By hypothesis $C$
+is one class. The endpoints of $X$ are distinguished by the two
+other members. Hence $t(X)=3$, $t(A)=t(B)=2$, and $d_X=0$.
+
+Two rows with $d_X=0$ cannot share a window in $\mathcal H$.
+They would be opposite extensions of that window and their central
+classes would overlap without coinciding. A vector of zero quadratic
+form therefore vanishes first on the positive diagonal entries, then
+on each remaining entry by the vanishing of its sum on the support
+of a corresponding $v_I$. This proves positive definiteness, and the
+row count is bounded by the number of classes.
+
+Progressions of one step use a common residue. For three such members
+in increasing order of starts, the last splits the intersection of
+the first two, since it meets the first but misses the start of the
+second. This intersection must have length $l-1$. Reflection gives
+the same conclusion for the other pair, so the three starts are
+consecutive on the grid. This rules out four starts, and the two
+extremes meet in a single class of length $l-2$. Different steps
+give different classes. The compression thus saves at least $l-3$
+positions per such step, proving both inequalities.
+\end{proof}
+
+For $l=6$, if each crooked six-member has at least six unspanned
+triples, the lemma gives
+\[
+ \sum_{X\in\mathcal G}(21-v(X))
+ \le15|\mathcal G|+6R_6
+ \le 15n+12\floor{(n-1)/5}-39u.
+\]
+The condition on $v$ follows from Lemma~\ref{lg:denominator}.
+By the two-window argument above a crooked six-set contains at
+most one five-term progression, and it contains no six-term
+progression. Since $A(6,4)=2$ and $A(6,5)=1$, the summands at
+$j=4,5$ give at least $\varphi(4)+\varphi(5)=6$.
+
+
+\subsection{Five-members without a proper split}\label{mid:twin}
+Assume the minimum size is five, $k=5$, and there was no proper
+split of an intersection of two five-members of size two or three.
+Let $\mathcal G$ consist of the five-members and $U=|\mathcal G|$.
+The proof of Lemma~\ref{lem:compressed} gives $U\le n$. On the
+boards $25\le n\le35$ this is the only extra condition needed in
+\texttt{sweep429}. In particular that calculation can also be used
+whenever the same bound on $U$ follows for another reason.
+
+In the following calculations use the decomposition
+\eqref{eq:midbill} at threshold six, with $S=U$, so the five-members
+do not occur in $\chi$ or in the measured crooked sum. They can
+still be used as witnesses.
+
+\paragraph{A common part of size two or three.}
+Suppose two five-members are $P\cup D$ and $P\cup E$, with
+$|P|=r=2,3$ and $|D|=|E|=d=5-r$, where $P,D,E$ are disjoint.
+The positions in $P$ form one incidence class in $\mathcal G$, so
+$U\le n-r+1$. If $h>5$, all five-members contain $c$, but a
+five-member avoids any fixed point of $P$ other than $c$. This
+would split $P$. Thus $h=5$, and a five-member $V$ avoiding one
+point of $P$ misses $P$ altogether.
+
+Partition measured crooked members according as they hit or miss
+$P$. In the first case take first hits on $P,V$, with no earlier
+exclusions. In the second case take first hits on $D,E$, with $r$
+exclusions. This argument requires no condition on the intersection
+of $P$ with a member of size greater than five. For a fixed candidate
+progression $P$, in the first case sum the $r$ entries in each column
+of the order-average matrix in Section~\ref{mid:average} and take the
+five best column sums outside $P$, dividing by $5r$. In the second
+case, for each position $x$ outside $P$ sum its $d$ best entries at
+positions other than $x$. Sum the $2d$ largest such row sums outside
+$P$ and divide by $2d^2$, since each cross edge is counted in both
+orientations. If $P$ misses an interval which every witness must
+meet, each of $D,E$ meets it. One may require a hit there in each
+row sum and in the selected list of $2d$ positions. Likewise $V$
+must meet all required intervals. Add $2(n-r+1)$ and maximize over
+$P,r$. This is the calculation used in \texttt{soft437}.
+
+\paragraph{Intersections of size one or four.}
+At $n=36$ this case is tested with the separate triple count in
+\texttt{sweep411}. We give the reduction used from $n=37$ to $49$.
+Join two distinct five-members when their intersection has size
+four. Adjacency is transitive on distinct members, since two
+neighbours of a set have at least three common points, so each
+component is complete. In a component with at least two members
+all contain the same four-term progression $P$. Otherwise there
+are three members with different pairwise intersections of size
+four. These three progressions share a three-set, which determines
+their step as the greatest common divisor of its gaps. Their three
+distinct starts would have to differ pairwise by one step, which is
+impossible. A component of size $r$ thus uses $r+4$ positions even
+when $r=1$.
+
+There are at least two five-members. Indeed, a five-member exists
+by $k=5$, and a point of it other than $c$ has a five-avoider.
+If $h>5$ the components are disjoint off $c$. They use $r+3$
+positions each off $c$, giving $U\le n-4$. There must be at least
+two components in this case, since a point of a common four-set
+other than $c$ also has a five-avoider. Use the following cases.
+\begin{enumerate}
+\item Suppose a component with repeated four-set $P$ has an outside
+five-member $V$ hitting $P$. Then $P\cap V=\{x\}$, and $V$ misses
+all the extension labels of that component. For $h>5$ necessarily
+$x=c$. Charge first the star at $x$ with an avoider of size $h$.
+Rows missing $x$ but hitting $P$ meet both $P\setminus\{x\}$ and
+$V\setminus\{x\}$. Average over the two lists with one exclusion,
+dividing by $12$. A row missing $P$ contains both of any two
+extension labels. Use one pair charge with four exclusions.
+For each $P$ take the maximum over eligible labels and $x\in P$,
+reserving $U\le n$ for $h=5$ and $U\le n-4$ otherwise.
+\item Suppose all intersections are singletons. Choose a position
+$x$ of largest degree $D\ge2$ in $\mathcal G$. After removing $x$
+from the members through it we have $D$ disjoint four-sets. An
+avoider of $x$ must meet them all. If $h>5$ then $x=c$, $U=D\le h$.
+If $h=5$ then $D\le5$ and $U\le 1+5(D-1)$ by counting all other
+members at their intersection with one fixed member. After the
+star at $x$, all remaining measured members meet any two of the
+disjoint four-sets. Use the two-list bound with one exclusion.
+For $D\ge3$ one can also average over the choice of the two
+four-sets. For each position sum its $4(D-1)$ largest entries
+in the order-average matrix for lengths four and four. Sum the
+$4D$ largest such scores and divide by $16D(D-1)$, accounting
+for all ordered choices of two different four-sets.
+\item Otherwise $h=5$. Take a repeated four-set $P$. Every outside
+five-member misses $P$ and contains every extension label. There
+is at least one such member by avoidance. Two would share at
+least two extension labels, hence would have a common four-set
+containing these labels. An extension of $P$ would then meet that
+new core from outside its component, the first case. There is
+therefore exactly one outside member and $U\le6$. Take an extension
+and the outside member. They meet in a single point and the preceding
+two-list calculation with $D=2$, $h=5$, and $U\le6$ applies.
+\end{enumerate}
+In the last two cases $U\le21$ for $h\le7$. In computing an upper
+bound on the star at $x$, the partner list can be ordered in advance.
+Scan the other positions in that order, keeping the largest accumulated
+charge for each length and the three indicators of hitting the two
+closed sides of the pivot and the required central interval. Selecting
+$y$ with $i$ positions already selected adds $c_{xy}(i)$, and
+skipping it leaves the state unchanged. All three hits are required
+of an actual avoider. This is a maximum over lists, after choosing
+a valid order, so need not minimize over orders. For $h=7$ all
+six-members contain $x=c$. A colour class consisting entirely of
+six-members missing $x$ can be deleted when bounding $\chi$ in that
+case, before taking the maximum over $h$. Thus the calculation with
+input $H$ in \texttt{soft427} uses each of $5\le h\le H$ with its
+own reserve and its own applicable exclusions.
+
+\input{rank}
+
+\subsection{Partial interval information}
+Consider a pivot $p$ in zero-based coordinates. When $A>0$ write
+$[p-a+1,p+t-1]$ for the union of the measured intervals. Among the
+$at$ cells $(i,j)$ representing $[p-i,p+j]$, mark any cell contained
+in a measured interval. Let $z$ count unmarked cells and $e$ marked
+cells that are not measured interval members, including the marked
+intervals of length below $K$. Then $at-A=z+e$. All axis cells are
+marked. If $(i,j)$ is unmarked, all $(a-i)(t-j)$ cells above it
+are also unmarked. Thus
+\[
+          (a-i)(t-j)>z \quad\Longrightarrow\quad (i,j)
+                         \text{ is marked}.
+\]
+A marked cell cuts from each member an empty set or a progression,
+by restriction to an interval. An empty trace prevents that cell
+from itself being a measured member. Cells with $i+j+1<K$ also cannot be
+measured members. These implications allow one to work with ranges
+of $a,t,z,e$ and refine the ranges only when the bound is too weak.
+The case $A=0$ is tested separately.
+
+\input{geometry}
+\input{portico}
+
+\input{upper5}
+\input{lower5}
+\input{witness6}
+\input{triple6}
+\input{exact6}
+\input{schedule6}
+\input{willow5}
+\input{pier6}
+\input{gridcap}
+\input{short6}
+\input{ledger5}
+\input{ledger6}
+\input{reed}
+\input{tiny}

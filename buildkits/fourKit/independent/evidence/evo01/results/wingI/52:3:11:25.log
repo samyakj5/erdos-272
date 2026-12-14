@@ -1,0 +1,23 @@
+PASS 52 3 11 {'checks': 5, 'nominal': 2, 'proj': 1} None 0.002
+PASS 52 3 12 {'checks': 9, 'nominal': 3, 'proj': 2} None 0.002
+PASS 52 3 13 {'checks': 19, 'nominal': 4, 'proj': 6} None 0.007
+PASS 52 3 14 {'checks': 27, 'nominal': 4, 'angle': 1, 'proj': 9} None 0.039
+PASS 52 3 15 {'checks': 35, 'nominal': 6, 'angle': 3, 'proj': 9} None 0.074
+PASS 52 3 16 {'checks': 77, 'nominal': 8, 'angle': 9, 'calls': 27, 'witness': 10, 'proj': 12} None 0.821
+PASS 52 3 17 {'checks': 87, 'nominal': 9, 'angle': 9, 'calls': 52, 'witness': 15, 'proj': 11} None 3.308
+PASS 52 3 18 {'checks': 99, 'nominal': 3, 'calls': 86, 'witness': 27, 'angle': 8, 'proj': 12} None 8.304
+part 52 3 19 100 (94, 101, 63, 93) {'checks': 100, 'angle': 6, 'calls': 114, 'witness': 35, 'proj': 7} 12.72
+PASS 52 3 19 {'checks': 143, 'angle': 13, 'calls': 142, 'witness': 42, 'proj': 17} None 21.67
+part 52 3 20 100 (115, 130, 74, 97) {'checks': 100, 'angle': 7, 'calls': 143, 'witness': 40} 20.31
+PASS 52 3 20 {'checks': 155, 'angle': 17, 'calls': 171, 'witness': 47, 'proj': 14} None 36.231
+part 52 3 21 100 (111, 118, 102, 134) {'checks': 100, 'angle': 7, 'calls': 131, 'witness': 33, 'proj': 7} 21.29
+PASS 52 3 21 {'checks': 173, 'angle': 23, 'calls': 187, 'witness': 47, 'proj': 17} None 53.076
+part 52 3 22 100 (105, 121, 52, 103) {'checks': 100, 'angle': 8, 'calls': 160, 'witness': 40} 66.77
+PASS 52 3 22 {'checks': 175, 'angle': 26, 'calls': 188, 'witness': 47, 'proj': 15} None 143.782
+part 52 3 23 100 (0, 17, 141, 211) {'checks': 100, 'angle': 6, 'calls': 148, 'witness': 37, 'proj': 6} 58.88
+PASS 52 3 23 {'checks': 189, 'angle': 27, 'calls': 221, 'witness': 54, 'proj': 14, 'fail0': 2} None 276.782
+part 52 3 24 100 (126, 142, 81, 106) {'checks': 100, 'angle': 9, 'calls': 152, 'witness': 38} 84.3
+PASS 52 3 24 {'checks': 183, 'angle': 29, 'calls': 205, 'witness': 50, 'fail0': 2, 'proj': 13} None 457.975
+part 52 3 25 100 (108, 142, 72, 142) {'checks': 100, 'angle': 7, 'calls': 68, 'witness': 34, 'proj': 7} 24.89
+PASS 52 3 25 {'checks': 181, 'angle': 27, 'calls': 104, 'witness': 52, 'proj': 12} None 101.731
+total 52 3 11 25 0 1103.806

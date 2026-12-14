@@ -1,0 +1,142 @@
+\section{The lower bound and the common-point case}\label{sec:star}
+A \emph{star} is a family in which all members contain a point $c$.
+Call a nonempty set \emph{crooked} if it is not a progression.  We
+use AP for arithmetic progression.  The AP hull of $x<y<z$ is the
+progression from $x$ to $z$ with step $\gcd(y-x,z-y)$.  Every AP
+containing the triple contains the hull, since its step divides
+both gaps.  Throughout this section the family is admissible.
+
+\begin{lemma}[Pairs at a point]\label{private}
+Fix a finite set of integers $E$ and a point $c\in E$.
+For distinct $x,y\in E\setminus\{c\}$ call $\{x,y\}$ spanned if
+the hull of $\{c,x,y\}$ lies in $E$. If every such pair is spanned
+then $E$ is an AP. An unspanned pair in a member containing $c$
+occurs in no other member containing $c$.
+\end{lemma}
+\begin{proof}
+For $\abs E\le2$ the first assertion is immediate. Otherwise
+choose $x$ at smallest positive distance $d$ from $c$. For each
+$y\in E\setminus\{c,x\}$ the hull through $c,x,y$ has step
+dividing $d$. If the pair is spanned, a smaller step would put
+a point of $E$ strictly between $c$ and $x$. Thus if all pairs
+are spanned, each $y$ lies on the step-$d$ grid through $c$ and
+all intermediate grid points lie in $E$.
+
+If a second member through $c$ contained an unspanned pair,
+the intersection would be an AP containing the triple and
+hence its hull, a contradiction. This is the private-pair
+principle of Yang~\cite[Theorem 5.2]{yang}.
+\end{proof}
+
+We need the following variant of Yang's grid count~\cite[Lemma 3.3]{yang}. It also gives a proof of his star bound without the dynamic program.
+
+\begin{lemma}\label{grid}
+Consider a finite family of $A$ distinct integer intervals $[-i,j]$
+with $i,j\ge0$ and $i+j\ge3$. Let $P$ count unordered pairs of
+distinct nonzero integers lying together in at least one interval
+of the family, with coprime absolute values, that do not form an AP
+with $0$. Then $A\le P+1$. In fact $A\le P$ unless one of the
+intervals contains $[-2,2]$.
+\end{lemma}
+\begin{proof}
+If no interval contains $[-2,2]$, map $[-i,1]$ to $\{-i,1\}$, $[-1,j]$ to $\{-1,j\}$, $[-i,0]$ to $\{-i,-1\}$ and $[0,j]$ to $\{1,j\}$. These are distinct eligible pairs.
+
+Otherwise let $l,r$ be the attained maxima of $i,j$. Complete
+the rectangle $0\le i\le l,\ 0\le j\le r,\ i+j\ge3$ and denote
+the new counts by $A_*,P_*$. All same-side pairs were already
+covered. Each newly covered eligible mixed pair $\{-i,j\}$ with
+$i,j>0$ determines its own added cell $(i,j)$ since $i+j\ge3$.
+Thus $P_*-P\le A_*-A$. It suffices to bound $P_*-A_*$.
+For the rest of the proof write $P,A$ for the counts in the
+full rectangle. Put $w=l+r$ with $l,r\ge2$. Omitting the six cells
+with $i+j<3$ gives $A=(l+1)(r+1)-6=lr+w-5$. Every eligible pair
+in the full span is covered. Exactly three coprime pairs form an
+AP with zero, namely $\{-2,-1\}$, $\{-1,1\}$ and $\{1,2\}$.
+
+For clarity we include the details of a small numerical bound. Let
+\[
+ J=\{2,3\}\cup\{6j-1,6j+1:j\ge1\}.
+\]
+This contains every prime. Using $1/x^2\le ((x-3)^{-1}-(x+3)^{-1})/6$ for $x>3$ and telescoping from $11$ and $13$ gives
+\[
+ \sum_{a\in J} a^{-2}
+ \le \tfrac14+\tfrac19+\tfrac1{25}+\tfrac1{49}
+    +\tfrac16(\tfrac18+\tfrac1{10})<\tfrac{23}{50}.
+\]
+For each $a\in J$ there are
+$\floor{l/a}+\floor{r/a}\le\floor{w/a}$ nonzero multiples of $a$
+in the span. Of the $w^2$ ordered pairs, at most $(w/a)^2$ have
+both entries divisible by $a$. Summing over $a\in J$ leaves
+more than $27w^2/50$ coprime ordered pairs.
+Remove the two coprime diagonal pairs, divide by two and subtract
+the three AP pairs to obtain $P\ge27w^2/100-4$. For $w\ge49$
+this is at least $w^2/4+w-5\ge A$.
+
+For $4\le w\le48$, compute the lower bound for $P-A$
+\[
+ q(w)=\binom w2-3-\sum_{\substack{a\in J\\a\le w/2}}\binom{\floor{w/a}}2
+             -\floor{w^2/4}-w+5.
+\]
+The sum bounds the noncoprime unordered pairs by a union bound.
+To check the table, start at $q(4)=-1$. Each divisor term
+changes only at a multiple of its divisor, giving
+\[
+ q(w)-q(w-1)=\left\lceil w/2\right\rceil-2
+      -\sum_{\substack{a\in J,\ a\mid w\\a<w}}(w/a-1).
+\]
+The entries in each row follow increasing $w$.
+\[
+\begin{array}{c|rrrrrrrrr}
+w&\multicolumn{9}{c}{q(w)}\\\hline
+4\text{--}12&-1&0&-2&0&-1&0&-2&2&-2\\
+13\text{--}21&3&1&1&0&7&1&9&5&6\\
+22\text{--}30&4&14&6&13&11&15&11&24&9\\
+31\text{--}39&23&22&25&23&29&17&34&32&36\\
+40\text{--}48&28&47&28&48&44&43&41&63&47
+\end{array}
+\]
+Only $6,10,12$ need care. If $l\ne r$ at one of these even sums, $lr\le w^2/4-1$, saving one. For $l=r=3$ or $5$, the number of even positions is $w/2-1$ and this again saves at least one. For $l=r=6$ the pair $\{-6,6\}$ has been subtracted at both $2$ and $3$. In all cases $P-A\ge-1$.
+\end{proof}
+
+\begin{proposition}[Szab\'o and Yang]\label{prop:star}
+For every $n\ge 1$, the largest size of an admissible star is $B(n)$.
+\end{proposition}
+\begin{proof}
+Take a star centred at $c\in[n]$. Call a pair off $c$ bad if
+adjoining $c$ does not give a three-term AP. Each bad pair
+in a member of size at least four forbids the corresponding
+triple, since their intersection would be that triple.
+Every crooked member of size at least four supplies a private
+bad pair by Lemma~\ref{private}.
+
+For each step $d$, translate the AP members of size at least
+four and step $d$ by $-c$ and divide by $d$. Each pair counted
+by Lemma~\ref{grid} gives a bad pair whose original distances
+to $c$ have gcd $d$. Thus different steps exclude disjoint
+collections of triples, and privacy separates all these
+exclusions from those due to crooked members. A deficit of one
+is possible only if some AP contains $c-2d,c-d,c,c+d,c+2d$.
+There are at most $\floor{\min(c-1,n-c)/2}$ such steps.
+Counting at most $n$ singletons and pairs and at most
+$\binom{n-1}2$ triples before these deductions gives
+\begin{equation}\label{starupper}
+ \abs{\F_{\mathrm{star}}}\le n+\binom{n-1}2+\floor{\min(c-1,n-c)/2}\le B(n).
+\end{equation}
+For equality take all sets of size at most three through
+$c=\lceil n/2\rceil$. For each $1\le d\le\floor{(n-1)/4}$,
+remove the two triples at offsets $\{-2d,0,d\}$ and $\{-d,0,2d\}$.
+Add the five-term window from $c-2d$ to $c+2d$ of step $d$
+and the two four-term windows obtained by deleting one endpoint.
+These fit since $\min(c-1,n-c)=\floor{(n-1)/2}$.
+
+Every other triple through $c$ in the five-term window is an AP.
+Thus a retained small set meets each added window in one or two
+points or in an AP triple. Distinct retained small sets meet in
+one or two points. Two added windows intersect on the grid through
+$c$ with step the least common multiple of their steps, restricted
+to their common span. The deleted triples are distinct for different
+$d$, as are the added progressions, by their gcds. Each exchange
+therefore gains one member. Starting with
+$n+\binom{n-1}2=\binom n2+1$ gives $B(n)$, including when there
+are no exchanges. This is Szab\'o's construction~\cite{sz}.
+\end{proof}

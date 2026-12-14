@@ -1,0 +1,4 @@
+PASS 170 170 9 9 9 1 5556 25.35 {'boxes': 5556, 'descent': 3700, 'split': 928, 'field': 314, 'trio': 181, 'bank': 54, 'tielight': 15, 'farstrip': 148, 'bridge': 25, 'raise': 1, 'private': 184, 'hull': 2, 'exact': 4}
+PASS 170 170 9 10 10 1 4797 43.57 {'boxes': 4797, 'descent': 3133, 'split': 832, 'field': 334, 'trio': 70, 'branch': 42, 'bank': 40, 'tielight': 11, 'farstrip': 135, 'exact': 48, 'private': 138, 'bridge': 14}
+PASS 170 170 9 11 11 1 2804 52.94 {'boxes': 2804, 'descent': 1693, 'split': 555, 'field': 288, 'branch': 11, 'discount': 14, 'trio': 37, 'bank': 16, 'exact': 181, 'farstrip': 9}
+Sweep 170 170 9 11 3 3 0 13157 52.94

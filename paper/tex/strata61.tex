@@ -1,0 +1,104 @@
+\subsection{The distinguished point on a regular grid}
+\label{lg:strata}
+
+Here $h>k$, $L=k$ and we are in the first alternative of
+Lemma~\ref{lg:witness}.  We refine the test of
+Section~\ref{lg:low-depth}.  The distinction is whether the
+\emph{common intersection} of the measured regular members on
+step $b$ contains $c$.  Membership in the residue grid alone
+would not suffice.
+
+Use the notation of Section~\ref{lg:low-step}.  Write $J$ for
+the common intersection.  For the empty collection or $j>k$
+keep the bound $F(k+1)$.  For $b>9$ keep the bound of
+Lemma~\ref{lg:low-loss}.  For $2\le b\le9$ and $1\le j\le k$
+run the depth test twice, with the same initial lower bound
+on $m$ from that lemma.  Let $C'$ be the cost of a central
+partner as at the end of Section~\ref{lg:low-visible}, or
+infinity if that estimate does not apply.  We use the
+minimum-size prices of Section~\ref{lg:low-window}.
+
+\paragraph{If $c\in J$.}
+Take $c$ first.  A member of the first class hits an $h$-member
+avoiding $c$.  Beyond that class all members have size at
+least $h$.  For each $x\in J\setminus\{c\}$, an avoider of
+$x$ of size at most $k$ contains $c$ and thus leaves at most
+$k-1$ partners.  Consequently the common-hit price is
+\[
+ \min\{F_t(k,h),F_t(k,h-1)+C'\}
+ +\sum_{i=1}^{j-1}\big(F_t(h,k-1)-(k-1)i\big).
+\]
+For a hit after $i$ earlier points, the members being charged
+avoid those $i$ points.  Pad the remaining partners outside
+these exclusions to $k-1$ positions, using the increment
+bound in Section~\ref{lg:low-window}.  This gives the second
+term, with $i$ exclusions at each of the $k-1$ partners.  There is no further central
+saving in this term, since a central partner might already
+have been removed as $c$.  For the outer classes of
+Section~\ref{lg:low-depth} we may use minimum size $h$
+throughout, since they miss $J$.
+
+\paragraph{If $c\notin J$.}
+All $j$ positions have avoiders of size at most $k$, so the
+common-hit price is
+\[
+ \sum_{i=0}^{j-1}\min\left\{
+ F_t(k,k)-ki,\ 
+ F_t(k,k-1)-(k-1)i+C'
+ \right\}.
+\]
+The second choice puts one central partner first.  If already
+excluded, it needs no payment and there are at most $k-1$
+partners left.  Use minimum size $k$ on the outer classes.
+Every measured regular member of length $i<h$ includes $c$.
+Hence a start at that length must cover at least $j+1$
+specified positions on this grid, or no such start is possible.
+Increase the initial lower bound on $m$, by taking its maximum
+with
+\[
+  \sum_{i=k}^{\min(h-1,g)}
+    \big(N_i-\max(0,\min(i-j,g-i+1))\big).
+\]
+This compares two upper bounds on the number of starts at the
+same lengths.  It adds to $F(j)$ and is not added to the other
+lower bounds on $m$.
+
+In either case, with the stated minimum size $K$ on outer
+classes, use
+\[
+ \big(n-v-1-(K-4)-v_0+\lfloor v_0/v\rfloor\big)_+
+\]
+for the first outer price, except that $b=6$ with
+$\gcd(v,6)=1$ keeps \eqref{lg:low-group}.  This is the
+prime-power calculation just before \eqref{lg:low-location}.
+Retain the alternative price of Section~\ref{lg:low-depth}.
+Take the minimum of the losses for the two cases of $J$
+before minimizing over $j$.  All such alternatives are taken
+separately for each step, allowing inconsistent choices at
+different steps only to weaken the result.
+
+\paragraph{Recalculation of the one-label bounds.}
+After the nine possible rounds of Section~\ref{lg:low-step},
+we allow up to twelve rounds of the step-two comparison in
+Section~\ref{lg:low-parity}.  A round starts with
+\eqref{lg:low-slack} and recomputes the one-label bound at
+size $k$, the shared allowance through and away from $c$,
+and the one-label bound at size $h$.  These use the same
+regular threshold $k$.  Call the first two quantities $W,Z$
+and the third $W'$.
+Take minima of the adjusted count with the comparisons in
+Section~\ref{lg:low-window}, then recompute the regular
+losses using $W$ in the raw threshold.  Explicitly, if $f_b$
+are the current lower losses and $\gamma_0$ is the common
+credit, put $T=q'+\gamma_0+\sum_b f_b$.  The raw clipped
+costs must exceed $T$ and $2T+1-W$, respectively, since
+strict failure implies at least $T+1$ measured crooked
+members.  This step requires a bound on one-label members
+without any assignment of partners at $c$.  Keep the maximum
+lower loss obtained for each step.  One may stop if the
+current count bound, total lower loss, $W$ and $Z$ are all
+unchanged.  The minimum $W'$ over completed rounds remains
+a valid estimate in the fixed-distance bound of
+Section~\ref{lg:track}.  These deductions all assume the
+same strict failure at the tested comparison level.  Any
+finite number of rounds is valid.

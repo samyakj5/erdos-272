@@ -1,0 +1,375 @@
+\clearpage
+\section{Coverage and conclusion}\label{sec:coverage}
+
+\subsection{Partition by avoidance sizes}\label{sec:coverage-map}
+We give a disjoint accounting for $22\le n\le299$.
+The partition specifies which arguments are needed.
+Section~\ref{sec:coverage-status} records the extent of the verification.
+
+By Proposition~\ref{prop:pairs-pre} it suffices to consider
+$3\le k\le h\le H_n$, where $H_n=1+\lfloor n/2\rfloor$.
+For $k=3$ there are $278$ choices with $h=3$ and $21\,684$
+with $h>3$. The latter split as follows.
+\begin{center}
+\begin{tabular}{@{}llrl@{}}
+\toprule
+$n$ & $h$ & Pairs $(n,h)$ & Proposition\\
+\midrule
+$22$--$51$ & $4$--$H_n$ & $480$ & \ref{prop:pairs-small}\\
+$52$--$91$ & $4$--$20$ & $680$ & \ref{prop:pairs-harbour}\\
+$52$--$91$ & $21$--$H_n$ & $660$ & \ref{prop:pairs-long}\\
+$92$--$299$ & $4$--$H_n$ & $19\,864$ & \ref{prop:pairs-long}\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the first two rows, reflection permits $c\le p$.
+Summing $n(n+1)/2$ per pair gives $387\,920$ and
+$1\,807\,780$ placements, respectively.
+Proposition~\ref{prop:pairs-equal} treats $k=h=3$.
+
+For $k\ge4$, count a triple $(n,k,h)$ once for all three
+alternatives $j$ of Lemma~\ref{lg:witness}. In particular, an
+argument using a smaller member or a proper split need not cover
+all of $j=1$. If there is no smaller member and an intersection
+of size $2,\ldots,k-2$ exists but none is split by a $k$-member,
+this still belongs to $j=1$. At the settings where we use
+Lemma~\ref{lem:compressed}, that lemma covers the incidence
+bound in this subcase as well as in $j=2,3$.
+
+\paragraph{Large minima.}
+First take the union of the ranges in
+Propositions~\ref{lg:high} and~\ref{lg:seven}.
+To make the dependence on the large-board calculations explicit,
+start with Proposition~\ref{lg:high} and the two conditions
+$k\ge7$ or $(k\ge5,\ h\ge12)$. This accounts for $1\,073\,990$
+triples. The additional ranges are
+\[
+\begin{array}{c|c|c|r}
+ n&k&h&\text{Triples}\\ \hline
+ 150\text{--}299&5,6&k,\ldots,11&1\,950\\
+ 150\text{--}181&4&4,\ldots,11&256 .
+\end{array}
+\]
+The enlarged count is $1\,076\,196$. The second row is also
+in the common calculation of Section~\ref{four:account}.
+We use that overlap only once in the total.
+
+\paragraph{Second minimum four.}
+What remains at $k=4$ has the following ranges.
+All bounds on $h$ here include both endpoints.
+\begin{center}
+\begin{tabular}{@{}llr@{}}
+\toprule
+$n$ & $h$ & Triples\\
+\midrule
+$22$--$69$ & $4$--$H_n$ & $984$\\
+$70$--$149$ & $4$--$10$ & $560$\\
+$182$--$209$ & $4$--$11$ & $224$\\
+$210$--$257$ & $4$--$12$ & $432$\\
+$258$--$299$ & $4$--$15$ & $504$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the first row Propositions~\ref{four:upper}
+and~\ref{four:weighted-hit} apply to $687$ triples.
+The lower endpoints for $h$ in their union are $7,8,9,10,11$
+on the successive intervals ending at $23,27,33,40,69$.
+This leaves $297+560=857$ triples through $149$, with the
+individual alternatives assigned in Section~\ref{four:account}.
+The last three rows give $1\,160$ triples for
+Proposition~\ref{four:182}.
+
+\paragraph{Second minimum five or six.}
+The remaining range is $22\le n\le149$ and $k\le h\le10$,
+giving $128(6+5)=1\,408$ triples. For $n\le59$ put $u_n$
+equal to the last column of the following table.
+\[
+\begin{array}{c|r|r|c}
+ n& k=5,\ h\le u_n & k=6,\ h\le u_n & u_n\\ \hline
+ 22\text{--}24&3&0&5\\
+ 25\text{--}33&18&9&6\\
+ 34\text{--}42&27&18&7\\
+ 43\text{--}52&40&30&8\\
+ 53\text{--}59&35&28&9\\ \hline
+ \text{Total}&123&85&
+\end{array}
+\]
+The unrestricted row of Proposition~\ref{prop:portico5} takes
+all $210$ triples with $h>u_n$ through $59$. The remaining
+$208$ in the table divide as follows.
+\begin{itemize}
+\item For $22\le n\le24$ use Proposition~\ref{prop:tiny}
+for the three triples with $k=h=5$.
+For $25\le n\le30$ use Proposition~\ref{prop:weighted-25}
+for the twelve triples with $k=5,6$ and $h=6$.
+\item For $k=5$ there are now $114$ triples, with $h=5$ on
+$25$--$30$ and $5\le h\le u_n$ on $31$--$59$.
+Section~\ref{mid:ledger5} details the short and split cases
+and their complements.
+\item For $k=6$ there are $79$ triples, with $6\le h\le u_n$
+on $31$--$59$. Use Section~\ref{mid:short6} through $34$.
+The reserve and endpoint comparisons in Section~\ref{mid:ledger6}
+cover $h=7$ through $37$, $h=8$ through $48$ and $h=9$ through $59$.
+For the remaining triples, Section~\ref{mid:rank} applies
+through $53$ in the absence of smaller members and proper splits,
+independently of $h$. In the short or split case at $h=6$
+on $35$--$53$ use Section~\ref{mid:ledger6}.
+The further checks of Section~\ref{mid:pier6} are needed for
+$39$ pairs $(n,h)$, with $n$ running up to $59$ from
+$54,38,49$ for $h=6,7,8$, respectively.
+\end{itemize}
+On $60$--$79$ there are $220$ triples. For each one use
+Proposition~\ref{lg:low60-result} for $j=2,3$ and the further
+estimates in Appendix~\ref{lg:low60} for $j=1$.
+On $80$--$149$ all $770$ triples are in
+Proposition~\ref{lg:low80-result}.
+
+The disjoint count for $k\ge4$ is therefore
+\[
+\begin{aligned}
+ \sum_{n=22}^{299}\binom{H_n-2}{2}
+   &=1\,076\,196+(687+857+1\,160)\\
+   &\quad +(210+208+220+770)=1\,080\,308.
+\end{aligned}
+\]
+This checks the endpoints independently of the success of any
+numerical test.
+
+\subsection{Comparison with the computational index}\label{sec:index}
+The index on $22$--$149$ retains a rectangle of choices before
+exclusions. For fixed $n,k$ and endpoint $u$ it includes $k\le h\le u$
+and three values of $j$. For $k=2,3$ these are formal indices.
+The pair argument above does not require the hypothesis $k\ge4$
+of Lemma~\ref{lg:witness}.
+\begin{center}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+$n$ & $u$ & $k=2$ & $k=3$ & $k=4$ & $k=5,6$ &
+ $k=7,8$ & $k\ge9$\\
+\midrule
+$22$--$59$  & $11$ & $1\,140$ & $1\,026$ & $912$ & $1\,482$ & $1\,026$ & $684$\\
+$60$--$149$ & $10$ & $2\,430$ & $2\,160$ & $1\,890$ & $2\,970$ & $1\,890$ & $810$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The totals are $6\,270$ and $12\,150$.
+In the first row the separate calculation for $k\ge7$
+is needed only for $k=7$ at $h=7$ on $42$--$50$
+and $h=7,8$ on $51$--$59$. This gives $81$ indices.
+In the second row Lemma~\ref{lg:threshold} removes $54$ indices
+at $k=8$ on $60$--$65$ and $279$ at $k\ge9$ on $60$--$90$.
+Thus the lists of Section~\ref{lg:second} have
+$81+1\,890-54=1\,917$ choices for $k=7,8$
+and $810-279=531$ for $k=9,10$.
+
+Section~\ref{four:account} uses its own index with $k=4$,
+$4\le h<n$ and $j=1,2,3$ on every board.
+Of its $130\,521$ entries, $5\,976$ are assigned directly
+through $69$, $2\,448$ to the common calculation on $70$--$181$
+and $3\,480$ to Proposition~\ref{four:182}. The other
+$56\,172+62\,445$ use Propositions~\ref{lg:high}
+and~\ref{prop:pairs-pre}, respectively. In particular this
+list includes values above $H_n$.
+
+On $150$--$299$ the main index uses the selected ranges in
+Section~\ref{lg:second}. The last three rows group $j=2,3$
+as one choice.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+$n$ & Indexed choices & Parameter boxes\\
+\midrule
+$150$--$257$ & $9\,414$ & $7\,257\,176$\\
+$258$--$269$ & $1\,296$ & $2\,195\,210$\\
+$270$--$279$ & $1\,080$ & $1\,336\,042$\\
+$280$--$299$ & $1\,840$ & $2\,478\,228$\\
+\midrule
+Total & $13\,630$ & $13\,266\,656$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first line uses $2\,896$ intervals in $426$ records.
+Fifteen of these intervals run from $181$ to $188$ at $k=4$.
+They include a further $7\cdot8\cdot3=168$ choices on
+$182$--$188$ with $4\le h\le11$.  The first line counts only
+the $9\,414$ required choices. Its box count includes the work
+on those intervals without subdividing them at $181$.
+The companion tests excluded before forming this line are
+separate. For instance $k=5$, $210\le n\le243$, $5\le h\le11$
+uses $17$ pairs of successive board sizes and two choices of
+alternative, giving $17\cdot7\cdot2=238$ tests with $844$ boxes.
+These entries describe the archived calculation. The
+\hyperref[lg:scalar200]{separate scalar calculation} also covers
+this range. The \hyperref[lg:window150]{calculation for sizes five
+and six below $200$} and the \hyperref[lg:four150]{calculation
+for size four through $181$} have their own subdivisions.
+Their counts are separate from those of the two index tables.
+The two main tables together index $32\,050$ choices.
+
+\subsection{Verification of the finite comparisons}\label{sec:coverage-status}
+Theorem~\ref{thm:ranges} combines four ranges.
+The construction applies to every positive $n$. For the upper bound,
+the Lean proofs cover $1\le n\le20$ and $n\ge300$, and
+Proposition~\ref{prop:twentyone} uses a separate certificate.
+
+\paragraph{Recorded calculations in the middle range.}
+The pair calculation gives Corollary~\ref{cor:pairs-finished}.
+In the first row of the table for $k=3$, the preliminary
+enlargement in Proposition~\ref{prop:pairs-small} uses only
+the extent actually guaranteed when computing the exception
+allowance. The calculation with this convention resolved all
+$480$ pairs $(n,h)$ and their $387\,920$ placements. It returned
+to separate right endpoints $5\,318$ times for nonempty $I$
+and specified $B$ in $6\,206$ calls.
+
+For $k=5$ the checks in Section~\ref{mid:ledger5} include all
+$469$ reflected pivots in its short or split case at $h=5$ on
+$25$--$49$. For $k=6$ the common-pair test on $31$--$34$ has
+$66$ pivots. On $35$--$53$ the short or split calculation at
+$h=6$ has $18+352+53=423$ pivots and the complementary
+incidence calculation has its own $423$.
+On $80$--$149$, Proposition~\ref{lg:low80-result} uses
+$2\,310$ choices and $669\,882$ boxes.
+
+% STATUS-60
+On $60$--$79$ the numerical records cover all $660$ choices
+$(n,k,h,j)$ for $k=5,6$, $k\le h\le10$. The $440$ choices
+with $j=2,3$ use $1\,968\,893$ boxes in
+Proposition~\ref{lg:low60-result}. For $j=1$ the $219$
+subdivisions in Section~\ref{lg:first-ledger} use
+$9\,102\,892$ boxes. Proposition~\ref{lg:ten-six} supplies a
+separate comparison for $(61,6,10,1)$. Thus the total is
+$11\,071\,785$ boxes and one separate comparison.
+The box counts are recorded in $440+216+11+8+8=683$ lines.
+The last three terms count the subdivisions at $(n,k)=(61,6)$
+and $h=6,7,8$ respectively. These records specify the constants
+used in the comparisons, including $1143$ at $(61,5,5,1)$.
+
+\paragraph{Pivot counts at size six.}
+Section~\ref{mid:pier6} lists $611$ nominal pivot checks at
+threshold six and $171$ at threshold seven.  The earlier index
+omits $53$ at threshold six, giving $729$ inputs.
+Section~\ref{mid:ledger6} removes the $19$ at $n=37$.
+This leaves $539+171=710$ checks.  A check can treat several
+values of $h$ at one pivot.  The ordinary calculation has $534$
+inputs at threshold six and $171$ at threshold seven.  The six
+conditional calculations on $43$--$47$ include one of the
+$534$ inputs, at $n=46$.  The union thus covers exactly
+$534+6-1+171=710$ distinct inputs.  At $n=55$ the
+\hyperref[mid:keel55]{calculation at pivot $24$} uses threshold
+seven for $h=6,7,8$. Proposition~\ref{prop:penthouse5} covers
+$h=9$ separately.
+
+\paragraph{From the numerical bounds to families.}
+Consider a family for which $|\mathcal F|>B(n)$. Choose the two
+points before making any numerical comparison. Every member of size
+below $h$ contains $c$, and every member of size below $k$ also
+contains $d$. Both assertions hold when the minima are equal. For a calculation indexed by
+the pivot, choose any point in the intersection of the interval hulls.
+Reflect the family, the chosen points and the pivot together. A calculation
+that restricts the pivot to the left half retains both orientations of
+the centre, unless a separate symmetry is proved. The analogous rule
+applies when the centre is restricted.
+
+For $k\ge4$ apply Lemma~\ref{lg:witness}. In the first alternative
+with no smaller member, an intersection of size between $2$ and $k-2$
+need not have a proper split. Where a rule asks for a split, use it only
+after exhibiting the splitting member. For example, suppose $h>k$ and
+the minimum size is $k$. All $k$-members contain $c$. For any such
+intersection $I$, choose $x\in I\setminus\{c\}$. There is a member of
+size at most $k$ avoiding $x$. It has size $k$ and contains $c$, so
+it splits $I$. For $h=k$ the argument is unavailable. At $k=6$ on
+$35$--$53$ the unsplit case goes to Section~\ref{mid:rank}, even
+if two members have an intermediate overlap. A split confined to
+a five-point overlap does not exclude the use of that estimate.
+At $k=5$ the corresponding division is in Section~\ref{mid:ledger5}.
+
+For the grouped tests, attach a family to its actual integer parameters.
+One may take the minimum of several estimates valid for those parameters.
+When the group comprises different cases one takes the maximum of the
+resulting bounds. In particular a conditional bound valid for $U>p$
+can be used without that condition after replacing the bound by its
+maximum with $p$. For a comparison in which a counterexample requires
+$D<4v-b$, the interval for $D$ ends at $4v-b-1$ at the latest.
+If this lies below its lower endpoint, the interval is empty.
+Otherwise the children cover the retained integers, including both
+endpoints. Induction down the subdivision therefore sends the family
+to a terminal comparison unless an earlier inequality already rules
+it out. This is the reason for checking the union of the children
+and the hypotheses of each local estimate as well as the final signs.
+
+\paragraph{Size four and the last referrals.}
+The separate calculation on $70$--$181$ covers $222\,876$ boxes.
+The full comparison of Section~\ref{four:account} covers all
+$9\,814$ indexed results. At $n=61$, $k=h=4$, the first test of
+alternative one had $6\,655$ regions. It referred fifteen individual
+parameter choices to a second test. The ordered input to that test
+agrees with the entire list of referrals. The joint loss at steps
+$10,12,20$ excludes all fifteen. Those choices are parts of the
+original subdivision. The supplementary checks on the registered
+intervals cover $171\,344$ inequalities. Appendix~\ref{app:spark}
+justifies the diagnostic check in the common-pair calculation.
+
+\paragraph{Smaller boards.}
+On $24$ points the last twelve short candidates occur at
+pivots $10$ and $11$, six at each. If a short member exists, each
+minimum member surviving the first test must be on the list for
+the chosen pivot. Section~\ref{tiny:all} treats the two lists separately. At size five the comparisons on $25$--$59$
+cover all $2\,041$ inputs. At size six the common-pair comparisons at
+$(n,h)=(37,7),(48,8),(59,9)$ give minimum margins of $1,2,38$
+in quarters. At the latter two endpoints only the largest height
+is removed. The smaller heights are included in the pivot calculation.
+At the six supplemental pivots on $43$--$47$ the common-pair
+comparison handles $h=8$. The further calculations at $h=7$ keep
+all centres for each reflected pivot.
+
+\paragraph{Larger avoidance sizes.}
+For $42\le n\le149$, the $1\,917$ choices for $k=7,8$ and the
+$531$ for $k=9,10$ are represented by $499$ and $296$ groups,
+respectively. The separate check for a common five-set in
+Section~\ref{lg:dense8} starts from the full box for each of
+$41$ choices with $k=h=8$. It contributes $20\,599$ boxes to the
+check of these choices, without adding a new alternative.
+
+For $150\le n\le299$, Section~\ref{sec:index} describes the larger
+archival list. Use the direct calculations at $k=4,5,6$ wherever
+these sizes occur, even when there is an entry for them in that
+list. This leaves $5\,298+3\,696=8\,994$ geometric choices.
+Together they require $256$ of the $266$ groups, comprising
+$13\,260\,783$ boxes. We keep a group in its entirety if even one
+choice needs it. From $n=258$ the combined entry for alternatives
+two and three allows both intersection sizes and the larger
+applicable reserve. For the nine first-alternative comparisons at
+$150\le n\le158$, $k=h=10$, we use the original subdivision
+specified in Section~\ref{lg:second}. A refinement can give a different
+box count for the same inequality.
+
+\begin{proposition}\label{prop:middle-finish}
+If $22\le n\le299$ and $\mathcal F$ is admissible, then
+$|\mathcal F|\le B(n)$.
+\end{proposition}
+\begin{proof}
+Suppose otherwise. The common-point bound of Section~\ref{sec:star}
+allows the choice of $c,d$ above. Proposition~\ref{prop:pairs-pre}
+gives $3\le k\le h\le H_n$. Corollary~\ref{cor:pairs-finished}
+excludes $k=3$. Propositions~\ref{lg:high} and~\ref{lg:seven}
+exclude the large minima of Section~\ref{sec:coverage-map}.
+Proposition~\ref{prop:four} excludes $k=4$. Hence $5\le k\le6$,
+$k\le h\le10$ and $n\le149$.
+
+For $n\le59$ apply Proposition~\ref{prop:portico5} when $h>u_n$.
+The small table of Section~\ref{sec:coverage-map} leaves $208$
+triples. Of these, $3+12$ are covered by Propositions~\ref{prop:tiny}
+and~\ref{prop:weighted-25}. The remaining $114+79$ are covered
+by the two size-specific divisions there, with the pivot and rank
+cases distinguished as above. For $60\le n\le79$ use
+Proposition~\ref{lg:low60-result} and the first-alternative
+calculation in Section~\ref{lg:first-ledger}. For $80\le n\le149$
+use Proposition~\ref{lg:low80-result}. In every case the
+selected comparison contradicts $|\mathcal F|>B(n)$.
+\end{proof}
+
+The argument in this section uses the finite calculations. They
+are external to the Lean proof of the two outer ranges. In particular,
+the equivalence in Section~\ref{sec:outer} identifies the statement
+to be proved and does not certify these calculations.

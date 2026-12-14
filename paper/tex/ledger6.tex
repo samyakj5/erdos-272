@@ -1,0 +1,181 @@
+\subsection{Combining the calculations for \texorpdfstring{\(k=6\)}{k=6}}
+\label{mid:ledger6}
+Fix \(31\le n\le59\) and let \(s\) be the minimum member size.
+There is a six-member missing \(d\), so \(2\le s\le6\).
+Every member of size below six contains \(c,d\).
+Proposition~\ref{prop:portico5} applies at each of its listed
+thresholds \(H\le h\).
+Its unrestricted row treats \(h\ge10\) throughout, and treats
+\(h\ge7,8,9\) through \(n=33,42,52\), respectively.
+The remaining \((n,h)\) number \(29+26+17+7=79\), in order of
+increasing \(h=6,7,8,9\).
+
+\paragraph{A larger reserve for the common pair.}
+We can extend three of these endpoints using the calculation in
+Proposition~\ref{prop:penthouse5}. Keep its threshold \(H\), its
+\(q=\binom{H-1}2\) and its \(t=q-10\). The only part depending
+on the hypotheses about members of size at most five is the
+reserve \(R\) for their positive deficits. Indeed, the grid
+calculation credits progressions of size at least six, and the
+rooted and exceptional lists there start at size six.
+For a smaller member \(X\) we need at most
+\[
+              \pp{4(q-v(X))-t r_c(X)} .
+\]
+For a crooked member this is at most \(4q-4-t=3q+6\), since
+\(r_c(X)\ge1\) by Section~\ref{mid:portico5} and \(v(X)\ge r_c(X)\).
+A progression needs \(4q\). At most
+\(\sum_{j=2}^5\binom j2=20\) progressions are possible, since
+the indices of \(c,d\) in increasing order determine the progression
+of a given length. The short-member count gives at most \(n+7\)
+members altogether below six. Hence we may replace \(R\) by
+\[
+                  R'=(3q+6)(n+7)+20(q-6).
+\]
+Let \(b_n\) denote the original minimum margin in quarters at
+the indicated threshold. Before paying the reserve we have at least
+\(b_n+R\) units available. The same choices of residue bounds as
+in that calculation give the following comparisons, taking the
+extrema over each row.
+\[
+\begin{array}{c|c|r|r|r}
+ H& n&\min(b_n+R)&\max R'&\text{Margin at least}\\ \hline
+ 7&34\text{--}36&3\,068&2\,373&695\\
+ 8&43\text{--}47&4\,110&4\,026&84\\
+ 9&53\text{--}58&6\,875&6\,290&585
+\end{array}
+\]
+\input{endpoints}
+
+The next two comparisons concern the middle pivots at \(n=39,42\)
+and \(h=7\). The \hyperref[mid:conditional45]{four further pivots}
+at \(43\le n\le45\) and the
+\hyperref[mid:tariff9]{two pivots at a price of nine quarters}
+at \(n=46,47\) concern inputs grouping \(h=7,8\) at \(K=6\).
+Here \(H=7\) is a containment threshold. For either height,
+members of size below seven contain \(c\), and members of size
+below six contain \(c,d\). The preceding reserve comparison
+already covers \(h=8\) on all five boards. In these calculations
+the displayed pivot is zero-based, the fourth entry of each input
+in Section~\ref{mid:pier6}.
+
+\input{central39}
+\input{central42}
+
+\paragraph{The two intersection cases.}
+When \(s=6\), call an intersection \(I\) of two distinct
+six-members split if some six-member \(Y\) satisfies
+\(0<|I\cap Y|<|I|\). Use the following alternatives.
+\begin{enumerate}
+\item If \(s<6\), or a split exists with \(2\le |I|\le4\),
+use threshold \(K=6\). The indices in the table of
+Section~\ref{mid:split6-table} are \(20,30\) for \(s=2,3\),
+\(41,42,43\) for \(s=4\), and \(51,52,53,54\) for \(s=5\).
+For \(s=6\) use \(60+|I|\), hence \(62,63,64\) with every
+split size \(1,\ldots,|I|-1\) allowed.
+The changes for \(h>6\) are in Section~\ref{mid:pier6}.
+\item Otherwise \(s=6\) and the six-members satisfy
+Lemma~\ref{lem:compressed}. There is no restriction on splitting
+a five-term intersection. Use Section~\ref{mid:rank} through
+\(n=53\) whenever \(n\ge35\), independently of \(h\).
+From \(n=54\) use the complementary calculation in
+Section~\ref{mid:pier6} at \(K=7\), reserving the six-members.
+Here index \(0\) is the estimate for an unsplit overlap of size
+two through four, possible only at \(h=6\). Index \(71\) uses
+a five-term intersection met in one point by an outside six-member.
+Index \(72\) covers singleton intersections and the case of a
+unique outside six-member missing a repeated five-set.
+The refinement with a fixed five-term intersection can assign
+an overlap configuration to \(71\) or \(72\) as described there.
+\end{enumerate}
+
+\paragraph{Checks through \(n=53\) at \(h=6\).}
+Section~\ref{mid:short6} covers both alternatives at all \(66\)
+reflected pivots on \(31\le n\le34\), in fact for every \(h\).
+On \(35\le n\le53\) the first alternative uses
+Sections~\ref{mid:witness6}, \ref{mid:triple6} and
+\ref{mid:exact6}, using the same \hyperref[mid:schedule6]{order of tests}
+also at the three additional sizes \(35,52,53\).
+The input \((n,10,p-1)\) of \texttt{six/verify.py} uses \(10\)
+as the selector for all twelve indices of the first alternative.
+Here \(p\) is one-based. The initial congruence test was used
+at six pivots for \(n=35\), at eleven pivots for \(36\le n\le51\),
+and at none for \(n=52,53\). The recorded counts are
+\[
+\begin{array}{c|r|r|r|r|r}
+ n&\text{Pivots}&\text{Trials}&\text{Marked-cell tests}&
+   \text{Witness tests}&\text{Exterior tests}\\ \hline
+ 35&18&8\,089&1\,044&0&0\\
+ 36\text{--}51&352&164\,508&13\,103&205&37\\
+ 52\text{--}53&53&14\,897&954&12&3
+\end{array}
+\]
+The second alternative uses the separate \(423\) pivot checks
+of Section~\ref{mid:rank}. These two calculations have the
+same pivot count and different hypotheses.
+
+\paragraph{Remaining pivot checks.}
+After the unrestricted improvements above, the ranges requiring
+the calculation in Section~\ref{mid:pier6} are
+\[
+\begin{array}{c|c|c|r}
+ h&K=6&K=7&\text{Pairs }(n,h)\\ \hline
+ 6&54\text{--}59&54\text{--}59&6\\
+ 7&38\text{--}59&54\text{--}59&22\\
+ 8&49\text{--}59&54\text{--}59&11\\
+ 9&\text{none}&\text{none}&0
+\end{array}
+\]
+The three endpoint comparisons remove all cases at
+\((h,n)=(7,37),(8,48),(9,59)\). They leave the smaller
+values of \(h\) unchanged. For \(K=6\) omit \(62,63,64\) at
+\((7,38),(7,39),(8,49)\) by Proposition~\ref{prop:penthouse5}.
+A calculation over a larger range suffices whenever it includes
+all indices still needed.
+
+The nominal inputs \((n,h_0,h_1,p-1,K)\) in
+Section~\ref{mid:pier6} group several values of \(h\) at the
+same pivot. The four rows there have \(173,240,27,171\) pivots,
+respectively, and the last uses both thresholds. This gives
+\(611+171=782\) inputs. The first \(53\) at \(K=6\), on
+\(34\le n\le36\), are redundant by the preceding comparisons.
+This leaves \(558+171=729\) inputs in the earlier index.
+The endpoint at \(n=37\) removes a further \(19\) pivots.
+At \(n=48\) the calculation for \(h=7\) is still needed,
+and at \(n=59\) those for \(h=6,7,8\) are still needed.
+Thus the \(39\) pairs in the last table require bounds at
+\(539+171=710\) distinct inputs. Of the original \(79\) pairs,
+the other \(40\) have separate comparisons. The calculations
+above for the middle pivots at \(n=39,42\) concern, respectively,
+\((39,7,7,19,6)\) and \((42,7,7,20,6)\). Each is counted only
+once, using the general calculation at that input.
+
+\paragraph{Verification of the grouped inputs.}
+The general calculation verifies \(534\) inputs at \(K=6\)
+and all \(171\) at \(K=7\). In particular, for the input
+\((55,6,9,24,7)\) use the
+\hyperref[mid:keel55]{calculation of \texttt{keel6} at zero-based pivot \(24\)}.
+Its \(545\) trials cover indices \(0,71,72\) at \(h=6\)
+and \(71,72\) at \(h=7,8\). The reserve at \(h=9\)
+applies separately.
+
+For \(K=6\) the six conditional comparisons above verify the
+inputs \((n,7,8,p_0,6)\) with zero-based pivots
+\[
+ (n,p_0)\in\{(43,18),(44,20),(44,21),(45,19),(46,19),(47,20)\}.
+\]
+Only \((46,7,8,19,6)\) also occurs among the \(534\), by
+\texttt{shore6}. To check the union, enumerate the nominal
+inputs of Section~\ref{mid:pier6} with \(n\ge38\). At each
+input retain the heights in the column for its \(K\) in the
+last table and the indices of the corresponding intersection
+case, with the indicated omissions. Compare this list with
+the cases of the general calculation, admitting a conditional
+comparison only after all roots at its pivot are accounted for.
+The program \texttt{unified710.py} checks this allocation.
+The union has
+\[
+ (534+6-1)+171=539+171=710
+\]
+distinct inputs and covers all the required indices at each.
+This completes the \(39\) pairs in the table.

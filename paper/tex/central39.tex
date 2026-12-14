@@ -1,0 +1,60 @@
+\paragraph{The middle pivot on 39 positions.}
+For \(n=39\), \(k=6\), \(h=7\), \(p=19\) in zero-based coordinates,
+use the account of Proposition~\ref{prop:penthouse5} with measured
+minimum six but increase the price to \(q=21\), taking \(t=q-10=11\).
+The containment threshold remains \(H=7\). Thus a measured
+progression of length six must contain \(c\). For a longer one
+the hull must still contain \(p\), but no hit at \(c\) is required.
+In quarters a counterexample requires
+\[
+   4\bigl(q(B(n)+1)-N(n)-O\bigr)
+   \le tD_n(c)+R'+F+4E+T .
+\]
+Here \(R'=3\,474\) is the preceding common-pair reserve at this
+price. For \(F\), keep the crooked six-sets through \(c\) with
+\(r_c\le3\) or \(v<10\), charging the positive part of
+\(4(q-v)-t r_c\).
+The other crooked six-sets pay in full since \(4\cdot10+4t=4q\).
+At each scale keep only placements on the board whose hull contains
+\(p\), and use the rooted clique bound of Section~\ref{mid:portico5}.
+
+The list of \(7\,468\) six-sets in Section~\ref{mid:rank} also
+contains every crooked six-set through \(c\) with positive
+deficit, up to translation. Indeed, only ten triples
+of a six-set through \(c\) miss \(c\), so \(r_c\ge v-10\).
+For \(v\ge13\) this gives \(4v+11r_c\ge85\). If the set contains
+a five-term progression and \(v\ge10\), all ten triples using
+the remaining term must be unspanned. Thus \(r_c\ge4\) and
+\(4v+11r_c\ge84\). Every positive deficit therefore occurs
+within the cutoffs of that list.
+
+For \(E\), use all crooked rows of size at least seven with \(v<21\)
+from Section~\ref{mid:rank}, translated within the board and spanning
+\(p\). There are \(5\,628\) candidates. Discard those with
+\(4(21-v)\le11r_c\). A row through \(c\) has \(r_c\ge2\) here,
+so at \(v\ge16\) this test only requires membership of \(c\).
+For each remaining row, \(4(21-v)\) bounds its entire deficit
+in quarters. Charge \(21-v\) to \(E\) and apply the greedy
+independent classes of Section~\ref{mid:rank} in decreasing weight
+order, with ties as in \texttt{central39.py}.
+
+As in that section, put the left and right extents of the ordinary
+measured members about \(p\) in a box, taking both extents zero
+if there are no such members. In computing \(E\), require empty
+or progression traces on both arms given by the lower endpoints
+of the box. Each nontrivial arm is a subinterval of an ordinary
+member, so the requirement holds for every candidate actually
+present. For \(T\) use the simultaneous residues of
+Section~\ref{mid:portico5} at the new price, restricting the ordinary
+grid recurrence to the interval given by the upper endpoints of
+the box. All covered ordinary cells lie in that interval. Retain
+any previous upper bound on \(E\) when subdividing. Start with both
+extents ranging from zero to nineteen, bisecting a longer range
+(left first on ties) whenever the comparison fails.
+A box closes only when the left side of the necessary inequality
+strictly exceeds the resulting upper bound on the right side.
+
+Reflection fixes \(p\), so \(0\le c\le19\) suffices.
+The calculation \texttt{central39.py} verifies all \(8\,000\)
+choices of \(c\) and the two extents in \(341\) final boxes,
+with minimum margin one quarter.

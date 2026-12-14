@@ -1,0 +1,10 @@
+Half-grid cases 8 3 13 lower bound 62
+Half-grid cases 7 4 499 lower bound 62
+Half-grid cases 9 3 1102 lower bound 88
+Half-grid cases 8 4 22692 lower bound 88
+Half-grid cases 7 5 391758 lower bound 88
+Half-grid cases 10 3 171 lower bound 108
+Half-grid cases 9 4 9833 lower bound 108
+Half-grid cases 8 5 288771 lower bound 108
+Half-grid cases 9 5 16 lower bound 108
+all price checks passed

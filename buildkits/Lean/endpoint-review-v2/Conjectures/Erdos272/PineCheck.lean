@@ -1,0 +1,93 @@
+module
+
+public import Conjectures.Erdos272.Pine
+public import Conjectures.Erdos272.MapleCheck
+
+/-! Kernel inequalities for conditional and unconditional descent steps. -/
+
+@[expose] public section
+namespace Conjectures.Erdos272
+open Finset
+noncomputable section
+open scoped BigOperators
+
+open scoped Classical
+namespace ShortBound.PineCheck
+open Holes
+open GramCheck (level level_mono)
+open Mid (Policy)
+open Pine (Band loss)
+open Maple (armPrice)
+open HitCheck (room reserveRoot ceiling)
+variable {n h k H t Δ low r α β : ℕ} {G A : Family} {a : ℤ} {b₀ : Policy} {lift : Bool}
+
+structure Inputs (lift : Bool) (b : Policy) (n h : ℕ) (A G : Family) (a : ℤ) : Prop
+    extends MapleCheck.Inputs lift b n h A G a where
+  pine_hit : ∀ k H t Δ α β, Pine.Band n A α β → k ≤ h → h ≤ H → 4 ≤ k → 2 ≤ t → t ≤ 8 →
+    3*t ≤ level lift k+1 → deficit n A*unit ≤ 4*Δ*n^2 → G.card*unit*t ≤
+      armPrice lift b k H t*n + Pine.cost b.N b.M (level lift k) H t Δ α β*n^2
+
+def weightEntry (lift : Bool) (b : Policy) (k H Δ low t α β : ℕ) : Bool :=
+  let P := loss b.N b.M (level lift k) t Δ α β
+  let Z := room b H low * (t*(level lift k-1-t))
+  decide (0 < t ∧ t+1 < level lift k ∧ 3*t ≤ level lift k+1 ∧ P ≤ Z ∧
+    b.M*Mill.square Δ b.pt t ≤ 4*(Z-P)*(Z-P))
+
+def hitEntry (lift : Bool) (b : Policy) (k H Δ low t α β : ℕ) : Bool :=
+  let P := Pine.cost b.N b.M (level lift k) H t Δ α β
+  let Z := room b H low*t
+  decide (4 ≤ k ∧ 2 ≤ t ∧ t ≤ 8 ∧ 3*t ≤ level lift k+1 ∧
+    armPrice lift b k H t + P*b.N ≤ Z*b.N)
+
+
+def entry (lift : Bool) (b : Policy) (k H Δ low t r α β : ℕ) : Bool :=
+  let hi := min β (Maple.exteriorCost Δ)
+  if r=1000 then weightEntry lift b k H Δ low t α hi else
+  if r=1999 then hitEntry lift b k H Δ low t α hi else
+  MapleCheck.entry lift b k H Δ low t r
+
+theorem one (hbnd : Pine.Band n A α β) (l : Inputs lift b₀ n h A G a) (hu : deficit n A * unit ≤ 4*Δ*n^2)
+    (hk : k ≤ h) (hh : h ≤ H) (he : entry lift b₀ k H Δ low t r α β = true) :
+    G.card*unit ≤ room b₀ H low*n^2 := by
+  have ht' : Data n (level lift k) A G a :=
+    { l.toData with big := fun _ hs => (level_mono lift hk).trans (l.big hs) }
+  let hi := min β (Maple.exteriorCost Δ)
+  have hh' : Pine.Band n A α hi :=
+    by
+      refine ⟨hbnd.low,?_⟩
+      dsimp only [hi]
+      rw [min_mul_of_nonneg _ _ (Nat.zero_le _)]
+      exact le_min hbnd.high (Maple.outer l.atlas hu)
+  unfold entry at he
+  dsimp only at he
+  split at he
+  · unfold weightEntry at he
+    simp only [decide_eq_true_eq] at he
+    obtain ⟨ht,hpos,hk',hp,ho⟩ := he
+    have hm := RankPrime.weighted_moment ht' (l.budget (level lift k) (level_mono lift hk)) hu (by omega : t < level lift k)
+      ((Nat.mul_le_mul_right _ l.boardHi).trans ho)
+    have hw := Pine.full_weighted hh' ht' l.start l.boardLo l.boardHi hu hk' ht
+    have hs := Nat.sub_add_cancel hp
+    apply mul_cancel (Nat.mul_pos ht (by omega : 0 < level lift k-1-t))
+    nlinarith only [hw,hm,congrArg (fun b : ℕ => b*n^2) hs]
+  split at he
+  · unfold hitEntry at he
+    simp only [decide_eq_true_eq] at he
+    obtain ⟨hb,ht,ht',hk',hp⟩ := he
+    have hm := l.pine_hit k H t Δ α hi hh' hk hh hb ht ht' hk' hu
+    have hN : 0 < b₀.N := by have := l.start; omega
+    have ha : Pine.cost b₀.N b₀.M (level lift k) H t Δ α hi ≤ room b₀ H low*t :=
+      Nat.le_of_mul_le_mul_right ((Nat.le_add_left ..).trans hp) hN
+    have hh' := Nat.mul_le_mul_left (n-b₀.N) ha
+    have ht'' : armPrice lift b₀ k H t + Pine.cost b₀.N b₀.M (level lift k) H t Δ α hi*n ≤ room b₀ H low*t*n := by
+      nlinarith only [hp,hh',congrArg (fun i => i*Pine.cost b₀.N b₀.M (level lift k) H t Δ α hi)
+        (Nat.sub_add_cancel l.boardLo),congrArg (fun i => i*(room b₀ H low*t))
+        (Nat.sub_add_cancel l.boardLo)]
+    apply mul_cancel (show 0 < t by omega)
+    nlinarith only [hm,Nat.mul_le_mul_right n ht'']
+
+  exact MapleCheck.one l.toInputs hu hk hh he
+
+end ShortBound.PineCheck
+end
+end Conjectures.Erdos272

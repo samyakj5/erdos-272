@@ -1,0 +1,160 @@
+\subsection{A common pair on the smaller boards}\label{mid:short6}
+For \(31\le n\le34\) suppose all members of size less than six
+contain \(c,d\), with \(c\ne d\). If there are no such
+members, choose any pair. We claim \(|\F|\le B(n)\).
+The bounds below are given up to \(n=35\) so that they can
+also be used for individual pivots at that size. The argument
+at \(n=35\) in Section~\ref{mid:ledger6} does not require such
+additional checks.
+
+Call a member short if it has at most five terms. Use the
+progression calculation of Section~\ref{mid:rank} with \(s=6\),
+\(q=15\), \(m_0=256\) and \(50\) allocation rounds. Thus \(T\)
+is the total price of the progression members of size at
+least six, after charging for the nonprogression triples they
+cover. Put \(w(X)=\max(0,15-v(X))\), including \(v(X)=0\) for
+progression members. If \(S\) is the sum of \(w\) on short
+members and \(E_i\) its sum on crooked \(i\)-members, we have
+\[
+ 15|\F|\le N(n)+T+S+E_6+E_7+\sum_{i\ge8} E_i.
+\]
+Indeed each unspanned triple counted by \(v\) is private
+and so cannot be among the triples charged in \(T\).
+
+\paragraph{The contribution above size seven.}
+Among crooked sets on \([0,34]\) with at least eight terms,
+those with \(v<15\) have size eight and \(v=14\). Their primitive
+forms are \([0,8]\setminus\{1\}\) and its reflection. Here is a
+small direct check. The insertion bound of
+Section~\ref{mid:rank} forces a progression of length at least
+six in an exceptional eight-set. For a nine-set with longest
+progression of length at most seven, the terms at \(j=7,8\)
+in Lemma~\ref{lg:denominator} give \(v\ge 2\varphi(7)+
+\varphi(8)=16\). Thus an exceptional nine-set would contain
+at least eight terms in progression. For each of these sizes
+\(m\) take every progression of the indicated minimum
+length, adjoin \(0\) if needed, and complete to \(m\) terms
+arbitrarily. Keep only the crooked sets of gcd one. This suffices
+because the affine map sending the minimum to zero and dividing
+all differences by their gcd sends the least progression of
+each triple to the least progression of its image. Testing the
+triples by their least containing progressions gives just the two
+sets above and no nine-set. A larger crooked set has a crooked
+window of nine consecutive terms, whose unspanned triples are
+still unspanned. This proves the assertion.
+
+For fixed gcd \(g\) the sets in question have a single residue.
+In grid units all starts lie within eight units of the least
+start, by intersection. Thus the number is at most \(b_j\),
+where \(j=\min(17,1+\floor{(n-1)/g})\), with
+\[
+ b_0=\cdots=b_8=0,\qquad
+ (b_9,\ldots,b_{17})=(1,2,3,4,4,4,4,5,6).
+\]
+To obtain the entries place the two primitive forms at all
+starts \(0,\ldots,j-9\), and successively include or exclude
+each one. On inclusion discard every later set not meeting
+it in a nonempty progression. Maximize the number included.
+We use \(F_n=\sum_{g=1}^{n-1}b_{\min(17,1+\floor{(n-1)/g})}\)
+for \(\sum_{i\ge8}E_i\).
+
+\paragraph{Accounting for the short members.}
+Fix the pivot \(p\) and try every pair \(c<d\). List all possible
+short members \(X\) containing the pair, with \(p\) in their
+convex hull. Mark \(x\in X\setminus\{c,d\}\) if the least
+progression \(P_x\) containing \(c,d,x\) is not contained in
+\(X\). No other short member can contain a marked \(x\),
+since the triple is private. For a set with marks, distribute
+\(w(X)\) equally among the marks. Write \(m(x)\) for the
+largest share at \(x\), using zero on an empty list. These
+shares are integral in units of \(1/768\), since there are at
+most three marks.
+
+Among all mutually compatible subfamilies \(\mathcal C\)
+of the unmarked candidates maximize
+\[
+ C_{cd}=\max_{\mathcal C}
+ \left(\sum_{X\in\mathcal C} w(X)+
+ \sum_{x\notin\{c,d\}\,\cup\,\bigcup\mathcal C}m(x)\right).
+\]
+This is an upper bound on \(S\), by taking the actual unmarked
+members. It suffices to try candidates of positive weight.
+Enumerate subfamilies by including or excluding the next set,
+as in the calculation of \(b_j\).
+
+There is a further deduction when \(|P_x|>5\). Such \(x\)
+belongs to no unmarked candidate. If an ordinary progression
+member of length at least six contains \(c,d,x\), then
+\(x\) cannot be marked either. Thus its share can be subtracted
+from \(C_{cd}\) whenever the ordinary grid cell with endpoints
+\(\min(c,x),\max(d,x)\) is covered. This cell contains \(P_x\)
+and has length at least six.
+
+For step \(g\), let \(T_g\) be fifteen times the number of actual
+progression members of step \(g\) and length at least six, less the
+allocated triple costs on all cells of their downward closure.
+Then \(T\le\sum_g T_g\), and the grid maximum with any required
+crooked members still bounds \(T_g\). For
+\(\lambda\in\{1,2,3,4,6,8,12,18\}\), subtract \(\lambda m(x)\)
+at each of the cells just described, adding the charges if cells
+coincide. Maximize the resulting ordinary score by the grid
+recurrence, add \(\lambda C_{cd}\), and maximize over \(c,d\).
+Call the result \(J_\lambda\). The actual downward closure gives
+\(T_1+\lambda S\le J_\lambda\). Compute these bounds before
+selecting any crooked members. At each stage let \(A\) be
+the ordinary upper bound without the extra charges, withholding
+credit for cells incompatible with any selected member. Adding
+\((\lambda-1)T_1\le(\lambda-1)A\) gives
+\[
+ T_1+S\le\min\left\{A+\max_{c<d}C_{cd},\
+       \min_\lambda\frac{J_\lambda+(\lambda-1)A}{\lambda}
+            \right\}.
+\]
+Add the conditional grid bounds for the remaining steps and
+round down the resulting bound on \(T+S\). All grid calculations
+use integer units of \(1/768\). Since \(T_1+S\) is integral
+in these units, the intermediate division by \(\lambda\) may
+be rounded down to these units.
+
+\paragraph{The remaining two sizes.}
+Enumerate all crooked six- and seven-sets of positive weight
+whose hull contains \(p\). For a chosen subfamily require
+pairwise compatibility and use the preceding conditional bound.
+Search by the last chosen vertex in a fixed ordering, allowing
+only its compatible predecessors in the next call. Include the
+empty choice. To bound the remaining weight, visit candidates
+in nonincreasing order of weight, putting each into the first
+class all of whose members are incompatible with it. Sum the
+first weights of these classes, since at most one member of
+each can be chosen. Equivalently form a class by one forward
+scan and repeat on the unused candidates. In recursive calls
+the class order gives corresponding bounds for each prefix.
+The order for the initial split is by nonincreasing conditional
+bound on \(T+S\) for a single chosen vertex. The bounds inherited
+from the preceding node remain valid because adding conditions
+can only decrease the grid bounds.
+For ties in the initial split use the following order, which is
+also the order for forming colour classes. Start with decreasing
+weight. For each set choose a longest progression, breaking ties
+by the smallest step and then the smallest start. Within a weight
+order the sets by increasing step, start and finally the integer
+whose set bits are the remaining positions in zero-based coordinates.
+
+Stop a branch successfully when the upper bound for
+\(T+S+E_6+E_7\) is strictly below
+\[
+                 15(B(n)+1)-N(n)-F_n .
+\]
+The check \texttt{short6/cedrus.py} uses zero-based coordinates,
+subtracting one from each point. Its arguments are \(n,p-1\),
+a modulus and residue for the zero-based index in the initial
+split, and a limit on the number of recursive calls. Require a
+\texttt{PASS} record for each input. A limit exit gives no
+bound. The calculation with modulus one, residue
+zero and limit \(26\,000\,000\) succeeds on the \(16,16,17,17\)
+reflected pivots respectively for \(31\le n\le34\), making
+\(0,0,82\,648,3\,052\,463\) recursive calls in total at these
+four sizes. This proves the claim. For a split computation
+all residues of a single modulus are required at each pivot.
+The script \texttt{checkshort6.py} independently computes
+the size-eight table and checks the partition and targets.

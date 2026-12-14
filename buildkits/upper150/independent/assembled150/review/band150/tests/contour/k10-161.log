@@ -1,0 +1,4 @@
+FAIL Thin(N=161, M=161, K=10, U=10, H=10, V=10, through=False, branch=1, pair=False) 4619 (Geo(D=14844, lo=42, hi=42, lz=279, hz=279, le=407, he=407, la=16, ha=16), 14845, (6355, 10, 'branch'))
+PASS 161 161 10 10 10 2 20 7.89 {'boxes': 20, 'descent': 17, 'split': 1, 'sixty': 1, 'farstrip': 1}
+PASS 161 161 10 10 10 3 23 7.92 {'boxes': 23, 'descent': 20, 'split': 1, 'rung': 1, 'farstrip': 1}
+Sweep 161 161 10 10 2 3 1 4662 7.92

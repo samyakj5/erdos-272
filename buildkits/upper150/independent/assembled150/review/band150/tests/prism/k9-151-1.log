@@ -1,0 +1,2 @@
+PASS 151 151 9 9 9 1 30377 281.98 {'boxes': 30377, 'descent': 22933, 'split': 3722, 'spacing': 780, 'field': 518, 'branch': 1361, 'power': 2, 'center': 6, 'farstrip': 79, 'exact': 76, 'parity': 470, 'tielight': 44, 'private': 359, 'light': 6, 'reservoir': 7, 'bridge': 14}
+Sweep 151 151 9 9 1 1 0 30377 281.98

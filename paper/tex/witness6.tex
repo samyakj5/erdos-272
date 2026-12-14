@@ -1,0 +1,216 @@
+\subsection{Pricing the witnesses at size six}\label{mid:witness6}
+
+Take \(35\le n\le53\) and \(h=k=K=6\).
+For the indices of Section~\ref{mid:split6-table} the methods below
+give upper bounds \(\beta_i\) on \(\beta\), including \(2S\).
+Use the least bound obtained at each index. We describe first
+two calculations which require no specified witnesses, then a
+refinement which keeps one witness fixed.
+Whenever we apply Lemma~\ref{lem:crossprojection}, the traces
+on the lists are progressions as in Section~\ref{mid:overlaps}.
+In particular, a star without prior exclusions uses a whole
+avoiding witness. A later star may omit from its witness the
+positions already forbidden to every member being charged,
+leaving the trace unchanged.
+
+\paragraph{Uniform bounds.}
+For \(e\) exclusions and two lists of sizes \(u,v\) let
+\[
+ \Pi(e,u,v)=uv(n-e-u-v-2)+C(u,v)+G(u,v),
+\]
+where \(G\) bounds the sum of \(\gamma\) on the cross pairs as
+at the end of Section~\ref{subsec:crossprojection}. By
+Lemma~\ref{lem:crossprojection} use
+\[
+ \begin{split}
+ H(e,w)&=\min\left\{w(n-e-4)-\binom w2+7,\
+                         \max_{1\le v\le w}\Pi(e,1,v)\right\},\\
+ J(e,u,v)&=\min\left\{\sum_{j=0}^{u-1}H(e+j,v),\
+                  \sum_{j=0}^{v-1}H(e+j,u),\
+                  \max_{1\le i\le u,\ 1\le j\le v}\Pi(e,i,j)\right\}.
+ \end{split}
+\]
+The first bound on \(H\) uses \eqref{eq:staranchors}, with
+the correction rounded up to seven. Its right side increases
+over the widths used here. Apply the formulas \(D,D'\) of
+Section~\ref{mid:overlaps} with these choices for indices
+\(41\) through \(64\), taking the indicated maxima. Use the
+two choices for the short payment given there. In the combined
+choice the first term \(H(0,6)\) occurs in every alternative,
+so it can be subtracted after taking the maximum.
+For reproducibility, in the combined first payment the code
+uses the larger allowance \(5\) for \(\delta_2(n)\) and,
+for \(50\le n\le53\), \(7\) for \(\delta_3(n)\).
+Both dominate the respective entries of
+Corollary~\ref{cor:staranchors}.
+
+\paragraph{Bounds using the intervals.}
+Use a matrix \(c_{xy}(e)\) of pair costs as in
+Section~\ref{mid:upper5} with \(K=6\). In the linear part we
+may also take \(n-4-e+\gamma(x,y)\), valid by
+Lemma~\ref{lem:anchoredprice}. At the initial step without
+intervals use this last estimate alone.
+The reference to Section~\ref{mid:upper5} uses its pair bounds and
+list rules. Here an ordered star can have five initial exclusions
+and five earlier partners. For two tails of lengths \(u,v\)
+with \(e\) initial exclusions the last offset is \(e+u+v-2\),
+at most nine in the final term and at most seven in the middle
+term of \eqref{eq:properhit}. Thus ten exclusions suffice in all
+cases. The conditional subtraction before
+Section~\ref{mid:average} allows twelve, and even after ten
+exclusions there is room for six partners since \(n\ge35\).
+All lists here have size at most six. For a specified pair of
+lists use the following three sums of edge scores, where
+\(H_{xy}=c_{xy}(e)\) and
+\(L_{xy}=\min(H_{xy},n-e-u-v-2+\gamma(x,y))\).
+\[
+\begin{array}{c|c|c}
+ \text{Edge score}&\text{Addition after summation}&\text{Divisor}\\\hline
+ \sum_{i=0}^{u-1}\sum_{j=0}^{v-1} c_{xy}(e+i+j)&0&uv\\
+ H_{xy}+2L_{xy}&0&3\\
+ H_{xy}+3L_{xy}&u c(v)+v c(u)&4
+\end{array}
+\]
+Here \(c(j)\) is the list constant of Lemma~\ref{lem:crossprojection}.
+When \(u=1\) replace the third line by the score \(L_{xy}\),
+addition \(c(v)\), divisor one. Add the indicated constant,
+divide, round down and use the least of the resulting bounds.
+The first line is the independent average of the two orders.
+The others are the individual edge inequalities following
+Lemma~\ref{lem:crossprojection}.
+
+For a required list of length \(w\) and given scores on positions,
+sum its \(w\) largest allowed entries. When it must hit a set,
+replace the last entry by the lesser of itself and the largest
+allowed score on that set. Take the minimum over separate hit
+requirements, relaxing a requirement if its set has already
+been met by the known part of the witness. The three sets to
+hit are the two closed sides of \(p\) and the interval \(C\)
+of Section~\ref{mid:upper5}. All scores used here are nonnegative.
+
+For a star with root \(x\), maximize each of the three sums over
+a partner list of a given size by this rule, excluding \(x\).
+For a first star impose all three hits. For subsequent stars
+one may drop them when the excluded positions are unknown.
+Maximize the resulting bound over actual lengths \(1\) to \(w\),
+then over roots if the root is unspecified. Use also the ordered
+star calculation of Section~\ref{mid:upper5}, and the first term
+of the uniform bound on \(H\). This gives \(H(e,w)\) for the
+second calculation. We can retain the bounds specific to the
+first root. We can also retain the bound at a second root \(y\)
+whose partner list is a six-member through the first root \(x\)
+with \(x\) removed. In this case use exactly five partners outside
+\(\{x,y\}\) and impose the hits missed by \(x\). For the ordered
+bound at the second root it suffices to ignore these restrictions.
+
+Use the overlap formulas at all indices with the new \(H\).
+For a term on two tails in \(D\), or the last term in \(D'\),
+take the two successive-star sums in \(J\), and also the
+two-row bound from Section~\ref{mid:average} in both orientations.
+In the middle term of \(D'\) it suffices to use
+\(\sum_{i=a}^{j-1} H(i,6-a)\).
+Apply the same alternatives for combining first and short payments.
+
+There are two further uses of hit requirements in this calculation.
+For index \(51\) with a one-point intersection, keep that point
+as first root. The tails have lengths four and five. For index
+\(62\), keep both intersection points, ordering the one hit by
+the splitting witness first. This is precisely the second-root
+situation above. The tails have lengths four and four. For each
+edge score and each available row position, maximize the sum over
+columns with the hits missed by the intersection. Then maximize
+the sum over row positions with the same requirements. Interchange
+the lists and repeat. Alternatively, for each position use the
+greater of the two directional sums there. The \(u+v\) greatest
+such bounds sum to at least twice the true edge sum. Use the least
+of these bounds before adding and dividing. This gives the
+additional bounds for \(51,62\).
+
+
+\paragraph{Refinement with witness candidates.}
+In an exact rectangle form lists of all possible witnesses
+of sizes four, five and six. It suffices to enumerate a progression
+or empty trace in each closed arm, agreeing at \(p\), and all
+completions of the required size on the exterior. Require the
+hull to contain \(p\) and apply the interval tests. For example,
+one may test the two traces with the whole exterior adjoined
+then recheck just the hull after taking an exterior subset.
+If any list exceeds \(160\,000\) entries, omit the refinement
+that needs it, retaining the earlier valid bound.
+
+For a prescribed root \(x\) for which all avoiders have size at
+least six, one can now maximize the star over the actual list of
+six-member candidates missing \(x\). For the special second-root
+bound, require the candidate to contain the first root and use
+the other five positions. The same estimates without enumeration
+remain available. When a shorter avoider is possible, take the
+greater of the first estimate and \(H(0,5)\), still retaining the
+first star bound at \(x\) which applies to any length at most six.
+For stars with \(e>0\) earlier exclusions, use the greater of
+\(H(e,5)\) and the bound obtained by testing six-member candidates
+missing the root with six partners. This covers both possibilities,
+according as a deletion or an initially shorter list leaves at
+most five partners, or all six are available. Retain \(H(e,6)\)
+in either case.
+
+Fix a candidate \(Y\) of size \(u\), one of the sizes of the
+two witnesses. Try each progression \(I\subsetneq Y\) of the
+required intersection size \(j\). The first tail \(Y\setminus I\)
+is now specified. For each possible position outside \(Y\) sum
+the edge scores to this tail, then take the best \(v-j\) scores
+for the other tail, requiring the hits missed by \(I\). Here
+\(v\) is the other witness size. This gives an upper bound on
+the tail contribution, since the other witness must have exactly
+this many positions outside \(Y\). The coarser calculation
+maximizing the column list separately at each row may be used
+to skip a case already below the current maximum. Both rules
+apply before adding and dividing as in the table. For \(n\ge50\)
+the code omits the third edge score in this refinement.
+
+Use the following charges on \(I\), adding the tail contribution
+to each alternative.
+\begin{enumerate}
+\item For \(41,43,51\) enumerate the shortest witness \(Y\),
+requiring a progression in \(43\). Every position of \(I\) is
+common to all short members. Try each one first, then average
+the individual remaining star bounds over all orders of the
+other \(j-1\) positions. This average is just the sum over
+positions and ranks divided by \(j-1\), or zero for \(j=1\).
+Minimize over the first position. In \(43\) the combined charge
+can use the least remaining sum since the first charge with
+the short contribution is bounded independently of that choice.
+Include \(2S_i\) in the uncombined bound. For each \(Y\) use
+the second largest bound over distinct \(I\), now including all
+proper nonempty progression intersections, even those of size
+\(|Y|-1\). Indeed, choose a point of an intersection attaining
+the maximum. A smallest avoider of this point has size six and
+gives a different intersection.
+This use of the elementary observation in Section~\ref{mid:overlaps}
+is independent of the earlier restriction \(j\le |Y|-2\).
+\item For \(42,52,53\) use the same average, but allow a shorter
+avoider in the first star. For the combined charge in \(42,52\)
+use the second largest remaining sum over the first positions
+of \(I\), since \(c,d\in I\). Here take the largest bound over
+intersections.
+\item In \(54,62,63,64\) we have a splitting member of size six.
+For \(54\) this follows from the common four-set. Write
+\(I_0\subsetneq I\) for the nonempty part hit by that member.
+It is a progression, being the intersection of its two progression
+traces on the witnesses. Try every such \(I_0\). Average over
+the orders of its positions for the first stars, now with no
+shorter avoider. Take the lesser of the successive-star bound
+and the table bound on the middle term of \(D'\), with first
+list \(I\setminus I_0\) and second list of length
+\(6-|I_0|\) outside \(I\), hitting the sets missed by \(I_0\).
+When \(j=2\), this amounts to the special second-root bound.
+Use \(2S_i\) as the short charge in this refinement.
+\end{enumerate}
+Maximize over the eligible choices of \(Y\) and the other
+parameters, keeping the indices separate. In \(62\) one can also
+enumerate both witnesses. Group the six-member candidates by each
+contained pair \(I\). Use every pair of disjoint four-term tails
+in a group and compute the three sums directly. The bound on
+\(I\) is unchanged. If a tail with unspecified partner is already
+known to give at most the current maximum, all pairs involving it
+can be omitted. These early exits do not restrict the possibilities
+for the actual family.

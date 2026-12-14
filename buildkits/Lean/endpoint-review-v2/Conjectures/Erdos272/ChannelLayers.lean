@@ -1,0 +1,114 @@
+module
+
+public import Conjectures.Erdos272.ChannelFee
+public import Conjectures.Erdos272.DescentLayers
+
+/-! Partner accounting with the occupied-ray charge. -/
+
+@[expose] public section
+namespace Conjectures.Erdos272
+open Finset
+noncomputable section
+open scoped BigOperators
+
+namespace PairRay.Channel
+open scoped Classical
+open ShortBound WorstPoint
+
+variable {n t Q E k : ℕ} {x y : ℤ} {F G : Family} {X Y W : Block}
+
+open Descent (split_mass small_mass)
+
+theorem first_hit (hf : Good G) (hb : Inside n G) (hs : ∀ S ∈ G, S ⊆ W) (hx : Star G x)
+    (hy : Y ⊆ W) (hn : x ∉ Y) (he : ∀ S ∈ G, ∃ y ∈ Y, y ∈ S) (t : ℕ) :
+    2*massSum G t + Y.card^2 ≤
+      Y.card*(2*W.card+1) + 2*∑ y ∈ Y, fee n t x y := by
+  induction Y using Finset.induction_on generalizing G W with
+  | empty => simp [small_mass he]
+  | @insert y Y hy' ih =>
+    have hyW := hy (mem_insert_self ..)
+    have hv : x ≠ y := fun h => hn (h ▸ mem_insert_self y Y)
+    have hT := through_sub G y
+    have hA := avoids_sub G y
+    have hp := pair (t:=t) (hf.sub hT) (hb.sub hT) (fun S hS => hs S (hT hS))
+      (hx.sub hT) (star_through G y) hv
+    have hi := ih (W:=W.erase y) (hf.sub hA) (hb.sub hA)
+      (fun S hS z hz => mem_erase.mpr ⟨fun h => (mem_avoids.mp hS).2 (h ▸ hz),hs S (hA hS) hz⟩)
+      (hx.sub hA)
+      (fun z hz => mem_erase.mpr ⟨fun h => hy' (h ▸ hz),hy (mem_insert_of_mem hz)⟩)
+      (fun h => hn (mem_insert_of_mem h)) (by
+        intro S hS
+        obtain ⟨z,hz,hz'⟩ := he S (hA hS)
+        exact ⟨z,(mem_insert.mp hz).resolve_left (fun h => (mem_avoids.mp hS).2 (h ▸ hz')),hz'⟩)
+    rw [split_mass G y,card_insert_of_notMem hy',sum_insert hy']
+    have hw := card_erase_add_one hyW
+    linarith only [hi,hp,congrArg (fun a => Y.card*a) hw]
+
+def Discount (n t Q E : ℕ) : Prop :=
+  ∀ x ∈ board n, ∀ Y ⊆ board n, x ∉ Y → ∑ y ∈ Y, fee n t x y ≤ Y.card*Q+E
+
+theorem Discount.hit (hd : Discount n t Q E)
+    (hf : Good G) (hb : Inside n G) (hs : ∀ S ∈ G, S ⊆ W)
+    (hw : W ⊆ board n) (hx : Star G x) (hx' : x ∈ board n)
+    (hn : x ∉ Y) (he : ∀ S ∈ G, ∃ y ∈ Y, y ∈ S)
+    (hk : Y.card ≤ k) (hk' : k ≤ W.card) :
+    2*massSum G t + k^2 ≤ k*(2*W.card+1+2*Q)+2*E := by
+  let Z := Y ∩ W
+  have hZ : Z ⊆ W := inter_subset_right
+  have hY : Z ⊆ Y := inter_subset_left
+  have hc := (card_le_card hY).trans hk
+  have hh : x ∉ Z := fun h => hn (hY h)
+  have hi := first_hit hf hb hs hx hZ hh (by
+    intro S hS
+    obtain ⟨z,hz,hz'⟩ := he S hS
+    exact ⟨z,mem_inter.mpr ⟨hz,hs S hS hz'⟩,hz'⟩) t
+  have hv := hd x hx' Z (hZ.trans hw) hh
+  have h₁ : Z.card+k ≤ 2*W.card+1+2*Q := by omega
+  have h₅ := Nat.sub_add_cancel hc
+  have h₆ := Nat.mul_le_mul_left (k-Z.card) h₁
+  linarith only [hv,hi,h₆,congrArg (fun a => a*(2*W.card+1+2*Q)) h₅,
+    congrArg (fun a => a*(Z.card+k)) h₅]
+
+theorem Discount.double (hd : Discount n t Q E)
+    (hf : Good G) (hb : Inside n G) (hs : ∀ S ∈ G, S ⊆ W)
+    (hw : W ⊆ board n) (hX : X ⊆ W)
+    (he : ∀ S ∈ G, ∃ y ∈ X, y ∈ S)
+    (hy : ∀ x ∈ X, ∃ Y : Block, x ∉ Y ∧ Y.card ≤ k ∧ ∀ S ∈ G, x ∈ S → ∃ y ∈ Y, y ∈ S)
+    (hk : k + X.card ≤ W.card+1) :
+    2*massSum G t + X.card*k*(k+X.card) ≤ 2*X.card*(k*(W.card+1+Q)+E) := by
+  induction X using Finset.induction_on generalizing G W with
+  | empty => simp [small_mass he]
+  | @insert x X hx ih =>
+    have hxW := hX (mem_insert_self ..)
+    have hT := through_sub G x
+    have hA := avoids_sub G x
+    obtain ⟨Y,hny,hk',hmeet⟩ := hy x (mem_insert_self ..)
+    rw [card_insert_of_notMem hx] at hk ⊢
+    have hp := hd.hit (hf.sub hT) (hb.sub hT) (fun S hS => hs S (hT hS)) hw
+      (star_through G x) (hw hxW) hny
+      (fun S hS => hmeet S (hT hS) (mem_through.mp hS).2) hk' (by omega)
+    have hw' := card_erase_add_one hxW
+    have hi := ih (W:=W.erase x) (hf.sub hA) (hb.sub hA)
+      (fun S hS z hz => mem_erase.mpr ⟨fun h => (mem_avoids.mp hS).2 (h ▸ hz),hs S (hA hS) hz⟩)
+      ((erase_subset ..).trans hw)
+      (fun z hz => mem_erase.mpr ⟨fun h => hx (h ▸ hz),hX (mem_insert_of_mem hz)⟩)
+      (by
+        intro S hS
+        obtain ⟨z,hz,hz'⟩ := he S (hA hS)
+        exact ⟨z,(mem_insert.mp hz).resolve_left (fun h => (mem_avoids.mp hS).2 (h ▸ hz')),hz'⟩)
+      (by
+        intro z hz
+        obtain ⟨Z,hZ,hZ',hZ''⟩ := hy z (mem_insert_of_mem hz)
+        exact ⟨Z,hZ,hZ',fun S hS => hZ'' S (hA hS)⟩) (by omega)
+    rw [split_mass G x]
+    linarith only [hi,hp,congrArg (fun a => X.card*k*a) hw']
+
+
+theorem from_original (hd : DescentArm.Discount n t Q E) : Discount n t Q E := by
+  intro x hx Y hy he
+  exact (sum_le_sum (s:=Y) (fun y _ => original n t x y)).trans (hd x hx Y hy he)
+
+end PairRay.Channel
+
+end
+end Conjectures.Erdos272

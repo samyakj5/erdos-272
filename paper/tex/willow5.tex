@@ -1,0 +1,277 @@
+\subsection{Two lists at size five}\label{mid:willow5}
+Here \(25\le n\le49\) and \(h=k=K=5\). We use the cases in
+Section~\ref{mid:shortfive} in which there is a short member
+or a split intersection. In each such case we may use the table
+of three edge scores from Section~\ref{mid:witness6}, with the
+following changes. Use \(B=3\) in Lemma~\ref{lem:anchoredprice}.
+For \(x<y\) put \(g=y-x\), \(s=\min(x,n-1-y)\) and
+\(t=\max(x,n-1-y)\) in coordinates starting at zero. If
+\(g=6j\) with \(j=1,2\), use
+\[
+ \gamma(x,y)=[s\ge6j\ \text{or}\ (s\ge3j,\ t\ge12j)]
+             +[s\ge6j,\ t\ge12j].
+\]
+Otherwise put \(\gamma(x,y)=0\). These values follow immediately
+from the three supports in the proof of Lemma~\ref{lem:anchoredprice}.
+For \(e\) exclusions and two lists of actual sizes \(u,v\) use
+\[
+ H_{xy}=\min\{c_{xy}(e),n-e-3+\gamma(x,y)\},\qquad
+ L_{xy}=\min\{H_{xy},n-e-u-v-1+\gamma(x,y)\}.
+\]
+Use \(H_{xy}\), with the corresponding number of exclusions, also
+in the order average.
+
+To justify the change, in the proof of Lemma~\ref{lem:crossprojection}
+each edge retains its two ends, the \(n-e-u-v\) unmarked positions
+and any extra marks. Lemma~\ref{lem:anchoredprice} subtracts three
+from this count. Each shortened crooked copy has at least four terms,
+so pays at least one. If one shortened copy is a progression, the
+original crooked row has weight one. The two shortened copies cannot
+both be progressions. Indeed they have the same size \(m\ge4\) and
+overlap in \(m-1\) terms. Deleting the first, second, third or fourth
+term of a four-term progression with step \(d\) leaves gaps
+\((d,d),(2d,d),(d,2d),(d,d)\), respectively. For \(m>4\) a single
+deletion also leaves a consecutive pair. The minimum spacing of
+the overlap therefore equals the step of each copy. Two distinct
+progressions of the same size and step with this overlap have a
+progression as their union, contrary to crookedness. This proves
+the three scores with the stated change.
+
+For a star, take maxima over actual list sizes at most the stated
+width and use also Corollary~\ref{cor:staranchors}. Impose all three
+hits from Section~\ref{mid:upper5} on the first avoiding list.
+For a term with two disjoint lists of prescribed sizes, one may
+maximize the column sum separately for each row position, then take
+the best \(u\) row sums. For the two tails in every case of
+Section~\ref{mid:shortfive} one may also charge by successive
+stars in either order. For the middle term after a split it
+suffices to start with the remaining intersection points in
+this comparison. Indeed the measured rows being charged there
+avoid all removed positions, so the traces on the residual lists
+are progressions. The trace on an intersection is itself the
+intersection of two progression traces.
+
+For at least six short four-sets there is a choice of first root
+common to every short set in both alternatives of
+Section~\ref{mid:shortfive}. In place of the first star plus \(2S\)
+we may pay
+\[
+                5(n-3)-10+\delta_3(n)+n+4.
+\]
+Apply Corollary~\ref{cor:staranchors} to the first star with its
+five-member avoiding list, including all short members in the
+star. Each crooked short member contributes one, so it remains to
+pay at most \(S\) plus the number of progression four-sets among
+them. The first quantity is at most \(n-2\), and the second at
+most six, since all contain \(c,d\) and the two indices of those
+positions determine a four-term progression.
+
+For the five-member split enumerate every possible progression
+\(I\) of size \(j=2,3\) and every proper nonempty subset \(U\)
+of size \(a\). Use \(U\) as the part met by the splitting
+five-member \(T\). Every such \(U\) is an initial segment of a
+cyclic rotation of \(I\). Keep the root-specific star bounds on
+\(U\). For the middle charge the first list \(I\setminus U\)
+is now specified. Sum the scores from that list for each position
+outside \(I\), then take the best \(5-a\) values subject to the
+hits missed by \(U\), as \(T\setminus U\) must supply them.
+For the two tails of size \(5-j\), maximize each row sum over a
+list meeting the requirements missed by \(I\). The sum of the
+best \(2(5-j)\) row bounds at distinct positions outside \(I\)
+is at least twice the desired edge sum, by symmetry.
+The remaining maxima, additions and roundings are as for size six.
+
+\paragraph{Bounds on the remaining members.}
+Use the subdivision of Section~\ref{mid:upper5} with threshold five.
+The selector \(13\) in both versions takes the maximum over
+five indices. Write \(b_i\) for the full bound on \(\beta\)
+and \(S_i\) for the short count allowance at index \(i\).
+\[
+\begin{array}{c|l|c}
+ i&\text{case}&S_i\\ \hline
+ 1&\text{minimum two}&n+2\\
+ 2&\text{minimum three}&n+1\\
+ 3&\text{minimum four, at most five short members}&5\\
+ 4&\text{minimum four, at least six short members}&n-2\\
+11&\text{minimum five, proper split}&0
+\end{array}
+\]
+For the array \(X\) used in \texttt{bill}, set
+\(b_i=X[i]+2S_i\). In the two-list version the extra bound
+at index four pays for the first star together with the short
+members. When using that bound, deduct \(2S_4\) before storing
+the entry. With colour bound \(\chi=X[0]\) put
+\(R_i(\chi)=\lfloor(\chi+b_i)/2\rfloor\).
+Retain the maximum over indices. Use the order averages of
+Section~\ref{mid:average} and the uniform star estimates also
+in the version without the two-list refinements. In the latter
+the middle term of a split can always be paid by successive stars.
+The first colour list is that of Section~\ref{mid:forced} with
+threshold five. Apply the congruence test and the pair-cell tests
+of Section~\ref{mid:exact6} with the same threshold whenever needed.
+
+Here are two additional bounds \(J\) on
+\(|\F|-A-S\). Once such a bound is available use
+\[
+        V=\max_i\min\{R_i(\chi),J+S_i\}.
+\]
+Thus a range with current requirement \(A\ge s\) may be advanced
+to \(A\ge B(n)+1-V\). When \(\max_i R_i(\chi)+s>B(n)\), put
+\[
+ u=\max\{S_i:R_i(\chi)+s>B(n)\},\qquad J_\ast=B(n)-s-u .
+\]
+Use \(J_\ast\) as the target for \(J\). If an attempt returns a
+value above \(J_\ast\), take a surviving index with \(S_i=u\).
+At that index both terms of the minimum exceed \(B(n)-s\).
+Thus a failure signal above the target cannot raise \(s\),
+even if it is used in the formula for \(V\).
+
+For the first alternative, let \(O\) be the set of positions outside
+the two arms, and use \(d=2\) or \(3\). Sum
+\[
+             P=\sum_{x<y,\ x,y\in O}(n-3+\tau(y-x)),
+\qquad
+\begin{array}{c|rrrrrr}
+g&6&10&12&18&24&30\\\hline
+\tau(g)&4&1&4&1&1&1
+\end{array}
+\]
+with \(\tau=0\) elsewhere. This dominates the sum of the
+fixed-pair prices at \(B=3\) on the present boards. Divide
+by \(\binom d2\) and round down. This pays two units for each
+measured crooked member having more than \(d\) exterior terms,
+and at least \(b(X)\) for one with exactly \(d\). Indeed the
+number of included pairs in the former case is at least twice
+the divisor. Colour the following list, keeping both copies
+of the same set in different classes even when it is crooked.
+\begin{enumerate}
+\item Two copies of each measured nonordinary progression.
+\item Two copies of every measured crooked candidate having
+at most \(d-1\) exterior terms.
+\item One copy of every measured crooked candidate with
+\(b(X)=1\) and exactly \(d\) exterior terms.
+\end{enumerate}
+Generate the second list by arm traces with the indicated
+exterior subsets, and the third by a progression and an extra
+term. Use the usual hull and interval tests. If \(j\) colours
+suffice, then \(J=\lfloor(j+\lfloor P/\binom d2\rfloor)/2\rfloor\).
+The second alternative uses all measured candidates other than
+intervals, with one copy apiece. Form the two arm traces and
+take all exterior subsets. The number of colours gives \(J\),
+also after adding the pair-cell and congruence tests.
+
+For a target \(J_\ast\) let \(F=\lfloor P/\binom d2\rfloor\) in the
+first alternative. The limit on the colour count is then
+\(M=2J_\ast+1-F\). If \(M<0\), return failure directly. Otherwise
+stopping at a colour or candidate limit returns \(M+1\) in
+place of the colour count and hence \(J_\ast+1\) after adding \(F\)
+and halving. The trace test can signal failure by \(J_\ast+1\)
+directly. Only completed bounds at or below \(J_\ast\) are used.
+
+\paragraph{Order of the calculations.}
+Both versions start by trying ten recolourings in reversed class
+and insertion order without interval information. If necessary
+test the six residues with five recolourings and, for any
+unsuccessful residue, its two lifts modulo twelve with eight
+recolourings. The search for an improved residual clique bound
+can use depth \(64\) and \(7\,000\) calls. After the initial
+bound the following refinements are tried only when both arms are
+exact and the proposed new interval requirement has not increased.
+At any stage one may revert to bisection, provided no unresolved
+singleton is discarded.
+
+Let \(g=2(B(n)-s)+1-\max_i b_i\). A bound \(\chi\le g\) is
+enough to increase \(s\). The same formula at \(s=0\) gives
+the initial colour target. If \(f(j)=\max_i R_i(j)\), then
+\[
+             \max_i b_i=\max\{2f(0),2f(1)-1\},
+\]
+since one of the two choices recovers the parity of a
+maximizing \(b_i\). In the two-list version first try
+two recolourings if the proposed increase is between \(-40\)
+and zero. If \(g>0\) use the pair-cell test modulo six without
+recolouring for \(Z>z_0\) and with four recolourings otherwise.
+When \(Z=z_0\), one may also use modulus twelve with five
+recolourings and a search limit of \(400\) calls, then four
+recolourings with no modulus restriction. Continue the following
+tests only for \(Z=z_0\).
+\begin{enumerate}
+\item If \(|O|\le8\), try the first alternative for \(d=2\),
+then for \(d=3\) if \(|O|\ge3\). When \(|O|\le4\) try the second
+alternative by colouring alone.
+\item For \(|O|\le7\) and positive target \(J_\ast\), use the
+second alternative with the pair-cell test and \((m,r,l)\)
+successively equal to
+\[
+ (1,0,0),\ (6,1,0),\ (12,8,20000),\ (12,18,250000),
+\]
+where \(m\) is the modulus, \(r\) the number of recolourings
+and \(l\) the limit on recursive calls per residue. Stop these
+attempts on success or when the candidate count reaches
+\(135\,000\). A cutoff in a residual clique search
+leaves the previous colour bound in force.
+\item If \(g>0\), one may also test \(\chi\) modulo \(60\) with
+eight recolourings and \(23\,000\) calls.
+\end{enumerate}
+The implementation limits only the optional searches. In particular
+a list too large for a given procedure is never truncated to give
+a bound. The two-list version is \texttt{willow5/verify.py}.
+
+The original version \texttt{five/verify.py} omits the two-list
+refinement. It uses five instead of two recolourings near the
+target. In the first test modulo six, use three recolourings if
+\(Z>z_0\), otherwise nine with a limit of \(5\,000\) calls.
+At \(Z=z_0\) use the moduli twelve and sixty next, with eight
+recolourings and \(23\,000\) calls for each. Try six recolourings
+without a modulus restriction. For the two additional bounds
+on \(|\F|-A-S\), use the full short reserve \(n+2\), even when
+certain indices were already excluded. In the second alternative
+use \((1,0,0),(6,2,1000),(12,6,10500)\) in place of the list
+above. In this version simply use \(V=J+n+2\) and target
+\(B(n)-s-n-2\). Both versions run the short and split cases
+together, so either can certify any one pivot.
+
+\paragraph{The complementary five-member tests.}
+We now take \(k=5\), \(K=6\) and \(5\le h\le7\) in the ranges
+of Section~\ref{mid:ledger5}. Assume the minimum size is five
+and there is no proper split. In the two calculations of
+Section~\ref{mid:twin} on at most \(49\) positions one may replace the
+correction in \eqref{eq:upper5raw} by \(\tau\) above, with
+the entries at \(12,24\) replaced by \(3,0\) when \(n<49\).
+These values dominate the correction for \(B=4\) in
+Lemma~\ref{lem:anchoredprice}. For the initial bound no interval
+tests are imposed. Use the same subdivision with minimum measured
+size six, including the colour bound before the two alternatives
+for \(J\). In the first alternative take \(n-4+\tau(y-x)\)
+per pair, using the original table for \(\tau\) throughout.
+In the second, use only the colouring by traces and
+nonempty progression intersections. The versions at size six
+have the following additional rules.
+\begin{enumerate}
+\item If a common part of size two or three is unsplit,
+add \(n-1\) to \(J\). For exact arms use the first alternative
+if \(|O|\le8\), taking only \(d=3\) for \(|O|\ge7\).
+\item If all five-member intersections have size one or four,
+let \(G\) denote the bound on \(|\F|-A\) from the repeated
+four-set case with an outside member meeting the four-set.
+Use the trial with these same arms, adding its full colour
+count to the repeated-case estimate after the possible
+deduction for six-members missing the root. Thus for the
+array in \texttt{soft427.py}, \(G=\lfloor(X[1]+X[2])/2\rfloor\).
+All other cases use \(S\le21\), so we may take
+\[
+        V=\min\{J+n,\ \max(G,J+21)\}.
+\]
+Use the first alternative for exact arms with \(|O|\le6\).
+For the two disjoint four-sets require two distinct hits in
+\(C\) if the common root misses \(C\), as in
+Section~\ref{mid:upper5}.
+\end{enumerate}
+For each test try \(d=2\) before \(d=3\) when both are used,
+omitting \(d=3\) if \(|O|\le2\). Use the second alternative for
+\(|O|\le4\). For these attempts at size six the unmarked-cell
+count need not be exact. In the two cases put \(u=n-1\)
+and \(u=21\), respectively, with target \(J_\ast=B(n)-s-u\).
+The preceding colour and trace limits apply unchanged. Both
+formulae give \(V\ge J+u\), so a failure signal above \(J_\ast\)
+cannot satisfy the update condition \(s+V\le B(n)\).

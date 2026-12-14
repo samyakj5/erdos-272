@@ -1,0 +1,2 @@
+PASS 153 9434 47.77 {'boxes': 9434, 'descent': 7636, 'split': 899, 'corridor': 235, 'many': 659, 'empty': 5} None
+Sweep 153 153 0 9434 47.77

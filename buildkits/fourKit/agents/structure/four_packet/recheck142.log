@@ -1,0 +1,23 @@
+PASS 142 142 4 4 4 1 0 0.0 {}
+PASS 142 142 4 4 4 2 0 0.0 {}
+PASS 142 142 4 4 4 3 1 0.0 {'boxes': 1, 'center': 1}
+PASS 142 142 4 5 5 1 0 0.001 {}
+PASS 142 142 4 5 5 2 2 0.001 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 142 142 4 5 5 3 0 0.001 {}
+PASS 142 142 4 6 6 1 2 0.002 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 142 142 4 6 6 2 2 0.136 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 142 142 4 6 6 3 2 0.137 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 142 142 4 7 7 1 2 0.164 {'boxes': 2, 'descent': 1, 'mix1': 1}
+PASS 142 142 4 7 7 2 2 0.167 {'boxes': 2, 'descent': 1, 'radius': 1}
+PASS 142 142 4 7 7 3 2 0.181 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 142 142 4 8 8 1 2 0.263 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 142 142 4 8 8 2 3 0.281 {'boxes': 3, 'descent': 2, 'center': 1}
+PASS 142 142 4 8 8 3 2 0.315 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 142 142 4 9 9 1 3 0.427 {'boxes': 3, 'descent': 2, 'dice': 1}
+PASS 142 142 4 9 9 2 4 0.494 {'boxes': 4, 'descent': 3, 'dice': 1}
+PASS 142 142 4 9 9 3 4 0.513 {'boxes': 4, 'descent': 3, 'dice': 1}
+PASS 142 142 4 10 10 1 3 0.632 {'boxes': 3, 'descent': 2, 'dice': 1}
+PASS 142 142 4 10 10 2 4 0.662 {'boxes': 4, 'descent': 3, 'center': 1}
+PASS 142 142 4 10 10 3 4 0.672 {'boxes': 4, 'descent': 3, 'dice': 1}
+common 142 10 0 44 0.672
+imports accel_corr accel_sharp apex9 arc atlas beacon blade bridge cavity cellfight center certplus cloud44 clusters corr corrtest coupling crevice dart dart2 deep detailed dice26 duels economy field flank fleet focused gappair gate hull hunt inside14 joint290 lantern launch lens lensgrid lower march maskgrid mixed mosaic narrow narrowed nested newprice oriented oriented2 peel28 pivot plus plusfleet portal press prism private probe44 probe_lower ranker rates2 reach24 reactor reservoir resonance ribbon rods rungs seated sep80 sharp sharper shield sixty slices slim slotted small_center spectrum spindle step16 stride18 structured sweep tariff terrain tether tether9 tide28 tight tilt tiny toll trio turn twin veil verify_lower witnesses witnesshub fringe hcap highpaired shortboard strong strong_box tworoot crosscuts slotgraph

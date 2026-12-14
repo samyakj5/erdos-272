@@ -1,0 +1,6 @@
+Max J_2 on 299 7 at gaps [30, 60]
+Max doubled-list top three sum 21
+PASS 200 209 h<= 11 triples 130 cases 780 steps 1373 max steps 9 min slack 0
+PASS 210 257 h<= 12 triples 720 cases 4320 steps 4466 max steps 7 min slack 0
+PASS 258 299 h<= 15 triples 882 cases 5292 steps 3257 max steps 2 min slack 0
+PASS total triples 1732 cases 10392

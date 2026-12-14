@@ -1,0 +1,21 @@
+PASS 35 2 5 {'checks': 5, 'nominal': 2, 'raw': 1} None 0.004
+PASS 35 2 6 {'checks': 13, 'nominal': 3, 'raw': 4} None 0.017
+PASS 35 2 7 {'checks': 33, 'nominal': 5, 'calls': 12, 'witness': 4, 'raw': 8} None 0.167
+PASS 35 2 8 {'checks': 57, 'nominal': 6, 'calls': 34, 'witness': 13, 'raw': 9, 'proj': 1} None 0.718
+PASS 35 2 9 {'checks': 69, 'nominal': 5, 'calls': 52, 'witness': 18, 'raw': 8, 'angle': 2, 'proj': 2} None 1.584
+PASS 35 2 10 {'checks': 89, 'calls': 86, 'witness': 32, 'raw': 6, 'angle': 4, 'proj': 3} None 3.233
+part 35 2 11 100 (25, 37, 75, 99) {'checks': 100, 'calls': 107, 'witness': 39, 'raw': 8, 'angle': 1} 4.73
+PASS 35 2 11 {'checks': 111, 'calls': 116, 'witness': 42, 'raw': 8, 'angle': 3, 'proj': 3} None 5.237
+part 35 2 12 100 (40, 52, 106, 144) {'checks': 100, 'calls': 127, 'witness': 44, 'raw': 2, 'angle': 2} 6.59
+PASS 35 2 12 {'checks': 125, 'calls': 142, 'witness': 49, 'raw': 6, 'angle': 3, 'proj': 5} None 7.472
+part 35 2 13 100 (0, 54, 55, 109) {'checks': 100, 'calls': 120, 'witness': 40, 'raw': 7, 'angle': 2} 8.62
+PASS 35 2 13 {'checks': 121, 'calls': 138, 'witness': 46, 'raw': 7, 'angle': 4, 'proj': 4} None 9.955
+part 35 2 14 100 (29, 56, 156, 197) {'checks': 100, 'calls': 138, 'witness': 46, 'raw': 1, 'angle': 1} 11.84
+PASS 35 2 14 {'checks': 133, 'calls': 159, 'witness': 53, 'raw': 6, 'angle': 5, 'proj': 3} None 13.71
+part 35 2 15 100 (66, 72, 15, 28) {'checks': 100, 'calls': 129, 'witness': 43, 'raw': 3, 'proj': 1, 'angle': 1} 15.69
+PASS 35 2 15 {'checks': 133, 'calls': 147, 'witness': 49, 'raw': 3, 'proj': 5, 'angle': 10} None 17.143
+part 35 2 16 100 (0, 58, 118, 234) {'checks': 100, 'calls': 138, 'witness': 46, 'angle': 3} 17.36
+PASS 35 2 16 {'checks': 147, 'calls': 162, 'witness': 54, 'angle': 12, 'raw': 4, 'proj': 4} None 19.45
+part 35 2 17 100 (59, 73, 0, 29) {'checks': 100, 'calls': 84, 'witness': 42, 'raw': 4, 'proj': 2, 'angle': 1} 13.69
+PASS 35 2 17 {'checks': 133, 'calls': 96, 'witness': 48, 'raw': 4, 'proj': 5, 'angle': 10} None 14.795
+total 35 2 5 17 0 93.484

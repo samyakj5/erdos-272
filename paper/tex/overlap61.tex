@@ -1,0 +1,73 @@
+\paragraph{A weighted estimate for the uncovered degrees.}
+In the calculation with unequal cutoffs put
+\[
+ \begin{aligned}
+ A'&=A-1-r,& c_0&=Q_1-1-r,& x&=A'-c_0,\\
+ T'&=T-1-s,& d_0&=Q_2-1-s,& y&=T'-d_0 .
+ \end{aligned}
+\]
+Interchange sides if necessary so $c_0\le d_0$. Both prefix
+lengths are positive. Delete the selected rows and columns.
+The remaining array has at least $A'$ rows and $T'$ columns,
+indexed by distances strictly beyond $r$ and $s$.
+Its uncovered cells form a set closed under increasing either
+index. No uncovered cell of the first $c_0$ rows or first
+$d_0$ columns was deleted, by the product test above.
+
+Let $u,v$ be the average uncovered degrees over these two
+prefixes, respectively. By the decreasing multiplicities
+argument, the contribution of the remaining nearest pairs
+is at most $Ho+H(u+v)$. We give a bound valid for
+$z<A'T'$, independently of the deduction for selected roots.
+In this test price those roots separately at their individual
+maximum pair supplies, taking the smaller of the two bounds
+on their clipped costs.  Omit the separate deduction for
+uncovered degrees of selected points in the preceding calculation.
+
+First suppose the two prefixes have no uncovered cell in
+common. If the actual numbers of rows and columns outside
+the prefixes are $x',y'$, the opposite corner contains at
+least
+\[
+               x'u+y'v-uv
+\]
+uncovered cells. Indeed some prefix row has at least $u$
+uncovered cells in the last $y'$ columns, forcing an entire
+strip across the last $x'$ rows. The analogous strip from
+a prefix column has width at least $v$ in the other direction.
+Their union has at least the displayed area by monotonicity.
+Consequently $z\ge(c_0+x')u+(d_0+y')v-uv$. Put
+$K=\min(A',T')$ and $E=\max(A',T')$.  The calculation of
+\eqref{lg:low-vis} applies first with the actual dimensions
+$c_0+x',d_0+y'$, since $u\le y'$ and $v\le x'$.  Its bound
+can only increase on reducing the dimensions to $A',T'$.
+This gives
+\[
+ \lfloor H(u+v)\rfloor\le
+ \begin{cases}
+  \lfloor Hz/K\rfloor,& z\le K(E-K),\\
+  H(K+E)-\lfloor2H\sqrt{KE-z}\rfloor,& z>K(E-K).
+ \end{cases}
+\]
+Here the degrees are averages, so the multiplication by $H$
+precedes rounding.
+
+Otherwise put $P_0>0$ for the size of the overlap.
+The opposite corner is entirely uncovered. The overlap
+therefore requires $z\ge(x+1)(y+1)$ and, by the strip
+count with unequal cutoffs,
+\[
+           P_0\le z+xy-\lfloor2\sqrt{zxy}\rfloor=:P_* .
+\]
+We have $c_0u+d_0v\le z-xy+P_0$. Moreover
+$d_0v\ge P_0(1+x/c_0)$ because the overlap occupies at
+least $P_0/c_0$ columns and forces their final $x$ cells
+outside the first prefix. Substitution gives
+\[
+ H(u+v)\le
+ H\left(\frac{z-xy}{c_0}
+       +\frac{(c_0^2-(d_0-c_0)x)_+P_*}{c_0^2d_0}\right).
+\]
+Take the floor of the whole expression and the worse of
+the applicable cases.  In particular this estimate uses no
+assumption that the actual arms equal their lower bounds.

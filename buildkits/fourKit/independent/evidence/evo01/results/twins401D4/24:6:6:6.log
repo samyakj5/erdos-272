@@ -1,0 +1,8 @@
+done 24 6 6 6 PASS {'native': 33, 'miss0': 16, 'pass': 17} () 4.607
+done 24 6 6 5 PASS {'native': 37, 'miss0': 18, 'pass': 19} () 5.04
+done 24 6 6 4 PASS {'native': 33, 'miss0': 16, 'pass': 17} () 3.953
+done 24 6 6 3 PASS {'native': 19, 'miss0': 9, 'pass': 10} () 2.42
+done 24 6 6 2 PASS {'native': 15, 'miss0': 7, 'pass': 8} () 1.667
+done 24 6 6 1 PASS {'native': 13, 'miss0': 6, 'pass': 7} () 1.027
+done 24 6 6 0 PASS {'native': 5, 'miss0': 2, 'pass': 3} () 0.495
+total 24 6 6 6 PASS 7 0 19.21

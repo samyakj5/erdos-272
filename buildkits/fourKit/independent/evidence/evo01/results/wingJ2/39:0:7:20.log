@@ -1,0 +1,21 @@
+PASS 39 0 7 {'checks': 7, 'nominal': 3, 'raw': 1} None 0.001
+PASS 39 0 8 {'checks': 11, 'nominal': 3, 'raw': 3} None 0.002
+PASS 39 0 9 {'checks': 27, 'nominal': 6, 'raw': 8} None 0.008
+PASS 39 0 10 {'checks': 25, 'nominal': 4, 'raw': 9} None 0.01
+PASS 39 0 11 {'checks': 43, 'nominal': 6, 'raw': 16} None 0.024
+PASS 39 0 12 {'checks': 47, 'nominal': 6, 'calls': 1, 'witness': 1, 'raw': 17} None 0.052
+PASS 39 0 13 {'checks': 61, 'nominal': 2, 'calls': 9, 'witness': 9, 'raw': 20} None 0.312
+PASS 39 0 14 {'checks': 63, 'nominal': 2, 'calls': 10, 'witness': 10, 'raw': 19, 'root': 1} None 0.389
+part 39 0 15 100 (32, 62, 0, 31) {'checks': 100, 'nominal': 2, 'calls': 17, 'witness': 17, 'raw': 27, 'angle': 2, 'root': 1} 0.83
+PASS 39 0 15 {'checks': 107, 'nominal': 2, 'calls': 17, 'witness': 17, 'raw': 32, 'angle': 2, 'root': 1} None 0.838
+part 39 0 16 100 (0, 32, 65, 129) {'checks': 100, 'nominal': 5, 'calls': 21, 'witness': 21, 'raw': 18, 'angle': 2, 'root': 3} 1.27
+PASS 39 0 16 {'checks': 109, 'nominal': 5, 'calls': 21, 'witness': 21, 'raw': 22, 'angle': 2, 'root': 5} None 1.28
+part 39 0 17 100 (100, 108, 34, 66) {'checks': 100, 'calls': 26, 'witness': 26, 'raw': 19, 'angle': 2, 'root': 1} 1.76
+PASS 39 0 17 {'checks': 135, 'calls': 27, 'witness': 27, 'raw': 28, 'angle': 7, 'root': 6} None 1.922
+part 39 0 18 100 (0, 33, 136, 270) {'checks': 100, 'calls': 27, 'witness': 27, 'raw': 13, 'angle': 5, 'root': 4} 2.05
+PASS 39 0 18 {'checks': 121, 'calls': 27, 'witness': 27, 'raw': 22, 'angle': 7, 'root': 5} None 2.069
+part 39 0 19 100 (103, 119, 35, 68) {'checks': 100, 'calls': 32, 'witness': 32, 'raw': 14, 'angle': 1, 'root': 1} 2.83
+PASS 39 0 19 {'checks': 139, 'calls': 34, 'witness': 34, 'raw': 20, 'angle': 10, 'root': 6} None 3.203
+part 39 0 20 100 (0, 34, 138, 274) {'checks': 100, 'calls': 28, 'witness': 28, 'raw': 13, 'angle': 5, 'root': 3} 2.46
+PASS 39 0 20 {'checks': 121, 'calls': 28, 'witness': 28, 'raw': 22, 'angle': 6, 'root': 5} None 2.474
+total 39 0 7 20 0 12.585

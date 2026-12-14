@@ -1,0 +1,238 @@
+\paragraph{A separate calculation at rates $62,88,108$.}
+Some tests use $q=62,88,108$ at lower size
+$K=11,12,13$, respectively.  Here are the corrections used
+with these rates.  They can also be used with the rates
+$120,150,170,196$ at $K=14,15,16,17$.
+
+Here $W_1(K)$ denotes an upper bound on the number of
+one-label members of size at least $K$ in the measured
+subfamily.  For one label put $l=K-1$.  Allow
+$(q-\binom l2)W_1(K)$ and the separate integral-gap payments
+below $\binom l2$ derived above.  At even step $d$ an internal
+midpoint has a further cost only for $L=l$.  All such members
+are on one residue modulo $d/2$ by intersection.  A midpoint
+fixes the core residue modulo $d$ and both bracketing terms.
+Cores at that midpoint share at most two terms since three
+would require a second common filler.  Thus no two extend
+past the bracketing pair on the same side.  At most two cores
+use the midpoint, and if there are two each has only one term
+on its shorter side.  With $b=b_{d/2}$ allow
+\[
+ b+\sum_{i=1}^{\lfloor l/2\rfloor}(b-2(2i-1))_+
+\]
+whenever $(l-1)d<n$.  The sum counts locations with room for
+$i$ midpoint pairs.  Each extra occurrence costs just one,
+so $b$ pays for all of them.
+
+For two labels put $l=K-2$.  Use the integral half charges
+above, separately from those with one label.  With precisely
+one integral label, the other contributes at least
+$\binom l2-1/2$.  Indeed it can span a core pair only as
+its midpoint, and with the integral label it can similarly
+span at most one triple involving a core term.  Thus its
+charge is at least
+$\binom L2-\lfloor L/2\rfloor+(L-1)/2$.
+For two nonintegral labels put
+\[
+ A_*(L)=2\binom L2-2\lfloor L/2\rfloor-4+L-3 .
+\]
+In the preceding estimate $A_*(l+1)\ge q$, and if one label
+is not an internal midpoint,
+$A_*(l)+\lfloor l/2\rfloor\ge2\binom l2-2\ge q$.
+For two internal midpoints at $L=l$, at most two members use
+any given midpoint.  Indeed four shared core terms require
+three common fillers, and each core extends at least two
+positions beyond the bracketing pair on some side.  Among three
+cores two would extend this far on the same side.  Since
+each member uses two midpoints and all are on one residue
+modulo $d/2$, add $(q-A_*(l))_+ b_{d/2}$ per possible even step.
+
+Here is the supplementary enumeration for $f\ge3$.  Use
+$B(m,L)$ and the first rule of Section~\ref{lg:local} first.
+The individual estimates of that rule also allow pruning in
+the following test in doubled coordinates, in which the core is
+$2,4,\ldots,2L$.  If $r$ labels are integral in these coordinates,
+use the following list of possible integral labels together
+with their reflections.
+\[
+\begin{array}{c|c}
+ \text{parity of }y & \text{range through the middle }y\le L+1\\ \hline
+ \text{even}& 2-2r(L-1)\le y<0\\
+ \text{odd}& \max(2-r(L-1),2-(L-1)^2)\le y
+\end{array}
+\]
+Outside the list no integral label spans two core terms.
+In fact the least progression through such a triple is integral
+and has at most $r$ terms outside the core.  For an exterior
+label every step before reaching the core costs one such term.
+Even steps are at most $2(L-1)$, and an odd step is at most
+$L-1$ since it divides a difference in core indices.
+For an odd label a spanning step must be odd.  These give
+the stated ranges and the missing adjacent terms are forbidden
+by maximality.
+
+Try all subsets $Y$ of the list of sizes $0$ through $r$,
+interpreted as the integral labels on the list.  There is no
+need to try a choice extending the core to a longer progression
+anywhere in its union with $Y$.  Each of the $r-|Y|$ remaining
+integral labels earns $\binom L2$.  On each label of $Y$ count
+unspanned triples with two core terms by testing containment of
+the required labels in $Y$.  An integral filler for such
+a progression itself lies on the list, since its least
+progression through the same core pair is contained in the
+first progression.  For two labels of
+$Y$ and a core term count the impossible triples, using limit
+$r$ on noncore terms, and if $|Y|=r$ also those missing required
+labels.  For each nonintegral label use the minimum individual
+estimate from the first rule over denominators at least three
+in the original coordinates, allowing the full $\binom L2$
+outside its search ranges.
+
+For the rates $62,88,108$ the following additions are useful.
+For a nonintegral label $z$ in doubled coordinates, enumerate
+the pairs $y\in Y$, $i$ a core term, which can be spanned with
+$z$.  Use the loop of the second rule at $D=L$ to list candidates
+for $z$ at each pair, retaining only nonintegers whose least
+progression uses at most $f-r$ nonintegers.  If the largest
+number of distinct pairs at any one candidate is $a$, add
+$(f-r)(|Y|L-a)/2$.  The other half of each of these unspanned
+triples may already have been charged to $z$.  Further, for
+$r=3$ an integral label off the list and one on it can span
+at most five core terms as third points.  Such a progression
+uses just one core term, so it has length three or four.
+There are at most three completions to length three, and the
+third integral label must be used at length four.  Three given
+points have at most two completions to length four.  Equal
+successive gaps allow an extension at either end, and unequal
+gaps allow at most one insertion in the larger gap.  This gives
+the additional credit $(3-|Y|)|Y|(L-5)_+$ on disjoint triples.
+
+When $(m,L)=(12,9)$ use doubled coordinates. Allow a
+shortfall of ten on $\{-2,22,-6\}$ and $\{-2,22,26\}$.
+Allow a shortfall of four on $\{-2,-6,-10\}$ and $\{22,26,30\}$.
+The counts of unspanned triples are respectively $78,78,84,84$.
+To see this, divide all coordinates by two. Up to reflection
+the label sets become $\{-3,-1,11\}$ and $\{-5,-3,-1\}$ with
+core $1,\ldots,9$. For a label $-a$ and core terms $i<j$, put
+$g=\gcd(i+a,j+a)$. The triple is unspanned precisely when
+$g$ is odd and $g\le a$. Indeed the missing positions from
+$-a$ to the core are precisely the intervening even integers.
+Counting these pairs gives $22,25,25$ for $a=1,3,5$ respectively,
+and reflection gives $22$ for $11$. With two labels $y<z$,
+test the core terms $i=1,\ldots,9$ using step $\gcd(z-y,i-y)$.
+In lexicographic order of the label pairs the numbers of
+unspanned triples are $4,3,2$ for the first set and $4,4,4$
+for the second. In each case the three labels lie together
+in the progression of odd positions.
+
+With this correction the additional tests give the following
+lower bounds.  The numbers of complete choices examined by
+\texttt{audit\_prices.py} are included for comparison.
+\[
+\begin{array}{c|c|r|r}
+m&L&\text{choices in the same order}&q\\\hline
+11&8,7&13,\ 499&62\\
+12&9,8,7&1102,\ 22692,\ 391758&88\\
+13&10,9,8&171,\ 9833,\ 288771&108\\
+14&9&16&108
+\end{array}
+\]
+One may stop on a choice as soon as its lower estimate exceeds
+$q-1$ by integrality, or prune with the first-rule estimates
+of the cheapest remaining distinct labels.  For the earlier
+integral tests at $K\ge14$ one may omit the additions and use
+the same enumeration at actual size $K$.  At larger sizes use
+the first rule and $B(m,L)$, taking their maximum.
+
+To sum the size-twelve exceptions at a given step $d$, charge
+five to each side with a label two grid positions beyond the
+core end for the first two shapes, and four to the sole such
+side for the last two.  The starts occupy at most
+$(b_d-10)_+$ positions on their common grid for each side.
+No two requests on the same side have the same start or starts
+differing by two through seven.  Indeed two consecutive common
+core terms together with the common label, or the later left
+label inside the earlier core, would force the missing adjacent
+term.  Reflect for the right side.  A block of eight starts
+thus has at most two requests per side, giving a total of at
+most $20\lceil(b_d-10)_+/8\rceil$ per step.
+
+\paragraph{Additional rates and their joint use.}
+The calculation in \texttt{rates2.py} uses the same rules with
+rates $28,40,50,70$ at thresholds $8,9,10,11$, followed by
+$88,108,120,150,170,196$ at thresholds $12$ through $17$.
+For $f\ge3$ at sizes $8,9,10,11$ use the active-set test
+of Section~\ref{lg:local}.  Specifically, in \texttt{active.py}
+form the possible unions of required labels.  If $r$ labels
+are inactive, allow $r$ times the largest entry of $C$ in
+place of the sum of its $r$ largest entries, taking zero for
+an empty list.  Omit the further credit for two inactive labels.
+Even these weaker bounds and $B(m,L)$ give the four rates.
+Use the preceding larger-size estimates thereafter, retaining
+the four size-twelve corrections when using rate $88$.
+
+For two labels put $l=K-2$ as before.  The inequality
+$q\le2\binom l2-2$ still holds.  For $l=8,9$ and two
+nonintegral labels of which at most one is an internal
+midpoint, the estimate $A_*(l)+\lfloor l/2\rfloor$ gives
+$53,70$, respectively, which suffice at the indicated rates.
+For $l=6,7$ argue directly at $L=l$ with two nonintegral
+labels.  If at most one is an internal midpoint, then in the
+denominator-two case at most two of the three possible
+integral terms are present.  When two are present one label
+is their midpoint.  There is at most one further core pair
+and there are at most two joint completions.
+This leaves at most $\lfloor l/2\rfloor+3$ spanned triples
+involving a label, including the midpoint pairs.  Third points
+give at most five and isolated three-term completions alone
+give at most $\lfloor l/2\rfloor+3$.  These bounds are at
+most $l^2-q$.  At larger core lengths $A_*(l+1)\ge q$
+in both cases.  When both labels are internal midpoints the
+two-occurrence bound above still applies, since each core of
+length at least six extends at least two terms to one side
+of the bracketing pair.
+
+For two thresholds $i<j$ with rates $p,q$ respectively,
+assign the higher rate from size $j$ onwards.  The calculation
+in \texttt{deep.py} uses the one-label allowance
+\[
+ \left(p-\binom{i-1}2\right)W_1(i)
+ +\left(q-\binom{j-1}2-p+\binom{i-1}2\right)_+ W_1(j).
+\]
+Indeed give every one-label member the first coefficient
+and add the increment for size at least $j$.  The first
+coefficient is nonnegative at all ten thresholds.
+
+In each of the three integral lists, for a single label,
+a common residue and a mixed residue, extend the lower list
+by zeroes.  Charge this lower list on the whole family under
+consideration.  At the higher threshold also charge the
+suffix maxima of the positive parts of the entrywise
+differences, higher minus lower.  Increase the supplementary
+common-residue list to dominate the supplementary mixed list.
+Each higher request is thereby covered at its own gap.
+Apply the cumulative counts separately at each threshold.
+At either threshold and minimum core length $L_0$ all the
+gaps charged in the relevant list are at most $L_0-2$.
+Two starts for one label in the same direction would differ
+by at most $L_0-3$, forcing the forbidden adjacent term.
+The common residue of the whole collection, when present,
+can still be used for its subcollection.  For a triangle
+use three mixed residues in both estimates.  The two
+nonintegral allowances and the
+size-twelve correction may be summed separately.
+
+To compare with a uniform price $q$ take $j\le h$.
+If the measured sizes begin at $i=k$, let $a$ count crooked
+members below $k$ and $b$ those of sizes $k,\ldots,j-1$.
+Below $k$ the members have two fixed points, so $a\le n-2$.
+Below $j$ they contain $c$ and meet an avoider of $c$ of
+size $h$, so $a+b\le L(n,h)$ by \eqref{eq:pairs-star}.  Thus
+\[
+ qa+(q-p)b\le q(n-2)+(q-p)\bigl(L(n,h)-(n-2)\bigr).
+\]
+On a band use the upper endpoints in the last difference,
+which is nondecreasing in both variables.  In the last two
+witness alternatives one may instead pay for all $k$-members
+by $qn$, start at $i=k+1$ and use $(q-p)L(n,h)$ for the
+further reduction.

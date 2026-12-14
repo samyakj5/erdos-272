@@ -1,0 +1,26 @@
+"""Reserve all one-label classes and use only the size-six core configuration."""
+from maple import *
+import cedar,oak as oak_module
+
+@cache
+def cutoffs(n,k,t):
+    C=lambda v:star(n,t,v)
+    terms=[]
+    for x,y in ((5,5),(5,6),(6,6)):
+        E=((k-x)**2+(k-y)**2)*C(1)
+        terms.append(E+min(x*C(y)-y*comb(x,2),y*C(x)-x*comb(y,2)))
+        if x==6:
+            terms.extend(E+rawcover(n,k,k,k,t,u,x,y)for u in (1,2,3))
+    terms.extend(z for j,r,z,_ in olddual(n,k,t)if j==4 or j==5 and r>0)
+    return max(terms)
+direct=cedar.improve
+def guarded_improve(B,G,goal,level=2,limit=8,dbg=False):
+    if B.H!=B.V or B.H!=8:return direct(B,G,goal,level,limit,dbg)
+    X=Geometry(B,G,level)
+    U=nr.inner_near(X,1)
+    def combined(n,k,t):
+        return [(0,0,cutoffs(n,k,t),INF),(8,8,INF,(26*mass(n)+7*U+13)//14)]
+    saved=cedar.dual;cedar.dual=combined
+    try:return direct(B,G,goal,level,limit,dbg)
+    finally:cedar.dual=saved
+cedar.improve=guarded_improve

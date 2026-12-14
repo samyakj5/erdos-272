@@ -1,0 +1,5 @@
+Joint(N=274, M=275, K=14, U=14, H=14, V=14, through=False, branch=1) 75892 None 69.96
+Joint(N=274, M=275, K=14, U=14, H=15, V=15, through=False, branch=1) 22 None 70.25
+Joint(N=274, M=275, K=14, U=14, H=14, V=15, through=False, branch=2) 9 None 70.29
+Trial 274 275 75923 0 failures 70.29
+Checked prior 274 275 14 14 15 75923

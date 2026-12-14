@@ -1,0 +1,3454 @@
+\subsection{Rooted members at a specified placement}\label{lg:marks}
+
+We give the additional estimates for the lower end of the table
+in Proposition~\ref{lg:high}.  Translate $c$ to zero.  If any
+ordinary intervals miss zero, reflect to put all such intervals
+to the right.  Write $p$ for their largest start.  Otherwise take
+$p=0$.  All ordinary intervals contain $p$, and when $p>0$ every
+rooted member has a term at least $p$.  These tests group $p$
+into consecutive ranges with lower endpoints
+$0,1,4,8,12,16,24$, finally using individual placements as needed.
+
+\paragraph{Counting private pairs at the root.}
+Write $K_i$ for the number of rooted crooked members of size $i$
+and $A_0,A_1$ for the numbers of regular members containing and
+missing zero, respectively.  Call an off-root pair unspanned in
+$X$ if it gives an unspanned triple together with zero.  At least
+$A_0-\lfloor N/4\rfloor$ pairs are unavailable for this purpose,
+by the protected-pair count in Section~\ref{sec:pairs}.
+
+Every rooted crooked member gives at least one unspanned pair.
+Take a nearest nonzero term as unit.  A progression in the
+member through $0,1$ has step one by minimality of the distance.
+Any point outside the maximal unit run therefore gives an
+unspanned pair with $1$.
+
+A rooted crooked member of size at least four with just one
+unspanned pair is, up to multiplication by a signed nonzero
+integer $d$, one of
+\[
+ \{0,1,2,-2\},\qquad \{0,1,2,4\},\qquad \{0,1,2,3,4,6\}.
+\]
+Indeed the maximal unit segment has just one term $y$ outside
+it and does not contain
+$-1$, or else the unspanned pairs with the nearest terms would
+already number at least two.  Write it as $0,1,\ldots,m$.
+The triple $0,2,y$ must be spanned, forcing step two.
+Thus $y=-2$ or $m$ is even and $y=m+2$.  In the first case
+$m\leq2$ by testing $3$ against $y$.  In the second, every
+$i=2,\ldots,y-2$ has $\gcd(i,y)>1$.  If $y=2r\geq8$, the
+index $r-1$ for even $r$, or $r-2$ for odd $r$, contradicts
+this.  At the same signed scale the last two forms cannot
+coexist since their intersection would be crooked.  The number
+of exceptional members is therefore at most
+$e_N=\lfloor N/2\rfloor+\lfloor N/4\rfloor$.
+
+We also use the following finite classification.  Rooted crooked
+members of size at least five with at most two unspanned pairs
+can be assigned injectively to the pairs
+\[
+       (d,-2d),\quad(d,-3d),\quad(d,4d),\quad(d,6d).
+\]
+Here the pairs are on the board.  To verify this, again take
+a nearest nonzero term as unit and write the maximal unit run
+as $[-a,b]\cap\mathbb Z$, $b\geq1$.  There are one or two terms
+outside this run.  If there is one and $a>0$, both its pairs
+with the nearest terms are already unspanned.  At least one of
+$2,-2$ is present, so the exterior term must be even.  Reflect
+if needed to put it on the right.  It is $b+2$.  With $a=0$
+we have $b\geq3$ and at least one of $2,3$ spans with the
+exterior term $y$.  The only possible steps are $2,3,3/2$.
+The last requires $y=3/2$, the only available nonintegral term.
+In the other cases a negative $y$ equals $-2$ or $-3$, and a
+positive one exceeds $b$ by two or three.
+
+In either case with one exterior term, if $y$ is a positive
+integer then at most one index from $2$ through $b$ can be
+coprime to $y$.
+Each such index gives another unspanned pair, in addition to
+$(1,y)$.  For even $y=2r\geq8$ take $r\pm1$ when $r$ is even
+or $r\pm2$ when $r$ is odd.  Both indices lie in $[2,b]$ and
+are coprime to $y$.  For odd $y$ the step must be three and
+$y\geq9$, so take $2,4$.  Hence the positive integral
+possibilities are $4,6$.
+
+With two exterior terms we must have $a=0$, $b\geq2$.  Both
+span with $2$, requiring step two.  A negative extension gives
+$-2$.  Otherwise the nearer term is $b+2$, even, and the
+coprimality argument gives $4$ or $6$.  Use the indicated
+unspanned pair in each integer case.  In the fractional case
+the original unit is $2g$ and the member contains the private
+pair $(2g,3g)$.  Assign the member to $(g,6g)$.  Both positions
+fit on the board since $b\geq3$.  The point $g$ itself is
+absent by the choice of $2g$ as a nearest term.
+Every integer case assigned to $(g,6g)$ contains
+$2g,3g$ as well, so privacy of $(2g,3g)$ excludes any collision.
+This proves injectivity.  For a pair with
+larger absolute value $j|d|$, counting that position on the two
+sides of zero gives at most $\lfloor N/j\rfloor$ choices of
+signed scale.  Thus the total is at most
+$b_N=\sum_{j\in\{2,3,4,6\}}\lfloor N/j\rfloor$.
+
+The number of pairs unspanned in rooted crooked members is at most
+$\binom N2-A_0+\lfloor N/4\rfloor$.  Counting two or three per
+rooted crooked member and allowing for the exceptions gives
+the respective lower bounds
+\[
+ 2R-K_3-e_N,\qquad 3R-2K_3-K_4-b_N-e_N.
+\]
+In a counterexample, even after omitting the possible pair,
+$A_0+A_1+R+U\geq B(n)$.  Substitution gives
+\[
+ \begin{split}
+ R&\leq U+A_1+K_3+e_N-n,\\
+ 2R&\leq U+A_1+2K_3+K_4+b_N+e_N-n.
+ \end{split}
+\]
+For $k\geq5$ use $K_3+K_4\leq n-2$ by the two common points.
+For $k=4$ the triples contain two common points and certain
+alternatives give $K_4\leq n$ by Lemma~\ref{lg:witness}.
+A regular avoider has length at least $h$, so sum $f(h,b_d)$
+from Section~\ref{sec:pairs} over steps to bound $A_1$.
+At step one the summand vanishes if $p=0$.  Otherwise normalize
+the extreme avoiding starts to $1,j$.  At possible start $i$
+allow ends from $\max(j,i+h-1)$ through the upper union width.
+Maximize the sum over the permitted $j$.
+
+\paragraph{The first trace.}
+Suppose there is at least one ordinary interval through zero.
+Let $I$ be the union of all such intervals and $O$ its complement
+on the translated board.  Put $o=|O|$ and let $z$ bound the
+number of pairs in $I$ not covered by
+an ordinary interval.  For a rooted crooked member $X$ both
+arms of $X\cap I$ from zero are progressions, by intersecting
+with the intervals reaching the two extremes.  If this trace
+is crooked, its two neighbours of zero have unequal distances.
+The corresponding pair is uncovered and is private to $X$,
+since the three terms are consecutive.  At most $z$ such
+members occur.  All the others have a point in $O$, giving
+$R\leq z+L(n,o)$.
+
+For each integer $t\geq2$ we also have
+\begin{equation}\label{lg:marks-bound}
+ tR\leq tz+o(n-2)+\sum_{x\in O}F_t(|x|)
+                +\sum_{i=3}^{t+1}(t+2-i)K_i ,
+ \qquad
+ F_t(g)=2\sum_{d\mid g}\sum_{j=2}^t\mathbf1_{\gcd(j,g/d)>1}.
+\end{equation}
+To prove it, among members with progression trace put
+$t'=\min(t,|X|-2)$ and $e=|X\cap O|$.  Members with $e\geq t'$
+have enough exterior incidences.  For $e<t'$ the trace has at
+least three terms.  With $d$ its step, choose $x\in X\cap O$
+outside its maximal consecutive extension in $X$ and mark
+$t'-e+1$ terms of the trace other than zero, taking initial
+segments on each occupied side.  If another member through
+$0,x$ contains a marked $\pm jd$, the intersection step is
+$ad$ where $a\mid j$, since the intersection inside $I$ lies
+on this grid.  Here $a>1$ by the choice of $x$.  Thus
+$d\mid |x|$ and $\gcd(j,|x|/d)>1$.  In particular the first
+mark on either side is private among members through $0,x$.
+At most one member can mark a given side and step at $x$,
+and at most $F_t(|x|)$ marks at $x$ can be shared.
+
+Remove the members making marks at $x$, then remove their
+private marks from the board and use Lemma~\ref{lem:pairs-fixed}
+on the rest of the class at $0,x$.  Adding each removed member
+back costs one unit, leaving $t'-e$ extra units paid apart from
+the shared marks.  Summing over $x$ proves \eqref{lg:marks-bound}.
+For $t=2$ only one exterior term occurs in a member making
+marks.  Take the two nearest neighbours if both sides occur.
+Otherwise the only possible shared mark is the second.  Let
+$l,r$ be the available distances in $I$ on the side of $x$
+and on the opposite side, respectively.  For odd $g=|x|$ the
+fee vanishes.  For even $g$ it is at most
+\[
+ \mathbf1_{g\leq r}
+ +\#\{d:2d\mid g,\ 2d\leq l,\ 4d\leq g,\ g-2d\leq l\}.
+\]
+Indeed a shared mark on the opposite side requires $g=2d$.
+A shared mark on the same side needs all the indicated positions.
+In particular $\tau(g/2)$ suffices, where $\tau$ counts divisors.
+
+\paragraph{When the ordinary intervals are to one side.}
+Let $[U',V']$ be the positive part of the ordinary union, with
+$p>0$ inside it, and put $s=N-(V'-U'+1)$.  At truncation two
+take a longest progression through zero for the rooted costs.
+At a first hit $y$ the number of terms outside this progression
+is at most $f_{0y}(X)$, so Lemma~\ref{lg:fixed} applies.
+The number of cost-one members lying wholly in
+$\{0\}\cup[U',V']$ and having at least four terms is denoted $M'$.
+The cost-one members using a point outside this set number
+at most $L(n,s)$ by Corollary~\ref{cor:pairs-first}.  Thus
+\[
+  2R\leq R_0+\mathcal J_2(h)+K_3+L(n,s)+M'.
+\]
+A member counted by $M'$ consists of $0,d,2d,\ldots$ and one label $y$.
+A fixed $d,y$ occurs only once since different lengths would
+give nested crooked members.  For $y<d$ or $y>2d$ the pair of
+$y$ with the farther of $d,2d$ must be uncovered.  For
+$d<y<2d$ the pair $d,2d$ must be uncovered unless $y=3d/2$.
+In all cases this follows by inspecting consecutive terms
+in an intersection.  Allow the midpoint once per even $d$.
+The remaining weight on an uncovered pair $a<b$ is at most
+\[
+ \begin{cases}
+  1+\mathbf1_{2\mid b},&b>2a,\\
+  a-1-\mathbf1_{2\mid a},&b=2a,\\
+  0,&b<2a.
+ \end{cases}
+\]
+For each $b$ the uncovered $a$ form a prefix.  When $z$ bounds
+the number of uncovered pairs in this part, the prefix ends
+no later than $\min(p-1,U'-1+\lfloor z/(V'+1-b)\rfloor)$.
+To bound the weight allow $tz$ and in each column maximize
+the sum of the weights less $t$ over allowed prefixes,
+including the empty one.  The calculation takes the minimum
+over $t=0,1,2,3$.
+
+If a through interval ends at $T$, the option $y<d\leq T$
+requires $y=d/2$ by the three terms $0,y,d$.  The option
+$d<y<2d$ requires $y>T$ by the same argument.  These
+restrictions allow deletion of the corresponding entries in
+the prefix sum, except for the first possibility at $b=4a$.
+The same deletion applies to the midpoint allowance.  In the
+term for triples one need only retain triples in this positive
+part apart from the root.  For such a triple $0,a,b$ require
+$b>T$, $b\ne2a$ and the omission of every ordinary avoiding
+interval missing $a,b$.
+
+\paragraph{Two successive traces.}
+For the remaining placements write the ordinary union as
+$J_0=[-l,V']$, the through union as $I=[-l,T]$, with
+$0\leq p\leq T\leq V'$.  Form the rectangle of possible starts
+and ends in $J_0$ through $p$.  Subtract the actual interval
+count, the forbidden cells of length below three or of length
+below $h$ missing zero, and the $(l+1)(V'-T)$ through cells
+reaching past $T$.  These two sets of forbidden cells are
+disjoint for $p>0$.  For $p=0$ we have $T=V'$.  Call the
+remaining allowance for missing cells $S$.  Negative $S$
+excludes the placement.  One may omit known forbidden cells
+in forming $S$, increasing it, provided they are not then
+charged separately.
+
+All unspanned pairs internal to $I$ must straddle zero with
+positive endpoint past $p$.  Their endpoint cells are distinct
+and missing.  Thus in the two-pair estimate one may use instead
+\[
+             2R\leq L(n,n-|I|)+S+K_3+e',
+\]
+where $e'$ counts only the possible sole pairs in the displayed
+classification.  For $(d,-2d)$ internal to $I$ all through
+cells containing it must be missing.  For $(d,4d)$ or $(d,6d)$
+at least one term must be exterior.  Require available board
+positions in each case.
+
+For the sharper calculation take $p>0$.  Let $s\leq S$ count
+the omitted cells with positive start and length at least $h$.
+A useful count is
+\[
+ H(a,b,j)=|\{(i,i'):0\leq i<a,\ 0\leq i'<b,\ i+i'+1\geq j\}|.
+\]
+Use \eqref{lg:marks-bound} on the whole interval $J_0$ for
+members whose trace there is a progression.  The proof after
+choosing a trace uses only this property.  No $z$ term is needed.
+The remaining members with crooked trace already on $I$ number
+at most $S-s$ by the neighbour argument.  This leaves members
+with progression trace on $I$ and crooked trace on $J_0$.
+
+For such a member, if no positive term lies in $I$ then
+$H(p,T-p+1,h)\leq s$, as every positive avoiding interval ending
+by $T$ misses it.  Use at most
+$l(V'-T)+\binom{V'-T}2$ members in this case.  Indeed in
+the trace on $J_0$ take the nearest negative term if present,
+and otherwise the nearest positive term.  It fixes the step
+of any progression through it and zero.  Since this trace is
+crooked, a term lies outside the consecutive extension at that
+step, giving a private unspanned pair.  In the first case
+the entire negative arm belongs to the extension, so the
+second term lies past $T$.  In the other case both terms do.
+
+Otherwise let $d$ be the first positive term.  There is a term
+$w\in(T,V']$ outside the consecutive extension at step $d$ and
+the pair $d,w$ is private.  If $d$ is the only positive term
+through $T$, the following number of omissions is necessary:
+\[
+ a_d=\begin{cases}
+ H(p-d,T-p+1,h),&d<p,\\
+ H(p,d-p,h),&d\geq p.
+ \end{cases}
+\]
+When $a_d\leq s$ allow every such $w$ for this possibility.
+With $m\geq2$ positive terms in $I$ put $x=(m-1)d$.  Every
+avoiding interval ending by $T$ and starting after $md$ must
+be absent.  So must every interval covering $x,w$, since $x,md$
+are consecutive.  Hence $x<p$ and
+\[
+ H((p-md)_+,T-p+1,h)+H(x,V'-w+1,h-(w-x))\leq s .
+\]
+These two omission counts are disjoint since the second
+requires an end beyond $T$.
+
+Here is the version paying two units per member.  The exterior
+budget $(n-|J_0|)(n-2)$ plus the fees for $t=2$ pays two units
+for a progression trace on $J_0$ except for triples, and one
+for any other member with an exterior point.  Indeed the
+privacy of its marks was proved against every other member
+through the pair.  Add $K_3$ once for a missing unit on triples,
+$2(S-s)$ for crooked traces on $I$, and twice the previous
+allowance if no positive term lies in $I$.
+
+For positive $d$ give a possible private pair $(d,w)$ two units
+in the test with $m\geq2$ or when $a_d\leq s$ and $d\leq l$.
+For the remaining possibility $a_d\leq s$, $d>l$ give it
+one unit.  If the member is contained in $J_0$, has at least
+four terms and supplies only one such pair, a second unit is
+needed.  There is no negative term, so $T<2d\leq V'$.  If
+$d<w<2d$ the terms $d,w,2d$ force $w=3d/2$ or the omission of
+every interval covering $d,2d$.  In the latter case require
+$d<p$ and $H(d,V'-2d+1,h-d)\leq s-a_d$.
+For $w>2d$ every interval covering $d,w$ is impossible, giving
+$d<p$ and $H(d,V'-w+1,h-(w-d))\leq s-a_d$.  Award the second
+unit on these possibilities, including the midpoint.  Take
+the maximum applicable weight at each pair, since the pair is
+private.
+
+For fixed $d$ the tests with $m\geq2$ give terminal intervals
+of $w$ in $(T,V']$, since the set of avoiding intervals covering
+$x,w$ shrinks as $w$ increases.  Count their union by the largest
+length.  In the remaining case $a_d\leq s$, $d>l$, allow one
+unit throughout $(T,V']$.  For the second unit, if $T<2d\leq V'$
+and the omission test for $d,2d$ succeeds, one may allow every
+$w$ as well.  Otherwise, when $T<2d\leq V'$, include the terminal
+interval from the test for $w>2d$ in the maximum and add one
+for the possible isolated midpoint if $2\mid d$ and $3d/2>T$.
+Cap the number of second units at $V'-T$.
+Enumerate $0\leq s\leq S$, or for a group of consecutive
+values use its upper endpoint in the omission tests and its
+lower endpoint in $S-s$.  Dividing the maximum total by two
+and rounding down gives the additional upper bound on $R$.
+
+\subsection{Local prices and exceptional configurations}\label{lg:local}
+
+This subsection gives the finite calculations used to bound the
+right side of \eqref{lg:rates}.  The raw input is the number $m$ of
+terms, the length $L$ of a longest progression $P$, and $f=m-L$.
+We choose one longest progression per member.  Write
+\[
+ S(L)=\binom L2-\sum_{\substack{p<L\\ p\ \rm prime}}
+       \binom{\lceil L/p\rceil}2+
+       \sum_{\substack{2<p<L\\ p\ \rm prime}}
+       \binom{\lfloor L/(2p)\rfloor}2 .
+\]
+Then put
+\[
+ B(m,L)=\max\left\{\sum_{j=L}^{m-1}\varphi(j)A(m,j),fS(L)\right\},
+ \qquad
+ T_i(b)=\min_{\substack{b\leq m\leq700\\2\leq L\leq m-i}}B(m,L).
+\]
+Here $B(m,L)$ has two arguments and is distinct from the extremal
+quantity $B(n)$.  The upper limit $700$ in the minimum permits one
+table to be used on every board in this section.
+
+\begin{lemma}\label{lg:shift}
+Every crooked member with parameters $m,L$ has at least $B(m,L)$
+unspanned triples.
+\end{lemma}
+\begin{proof}
+It remains by Lemma~\ref{lg:denominator} to prove the second
+bound.  For each label translate and rescale the core and this
+label to $0,v,\ldots,(L-1)v$ and $y$, with $\gcd(v,y)=1$.
+A pair of core indices whose offsets from $y$ have common prime
+divisor $p$ lies in a single residue modulo $p$.  Such a $p$
+is below $L$ and does not divide $v$.  For coprime offsets a
+spanning progression requires the whole unit segment.  This is
+impossible for $v=1$ by maximality of the core.  Otherwise the
+maximal unit segment through $y$ contains at most $L$ terms,
+so its core indices belong to a consecutive interval of length
+at most $\lceil L/v\rceil$.  Use this interval instead of the
+unused residue class for a prime dividing $v$, choosing $2$
+if $v$ is even.  A prime at least $L$ in this argument leaves
+no index pair to count.  Pad the other unused prime classes
+arbitrarily.  The class for $2$ and each odd prime class have
+at least $\lfloor L/(2p)\rfloor$ common indices, by congruences
+or counting in the replacement interval, which we enlarge to
+$\lceil L/p\rceil$ if used for $p$.  Count the pairs from the
+class for $2$ first, then deduct the already counted pairs
+from each other class.  The resulting upper bound on spanned
+pairs gives $S(L)$ unspanned pairs for this label.
+For $L=2$ use directly the absence of three-term progressions.
+Different labels supply disjoint sets of triples with two core
+terms.
+\end{proof}
+
+\paragraph{One label.}
+At threshold $K$ put $l=K-1$.  With one label, normalized to
+the grid $1,\ldots,L$, only an integral label beyond one end
+or an internal half-integer midpoint can lower the rate below
+$\binom l2$.  This was proved in Proposition~\ref{lg:castle}.
+In particular the rate
+$q\leq\min(T_2(K),\binom l2-\lfloor l/2\rfloor)$ needs only the
+following correction.  If $a\geq1$ positions separate an integral
+label from the initial core end, use the $l$ nearest core terms.
+Offsets $i,j$ from the label with $\gcd(i,j)\leq a$ give an
+unspanned triple.  A positive correction is needed only for
+$a\leq l-2$.  Its upper bound, made nonincreasing for summation,
+is
+\[
+ w_a=\max_{a\leq r\leq l-2}
+ \left(q-\#\{r<i<j\leq r+l:\gcd(i,j)\leq r\}\right)_+ .
+\]
+For a given step $d$ all these exceptional members use one
+residue by pairwise intersection.  At one label and direction
+there is at most one.  The starts of two such cores would
+differ by at most $l-3$ steps, so they would share consecutive
+terms.  The intersection would have to fill the gap between
+the label and the later start in that direction.
+Thus at most $2(b_d-l-1)_+$ positions and directions
+are available.
+
+If $A>0$ put $O=n-\lfloor\sqrt{4A+11}\rfloor$.  At most
+$\mathbf1_{O>0}(\lfloor O/d\rfloor+2)$ exterior positions on
+this residue can be used.  Only the direction into the ordinary
+union can meet the intervals.  At an internal label $y$ with
+the core to its right, no interval can cover $y$ and the second
+core term $z$.  For $z$ inside the union, $y,z$ strictly straddle
+the pivot.  Otherwise $y$ is within $z-y$ positions of the right
+end.  Each possibility gives at most $a+2$ positions for gaps
+at most $a$.  Moreover all intervals with start at or before
+$y$ must end in $[y,z)$, and all later starts are before $z$.
+Counting these two groups gives $A\leq n(z-y)$.
+Reflecting gives the cumulative bound
+\[
+ C_a=\min\{2(b_d-l-1)_+,\,
+ \mathbf1_{O>0}(\lfloor O/d\rfloor+2)
+       +4(a+2)\mathbf1_{A\leq n(a+2)d}\}.
+\]
+Use just the first term at $A=0$.  Set $C_0=0$ and add
+$\sum_a(C_a-C_{a-1})w_a$ over the steps.  This is valid by
+summation by parts.  At large thresholds one can replace all
+$w_a$ by $(q-T_1(K))_+$ and use the bound without $A$.
+
+\paragraph{Enumeration with more than one label.}
+Here is a convenient finite rule to reproduce the tests of
+larger rates, including those in Section~\ref{lg:second}.
+In the following table entries are rates \emph{before} the
+corrections for exceptional shapes.
+\[
+\begin{array}{c|rrrrr}
+ \text{actual size}&5&6&7&8&\geq9\\ \hline
+ f=1&6&10&15&21&28\\
+ f\geq2&7&14&21&32&42
+\end{array}
+\]
+In a calculation at a single threshold the rate on a larger
+member may always be decreased.  The table is used only with
+its aggregate correction below.  Other tests at a lower size
+threshold $K$ first pay $\binom{K-1}2$ at one label and $q$ at
+two or more labels, again with the stated corrections.  The
+numbers $q$ used include
+\[
+\begin{array}{c|rrrrrrrrr}
+ K&9&10&11&12&13&14&15&16&17\\ \hline
+ q&48&63&80&99&120&120&150&170&196 .
+\end{array}
+\]
+Some earlier stages use smaller rates, with their own smaller
+corrections.  The difference $q-\binom{K-1}2$ when positive
+is paid using the one-label count of Section~\ref{lg:one}.
+If the core is longer than the specified minimum, use that
+actual length in testing a triple.  A finite test may begin by
+discarding the cases already covered by $B(m,L)$.
+
+We describe the two local enumeration rules, to make clear how
+the finite lists avoid any bound on the denominators of
+\emph{all} points of a member.  Use rational coordinates with
+$P=\{1,\ldots,L\}$.  For each tested triple $T$ let $H_T$ be
+the set of terms of its least progression not in $P$, computed
+after clearing denominators.  Declare it impossible if the
+progression has length above $L$, $|H_T|>f$, or $H_T$ contains
+$0$ or $L+1$.  In every other case spanning requires all of
+$H_T$.
+
+The first rule charges to $y$ its unspanned triples with two
+core terms and half its unspanned triples with one other label
+and one core term.  These charges sum to at most $v(X)$.
+Start with $\binom L2$ and examine $T$ consisting of $y$ and two
+core terms.  Do nothing if it is impossible.  Deduct one for
+$H_T=\{y\}$.  Otherwise enter $1/(|H_T|-1)$ against each
+$z\in H_T\setminus\{y\}$.  If $T$ is spanned these entries sum
+to one on actual labels.  From the entry against $z$ subtract
+half the number of impossible triples involving $y,z$ and one
+core term.  Discard negative entries and deduct the largest
+$f-1$ others, padding with zeros.  With $r$ integral labels
+and integral $y$ use only $r-1$, since a triple of integral
+coordinates has an integral least progression.
+
+For the nonintegral positions in this rule write $y=t/v$ in
+lowest terms.  A triple involving two core terms requires at
+least $v-1$ noncore terms between some two such terms, so
+$v\leq f+1$.  With all coordinates multiplied by $v$, its step
+divides an index difference at most $L-1$, by coprimality with
+$v$.  It is therefore enough to try
+$v-(L-1)^2\leq t\leq v(L+1)/2$ after reflection.  For an
+integral position $-a$ the analogous range is $1\leq a<f(L-1)$.
+Outside the respective ranges allow the full $\binom L2$.
+When $r$ is fixed take the $r$ smallest integral estimates, using
+each gap at most twice.  Use the minimum nonintegral estimate
+$f-r$ times.  Minimize over $r$, rounding the sum up only at
+the end.  The rule can be implemented in units of $1/840$
+for $2\leq f\leq8$.
+
+\paragraph{The second rule.}
+Call a label active if it occurs with two core terms on a
+progression in the member.  The active labels have denominators
+dividing $\operatorname{lcm}(1,\ldots,L-1)$.  For a pair $x,y$
+and length limit $D$ the following loop lists a superset of all
+additional positions on progressions through the pair:
+\begin{verbatim}
+for i = 1,...,D-1:
+    for j = i-D+1,...,D-1:
+        if j not in {0,i}, retain x+(y-x)*j/i
+\end{verbatim}
+For each core pair run it with $D=L$ and retain all nonempty
+$H_T$ passing the tests.  Form their unions of size at most $f$,
+starting with the empty set.  These include the full active set
+$Y'$ of every possible member.  Indeed every active label lies
+in a successful $H_T$ and every other point of that $H_T$ is
+active on the same progression.  For a candidate $Y'$ put
+$r=f-|Y'|$ and perform the following checks.
+\begin{enumerate}
+\item Discard $Y'$ if $P\cup Y'$ contains a progression longer
+than $L$.  Count $f\binom L2$ less the number of distinct triples
+of a label and two core terms with possible $H_T\subseteq Y'$.
+Each inactive label contributes the full amount for its core
+pairs.
+\item For two active labels and one core term, and for three
+active labels, count each impossible triple and each for which
+$|Y'\cup H_T|>f$.
+\item Normalize two inactive labels to $0,1$.  If $j$ other
+labels lie strictly between them, at most $\min(L-1,f,j+2)$
+core terms can complete a spanned triple with them.  Indeed
+for a successful core term $x=a/b$ in lowest terms the least
+progression has step $1/b$ and contains no other core term.
+Its length is at most $\min(L,f+1)$ and at most one of the
+$b-1$ interior positions between $0$ and $1$ can be in the core,
+giving $b\leq\min(L-1,f,j+2)$.  Two successes with the same
+denominator would give progressions of the same step through
+$0,1$.  Their union would be a progression containing both labels
+and two core terms, contradicting inactivity.
+Equivalently, for inactive labels at ranks $s<t$ among all $f$
+labels, $j=t-s-1$, so one may credit at least
+$\max\{0,L-(t-s+1)\}$ unspanned triples for this pair.
+The tests may in particular allow two successes at $j=0$ and
+four at $j=1$, ignoring all other pairs.  Minimize the
+additional unspanned counts over the choices of $r$ indices
+for the inactive labels.
+\item For each active label and each core term run the loop
+above at $D=\min(L,f+1)$.  This suffices for a triple also
+containing an inactive label, since its progression has only one
+core term.  For each possible additional position $z$ outside
+$P\cup Y'$ let $C(z)$ count the pairs in this loop which could
+be spanned using $z$, no other core term, and at most $r$
+positions outside $P\cup Y'$.  Of the $r|Y'|L$ triples under
+consideration at most the sum of the $r$ largest entries of $C$
+can be saved.
+\item If the accumulated bound reaches the rate, stop on this
+candidate.  If all $r$ inactive labels must belong to the list
+of positive entries, enumerate their $r$-subsets and compute
+$v(X)$ exactly.  The necessity of using the list is checked by
+allowing only the $r-1$ largest entries in the preceding step.
+Allow $r=0$ directly.  A failure of the necessity test requires
+a separate bound or an exceptional allowance.  It is never
+grounds for discarding a case.
+\end{enumerate}
+The four classes of triples used for lower bounds here are
+disjoint.  In particular this test is valid when some labels
+are arbitrarily far away from the core.
+
+For the first rate table with $7\leq m\leq700$ and $f\geq2$,
+the cases remaining after $B(m,L)$ and the consecutive-block
+improvements below are
+\[
+\begin{array}{c|l}
+ f & L\\ \hline
+ 2 & 5,6,7,8\\
+ 3 & 4,5,6,7\\
+ 4 & 5,6
+\end{array}
+\]
+This list can be obtained by looping over $L=2,\ldots,698$
+and $m=\max(7,L+2),\ldots,700$, retaining a pair only when
+its bound is strictly below the rate at $m$.  One may also
+test $(L,f)=(9,2)$ directly.  The active tests at $(7,3)$ and
+$(6,4)$ leave no shortfall below $42$.  At $m=9$ with at least
+three labels the extra tests at $L=5,6$ give at least $44$.
+At $L=5$ there is no shortfall even below $48$.  At $L=6$ the
+only shortfalls below $48$
+up to reflection have the following labels:
+\[
+\begin{array}{c|r}
+ \{-5,-3,-1\}&44\\
+ \{-4,-1,8\}&47\\
+ \{1/2,3/2,5/2\}&44\\
+ \{-1,5/2,7/2\}&47
+\end{array}
+\]
+
+The calculation in \texttt{supplement.py} checks the list
+remaining after $B(m,L)$ and the consecutive-block improvements,
+and the four exceptions at nine.  For exact coordinates it
+uses the product
+\[
+ \operatorname{lcm}(1,\ldots,L-1)
+ \operatorname{lcm}(1,\ldots,\min(L,f+1)-1)
+\]
+as unit.  The first factor clears all rank differences in the
+core-pair loop.  The second then clears all rank differences
+when using an active label and a core term.  For inactive
+pairs use the bound in terms of ranks among all $f$ labels.
+
+At $m=5,6$ with two labels the tests are at $(3,2)$ and $(4,2)$.
+With a single label use the integral gaps and half-integer
+positions of Proposition~\ref{lg:castle}, now starting at $L=4$.
+At a lower size threshold, retain the largest positive deficit
+for each full shape.  Normalize every shape to minimum zero
+and gcd one and restore both orientations.
+
+At a fixed dilation the colouring argument of
+Proposition~\ref{lg:castle} applies without change.
+One can first choose a member of minimum start, keeping a fixed
+order to break ties.  Retain only candidates compatible with this
+choice and later in the order, colour those candidates and add
+the chosen weight.  Take the maximum over first choices.  If
+$F_K(b)$ is the resulting bound at width $b$ and lower size $K$,
+the total allowance is at most
+\begin{equation}\label{lg:shapeaggregate}
+                 \sum_{g=1}^{n-1}F_K(b_g).
+\end{equation}
+At a fixed dilation $g$ pairwise intersection forces all
+members onto a single residue modulo $g$.  On this grid translate
+the first start to zero.  If $u$ is the largest primitive diameter,
+every other start lies between zero and $u$ since the member
+meets the first one.  Thus no end exceeds $2u$ and the bound
+can be held constant after width $2u+1$.
+To obtain a lower rate on one-label members
+or on all members, decrease the individual deficits \emph{before}
+colouring.  A reduction of the rate does not require any new
+exceptional shape.
+
+\begin{lemma}[Two higher prices at threshold seven]\label{lg:price-seven}
+Fix $42\le n\le79$ and suppose that for every board position
+there is a member of $\mathcal F$ of size at most $h$ avoiding it.
+Let $\mathcal G\subseteq\mathcal F$ consist of measured crooked
+members of size at least seven.  Let $W$ bound the number of
+one-label members of $\mathcal G$, including those whose core
+misses $c$.  Then for $q=23,24$ we have
+\[
+ q|\mathcal G|\le\sum_{X\in\mathcal G}v(X)+(q-15)W+S_q+E_q .
+\]
+Here $S_q$ is the six-position allowance and $E_q$ the remaining
+shape allowance specified below. The two fees are added in
+\texttt{gapfee7.charge} at $23$ and \texttt{weldlight7.payment} at $24$.
+\end{lemma}
+
+\begin{proof}
+In the applications $h=\max_x m(x)$ supplies the required
+avoiders, which may lie outside $\mathcal G$.
+For $X\in\mathcal G$ let $m=|X|$, let $L$ be the length of
+a longest progression and put $f=m-L$.  For each such $X$
+put $\pi_q(X)=15$ if $f=1$ and $\pi_q(X)=q$ otherwise.
+When $(m,L)=(7,5)$ consider all translates of positive integral
+dilates of the following sets contained in $X$.  Select one
+giving the largest payment and call this payment $s_q(X)$.
+Put $s_q(X)=0$ if no choice is available or $(m,L)\ne(7,5)$.
+The forbidden terms in the same coordinates would extend the five-term
+progression.
+\[
+\begin{array}{c|c|cc}
+ \text{required}&\text{forbidden}&23&24\\ \hline
+ 0,2,3,4,5,6&1,7&2&3\\
+ 0,1,2,3,4,6&-1,5&2&3\\
+ 0,2,3,4,6,8&-2,10&0&1\\
+ 0,2,4,5,6,8&-2,10&0&1
+\end{array}
+\]
+Write $e_q(X)=(\pi_q(X)-v(X)-s_q(X))_+$.  Since
+$\pi_q(X)\le v(X)+s_q(X)+e_q(X)$, it suffices to bound the two
+sums of $s_q(X)$ and $e_q(X)$ separately.
+
+For the refinements at $24$, take integer lower bounds $a,t$
+on the two inclusive arms of the ordinary union $J_0$ and
+integer upper bounds $Z,O$ on the numbers of uncovered cells
+and exterior positions of \eqref{lg:geometry}, with $O\le n$.
+Use a radius $r$ such that every member meets $[p-r,p+r]$,
+where $p$ is the ordinary pivot.  The central interval
+bounds following \eqref{lg:geometry} supply such a radius.
+We may always take $r=n$.  Interchange the two arms as needed.
+For the empty ordinary union set $a=t=0$.
+For positive $a,t$ put
+\[
+ \delta=\max(0,\min(a-\lfloor Z/t\rfloor,t-\lfloor Z/a\rfloor)),
+ \qquad R=\max(0,\min(a-r,t-r,\delta)).
+\]
+If either lower bound is nonpositive, or if $q=23$, put $\delta=R=0$.
+Two positions in $J_0$ at distance less than $\delta$ are covered by
+one ordinary interval. This is immediate on the same side. Across
+the pivot at distances $u,v$ the rectangle forced by noncoverage
+would have size at least
+\[
+ (a-u)(t-v)\ \ge\ \min\bigl((a-u-v)t,a(t-u-v)\bigr)> Z .
+\]
+
+\emph{Six-position allowance.}
+Fix a dilating step $d$ with $6d\le n-1$, and a residue line of
+$b$ board positions. Consider all positive-payment translates of the
+required sets on this line. None occurs twice, since the intersection
+would contain six terms but has length at most five. When two share
+at least three terms, the least progression through the common terms
+must have length at most five, miss both forbidden sets, and add at
+most one position to each required set. Indeed their intersection is
+a progression containing this least progression, and each member has
+only one further term. Use these necessary tests as pairwise
+compatibility conditions.
+
+On this line write $F_q^*(b)$ for the maximum compatible weight,
+with the full payments in the table.  Process translates by
+increasing right endpoint,
+breaking ties by table order. Skip the current translate or take it
+if allowed, forbidding every later incompatible choice. For each set
+of future prohibitions keep only the largest weight, as all continuations
+are identical. The endpoint difference is at most eight for conflicting
+pairs, so $35$ subsequent indices suffice with four types. At $23$
+the two types have equal span six, so $13$ previous choices suffice
+for the equivalent backward test. The latter computation uses half
+weights and doubles the result.
+
+Apply the following reduction only for $q=24$ and $8d<\delta$.
+Then a selected set must meet the exterior of $J_0$.  Otherwise
+some ordinary interval would contain both extreme points and
+hence all six required terms, contradicting $L=5$.
+Put $u=b-\lfloor(n-O)/d\rfloor$ and
+$H(i)=F_q^*(\min(b,i+8))$ for $i>0$, with $H(0)=0$.
+Reduce the line bound to
+\[
+ \min\left(F_q^*(b),\max_{0\le i\le u}(H(i)+H(u-i))\right).
+\]
+Indeed the two exterior lengths on the line sum to at most $u$.
+The ordinary union occupies at least $\lfloor(n-O)/d\rfloor$
+positions of this residue.  A set touching an exterior of length $i$
+fits into the first or last $i+8$ positions at that end, and the
+allowances are nondecreasing.
+
+For each $d$ sort the resulting line bounds $c_1\ge c_2\ge\cdots$,
+padding with zeros.  Suppress their dependence on $d$ in the sum
+\[
+ S_q=\sum_{1\le d\le(n-1)/6}
+ \min\left(\sum_i c_i,\ \max(c_1+c_2+c_3,c_1+hM_q)\right),
+\]
+where $M_{23}=4$ and $M_{24}=7$.
+In fact the sets of residues occupied by the corresponding whole
+members have size at most two and intersect pairwise. They use at
+most three residues or share a residue. To see this, if two different
+pairs share one residue then a pair omitting it must consist of their
+two other residues, forcing all sets into these three. A singleton
+already forces a common residue.
+
+If the required sets use more than three lines, consider the lines
+other than the common residue. All members selected on these lines
+have the same extra point $y$ in the common residue, by intersections
+between different lines. Two required sets on one such line share at
+most two terms. Otherwise the intersection would be a progression
+with at least three terms on the line and just $y$ off it.
+Among those on the line two must be consecutive in the
+intersection, forcing the whole progression onto the line.
+At a given position on that line, the largest total payment
+over choices in which any two sets share at most two terms
+is $M_q$.  To compute it, put
+the position at index eight and try every translate through it,
+so starts lie between zero and eight. Recursively skip one candidate
+or take its weight and delete all others sharing at least three terms,
+returning zero on the empty list.  A member of size at most $h$
+avoiding $y$ must meet each of the selected members on these
+lines in a required position.  Each of its positions lies on
+just one residue line, giving at most $hM_q$ in total over
+all lines other than the common residue.
+
+\emph{Remaining shapes.}
+To enumerate positive $e_q$, normalize the minimum to zero and the
+gcd of the differences to one, retaining both orientations. This
+preserves the table test since every required set has a pair at
+unit distance in its displayed coordinates. It suffices to consider
+\[
+ (m,L)=(7,4),(7,5),(7,6),(8,5),(8,6),(8,7),(9,6),(9,7).
+\]
+Indeed Lemma~\ref{lg:denominator} gives lower bounds $26,30,38,32$
+at $(7,3),(8,4),(9,5),(10,7)$ respectively, increasing weakly
+with $m$ and decreasing weakly with $L$. If $L\ge8$ and $f\ge3$,
+the first three terms in its lower bound give at least
+$4(3+2+1)=24$, since $\varphi(j)\ge4$ for $j\ge8$.  The latter
+inequality follows at once from the prime-power formula for
+$\varphi$, since the only integers with $\varphi(j)<4$ are
+$1,2,3,4,6$.
+
+For $L\ge8$ and $f\le2$ take eight consecutive core terms and one
+label. Translate and scale these nine to $0,d,\ldots,7d$ and $y$
+with $\gcd(d,y)=1$. Of the $28$ pairs of offsets $id-y,jd-y$,
+at most $6+3+1+1=11$ have a common prime factor. Such a prime
+divides $j-i$, and for each of $2,3,5,7$ at most one residue of
+indices contributes. Each coprime pair requires a full unit run
+through the label and both core terms to be spanned.  Indeed
+every spanning progression contains the least one, even if
+another label has fractional coordinates in this scaling. At $d=1$
+such a run extends the core, which is impossible. At $d\ge2$
+the unit run through $y$ has at most $f$ labels and $f+1$ core
+terms, since no two core terms are adjacent in that run. Thus
+$v(X)\ge f(17-\binom{f+1}2)$, counting disjoint triples from the
+different labels. This gives $16$ or $28$ as required.
+
+For the eight remaining cases enumerate a longest progression
+$P$ starting at zero, with step between $1$ and
+$\lfloor78/(L-1)\rfloor$. At $f\le2$ adjoin all choices of $f$
+other integers giving diameter at most $78$. At $f=3$ we need a
+second longest progression $Q$. With only one the spanned counts
+are at most $11,28,50$ respectively for $m=7,8,9$ by
+Lemma~\ref{lg:denominator}, giving $v\ge24$. The two progressions
+meet since $2L>m$, and cannot share $L-1$ terms. These would
+include consecutive indices in each, so each step would divide
+the other.  Equal steps would give a longer progression in
+the union. Thus $|P\cup Q|=m-1$ or $m$. Enumerate $Q$
+by its step, a common term and that term's index in $Q$, then
+supply any missing position. Discard diameters above $78$, gcd
+above one, and sets with a longer progression. Translate back to
+minimum zero and use the exact count of Lemma~\ref{lg:denominator}.
+
+The distinct positive residuals occur on $89$ primitive shapes at
+$23$ and $153$ at $24$, with largest diameter $16$ in both cases.
+At $24$ define for the sorted primitive shape $Y$ the integer
+\[
+ \rho(Y)=\min_{x,y,z}\max(\max Y-x,z)
+\]
+over consecutive triples of unequal gaps. For an actual dilation
+$g$ of $Y$, the endpoints of any such triple cannot be covered by
+one ordinary interval, as the intersection would contain three
+consecutive terms of unequal gaps. If both are in $J_0$, their
+distance is at least $\delta$. Otherwise the endpoint outside
+$J_0$ has distance at least $\min(a-r,t-r)$ to a term of the
+member in the pivot neighbourhood.  The distance from either
+endpoint to any member term is at most $g\max(\max Y-x,z)$.
+Consequently $g\rho(Y)\ge R$.
+
+Use the colouring of \eqref{lg:shapeaggregate} with weights $e_q$.
+For reproducibility, order primitive shapes by decreasing
+$\sum_{y\in Y}2^y$, and translates within each shape by increasing
+start. Choose a first member of minimum start, translated to zero,
+breaking ties by this shape order. Among compatible remaining
+choices that fit, use first-fit colouring in decreasing weight,
+breaking ties by the stated order.  Join two candidates if their
+intersection is a nonempty progression.  The actual candidates
+form a clique, so each colour contributes at most the weight
+of its first candidate. Carry forward the largest bound
+at preceding widths. At $23$ use the full list, giving terminal
+value $153$. At $24$ restrict to $\rho(Y)\ge i$, giving
+\[
+\begin{array}{c|rrrrrrrrrrrr}
+ i&6&7&8&9&10&11&12&13&14&15&16&17\\ \hline
+ \#Y&153&143&130&114&86&61&39&20&12&4&2&0\\
+ \text{terminal}&219&205&198&170&149&109&88&43&36&20&15&0 .
+\end{array}
+\]
+For $E_q$ sum over $1\le g<n$ at width $1+\lfloor(n-1)/g\rfloor$,
+holding each bound constant beyond its terminal width. At $24$
+take the minimum over $6\le i\le\min(17,\max(6,\lceil R/g\rceil))$
+separately at each $g$, since every residual shape has $\rho(Y)\ge6$.
+The enumeration, colouring and six-position maxima are specified
+in \texttt{check\_price7.py}.  The sum of $q-\pi_q(X)$ is at most
+$(q-15)W$, since it vanishes except on the one-label members.
+Adding the two allowances proves the claimed inequality.
+\end{proof}
+
+\paragraph{Consecutive blocks.}
+Two isolated improvements of the denominator bound are used here.
+If the longest progression has length $L$, each progression of
+that length supplies $L-2$ distinct three-term progressions as
+consecutive blocks.  A block cannot recur in another progression
+of length $L$, since their union would give a longer progression.
+Thus for $(m,L)=(8,4)$ and $(10,5)$ the respective numbers of
+longest progressions are both at most six.  These replace the
+bounds seven and eight and give unspanned counts at least $32$
+and $64$, respectively.
+
+\paragraph{Pairs of inactive labels.}
+Sometimes two consecutive rates are used at the same time.
+For $m=10,11,12$ it is useful to improve the third step of the
+active-set test.  Again normalize the two inactive labels to $0,1$.
+In the four rows below $\min(L-1,f)\leq5$ and $f\leq6$.
+Denominators four and five cannot both occur among successful
+core terms.  They would require respectively at least two and
+three other labels strictly between $0$ and $1$, at disjoint
+positions since $4$ and $5$ are coprime.  Only $f-2\leq4$
+other labels are available.  Thus there are at most four
+successes, and four require denominators $1,2,3,u$ with $u=4$
+or $5$.
+
+Since the core would then contain an integer, the reduced
+denominator $D$ of its step would be divisible by the denominator
+of every core term.  In particular $\operatorname{lcm}(2,3,u)$,
+which is $12$ or $30$, divides $D$.  If the half-integer and
+integer are $a$ ranks apart, their difference has reduced
+denominator $D/\gcd(a,D)=2$, so $a\geq D/2\geq6$.  This is
+impossible for $L=6$.  For $L=7$ and $j\leq1$ use the preceding
+bound $j+2$.  We may therefore use the following upper bounds
+on successes in order $j=0,\ldots,f-2$.  The last column gives
+the lower bounds on $v(X)$ after the active-set test.
+\[
+\begin{array}{c|c|c|c}
+ m & L & \text{success bounds} & \text{lower bound}\\\hline
+10&6&3,3,3&68\\
+11&6&3,3,4,3&95\\
+12&6&3,3,4,4,3&120\\
+12&7&3,3,4,4&121
+\end{array}
+\]
+For example, if there are $r$ inactive labels, the last three
+rows permit a credit
+\[
+ \binom r2(L-4)+\max\{0,r-1-\lfloor(f-r)/2\rfloor\}.
+\]
+Indeed, among adjacent pairs in the list of inactive labels, at
+most $\lfloor(f-r)/2\rfloor$ can have two or more intervening
+active labels.  The first row permits $\binom r2(L-3)$.
+Only triples of two inactive labels and one core term have been
+counted in this credit.
+
+The first three rows can be checked by \texttt{auditTail10.py},
+\texttt{auditTail11.py} and \texttt{auditTail.py}, respectively.
+All three use the displayed credit, which is also valid on the
+first row since $\binom r2\ge\max(0,r-1)$.
+They allow $r$ copies of the largest entry of $C$ in place of
+the $r$ largest entries, taking zero for an empty list.
+This can only increase the allowed number of spanned triples.
+The last row can be checked by
+\texttt{price\_links.py}.  For $L=7,f=5$ the possible unions
+$Y'$ number $1,16,156,1196,7849,45\,714$ at sizes zero through
+five, respectively.  For two inactive ranks $s<t$ allow at
+most $\min(4,t-s+1)$ successes.  Minimize the resulting number
+of unspanned triples over all choices of inactive ranks.
+Using the $r$ largest entries of $C$ in the last step already
+gives $121$ for every candidate without an overlong progression.
+
+\begin{lemma}\label{lg:ten}
+If $|X|=10$ and $X$ has no six-term progression, then
+$v(X)\geq80$.
+\end{lemma}
+\begin{proof}
+Let $a,b,e$ count progressions of lengths $3,4,5$ in $X$.
+We give the finite check of $a+2b+2e\leq40$, which suffices
+by Lemma~\ref{lg:denominator}.  Since $a\leq20$, if $e=0$
+it is enough to observe that $2b\leq a$ by the consecutive
+block argument.  Fix a five-term progression otherwise.
+
+First, for a set $U$ of $r=3,4,5$ terms count the progressions
+of lengths four and five with at most one term outside $U$.
+Each term of $U$ occurring in such a progression lies in a
+four-term window with two other terms of $U$.  Each of the
+resulting triples gives an equation on the $r-1$ successive
+gaps of $U$, since its two gaps are in ratio $1:1$, $1:2$
+or $2:1$.  The equations have rank at most $r-2$.
+At equality enumerate the following finite list.
+\begin{verbatim}
+choose r-2 equations from all index triples and three ratios
+take the alternating maximal minors of their coefficient matrix
+retain the vector if nonzero and strictly one sign
+normalize the gaps to positive integers of gcd one
+take partial sums from zero to obtain a set U
+for every pair of U, length 4 or 5 and pair of adjacent ranks:
+    form the progression determined by the pair at those ranks
+    keep it if at most one term lies outside U
+remove duplicate progressions
+\end{verbatim}
+A qualifying progression always has an adjacent pair in $U$.
+For $r=3$ there are at most two possibilities, and for $r=4$
+the full-rank list gives at most six.  In smaller rank on four
+points there is at most one equation, since different triples
+have different supports in point coordinates.  Thus only three
+points can participate.  In smaller rank on five points the
+same bound of six holds.  Indeed if all five points participate,
+two independent equations must use all five, sharing one
+point.  A combination using both has at least four nonzero
+point coefficients.  Thus there is no other triple equation.
+A four-term progression wholly in $U$ would give two distinct
+triples sharing two points.  So would a five-term progression
+with at most one term outside $U$.  In the latter case choose
+two points of $U$ common to its first and last four-term
+windows and a distinct third point of $U$ in each window.
+Only the two triples with their at most two extensions each
+remain possible.
+
+Now start $W$ at the fixed progression, normalized to
+$12^6\{1,2,3,4,5\}$.  In each state try adjoining every
+four- or five-term progression using two known points and at
+least one new point, by choosing the two known points and their
+two ranks.  The scale remains integral, since each rank distance
+divides $12$ and there are at most five additions.  Omit sets
+of size above ten, sets containing six terms in progression,
+and duplicate states.  Check the inequality on each remaining
+$W$.  If no extension of this kind lies in the actual $X$,
+every remaining four- or five-term progression uses at most
+one term of $W$.  Set $U=X\setminus W$.  For $r=|U|=2,3,4$
+the test gives $b(W)+e(W)$ plus respectively $0,2,6$ at most
+ten, which suffices.  For $r=1$ and $b(W)+e(W)>10$ test every
+possible additional point completing a three-term progression
+on two terms of $W$.  All other completions leave $a,b,e$
+unchanged.
+
+For $r=5$ we have $b(W)+e(W)=3$, so a violation needs at least
+eight additional progressions.  Consequently $U$ has a full-rank
+shape in the list above.  There must be two distinct completion
+points in $W$, since any six points contain at most
+$A(6,3)+A(6,4)=5$ progressions of lengths four and five
+combined.  Try each pair of completion points and each increasing
+affine map taking them to two positions of $W$.  Reject collisions
+and check the inequality unless the resulting set has a six-term
+progression.  There are $2\,420$ placements with ten distinct
+points.  The state search visits $18\,430$ sets including the
+six-term rejections.  All the indicated comparisons hold.
+\end{proof}
+
+Together with the earlier denominator and active-set calculations
+this gives the following table for using the next rate on members
+of size $m$.  The first two numerical columns are the usual and
+increased rates $q_0,q_1$.  The remaining columns are upper
+bounds for the additional amounts needed, indexed by $f$.
+In the first column of losses the one-label allowance is
+increased to the one appropriate to $q_1$ at size $m+1$.
+The local allowances at the two sizes must be pooled as
+described below.
+\[
+\begin{array}{c|rr|rrrrr}
+ m&q_0&q_1&1&2&3&4&\geq5\\\hline
+10&63&80&9&17&17&12&0\\
+11&80&94&10&14&14&7&0\\
+12&99&120&11&21&21&12&0
+\end{array}
+\]
+Indeed at $f=1$ the change in the nominal price $\binom{m-1}2$
+is $m-1$.  At $f=2,3$ pay $q_1-q_0$.  At $f=4$ the respective
+lower bounds are $68,87,108$, the latter two from the active-set
+calculation at $(L,f)=(7,4),(8,4)$.  At $f\geq5$ use the preceding
+lemma and table.  For $(m,L)=(11,5)$ the consecutive block
+argument reduces the five-term count from ten to at most
+$\lfloor25/3\rfloor=8$, raising the lower bound from $90$ to
+$94$.  For $m=11,L\leq4$ and $m=12,L\leq5$ the denominator
+bound alone gives at least $110$ and $130$, respectively.
+The tests at $f=4$ and these denominator comparisons are
+included in \texttt{supplement.py}, with the improvement to
+$94$ also checked in \texttt{price\_links.py}.
+
+\paragraph{Two labels at the higher rates.}
+We detail the correction when $l=K-2\geq7$ and $q\leq l^2-1$.
+With actual core length $L\geq l$ the triples involving the two
+labels number $2\binom L2+L=L^2$.  To obtain an upper bound on
+the deficit one therefore counts how many of these triples are
+spanned, subtracts $L^2-q$, and takes the positive part.
+Suppose both labels are integral on the core grid.  For the
+nearer one use $-a$ after reflection, for the other use $-b$
+or $L+1+b$, $b\geq a$.  If a progression uses both and two core
+terms its step is at most $L-1$.  The nearer label must be at
+most one step from the core and the other at most two, so it
+suffices in this case to enumerate
+\[
+        1\leq a\leq L-2,\qquad a\leq b\leq2L .
+\]
+Otherwise only the separate one-label spans and at most one
+three-term completion of the labels by a core term are possible.
+A label at gap at least $L-1$ contributes no separate span.
+If just one label is integral, the other can occur with two
+integer terms only as their midpoint.  Apart from midpoint pairs
+of core terms it can therefore cost at most one further span
+with the integral label.  Use the same enumeration for the
+integral gap.  It is enough to check lengths with $2S(L)<q$.
+
+Use a nonincreasing allowance $H_a$ per integral label when
+both are integral and $B_a$ when just one is integral.  An
+individual check consists of comparing the calculated loss
+at gaps $a,b$ with $H_a+H_b$, or the mixed loss with $B_a$
+after setting aside the midpoint allowance.  An unlisted gap
+has zero cost.  Include the single-label losses below
+$\binom{l+1}2$ in $H$ except at gap $l-1$, where a separate
+payment of one suffices.  For example, the lists used for some
+of the calculations are as follows, starting at gap one.
+\[
+\begin{array}{r|r|l|l}
+ K&q&H&B\\\hline
+9&48&13,6,4,3,3&7,4,2,1,1\\
+10&63&14,7,5,4,3,3&9,5,2,2,1,1\\
+11&80&22,10,7,4,4,3,3&14,5,5,2,2,1,1\\
+12&97&21,15,6,5,3,2,2,1&12,8,3,1\\
+12&99&22,16,7,5,4,4,3,3&14,10,5,3,2,2,1,1\\
+13&120&35,16,8,7,5,4,4,3,3&21,10,6,5,3,2,2,1,1
+\end{array}
+\]
+
+The checks in \texttt{supplement.py} use all six rows.
+They include the full midpoint allowance in the mixed loss
+when $L>l$.  For $L=l$ the midpoint pairs are paid separately.
+If both integral gaps are at least $L-1$, at most one joint
+completion remains and $q\le L^2-1$ suffices.
+For a mixed pair whose integral gap is at least $L-1$ this
+same unit pays the joint completion.  When $L>l$ even the
+midpoint pairs fit, since $q+1+\lfloor L/2\rfloor\le L^2$.
+
+For smaller $q$, one may instead use the individual-label
+calculation with half charges.  If $q\leq2\binom l2-2$ and
+$a\geq l-1$, a progression spanning a label and two of the
+nearest $l$ core terms must use the other label as its next
+term.  The step is then fixed and at least $l/2$, so at most
+one pair of the $l$ terms is spanned.  Hence this label supplies
+at least $q/2$.  For the nearer gaps compute the half charges
+separately with one and two integral labels.  At two integral
+labels deduct a shortfall below $q/2$ at each.  With one integral
+label deduct the shortfall below $q$ of its charge plus the
+minimum nonintegral charge.  When used, the latter minimum
+is also checked to be at least $q/2$.  Taking suffix maxima
+makes the resulting lists nonincreasing.
+
+For two nonintegral labels, any progression with both labels and
+two core terms has step of reduced denominator two or three.
+Indeed a pair of successive integral terms on this progression
+already needs that denominator minus one nonintegral terms
+between them.  In the denominator-two case, with labels $y<z$,
+the possible integral terms are
+\[
+             (3y-z)/2,\quad (y+z)/2,\quad(3z-y)/2 .
+\]
+The labels are half-integers with odd integral separation.
+Start by paying the midpoint pairs at each label.  Allow also one
+joint completion without charge, since $q\leq l^2-1$.
+With all three integral terms present at most two further core
+pairs per label and two more joint completions are possible.
+Charge three per internal label.  With just two integral terms
+present they are consecutive in the list.  Their midpoint is
+one label, and the remaining excess is at most two at this
+midpoint.  In the denominator-three case there are two intervening
+third points and only one extra core pair per label.  There
+are at most three joint completions.  Again the remaining charge
+is at most two per internal label.  If only three-term joint
+completions occur, solving for two distinct integral terms among
+$2y-z,(y+z)/2,2z-y$ gives third points.  At least one is internal,
+and if just one is internal there are at most two completions.
+This gives the same bound.  Counting all the possible losses at
+a larger $L$ gives the lower bound
+\[
+        2\binom L2-2\lfloor L/2\rfloor-4+L-3 .
+\]
+The two midpoint counts may be reduced by one full
+$\lfloor L/2\rfloor$ when one of the labels is not such a
+midpoint.  For the displayed lists the lower bound at $L=l+1$
+already reaches $q$.
+
+\paragraph{Summing integral charges.}
+At a fixed step and residue, for each requesting label and
+direction there is at most one occurrence if the allowed core
+starts differ by at most $L_0-2$, where $L_0$ is their least
+length.  Otherwise the intersection would contain two consecutive
+core terms and the label, forcing the missing adjacent core term.
+If $b=b_d$, put $u=(b-L_0-1)_+$.  The number of occurrences up
+to gap $a$ is at most $2u$.  The ordinary interval argument gives
+the second bound
+\[
+        2\mathbf1_{O>0}(\lfloor O/d\rfloor+2)+4(a+2).
+\]
+Here take $O=n$ if $A=0$.  An additional label might meet an
+ordinary interval.  We therefore allow both directions at an
+exterior label and drop the indicator involving $A$ in the
+one-label formula.  The interior strips remain valid since
+an interval containing the label and the second core term
+would force the missing adjacent position.
+A third bound is
+\[
+              2(a+1)\left\lceil u/(L_0-1)\right\rceil .
+\]
+In fact group the possible starts into blocks of $L_0-1$
+consecutive positions.  In a block with earliest actual start
+$s$, every requesting label to the left is strictly before $s$.
+Otherwise it is in the earliest core, forcing the missing
+adjacent term in the intersection.  This leaves only the
+positions $s-a-1,\ldots,s-1$.  Reflect for the other direction.
+Use the least of the applicable cumulative bounds and sum by
+parts.  A single-label gap $l-1$ with unit charge needs a span
+of at least $2l+1$ terms and costs at most $2(b_d-2l)_+$.
+
+When pooling tables use the least guaranteed core length
+among the pooled rates and coordinatewise maximum payments.
+For each direction, reflect if needed so that the requesting
+label is on the left.  Two requests on the same residue at
+this label require starts differing by at least the length
+of the earlier core minus one.  Otherwise their intersection
+forces the missing term immediately before the later core.
+For instance at thresholds $9,10,11$ with rates $40,60,80$
+the common table is the one at $11$.  Here the only possible
+collision is a length-seven core at gap one and another core
+at gap seven.  The former is integral and costs at most ten
+by the gap test at rate $40$ or the three-label test at
+rate $60$.  Indeed reducing the rate from $48$ to $40$
+allows the gap-one entry $13$ to be reduced to ten even
+if both labels request it, and the mixed entry $7$ to be
+dropped.  The one-label charge at gap one for eight core
+terms is nine, from the six pairs of even offsets and the
+three pairs of multiples of three in $2,\ldots,9$.
+Thus the gap-one allowance $H_1=22$ covers both
+payments, since $10+3\le22$.  Retain only the nearer request
+in the cumulative counts.  A third request would share two
+consecutive terms with one of the first two cores.
+
+The supports modulo $d$ of rows requesting an integral payment
+have at most two residues.  For a common residue use $H$ there.
+Use $B$ for one other core residue.  If there are several
+other core residues, the members on them have a common
+nonintegral label.  On each such residue cores overlap in at
+most three terms, giving at most
+$\lfloor(b_d-3)/(L_0-3)\rfloor$ members, at most $B_1$ per
+member.  Here $L_0$ is the minimum in the mixed case.  With only
+one term off the residue, the bound of two common core terms
+and the argument of \eqref{lg:extras} also apply.  If the supports
+form a triangle, use three mixed residues instead.  Take the
+larger of the allowances for the triangle and the common residue.
+
+\input{highprice}
+
+\paragraph{Summing nonintegral charges.}
+For even $d$, project the ordinary midpoint payments to residue
+classes modulo $d/2$.  With a fixed midpoint in one such core
+residue the full residue modulo $d$ is determined.  Both
+bracketing terms occur.  Two cores overlap in at most three
+terms, since four consecutive common terms with a common
+midpoint would need at least three common fillers.  At most
+two occurrences are possible at the same midpoint, and then
+each has at most two core terms on its shorter side.  Thus in a
+single residue the midpoint allowance is at most
+\[
+              \max(4,\lfloor(l+1)/2\rfloor)b_{d/2}.
+\]
+This uses one-label cores of length at most $l+1$ and two-label
+cores of length $l$.  A larger core in the mixed case has its
+possible midpoint loss included in the integral table instead.
+Count one such residue in the common-residue case, plus the
+larger of the allowance for one further residue and the following
+bound when there are several.  In the latter case there is a
+single shared exterior label on the other core residues modulo
+$d/2$.  Use at most $d\lfloor(b_d-3)/(l-3)\rfloor$ such members
+at cost at most $\lfloor l/2\rfloor$ apiece.  For a triangle
+use three residues.  In all cases cap the number of residues by
+$d/2$.
+
+For the extra denominator-two charges all the rows lie on one
+residue modulo $d/2$.  Allow four units per position, and up
+to two further units when two occurrences there receive extra
+charges and at least one receives three.  At such a position
+normalize the label to $1/2$ with bracketing terms $0,1$.
+Each companion has odd integral distance from it.  Distance
+at least three would require all of $-1,0,1,2$ in the core
+and at least three of them in the other core.  This forces
+an adjacent common filler missing in the first member.
+Both companions therefore have distance one.
+The two cores extend to opposite sides and end within $3/2$
+steps of the midpoint on their short sides.  Two such positions
+more than three steps apart would give disjoint members by
+taking the two outward extensions.  There are at most seven
+positions, so $4b_{d/2}+16$ suffices.
+
+One can combine these charges with the ordinary midpoint
+payments.  The residue modulo $d/2$ carrying the extra charges,
+if present, is common to the supports of all requesting
+members, since each member carrying an extra charge lies
+entirely on that residue.  A positive extra charge at a
+position used only once is at most three and requires a
+two-label member.  At threshold $K$ this member must have
+core length $K-2$, by the lower bound for two nonintegral
+labels.  Hence it contributes at most four ordinary midpoint
+pairs there for $K\le11$, and at most five for $K=12,13$.
+At a duplicated position the two ordinary payments total
+at most three, since two payments of at least two would
+require the same four bracketing terms.  The extra payments
+together are at most four apart from the excess already
+bounded by sixteen over the entire residue.  Thus the combined
+allowance on this residue is $7b_{d/2}+16$ when the highest
+threshold is at most eleven, and $8b_{d/2}+16$ when it is
+twelve or thirteen.
+On the other residues the ordinary allowances suffice.
+
+For $3\mid d$ all rows carrying a third-point charge lie on a
+common residue modulo $d/3$. Charge only internal third points.
+For each position there are at most two possible full core
+residues modulo $d$. At an unduplicated position on a given
+full residue the charge is at most two, as shown above.
+If the position is duplicated on a given full residue, both
+members contain its two immediately bracketing core terms.
+Their progression intersection must therefore contain both
+third points of this unit gap. These are the only two labels
+in either member. Among three occurrences two cores would
+extend on the same side, requiring further common fillers
+in the next gap. In this duplicated case the two third points
+are adjacent thirds of the unit gap. Only the two bracketing
+terms can be joint completions, since their midpoint is absent.
+Allowing one joint completion for free leaves one unit and
+the two extra core-pair charges. Split these three units equally
+between the labels of each such member. This bounds the total
+at a position by three per full residue, including duplication,
+so $6b_{d/3}$ suffices.
+
+\paragraph{Exceptions with three or more labels.}
+At the higher rates the active-set test gives the following
+additional cases.  This is also a specification of the checks
+needed on the coordinates of any exception before applying the
+stated charges.
+\begin{itemize}
+\item At $K=9$ and rate $48$ the first form in the four-row
+table and its second form are paid by an integral charge at
+gap one.  In the third form take the six half-grid terms from
+$1/2$ to $3$ as core instead, giving an integral charge again.
+The last form costs one at each translation, at most
+$2(b_{d/2}-14)_+$ at an even step.
+\item At size ten and rate $63$ an integral exception has a
+gap-one charge at most $14$ or a gap-two charge at most one.
+At size eleven and rate $80$ the integral exceptions have
+a gap-one charge at most $10$.  The other exceptions at
+these sizes have three consecutive half-integers strictly
+inside the core.  Their costs at sizes ten and eleven are
+at most $13,8$, respectively, decreasing to $11,4$ if the
+four bracketing terms reach a core end.
+\item At size twelve and rate $97$ there are twelve exceptions
+at core length nine.  All are integral with a label $-1$
+or $11$ and loss at most $19$.  At rate $99$ the preliminary
+lower bound leaves $25$ active sets, counting both orientations.
+These comprise $24$ complete triples of labels and the
+partial set $\{-1,11\}$ with one inactive label.
+An all-integral exception costs at most $21$ at gap one.
+When both $-1$ and $11$ occur and the loss is at most two,
+charge $-1$ also in the mixed case.  This covers the partial
+set regardless of the inactive label.  The other possibility
+is three consecutive half-integers beginning at $3.5$ or
+$4.5$, costing at most one.
+\item At size thirteen and rate $120$ the two exceptions with
+ten core terms and the six with nine core terms cost at most
+six each.  Either they are integral and have a gap-one label
+or there are four consecutive half-integers beginning at
+$2.5,3.5$ or $4.5$.
+\end{itemize}
+
+\paragraph{Larger actual sizes.}
+At a lower threshold one must still pay any shortfall at a
+larger actual size.  With at least three labels the tests in
+\texttt{active.py} give at least $50$ and $70$ at sizes ten
+and eleven respectively.  At size twelve the test at rate $88$
+below leaves just four possible losses.  On the core
+$1,\ldots,9$ these are the two label sets
+$\{-3,-1,11\}$ and $\{-5,-3,-1\}$ and their reflections.
+Their counts are $78$ and $84$, respectively.  Indeed there
+are $136$ triples involving a label, of which $46$ lie on
+the eight-term progression of odd terms.  Among the remaining
+triples the numbers spanned with least step $3,5,7$ are
+$8,3,1$ for the first shape and $3,2,1$ for the second.
+These steps exhaust the possibilities, since an even step
+leaves all terms odd, a unit step would extend the core,
+and the span is fourteen.  Thus at rate $80$ only the first
+shape and its reflection need a payment of two.
+Use one integral request at gap one in the table for eleven.
+The core has length nine and the entire member lies on its
+residue, so this payment is also valid in every pool using
+this table.  At size thirteen the rate-$120$ test gives at
+least $114$.  From size fourteen onwards the half-grid and
+larger-size tests give at least $120$.  For thresholds
+$15,16,17$ the first rule together with $B(m,L)$ gives
+$150,170,196$, respectively, at all strictly larger sizes.
+
+\paragraph{Counting the exceptions.}
+For three consecutive half-integers split the possible centres
+on the common half-grid residue by parity and into blocks of
+three successive centres of each parity.  Two occurrences
+within a block share a midpoint.  An additional shared core term
+beyond their common bracketing block would require an additional
+shared midpoint in the next gap.  Thus their extensions are in
+opposite directions and both occurrences are at a core end.
+There cannot be three occurrences, since the middle one would
+have to extend only in each of the two opposite directions.
+Use at most $22$ per block for size ten, eight at size eleven,
+and one at size twelve when used alone.  With four half-integers
+use blocks of four.  Two occurrences in one block would have a
+common half-integer, and the two cores extend far enough to the
+left to require the preceding half-integer in common as well.
+This contradicts the choice of the first common one.  Use six
+per block.  For rates below those displayed use only the actual
+positive shortfall, adjusting the block maxima accordingly.
+
+For the remaining pooled integral tables the same start
+comparison works as follows.  At rates $63,80$ for thresholds
+ten and eleven the possible collision at gaps one and seven
+costs at most $14+3\le22$.  Pooling thresholds eleven and
+twelve at rates $80,99$, a start difference of seven requires
+an eight-term earlier core.  It is an integral exception at
+gap one, so the charges at gaps one and eight together cost
+at most $10+3\le22$.
+
+When pooling through threshold thirteen from eleven or twelve,
+the largest gap in the table is nine.  Two requests at one
+label in the same direction require a start difference of
+seven or eight.  For seven the earlier core again has length
+eight and is charged at gap one.  For eight the earlier core
+has length at most nine and the gaps must be one and nine.
+The first charge is then at most $22$ in the common table or
+$14$ in the mixed table.  In the mixed table the earlier
+core has length at least nine, so only the difference of
+eight is possible.  Thus $22+3\le35$ and $14+1\le21$ justify
+keeping just the nearer request.  In each comparison three
+requests are impossible by the same lower bound on the start
+differences.  When rate $99$ is used at twelve, the partial
+set and other mixed exceptions above require allowing cores
+of length nine in the mixed count.
+
+The calculation in \texttt{sixty.py} uses a separate allowance for
+gap seven when pooling $63,80$.  Use coordinatewise maxima
+through gap six, with minimum lengths seven and eight on the
+common and mixed residues respectively.  A request at gap
+seven from the table at eleven needs at least nine core terms,
+hence a span of at least seventeen positions.  On a fixed
+residue there are at most $2(b_d-16)_+$ label and direction
+choices, without duplication.  At most $\min(d,h+1)$ core
+residues occur.  Indeed a triangle uses only three, and in a
+star with several other core residues all those rows have a
+single common off-residue point.  Its avoider, of size at most
+$h$, meets every such core residue.  Thus one may add
+$3\min(d,h+1)\,2(b_d-16)_+$ for gap seven.
+The separate one-label charges have gaps seven and eight,
+respectively.  Their minimum spans are seventeen and nineteen
+positions, so add $2(b_d-16)_++2(b_d-18)_+$.
+Indeed all these one-label members lie on a common residue
+modulo $d$ by intersection.  The preceding gap-seven payment
+uses the full table at eleven, whereas the unit at gap seven
+is for threshold ten.
+
+\input{price150}
+
+\subsection{Refinements inside the ordinary union}\label{lg:refinements}
+
+We give the local estimates for the geometric calculation.
+Throughout, $\mathcal G$ consists of crooked members of size
+at least $L$, and $X\in\mathcal G$.  Take an integer
+$t\ge1$ with $A'=L-1-t>0$, and write
+\[
+ Y=X\cap J_0,\quad r=|Y|,\quad x=|X\setminus J_0|,\quad
+ b=\min(t,f(X)).
+\]
+Call a pair $i<j$ in $Y$ broken if $X\cap[i,j]$ is not a
+progression, and let $q(X)$ count such pairs.  A broken pair
+is uncovered.  Indeed a covering ordinary member would intersect
+$X$ in a progression and restriction to $[i,j]$ preserves this
+property.  For a position $v$ or a pair $v,v'$ of $X$, write
+$b_v,b_{vv'}$ for the clipped numbers of points outside a
+longest progression required to pass through the indicated
+position or pair, respectively.  Then $b_{vv'}\ge b_v\ge b$.
+Lemma~\ref{lg:fixed} applies to the largest of these.  In
+particular
+\[
+ \begin{split}
+ E&=\sum_X\sum_{v\in X\setminus J_0} b_v
+   \le o C_t(k)+{\bf1}_{o>0}(C_t(h)-C_t(k)),\\
+ Q&=\sum_X\sum_{i,j\ {\rm broken\ in}\ X} b_{ij}
+   \le z C_t(1).
+ \end{split}
+\]
+Here and below each pair is counted once.  The first inequality
+uses a smallest avoider as the partner list at $v$.
+
+\begin{lemma}\label{lg:broken}
+For each such $X$,
+\[
+ q(X)\ge (b-x)_+ (|X|-1-b),\qquad
+       \sum_{X\in\mathcal G} b^2\le E+\lfloor Q/A'\rfloor .
+\]
+\end{lemma}
+\begin{proof}
+If $d=b-x>0$, list $Y$ increasingly as $y_1,\ldots,y_r$.
+Here $Y$ is nonempty.  Each closed side of $J_0$ at $p$ is
+covered by an ordinary member.  Thus we can split $Y$ at
+$p$ into at most two progressions, assigning $p$ to just
+one side if present.  A progression in $X$ has at most
+$|X|-b=r-d$ terms, so $\lceil r/2\rceil\le r-d$ and
+$2d\le r$.
+For $i=0,\ldots,d-1$ put $j=d-1-i$ and take the segment from
+$y_{i+1}$ to $y_{r-j}$.  This segment has $|X|-b+1$ points,
+too many to be a progression in $X$.  Its endpoints therefore
+lie strictly on opposite sides of $p$.  Let $a_i,c_j$ be their
+degrees in the graph of broken pairs in $Y$.  Enlarging a
+broken segment cannot make it a progression.  The unbroken prefix
+beginning at $y_{i+1}$ ends at $y_{r-a_i}$, and the unbroken
+suffix ending at $y_{r-j}$ starts at $y_{c_j+1}$.  They cannot
+overlap in two terms.  Otherwise two consecutive common terms
+give the same step on both lists, making their union a
+progression.  Hence $a_i+c_j\ge r-1$.  In summing we count
+at most $d^2$ edges twice, so
+\[
+ q(X)\ge d(r-1)-d^2=d(|X|-1-b).
+\]
+Since $|X|-1-b\ge A'>0$, this gives
+$b^2\le bx+bq(X)/A'$, which also holds for $b\le x$.
+Sum over $X$ and use $b_{ij}\ge b_i\ge b$ and integrality
+to obtain the second claim.
+\end{proof}
+
+\paragraph{The cost of a broken pair.}
+Write $r_i,s_j$ for the uncovered degrees in $J_0$ at the two
+ends of an uncovered pair $i<j$.  Two ordinary members, the one
+through $i$ reaching farthest right and the one through $j$
+reaching farthest left, intersect in an interval $I$ strictly
+between $i$ and $j$, of length
+\[
+                         c'=w-r_i-s_j.
+\]
+In a member breaking this pair at most one term lies in $I$.
+Two such terms would give consecutive common terms of the two
+progression restrictions and join the restrictions through $i,j$.
+Suppose $c'\ge\lfloor(n-1)/A'\rfloor$.  Apply the order
+argument of Lemma~\ref{lg:fixed} to the members breaking
+this pair, charging only positions outside $I$.  Call the
+trace pure when $A_X\cap[i,j]$ is a single progression,
+where $A_X$ is the union of the progressions in $X$ through
+$i,j$.  For a pure trace let $R$ be its maximal consecutive
+extension in $X$.  If $R$ meets $I$, all points of
+$X\setminus R$ are outside $I$.  If $R$ misses $I$, its
+step is at least $c'+1$, so $|R|\le A'$ and there are at
+least $L-A'-1=t$ points of $X$ outside $R\cup I$.
+Thus in either case there are enough points to pay
+$b_{ij}$, and the exterior assignments lie outside $I$.
+For each interior order $u>1$ present, choose a member
+breaking the pair in which the progression of that order
+occurs.  Since this member has at most one term in $I$,
+the forced progression loses at most one term of reduced
+denominator $u$ to $I$.
+Consequently the bound on this pair becomes
+\[
+       o+r_i+s_j-2+\widehat J_t(j-i)+\tau(j-i)-1 ,
+\]
+where $\tau$ counts positive divisors and $\widehat J_t$ is
+the ideal maximum of \eqref{lg:fee}, even at $t=1$.
+For the other pairs one can add
+$d_0=(\lfloor(n-1)/A'\rfloor-1)_+$ to this bound by using the
+original board.
+
+Put $D'=\max(2,\alpha-1,\beta-1,1+\lfloor\sqrt z\rfloor)$.
+The decreasing diagram of the $z$ uncovered pairs is contained
+in a $D'$ by $D'$ square.  We have
+\begin{equation}\label{lg:ferrers}
+   \sum_{(i,j)\ {\rm uncovered}}(r_i+s_j)
+       \le D'z+z^2/D'.
+\end{equation}
+To see this, order the left degrees from the extreme inwards,
+pad by zeroes and write the left side as
+$\sum_i(r_i^2+(2i-1)r_i)$.  This is convex on the polytope
+of decreasing real sequences in $[0,D']$ of sum $z$.  At an
+extreme point there are full rows, then $v$ rows of a common
+length $u$, then empty rows.  Indeed two different intermediate
+lengths could be perturbed in opposite directions while
+preserving the sum.  Substitution gives a difference of
+$vu(D'-v)(D'-u)/D'$ in \eqref{lg:ferrers}.  Enlarging $D'$
+is harmless for $D'\ge\sqrt z$.
+
+For every pair with $c'\le d_0$ both degrees are at least
+$m=\max(1,w-d_0-D')$.  At most $\lfloor z/m\rfloor$ positions
+on each side have so large a degree.  With $P_z$ any upper
+bound on the sum of the $z$ fees
+$F_g=\widehat J_t(g)+\tau(g)-1$, it follows that
+\begin{equation}\label{lg:holes}
+ Q\le D'z+\lfloor z^2/D'\rfloor+z(o-2)+P_z+
+             d_0\min\{z,\lfloor z/m\rfloor^2\}.
+\end{equation}
+One choice for $P_z$ is the sum of the $z$ largest terms with
+$F_g$ repeated $n-g$ times.  Another takes the minimum over
+any list of nonnegative integer prices $\lambda$ of
+\[
+       \lambda z+\max_{0\le u<w}
+                   \sum_{\ell=1}^u\ell(F_{w-\ell}-\lambda).
+\]
+Indeed on diagonal $i+j-1=\ell$, indexing from the two extremes
+of $J_0$, the gap is $w-\ell$.  If $a_\ell$ cells there are
+uncovered, the sequence $a_\ell/\ell$ is nonincreasing.  Send a
+unit from each uncovered cell at position $i$ of diagonal
+$\ell+1$ in proportions $(i-1)/\ell$ and $(\ell+1-i)/\ell$ to
+positions $i-1,i$ on diagonal $\ell$.  Only uncovered cells
+receive positive mass, and none receives more than
+$(\ell+1)/\ell$.  The assertion follows.  A nonincreasing
+sequence in $[0,1]$ is a convex combination of indicators of
+initial segments, including the empty segment, giving the
+displayed bound.  If $w=0$ use $Q=0$.
+
+\paragraph{An arm far from the pivot.}
+Use the geometry of \eqref{lg:geometry} with nonempty $J_0$.
+Let $a_0\le b_0$ be integer lower bounds on the shorter and
+longer inclusive arms, respectively, and let $H$ bound both
+arms above.  Write $\alpha,\beta$ for the actual left and
+right arm lengths.  Use integer upper bounds for $z,e$.  In this
+paragraph $E_t$ bounds the preceding exterior sum $E$ at
+threshold $t$, and $W_1(L)$ bounds the number of members
+of $\mathcal G$ with one label.  For $Y=X\cap J_0$ let
+$f(Y)$ be the number of terms outside a longest progression
+in $Y$, with $f(Y)=0$ for an empty set.
+
+For an integer $q\ge5$ require $a_0\ge2$ and
+\[
+ a_0b_0(q-4)>2z(q-3).
+\]
+For each integer $3\le l<q-2$ also require, with
+$g_l=\lfloor(H-2)/(q-l-1)\rfloor$,
+\[
+ g_l\le a_0,\qquad (a_0-g_l+1)(b_0-1)(l-2)>z(l-1).
+\]
+Put $Z=\lfloor z(q-3)/(q-4)\rfloor$.  Take the largest integer
+$1\le Q_0<a_0$ satisfying
+\[
+ Q_0^2>e,\qquad (a_0-Q_0)(b_0-e/Q_0)>Z .
+\]
+Set
+\[
+ s=\lfloor e/Q_0\rfloor,\qquad
+ m=2Q_0-\lceil 2\sqrt{Q_0^2-e}\rceil,\qquad
+ D_0=\left\lfloor\frac{Z}{a_0-s}\right\rfloor.
+\]
+Require $D_0\le Q_0$.  Omit the bound at this $q$ if any
+requirement fails or $Q_0$ does not exist.
+
+\begin{lemma}\label{lg:farbound}
+Under these tests, at most $F(q)=m\binom{D_0}2$ members
+$X\in\mathcal G$ have $|Y|\ge q$ and $f(Y)\ge2$.
+Consequently the following bounds in
+\texttt{crevice.py} apply independently whenever the indicated
+$F$ is available.
+\[
+\begin{aligned}
+ |\mathcal G|&\le W_1(L)+F(L)+\lfloor E_2/2\rfloor
+       &&(L\ge5),\\
+ |\mathcal G|&\le W_1(L)+F(L-1)+\lfloor E_t/t\rfloor
+       &&(L\ge6).
+\end{aligned}
+\]
+In the second bound use
+\[
+ t=\min\{4,\max\{2,\min\{\lfloor(L-2)/2\rfloor,L-5\}\}\}.
+\]
+\end{lemma}
+\begin{proof}
+Consider a member with $|Y|\ge q$ and $f(Y)\ge2$.
+Each portion of $Y$ on one arm is a progression, being obtained
+by restriction of the intersection with the ordinary member
+reaching the end of that arm.  There must be at least two
+terms strictly on each side of $p$, since otherwise deleting
+at most one term leaves a progression.  Let $l,r$ count these
+terms on the left and right, respectively.
+If $p\in Y$, let $a,b$ be the steps outwards from $p$.
+The steps differ since $Y$ is crooked.  Thus the nearest
+strict terms are uncovered as a pair, since the three
+consecutive terms have unequal gaps.  Hence
+\[
+ z\ge(\alpha-a)(\beta-b)
+   \ge\alpha\beta\frac{(l-1)(r-1)}{lr}
+   \ge a_0b_0\frac{q-4}{2(q-3)} ,
+\]
+a contradiction.  Here $la\le\alpha-1$ and $rb\le\beta-1$.
+The last fraction uses $l+r\ge q-1$,
+minimizing $lr$ at a fixed sum with $l,r\ge2$.
+
+Thus $p\notin Y$. Write $i,j$ for the nearest distances on
+the two sides, $g=i+j$, $u=\alpha-i$, $v=\beta-j$.
+Now $l+r\ge q$ and $a,b$ denote the steps within the two
+portions. We claim $uv\le Z$.
+At least one step differs from $g$. If both do, the second
+term on either side and the nearest on the other form an
+uncovered pair. The two rectangles have union of size $uv-ab$.
+Since $(l-1)a<u$, $(r-1)b<v$ and $(l-1)(r-1)\ge q-3$,
+this proves the claim. If just $a$ differs, then $l\ge3$
+since the nearest term on that side continues the opposite
+progression. Now $z\ge(u-a)v\ge uv(l-2)/(l-1)$, sufficient
+for $l\ge q-2$. Otherwise $(q-l-1)g\le H-2$ on the opposite
+arm. At fixed gap, $uv$ is minimized by assigning all but
+one unit to the shorter arm, by concavity. Hence
+$uv\ge(a_0-g_l+1)(b_0-1)$, which is excluded by the test
+at $l$. Exchange the arms if only $b$ differs.
+
+For $0\le i',j'\le Q_0$ with $i'j'\le e$ we have
+\[
+ (\alpha-i')(\beta-j')\ge(a_0-Q_0)(b_0-e/Q_0)>Z.
+\]
+Indeed the product is smallest with the larger distance on
+the shorter arm.  If that distance is at most $\sqrt e$, bound
+both distances by $\sqrt e$.  Otherwise denote the larger by
+$x$ and bound the smaller by $e/x$.  The function
+$(a_0-x)(b_0-e/x)$ is nonincreasing on $[\sqrt e,Q_0]$
+since its derivative $a_0e/x^2-b_0$ is nonpositive there
+for $x>0$.
+When $e=0$ simply use that one distance vanishes.
+Thus the cell $[p-i',p+j']$ at integer distances in this
+range is covered, since otherwise its uncovered rectangle
+has more than $Z\ge z$ cells.
+
+Put $i_*=\min(i,Q_0)$ and $j_*=\min(j,Q_0)$.
+All cells with $0\le i'<i_*$ and $0\le j'<j_*$ are absent,
+since their intervals miss $X$.  If $i_*j_*>e$, let $x$ be
+the larger truncated distance.  Use the first $x$ positions
+on its arm and the first $\lfloor e/x\rfloor+1$ on the other,
+starting at $p$ on each side.  These cells are absent and
+all are covered by the preceding test, since
+$(x-1)\lfloor e/x\rfloor\le e$.  Their number exceeds $e$,
+a contradiction.  Thus $i_*j_*\le e$, and the entire absent
+rectangle is covered.  If both distances were at most $Q_0$
+the product test would give $uv>Z$.  Both cannot exceed $Q_0$
+since $Q_0^2>e$.  Exactly one exceeds $Q_0$ and the other
+is at most $s$.
+
+Let $r_1,r_2$ be the greatest near distances for the two
+orientations, using zero for an empty group.  The two absent
+covered rectangles give $e\ge Q_0(r_1+r_2)-r_1r_2$.
+Hence $(Q_0-r_1)(Q_0-r_2)\ge Q_0^2-e$, so the
+arithmetic-geometric mean inequality gives $r_1+r_2\le m$.
+The factor of $uv$ on the near side is at least $a_0-s$,
+so all terms of $Y$ on the far side lie in its outermost
+$D_0$ positions.  The two innermost far terms and the nearest
+term on the opposite side determine $X$ uniquely.  They are
+consecutive in $X$ with unequal gaps, one at most $D_0-1$,
+the other greater than $Q_0$.  If two members shared this
+assignment, their intersection restricted to the span of the
+three terms would fail to be a progression.
+There are at most $(r_1+r_2)\binom{D_0}2$ assignments,
+proving the bound $F(q)$ of \texttt{farbound}.
+
+After paying $W_1(L)$ we may assume $f(X)\ge2$.
+At $q=L$ a member entirely inside $J_0$ is counted by $F(L)$
+and each other member costs at least two in the exterior sum
+at threshold two.  At $q=L-1$ two or more exterior terms cost
+at least four in the sum at threshold $t$.  With at most one
+exterior term only the case $f(Y)\le1$ needs further payment.
+Then $f(X)=2$, $f(Y)=1$ and there is one exterior term $y$.
+A longest progression $P$ of $Y$ has $|X|-2$ terms.
+A longest progression $R$ in $X$ through $y$ has at most
+this length.  If the steps differ, consecutive common terms skip
+at least one position in the progression with the smaller
+step.  Equal steps with a common term would extend $P$,
+contradicting $f(X)=2$.  Since $|X\setminus P|=2$, we get
+\[
+ |R\cap P|\le\lceil(|X|-2)/2\rceil,\qquad
+ |X|-|R|\ge\max\{2,\lfloor(|X|-2)/2\rfloor\}\ge t .
+\]
+This gives the required exterior payment at $y$ and proves
+the second bound.  Both bounds apply before any deduction
+for unused regular or short allowances.
+\end{proof}
+
+\paragraph{A joint cost.}
+Return to the setting of Lemma~\ref{lg:broken} and assume
+in addition that $A'\ge t$.
+We use the ordinary union in the fixed-pair charge itself.
+Set $\theta=A'/(L-2)$ and
+\[
+ C(X)=(A'b+b^2-bx-\theta b q(X))_+ .
+\]
+If $Y$ is empty or a progression, $x\ge b$ and $C(X)\le A'b$.
+Otherwise $q(X)\ge r-2$.  This follows by taking the longest
+progression prefix and suffix of $Y$.  Their lengths sum to at
+most $r+1$, and the broken pairs from the first or to the last
+point count the extreme pair twice.  Hence
+$A'-x\le\theta(L-2-x)\le\theta q(X)$, giving $C(X)\le b^2\le tb$.
+In particular $C(X)\le A't$ in all cases.
+
+Fix $i<j$ in $X$ at distance $g$ and suppose the trace is pure,
+of order $u$.  Its maximal section $R$ has step $d=g/u$.
+Allow $A'$ units per term of $X\setminus R$ outside $J_0$ and
+$t$ per such term inside.  These payments cover the cost whenever
+$Y$ is crooked or contained in $R$.  If $Y$ is a progression and
+$|R\cap J_0|\le1$, use
+\[
+ b(A'+b-x)_+\le b(L-1-x)_+\le t(r-1)_+.
+\]
+Otherwise $R\cap J_0$ is a proper subprogression of $Y$ with
+at least two terms.  The ratio of its step to the step of $Y$
+is an integer greater than one.  Choose a prime $\pi$ dividing
+this ratio.  At least one of the two anchors lies outside
+$J_0$, since otherwise purity and maximality would give
+$Y\subseteq R$.  Fix such an anchor, choosing $i$ if both
+are exterior.  Viewed from it, the first two points of the
+$d$-grid in $J_0$ belong to $R$ and are determined by the
+anchors and $u$.  In every member using this prime the
+progression $Y$ contains the point $d/\pi$ beyond the first
+grid point towards the second.  Two such members would have
+an intersection through $i,j$ of step dividing $d/\pi$,
+contradicting purity at order $u$.  Thus at most one
+additional payment is needed for a given order and prime.
+The points of $Y$ outside $R$ number at least
+$v-\lfloor v/\pi\rfloor$, where $v=\max(L-x-1,\pi)$, because
+$r-1\ge v$ and at most $1+\lfloor(r-1)/\pi\rfloor$ of its
+terms lie in $R$.  Here $x\ge b$ because $Y$ is a progression,
+and for $x\ge L$ the cost vanishes since $A'+b\le L-1$.
+Allow the additional fee
+\[
+ H_\pi=\max_{1\le b\le t,\ b\le x<L}
+         \bigl(b(A'+b-x)-t(v-\lfloor v/\pi\rfloor)\bigr)_+ .
+\]
+
+For an order ideal $D$ of \eqref{lg:fee} use all orders present
+in the class, including those whose members have no residual
+cost.  The fee to add to $t(n-2)+(A'-t)o$ at this pair is at most
+the maximum over $D$ of
+\[
+\begin{split}
+&A't b(D)-t\sum_{\substack{u\in D\\u>1}}\varphi(u)
+   +\sum_{\nu_j>0}\left(A'\nu_j z_j-
+         t\min_{\substack{a+b'=z_j\\0\le a,b'\le t}}
+                       (F_j(a)+F_j(b'))\right)\\
+&\hspace{28mm}+\sum_{u\in D}\sum_{\pi\mid g/u,\ \pi\ {\rm prime}}H_\pi .
+\end{split}
+\]
+This is the proof of Lemma~\ref{lg:fixed} with nonpure
+members paid at $A't$, extending rays at $A'$ per point, and a
+deduction of at least $t$ for every forced position.  For a
+single ray of a member the payment is at most $A't$, so the
+same truncation at $t$ still applies.  Each previously excluded
+position also saves $t$.  One can use the same step prices
+and witness order as in \eqref{lg:Ct}--\eqref{lg:tails},
+multiplying the deductions for earlier exclusions by $t$.
+If this bounds $\sum C(X)$ by $C_*$, we obtain
+\begin{equation}\label{lg:joint}
+ (L-1)t|\mathcal G|\le C_*+E+\lfloor\theta Q\rfloor+
+                    \sum_{1\le i<t}(A'+2i+1)W_i .
+\end{equation}
+Indeed $(L-1)t-A'b-b^2=\sum_{b\le i<t}(A'+2i+1)$.
+The floor is valid when all other upper bounds are integers.
+
+\subsection{Using the sizes and intersections of the witnesses}
+\label{lg:structured}
+
+The following details specify which costs may be combined in a
+single test.  They also give the separate preliminary tests for the
+smaller values of $k$ in the last two ranges of
+Proposition~\ref{lg:seven}.
+
+\paragraph{Adjusting a reserve.}
+Suppose the general estimate on the pair, the short crooked
+members and the short nonordinary progressions is $P$.
+If an alternative permits $P-\gamma$ in its place, every
+upper bound for the count $m$ of measured members may instead
+be applied to $m-\gamma$ against the original target.  For example
+a bound on $\sum b$ in \eqref{lg:two-sums} may be reduced by
+$t\gamma$ before maximizing over the alternatives.  The
+corresponding deductions are $t^2\gamma$ for $\sum b^2$ and
+$(L-1)t\gamma$ in \eqref{lg:joint}.  No unadjusted bound for the
+number of members through one position is reduced in this way.
+
+We use the following choices for the first alternative of
+Lemma~\ref{lg:witness}.  In each line $(u,v,j)$ are the two size
+bounds and the overlap used in \eqref{lg:tails}.
+\[
+\begin{array}{l|ccc}
+ \text{condition}&u&v&j\\ \hline
+ \text{some size at most }k-2&k-2&k&1,\ldots,k-3\\
+ \text{exactly one short member, of size }k-1
+                &k-1&k&1,\ldots,k-2\\
+ \text{at least two short members, all of size }k-1
+                &k-1&k-1&2,\ldots,k-2\\
+ \text{no short member, a partial overlap at size }k
+                &k&k&2,\ldots,k-2
+\end{array}
+\]
+For the first two lines avoid a point of a short member different
+from $c$.  For the third both short members contain $c,d$.
+For the last line a partial overlap means precisely the range
+of $j$ stated there.  On the first line one may retain $P$, on
+the second use one and on the last use zero.  On the third line
+there are at most $n-2$ crooked short members by
+Lemma~\ref{lem:pairs-fixed}, and the nonordinary progression
+allowance is at most
+\[
+ \max_{1\le g<n}\sum_{\substack{d\mid g\\ d>1}}(k-1-g/d)_+ .
+\]
+Use the stronger of this allowance and the general one.
+With at most $k$ shorter members of any sizes one may use $k$
+in place of $P$.
+
+In the last two alternatives of Lemma~\ref{lg:witness}, for
+each fixed step at most two regular members of size $k$ occur.
+Their starts on the common grid differ by $1$ or $k-1$.
+For three starts the two successive differences would both
+be one, while their sum would be neither one nor $k-1$.
+Thus if we use the bound $n$ on just the crooked $k$-members,
+on each nonordinary step use at most two intervals of length
+$k$, and none of lengths $3$ to $k-1$.
+
+\paragraph{Different clipping thresholds.}
+For $h>k$ all the witnesses just used contain $c$.
+Let $A_s$ bound the cost clipped at $s$ of the measured members
+missing $c$, possibly adjusted by $-s\gamma$.
+One obtains such a bound directly from the two witnesses by
+omitting $C_s(h)$ in the first-hit formula, which starts with
+$c$.  With $W_i(m)$ denoting the count bound at size at least
+$m$, for $t<s$ a bound on the adjusted count is
+\begin{equation}\label{lg:mix}
+ \left\lfloor\frac{C_t(h)+\sum_{i=1}^{t-1}W_i(L)}t
+       +\frac{A_s+\sum_{i=t}^{s-1}W_i(h)}s\right\rfloor .
+\end{equation}
+For the members containing $c$ apply \eqref{lg:clip} at $t$.
+For the others use it at $s$.  The corrections below $t$ were
+already covered at the larger coefficient $1/t$, since these
+counts included both parts of the family.
+
+\paragraph{A scalar calculation for $k=5,6$ from $n=200$.}
+\label{lg:scalar200}
+For $k\in\{5,6\}$ the following calculation covers every $h$
+from $k$ up to the indicated endpoint.  Together with
+Proposition~\ref{lg:high} this covers these second minima on
+$200\le n\le299$.
+\[
+\begin{array}{c|r|r|r|r|r}
+ n & h_{\max} & (n,k,h) & \text{cases} & \text{updates}
+      & \text{most updates per case}\\ \hline
+200\text{--}209&11&130&780&1373&9\\
+210\text{--}257&12&720&4320&4466&7\\
+258\text{--}299&15&882&5292&3257&2
+\end{array}
+\]
+
+Use the following six cases.  The first four refine the first
+alternative of Lemma~\ref{lg:witness}.  Here a short member has
+size below $k$, the two witnesses have sizes at most $u,v$ with
+intersection size $j\in I$, $m$ is the lower size of the crooked
+members to be counted, and $P$ is a reserve for smaller members.
+\[
+\begin{array}{l|ccccc}
+  &u&v&I&m&P\\ \hline
+\text{some size at most } k-2&k-2&k&1,\ldots,k-3&k&n+18\\
+\text{one short, of size } k-1&k-1&k&1,\ldots,k-2&k&1\\
+\text{several short, all of size } k-1&k-1&k-1&2,\ldots,k-2&k&n+18\\
+\text{no short, partial overlap}&k&k&2,\ldots,k-2&k&0\\
+\text{second alternative}&k&k&1&k+1&P_*\\
+\text{third alternative}&k&k&k-1&k+1&n
+\end{array}
+\]
+Here $P_*=k(k-1)+1$ for $h=k$ and $P_*=h$ otherwise.
+For the first two rows avoid a point other than $c$ of the
+short member.  In the third row both witnesses contain $c,d$.
+In the last two there are at least two $k$-members, since one
+can avoid a point other than $c$ of a $k$-member.  Their count
+is bounded in Lemma~\ref{lg:witness}.  For the reserve $n+18$,
+at most $n-2$ short crooked members contain $c,d$, at most
+one pair occurs, and the number of progressions of length
+$3\le i<k$ containing $c,d$ is at most $\binom i2$, by fixing
+their two places.  These binomial coefficients sum to at most
+$19$.  Counting short ordinary members twice is harmless.
+
+Let $G$ be the number of crooked members of size at least $m$.
+A counterexample requires $G>Q+D_1$, where
+\[
+ Q=B(n)-P-m_0(n)-\sum_{s\ge2}\sum_{i\ge m} a_i(b_s).
+\]
+Indeed the number of ordinary members of length at least three
+is $m_0(n)-D_1$, and the last sum bounds all nonordinary
+progressions of length at least $m$.
+
+For $t=1,2$ use $C_t(q)=q(n-2+7(t-1))-\binom q2$.
+In \eqref{lg:fee} the maximum $J_2(g)$ on the board of $299$
+positions is $7$, attained at gaps $30,60$.  This follows by
+enumerating the divisor ideals as after \eqref{lg:Ct}, using
+$(F_j(0),F_j(1),F_j(2))=(0,1,1+(j\bmod 2))$.
+Shortening the board cannot increase any fixed-gap fee.
+Set $r=k$ if $h=k$ and $r=k-1$ otherwise.  With $a=u-j$,
+$b=v-j$ within the maximum, put
+\[
+ T_t=\max_{j\in I}\left\{(j-1)C_t(r)-r\binom j2+
+ aC_t(b)-b\left(aj+\binom a2\right)\right\}.
+\]
+By \eqref{lg:Ct}--\eqref{lg:tails}, $C_t(h)+T_t$ bounds the
+total cost clipped at $t$.  When $h>k$ the first hit is at $c$
+whenever possible, so the two summands apply separately to the
+members containing and missing $c$, respectively.
+
+Suppose $G\le x$ and set $D=x-Q-1$.  If $D<0$ the case is finished.
+Otherwise $D_1\le D$ in a counterexample.  In every such test
+$A_*=m_0(n)-D>0$.  To bound the number $W(l)$ of crooked members
+of size at least $l$ with one extra point, take $L=l-1\ge4$
+in Section~\ref{lg:one}.  The ordinary union omits at most
+$O=n+1-\lceil2\sqrt{A_*+3}\rceil$ positions, since
+$m_0(n-o)\ge A_*$.  For each step $s$ with $b_s\ge L$ use
+$w=W_1(s)$ of \eqref{lg:labels}, taking $w=L-1$ at $s=1$.
+Bound the eligible positions by $n$, and also by
+\[
+ O+\left\lfloor\frac{2D}{w-O}\right\rfloor\quad(w>O).
+\]
+Indeed every eligible interior position requires at least $w-O$
+unseen interior partners, and there are at most $D$ unseen
+interior pairs.  Intersect these bounds with \eqref{lg:separator}
+at $A_*$ whenever its two hypotheses hold.  Multiply the resulting
+bound by $a'=\min(2,\lfloor b_s/(L-1)\rfloor)$ and add the
+excess from \eqref{lg:extras}, using $C(j)$ of the multiplicity
+argument at step one.  Sum over the steps to obtain $W(l)$.
+Let $W_c(l)$ use the same sum with no excess.  It applies when
+each chosen core contains $c$, since at one step all such cores
+are in the residue of $c$ and at most two cores per label can
+contain that point.
+
+Start at $x=C_1(h)+T_1$.  At each update take the minimum
+of $x$ and
+\[
+ \left\lfloor\frac{C_2(h)+T_2+W(m)}2\right\rfloor .
+\]
+For $h>k$ include also
+\[
+ \min\left(C_1(h),\left\lfloor\frac{C_2(h)+W_c(m)}2\right\rfloor\right)
+ +\min\left(T_1,\left\lfloor\frac{T_2+W(h)}2\right\rfloor\right).
+\]
+The first update follows from \eqref{lg:clip}.  For the second,
+charge each member through $c$ at its assigned partner $y$ using
+$\min(2,f_{cy}(X))$ in Lemma~\ref{lg:fixed}.  A member contributing
+only one has a core through $c,y$ with one extra point, so it
+is counted by $W_c(m)$.  Members missing $c$ have size at least
+$h\ge m$.  Recomputing $D$ after each update gives $D<0$
+in all $10\,392$ cases.  The calculation uses
+\texttt{fee.py} and \texttt{scalar.py}.
+
+\paragraph{The second minima five and six before the scalar range.}
+\label{lg:window150}
+On $150\le n\le199$, $k=5,6$, $k\le h\le11$, we use the
+inequalities proved in Appendix~\ref{lg:low80}.  We specify the
+parameters here because they exceed the ranges in the statement
+of Proposition~\ref{lg:low80-result}.  The argument uses the
+inequalities themselves and is independent of that proposition.
+
+Use the three alternatives of Lemma~\ref{lg:witness} separately,
+with the two groups of the first alternative as in
+Section~\ref{lg:low-window}.  For every partner list, including
+the list of size eleven, use $C_t(r)$ of \eqref{lg:Ct} in place
+of $F_t(K,r)$, $t=1,2$.  One can use the step prices following
+\eqref{lg:Ct} or the unadjusted sum of gap fees.  Check the
+successive increments through $r=11$ are greater than $12$.
+At most eleven earlier exclusions and eleven partners fit in
+$n-1$ positions.  The bounds for one extra point in
+Section~\ref{lg:low-label} use a core of length at least four,
+and the calculation for boards of at most $91$ positions is
+omitted.  The length bounds $5\le L\le7$, $j\le k\le6$ in
+Lemma~\ref{lg:low-loss} still hold, the first $2n$ entries in
+that lemma remain nonnegative, and $h\le\lfloor 2n/25\rfloor$.
+In particular none of the pivot, broken-pair, location or
+individual grid inequalities uses an upper cutoff at $n=149$.
+
+Run the box procedure of Section~\ref{lg:low-computation} with
+the allowance \eqref{lg:low-target}, using its optional unit
+deduction for odd $n$.  The file \texttt{highwindow.py} does
+this at each exact $n,k,h$ using the integer version of the
+interval calculations.  The five successive blocks of ten
+board sizes from $150$ to $199$ each give $390$ alternatives.
+The box counts in order are
+\[
+       2\,755,\quad 2\,075,\quad 1\,711,\quad 1\,456,\quad
+       1\,297 .
+\]
+All $1\,950$ alternatives pass, using $9\,294$ boxes in total.
+They represent $650$ different triples.
+
+\paragraph{Second minimum four on $150\le n\le181$.}
+\label{lg:four150}
+Here $4\le h\le11$.  Use the six rows and the quantities
+$G,Q,m,T_t$ in the scalar calculation above with $k=4$.
+In the first and third rows replace $n+18$ by
+\[
+ n-1+\max_{1\le g<n}
+       \sum_{\substack{s\mid g\\s>1}}
+             \max\{0,\min(3-g/s,b_s-2)\},
+ \qquad b_s=1+\lfloor(n-1)/s\rfloor .
+\]
+This is the allowance for the possible pair, at most $n-2$
+short crooked members and the shorter nonordinary progressions
+in the proof of Lemma~\ref{lg:threshold}.  The two distinguished
+points occur together in every member of size below four.
+
+Let $d$ be a current upper bound on $D_1$.  When $h>4$, a bound on
+the measured members missing $c$ is
+\[
+            U_*=\min\{T_1,\lfloor(T_2+W(h))/2\rfloor\}.
+\]
+Use $d$ as the ordinary deficit cap in the preceding one-label
+calculation.  All labels in this part have avoiders of size
+at most four, so use four in place of $h$ in \eqref{lg:extras}.
+For $W(h)$ and $W_c(m)$ retain the following improvements.
+For the second retained occurrence on a step $s$ use the stronger
+requirement $w=(2L-6)s+2$, where $L$ denotes the core length
+cutoff.  A requirement $w\ge n$ is impossible.  When $w>O$,
+also bound the number of eligible positions by
+$w+\lfloor d/(w-O)\rfloor$, by \eqref{lg:rect} with
+$t=w-O$ and the deduction at most $t^2$.
+The through-$c$ count uses $C_1(h)$ and, only when $m=5$,
+also $\lfloor(C_2(h)+W_c(m))/2\rfloor$.  Thus every use of a
+one-label correction has at least four core terms.
+
+We detail the extra estimates in \texttt{fourhigh.py}.
+Use \eqref{lg:geometry} in a box with upper bounds for $o,z,e,a$.
+A lower bound for the shorter arm is
+$A_0=\lceil(n+1-o_+-a_+)/2\rceil$.  Use a central interval of
+radius $\lfloor\sqrt{e_+}\rfloor$ when the first test for that
+radius following \eqref{lg:geometry} applies.  For a visible
+pair take \eqref{lg:low-vis} times an upper bound for the
+divisor width from Lemma~\ref{lg:low-antichain}.  This bound
+is four through gap $179$ and five at $180$, by counting the
+divisors at each rank.  Without the required depths use no
+improvement.  Apply each of the following comparisons separately.
+\begin{enumerate}
+\item Start with $C_1(h)+T_1$ and use the single central saving
+\eqref{lg:low-bonus}.
+\item Use case (ii) of Section~\ref{lg:low-field} at $t=1$.
+Use its largest admissible radius, testing every allowed sum
+of the two side lengths.  If the largest sum is $m_*$, use
+the common depth lower bound $A_0-m_*$ for the central hits.
+Retain the first central saving in that section and the
+average bound with denominator $A_0-1$ minus the tested sum.
+If any denominator is nonpositive omit this comparison.
+\item For $h>4$ add $U_*$ to the through-$c$ count.  On the
+latter use also the ordered visible partners of
+Section~\ref{lg:low-window} with $t=1$.  Split $|c-p|$ into
+successive integer intervals ending at
+$0,2,5,10,20,30,40,50,n-1$.  In each use the upper endpoint
+for the partner estimate and subtract the nonordinary losses
+\eqref{lg:low-location} at the lower endpoint, with cutoff $m$.
+Take the largest result over the intervals.
+\end{enumerate}
+These bounds apply to $G$ less the nonordinary deficit above
+the cutoff, so a bound $x$ implies $D_1\le x-Q-1$.
+Start with $0\le D_1\le C_1(h)+T_1-Q-1$.
+For an interval ending at $d$, use $D\le4d+13$ in
+\eqref{lg:geometry} to bound the other parameters.
+Whenever the upper endpoint decreases repeat the comparison.
+Otherwise bisect intervals of more than twelve integers.
+On each remaining interval fix $o$ in turn and successively
+restrict $z$ and $e$ to blocks of at most twelve integers
+beginning at zero, using the lower endpoints of the chosen
+blocks in bounding the remaining variables.  A block already
+excluded requires no further subdivision.  This gives $2\,556$
+evaluations of the geometric bounds, with no surviving block in
+$32\cdot8\cdot6=1\,536$ cases.  This calculation is independent
+of Proposition~\ref{four:182}.
+
+\paragraph{Intersections at size $k$.}
+For $k\ge7$ a further split on the first alternative is useful.
+Use the following three configurations, taking every indicated
+overlap value.
+\begin{enumerate}
+\item Two $k$-members meet in between $3$ and $k-3$ terms.
+Use the two-witness estimate.
+\item Two $k$-members meet in $P$ of size $j=k-2$ and some
+member $Z$ of size at most $k$ meets $P$ in $1\le b<j$ terms.
+Take first hits on $P\cap Z$, starting with $c$ if $h>k$,
+then on $P\setminus Z$.  Each of the latter hits needs at most
+$k-b$ partners from $Z$.  Members missing $P$ must hit the
+two disjoint pairs extending it.  Thus the clipped cost is at most
+\[
+\begin{split}
+ &C_t(h)+(b-1)C_t(k)-k\binom b2+(j-b)C_t(k-b)\\
+ &\qquad -(k-b)\left(\binom j2-\binom b2\right)
+           +2C_t(2)-2(2j+1).
+\end{split}
+\]
+\item Let $P,Q$ be intersections of two pairs of $k$-members
+of sizes $u,v\in\{k-2,k-1\}$ respectively.  Use this case if
+$|P\cap Q|=1,2$ or if $P,Q$ are disjoint and at least one
+has size $k-2$.  On the members meeting both sets use the
+two-witness bound at these sizes.  For disjoint sets this is
+\eqref{lg:tails} with $j=0$, and then necessarily $h=k$.
+A member missing $P$ must hit both extensions of size $k-u$,
+so add $(k-u)^2 C_t(1)$ for these members.  Similarly add
+$(k-v)^2 C_t(1)$ for misses of $Q$.
+\end{enumerate}
+When any configuration is present the maximum of the three
+bounds suffices.  Independently one can use the preceding
+short-member cases, separating out the possibility of at most
+$k$ short members.  In particular, if all short members have
+size $k-1$ and pairwise overlap $k-2$, either they all lie in
+one $k$-set or they extend a common $(k-2)$-set $P$.  Indeed
+for a defining pair $P+u,P+v$ a member missing a point of $P$
+must contain both $u,v$ and the rest of $P$, precluding every
+new extension.  In the second case with more than $k$ extensions
+every member of size at most $k$ meets $P$.  Avoid a point of
+$P$ other than $c$ and use configuration two with the last
+term replaced by $C_t(1)-j$, since misses must contain both
+labels of the defining pair.
+
+\paragraph{When the three configurations are absent.}
+Agreement or intersection in at least $k-2$ terms on the
+$k$-members is now an equivalence relation.  Two successive
+such intersections imply at least $k-4\ge3$ common terms in
+the outer two members, giving transitivity.  Different classes
+meet in at most two points.  In each nonsingleton class choose
+a defining pair with overlap $k-2$ if possible, otherwise any
+pair.  The chosen intersections are disjoint by the third
+exclusion.  If one has size $k-2$ there is only that one
+nonsingleton class and every member in it contains the chosen
+intersection by the second exclusion.  This gives at most $n-2$
+crooked members of the class.
+
+Otherwise each nonsingleton class consists of extensions of a
+common $(k-1)$-set or of subsets of a single $(k+1)$-set, by
+the same argument as for short members.  If all classes have
+size at most $k+1$, there are at most
+$(k+1)\lfloor n/(k-1)\rfloor$ members in the nonsingleton
+classes.  If a larger class extends $P$, every $k$-member must
+meet $P$.  Both labels of every other defining pair must
+therefore lie in $P$.  There can be at most one such pair
+of defining members from another class, since with two other
+classes choosing unequal labels would give disjoint members.
+The other class has at most $k+1$ members, and the larger one
+has at most $n-2$ crooked members.
+
+Here is also a geometric bound for the total number $R'$ of
+crooked members in nonsingleton classes.  Let $j$ be the number
+of end positions of $J_0$ possibly lost by the long interval of
+Section~\ref{lg:second}, and $r'$ the radius of the short interval
+there.  When both exist and
+\[
+ \min(\alpha,\beta)>j+r'+\lfloor(n-1)/(k-2)\rfloor ,
+ \qquad D_0=\max\{o+j+1,2r'+1\},
+\]
+a $(k-1)$-term progression $P$ has at most $D_0$ crooked extensions.
+If $P$ misses the short interval every label lies there.
+Otherwise $P$ has two consecutive terms in the long interval.
+Inside that interval only their midpoint can be an additional
+label.  A label on the same grid would force all intervening
+terms, while an adjacent extension makes the member regular.
+
+With all chosen intersections of size $k-1$, orient the edge
+between two classes toward a chosen intersection containing a
+defining label of the other.  If neither direction were possible,
+both defining pairs would need every label in the first equal to
+every label in the second.  The outdegree is at most two, since
+the intersections are disjoint.  Thus there are at most five
+such classes.  With a single chosen intersection of size $k-2$
+only two labels can be used repeatedly.  A repeated label must
+extend that progression to a progression with one extra term,
+hence be one of its adjacent extensions.  Each pays for at most
+$D_0$ crooked members.  All other label pairs are disjoint, and
+must meet an avoider of size at most $k$ of one point of the
+intersection different from $c$.  This avoider misses the entire
+intersection by the second exclusion.  We may therefore use
+\[
+                      R'\le\max\{5(k+1),2D_0+k\}.
+\]
+
+\paragraph{Packing within singleton classes.}
+Any pair occurs in at most $\lfloor(n-2)/(k-2)\rfloor$ singleton
+$k$-members since their remaining terms are disjoint.  Covering
+by the pairs from a first witness and its point avoiders gives
+at most $k^2$ such pairs if $h=k$.  If $h>k$ every $k$-member
+contains $c$ and we can instead use the $h$ pairs with a minimum
+avoider of $c$.  Adding $R'$ gives an independent bound on the
+number of crooked members of size $k$.
+
+For the low-fringe counts take $k-t\ge2$.  Each singleton $k$-member with
+$f<t$ has a progression of length $\ell=k-f$ and step $d$.
+This progression contains $\ell-2j$ three-term progressions
+of step $jd$ whenever $2j<\ell$.  No such triple is in any
+different singleton class.  To bound the sum of any of the
+weights $w_f=1,t-f,t^2-f^2$, put
+$D_*=\lfloor(n-1)/(k-t)\rfloor$.
+Choose nonnegative integers $p_d$ for $d=D_*,\ldots,1$ in
+decreasing order, each as small as possible subject to
+\[
+    \sum_{\substack{2j<\ell\\jd\le D_*}}(\ell-2j)p_{jd}
+          \ge 10^6 w_f
+      \quad(1\le f<t,\ (\ell-1)d<n).
+\]
+Only the term $j=1$ is undetermined at each step.  The resulting
+bound is
+$\lfloor10^{-6}\sum_{d\le D_*}(n-2d)p_d\rfloor$.
+For unit cost at fringe at most $s$ with $k-s\ge3$ one may also sum
+$\lfloor(b-2)/(k-s-2)\rfloor$ over all residue grids of size
+$b\ge k-s$ at every step, by counting consecutive triples.
+For the linear and quadratic corrections in \eqref{lg:two-sums}
+add to the respective packing bound, for $a=1,2$,
+\[
+      (t^a-1)R'+\sum_{1\le i<t}((i+1)^a-i^a)W_i(k+1).
+\]
+The two terms pay for the nonsingleton classes and for all
+larger members.  Optimize independently for the presence and
+absence of the three configurations and take the larger
+of the resulting bounds.
+
+\input{classes150}
+\input{ten150}
+\input{convert150}
+
+\subsection{Counting members at the threshold}\label{lg:reps}
+
+The class bounds and the substitution of the two dependent
+counts in Section~\ref{lg:rank150} also apply at $k=7$ for
+$42\le n\le149$ and at $k=8$ for $66\le n\le149$.
+Their size hypothesis $n\ge3k+1$ holds throughout.
+
+We detail a version used when $k=7,8$ and $h\le10$.
+Suppose first that at most $k$ members have size below $k$.  From the
+crooked $k$-members retain every one with at least two labels
+and one representative for each distinct $(k-1)$-term core
+of the one-label members.  A crooked $k$-member has at most
+one such core.  If two progressions of length $k-1$ meet in
+$k-2$ positions they have the same step, since otherwise at
+most $\lceil(k-1)/2\rceil$ positions coincide.  Their union would
+be a progression.  It follows also that two representatives cannot
+meet in $k-1$ positions.
+
+Test whether the following partial witness exists for \emph{any}
+choice of the representatives.  Its cost bound is uniform in that
+choice.  In the complementary case one may therefore change
+representatives without introducing a partial witness.
+
+If two representatives meet in $P$ of size $j\ge3$ and a member
+of size at most $k$ meets $P$ in $1\le b<j$ points, use
+configuration two of Section~\ref{lg:structured}, now at this $j$
+and with the final term replaced by
+\[
+  (k-j)C_t(k-j)-(k-j)^2(k+j-1)/2 .
+\]
+This is \eqref{lg:tails}, since the two extensions outside $P$
+are disjoint.  At $h>k$ the first $b$ common hits can use at
+most $k-1$ partners after the initial class at $c$.
+
+Suppose there is no such partial witness.  Each intersection
+$P$ of representatives of size at least three is a class of
+points with identical membership in all sets of size at most
+$k$.  It lies in such a class by the absence of a partial
+witness, and contains the entire class because it is itself an
+intersection.  Distinct such blocks are disjoint.  The
+representatives containing one block have disjoint extensions
+outside it, since a larger intersection would be a strictly
+larger class.  At $h=k$, a smallest avoider of a point of the
+block has size at most $k$, so it misses the entire block and
+meets each extension.  Thus at most $k$ representatives
+contain the block.  At $h>k$ there
+are no blocks.  They would contain $c$, while an avoider of
+size at most $k$ of any other point of a block contains $c$.
+In that case intersecting an $h$-member avoiding $c$ gives
+at most $h\lfloor(n-2)/(k-2)\rfloor$ representatives.
+
+For $h=k$, delete the representatives meeting any of $s$ such
+blocks, all blocks being used.  The remainder lives on at most
+$n-3s$ positions, with intersections of size one or two.
+For $v$ available positions this gives the bound
+\[
+ G(v,k)=\left\lfloor\frac{v((2k-3)^2-1)}
+                                {(2k-3)^2-v}\right\rfloor
+ \quad\text{if }v<(2k-3)^2.
+\]
+To verify it, let $A$ be the $m$ by $v$ incidence matrix of the
+remaining representatives and $\mathbf J_i$ the all-ones matrix
+of order $i$.  Since every row of $A$ sums to $k$,
+\[
+  2AA^\top-3\mathbf J_m
+    =A\left(2I_v-\frac{3}{k^2}\mathbf J_v\right)A^\top
+\]
+has rank at most $v$.  Its diagonal is $2k-3$ and the other
+entries have absolute value one.  Cauchy's inequality on its
+nonzero eigenvalues gives
+\[
+    m^2(2k-3)^2\le v\bigl(m(2k-3)^2+m(m-1)\bigr).
+\]
+For $m>0$ this gives $m((2k-3)^2-v)\le v((2k-3)^2-1)$.
+The bound is immediate for $m=0$.  Set $G(v,k)=+\infty$ for
+$v\ge(2k-3)^2$, retaining these cases in the maximum of
+$ks+G(n-3s,k)$ over $0\le s\le\lfloor n/3\rfloor$.
+For $s\ge2$ the term $ks$ can be reduced to $(k-3)s+1$.
+For the first block
+$P$, choose a defining member of a second block $Q$ missing
+$P$.  At most one representative through $P$ hits $Q$,
+and all the others hit the at most $k-3$ additional terms of
+the defining member.  For each later block use a defining
+member of $P$ missing that block.  All surviving representatives
+avoid $P$ and must hit its at most $k-3$ additional terms.
+This proves the reduced count.  The same argument applies if
+only the representatives with at least two labels are used.
+
+For $k=h=8$ and $s\ge3$ the deleted count is at most $5s$.
+If no representative meets two blocks, even for the first block
+the defining member of another block gives the bound five.
+Otherwise take blocks $P,Q$ met by one representative $R$ and
+delete these two blocks first.  This costs at most $6+5$.
+Since $|P\cup Q|\ge6$, the member $R$ misses every further
+block.  All surviving representatives must hit one of the at most
+two terms of $R$ outside $P\cup Q$.  Through each further block
+the extensions are disjoint, so at most two more representatives
+are deleted per block.  This gives $11+2(s-2)\le5s$.
+For $60\le n<169$ one may also omit the extra unit at $s=2$
+when taking the maximum.  Indeed
+$11+G(n-6,8)\le G(n,8)$, since before taking floors
+$G(n,8)-G(n-6,8)$ is
+\[
+       \frac{6\cdot168\cdot169}{(169-n)(175-n)}\ge11 .
+\]
+Thus in this range for $k=h=8$ the summand for deleted members
+may be taken as eight if $s=1$ and $5s$ otherwise.
+
+\paragraph{The omitted one-label members.}
+Call a core repeated if it has at least two distinct extension
+labels.  For two repeated cores of size $k-1$ meeting in
+$1\le j\le k-3$ terms use the two-witness cost at these
+sizes for members hitting both, then add
+$2(C_t(1)-(k-1))$.  Indeed missing a core requires both
+defining labels while excluding the entire core.
+If this does not occur, the repeated cores are disjoint
+or intersect in $k-2$ points.  Equality or an overlap of
+$k-2$ is transitive because two successive overlaps leave
+at least $k-3>0$ common points.  Each class has at most two
+cores with adjacent starts on the same grid.  Its members
+contain a fixed pair.
+
+There are at most three classes.  Choose a core and two distinct
+defining labels per class.  Of the four labels for any two
+classes at least two, counted with their origins, belong to
+the opposite core.  If both labels on one side missed the
+other core, each label of that other core missing the first
+would have to equal both labels.  Each chosen label belongs
+to at most one opposite core.  Thus $2\binom{s}2\le2s$ for
+$s$ classes.  When $h>k$ both defining members of every repeated
+core contain $c$, so every repeated core contains $c$ and there
+is at most one class.  By Lemma~\ref{lem:pairs-fixed} a bound on
+the number of omitted members is
+\[
+              D_*= \begin{cases}
+                3(n-2),& h=k,\\
+                n-2,&h>k.
+              \end{cases}
+\]
+
+\paragraph{A smaller allowance for repetitions.}
+In the same case, with the stated two-core intersections
+excluded, one may use $D_*=n-k$ when $h>k$.
+When $h=k$ and $6(k-1)\le n-2$ one may use $D_*=n-2$.
+In particular the latter condition holds for $k=7$ from $n=42$
+and for $k=8$ from $n=66$.
+
+Indeed, within one class of repeated cores, all extension labels
+are distinct and lie outside the union of the cores.  For two
+adjacent translates, the only point of either outside the other
+would give a regular extension.  A label common to both would
+have to extend their common $k-2$ terms to a progression.
+Since $k-2\ge5$, this requires an immediate end extension.
+A progression of length $k-1$ containing these terms has their
+step, since doubling the number of gaps would exceed $k-2$.
+Both possible end extensions belong to the union of the cores.
+This proves the assertion.  Thus each class accounts for at most
+$n-k+1$ members, of which at least one was retained.  If $h>k$
+the defining members of each repeated core contain $c$, so the
+core does too and there is at most one class.
+
+Suppose $h=k$.  If each repeated core has at most $k$ labels,
+the six possible cores account for at most $6(k-1)$ omitted
+members.  Otherwise choose a core $P$ with more than $k$ labels.
+Every $k$-member meets $P$, since missing it would require all
+its labels.  All labels in other classes therefore lie in $P$.
+There is at most one other class.  Indeed two such classes
+would have disjoint core unions and both would use labels in $P$.
+Any two labels chosen one from each would therefore have to
+coincide, contrary to repetition.  The other class, if present,
+has at most $k-1$ members and contributes at most $k-2$ omissions.
+Adding this to the $n-k$ omissions in the class of $P$ proves
+the bound.
+
+Let $m$ now be any upper bound on the representative count.
+Let $U_1$ bound the number of measured members of fringe one
+at all sizes and let $T_2$ bound the sum of the costs clipped
+at two.  At the nominal prices in Section~\ref{lg:local},
+the following are upper bounds on the total shortage before
+the aggregate exceptional allowance, for members of size at
+least $k$.
+\[
+\begin{array}{c|r|l}
+  k&q&\text{shortage}\\ \hline
+ 8&42&14U_1+10m+7D_*\\
+ 8&32&4U_1+7(m+D_*)\\
+ 7&42&16U_1+5T_2+11m+6D_*\\
+ 7&32&11U_1+11m+6D_*
+\end{array}
+\]
+For example at $k=7,q=42$ the shortage on a seven-member is
+$27$ or $21$ according as it has one or more labels.  After
+paying $16$ for one label and $5$ for each clipped unit this
+leaves six or eleven, and only a one-label member can have
+been omitted.  At size eight the initial payments already
+give $21$ or ten, and from size nine they suffice even without
+the clipped units.  This permits replacing $T_2$ by
+$\min(T_2,C_2(h))$ in that line if $h>8$.  In the remaining
+three lines the entries follow directly by subtracting the
+rates for sizes $7,8,\ge9$ from $q$.
+
+\paragraph{The price $48$ with some eight-members.}
+For measured crooked members of size at least eight use
+the lists $H,B$ at threshold nine, with nominal prices
+$28$ for one label and $48$ for more labels at sizes at least
+nine.  At size eight one may use $21$ for one label and
+either $22$ or $31$ for more.  Let $M$ bound the number of
+eight-members of fringe at least two.  Here $U_1,T_2$ apply to
+these measured sizes.  Before exceptional allowances the
+shortage below $48$ is at most
+\[
+          20U_1+7U_1+(48-q_8)M,\quad q_8\in\{22,31\}.
+\]
+Alternatively use $20U_1+28M'$ for $M'$ bounding all crooked
+eight-members, or $20U_1+14T_2$.  The latter follows by allowing
+$14$ per clipped unit at size eight.  With $q_8=31$ one can
+instead use $20U_1+\lceil17T_2/2\rceil$, since an eight-member
+with one label then receives at least $27$.
+
+For these estimates the clipped count \(T_2\) need only cover
+the measured eight-members.  Indeed \(20U_1\) already pays for
+sizes at least nine.  Here is the adjustment in
+\texttt{cedar.improve} when \(h>8\).  Write \(G\) for the original
+short allowance, \(s\) for the actual short count omitting ordinary
+intervals of size at least three, and \(u\) for its crooked part.
+Then \(G-s\ge n-2-u\ge0\), as in Section~\ref{lg:dense8}.
+All crooked members of size at most eight contain \(c\) and hit
+a least avoider of \(c\).  Consequently \(T_2+u\le C_2(h)\)
+with the unrestricted clipped price and \(T_2\) counting only
+size eight.  Thus
+\[
+ 48s+14T_2\le48G+14\big(C_2(h)-(n-2)\big).
+\]
+This deduction is used with the original allowance, and is omitted
+when eight short places are reserved instead.
+
+Here are details for pooling the exceptional allowances.
+Use Section~\ref{lg:local} for the payment from size nine
+upwards.  At size eight the single-label core of length seven
+has integral losses bounded by $H$, by the single-label gap
+test.  With at least three labels the active-set test at
+$(L,f)=(5,3)$ leaves no shortfall below $31$.  At $L\le4$
+use the denominator and consecutive-block bounds there.
+At two labels and core length six take core coordinates
+$1,\ldots,6$.  At rate $31$ there are five free losses among
+the $36$ triples involving labels.  For two integral labels
+use the gap test above with $1\le a\le4$, $a\le b\le12$
+and second label $-b$ or $7+b$, skipping equality of labels.
+The number of losses minus five is at most
+$\min(4,H_a)+\min(4,H_b)$ with unlisted entries zero.
+These are the checks in \texttt{elm8.audit}.  Outside this
+range the larger gap contributes no separate span.  There
+is at most one joint span and at most four separate spans
+at the nearer label, as in Section~\ref{lg:local}.
+At rate $22$ the two-label case needs no allowance.  The same
+loop gives at least $26$ unspanned triples with two integral
+labels.  With one integral label at most $4+1+3$ triples
+are spanned, and with none the bound is $2\cdot3+7$
+(\texttt{extras.py}).
+In the common integral residue sum
+$\min(4,H)$ with minimum length six and $(H-4)_+$ with minimum
+length seven.  The former also pays the integral gap-one
+exceptions at size nine and core length six.  Retain the separate
+unit at gap six for core length eight and the allowance
+$2(b_{d/2}-14)_+$ at even steps for the fourth exceptional
+form at size nine.  The start differences
+at gaps one through five are at most four, as required for
+uniqueness even in the first sum.
+
+For a single integral label at length six its separate losses
+are at most four.  Together with one possible joint span this
+leaves only ordinary midpoint pairs to pay.  Thus the mixed
+integral list $B$ still needs only lengths at least seven.
+For two nonintegral labels at length six the denominator-two
+rule applies unchanged, and no third-point charge is necessary,
+since two individual spans and three joint completions cost
+at most five.  If only one label lies on the half-grid there
+are at most three midpoint pairs and one joint completion
+when the midpoint contribution is positive.  Thus every new
+request at length six for ordinary or extra midpoint payments
+comes from a member entirely on one residue modulo $d/2$.
+Other residues bearing a shared exterior label still need
+core length at least seven.  At even steps $d$ with
+$5d<n\le6d$, allow an additional
+$8(b_{d/2}-2)_++16$ at rate $31$ as in \texttt{gum.extra}.
+Only length six can request midpoint payments there, and
+all such requests have one common residue.  The ordinary
+and extra allowances there are at most four per interior
+position each, apart from the sixteen supplementary units.
+
+For the calculation in \texttt{cedar.smaller} use the end
+strips for interior midpoints and third points in
+Section~\ref{lg:multifringe}.  The argument applies since the
+midpoint and third-point requests have at most two labels
+and at least five core terms.  For a position requiring
+$t$ fine-grid steps on each side, use
+\[
+ N(t)=\max\{0,\min(b_\sigma-2t,\lceil E/\sigma\rceil-t)\}
+\]
+in one residue of spacing $\sigma$, with the combined strip
+width $E$ capped at $n$ and $E=n$ in the unrestricted case.
+For a single occupied strip subtract $t$ steps at its outer
+end.  For two occupied strips their separate ceilings add
+at most one, absorbed by subtracting $t\ge1$ at both ends.
+At $\sigma=d/2$ the ordinary midpoint count per residue is
+at most $2N(1)+N(3)+N(7)$.  At a single occurrence the
+third and fourth midpoint pairs require at least five and
+seven steps respectively on each side.  At a duplication
+there are at most three pairs together, and a third requires
+at least three steps on each side.  For the extra charge
+use $4N(1)+16$ on the common residue.  At $\sigma=d/3$
+use $6N(1)$ for third points, with the corresponding strip
+width throughout.
+
+In the common-residue case of Section~\ref{lg:local}, suppose
+several other core residues occur.  A member on one of them
+requesting a mixed integral or ordinary midpoint payment has
+at most two labels.  The integral label or midpoint lies on
+the core residue at the respective spacing $d$ or $d/2$.
+The only other label must lie in the common residue, so
+intersection across distinct core residues forces that label
+to be the same in all these members.
+A minimum avoider of that term meets every such residue.
+With $V\ge h$ this gives at most
+$\min(V,d-1)$ other residues modulo $d$ for the mixed integral
+charges.  For ordinary midpoint charges each of the at most
+$V$ other residues modulo $d/2$ splits into two modulo $d$,
+giving at most $\min(2V,d)$ full residues.  In either calculation
+the cores on a full residue have length at least seven and
+overlap in at most three terms.  Indeed four consecutive common
+terms and the shared label off the residue would force at
+least three fillers, with at most two labels available.
+Successive starts are therefore at least four steps apart,
+giving at most $\lfloor(b_d-3)/4\rfloor$ members per full
+residue.  Each costs at most $B_1$ in the mixed integral
+calculation and at most three separate midpoint units in the
+midpoint calculation, since at core lengths above seven the
+mixed integral charge already includes the midpoint loss.
+
+\paragraph{A joint count when $h>k$.}
+Use the representatives for one-label cores and all the
+higher-fringe members of size $k$, as above.  Apply the
+partial-witness test whenever it holds for \emph{any} choice of
+the representatives, and test for two repeated cores meeting in
+one through $k-3$ positions.  In the remaining case the following refinement
+applies for $k=7,8$ and $k<h\le10$.  All representatives contain
+$c$ and any two have at most one further common position.
+Fix a member $H$ of size $h$ avoiding $c$ and put
+$d=\lfloor(n-2)/(k-2)\rfloor$.  For each representative let $r$
+count its hits in $H$.  Then
+\[
+  \sum r\le hd,\qquad \sum r(k-1-r)\le h(n-1-h).
+\]
+For a given hit, the parts outside that hit and $c$ are disjoint.
+Also a pair consisting of a hit and a position outside
+$H\cup\{c\}$ occurs in at most one representative.
+At most one $r$ equals $k-1$, since two such representatives
+would use at least $2(k-1)-1>h$ terms of $H$.
+For the other values $r(k-1-r)\ge k-2$, and for all values
+$r(k-r)\ge k-1$.  Consequently the representative count is at most
+\[
+  m_0=\min\left\{hd,\ 1+\left\lfloor\frac{h(n-1-h)}{k-2}\right\rfloor,\
+                \left\lfloor\frac{h(n-1-h+d)}{k-1}\right\rfloor\right\}.
+\]
+Every repeated core contains $c$.  Two different repeated cores
+would meet in at most $k-3$ terms, the excluded two-core case,
+or give two representatives with at least $k-2$ common terms,
+also impossible.  If the only repeated core has multiplicity
+$M>h$, it meets $H$ at a position $p$, since otherwise $H$
+would contain all $M$ labels.  A representative through $p$
+from outside this class avoids the core except for $c,p$ and
+also avoids all $M$ labels.
+Indeed we may compare it with every choice of the extension
+representative, and each comparison already has two common terms.
+The number of representatives through $p$ is therefore at most
+\[
+       1+\left\lfloor\frac{n-k+1-M}{k-2}\right\rfloor .
+\]
+To bound a linear payment with nonnegative coefficients $a,b$
+on the representative and omitted counts, take the maximum
+of $a m_0+b(h-1)$ and the following values for $h<M\le n-k+1$,
+\[
+ a\min\left\{m_0,(h-1)d+1+
+       \left\lfloor\frac{n-k+1-M}{k-2}\right\rfloor\right\}
+          +b(M-1).
+\]
+The first term also covers the absence of a repeated core.
+In the second bound the other $h-1$ hits use at most $d$
+representatives each, and there are precisely $M-1$ omissions.
+If $M_0\ge1$ independently bounds the multiplicity, restrict
+the maximum to $M\le M_0$ and replace $h-1$ in the first
+term by $\min(h,M_0)-1$.
+
+\paragraph{Collapsing two-term intersections at $k=h=7$.}
+One may also test partial intersections of size two, with
+one term hit by a member of size at most seven.  The clipped
+cost in this case is at most
+\[
+         C_t(7)+C_t(6)-6+5C_t(5)-100.
+\]
+After excluding this case, the earlier partial witnesses and
+the stated two-core intersections, identify positions with
+the same membership in every member of size at most seven.
+Representatives still differ, and each pair of them meets in
+exactly one resulting position.  A minimum avoider of a point
+has size at most seven, hence misses its entire class and meets
+all the disjoint remainders of representatives through it.
+The degree of each resulting position is therefore at most seven.
+Starting with one representative gives at most $1+7\cdot6=43$
+representatives.
+
+Suppose $n\ge42$ and $M$ bounds the multiplicity of every
+repeated six-term core.
+If none has more than seven extensions the omitted members number
+at most $6\cdot6=36$.  Otherwise fix a core $P$ with more than
+seven extensions.  Each representative hits $P$.  Taking an
+extension of $P$ as its representative gives at most
+$1+6\cdot6=37$ representatives, since its label is unnecessary
+for hitting $P$.  The class of $P$ contains at most $2M$ members,
+and at most six members occur in all other classes by the
+one-label repetition bound.  This gives at most $2M+4$
+omissions, allowing for a retained representative in each
+nonempty class.  If only $P$ has more than seven extensions
+its class has at most $M+7$ members, giving at most $M+11$
+omissions.
+If two cores have more than seven extensions they are adjacent
+translates.  Their five common terms form one collapsed position
+since their representatives have no further common term.
+Every representative hits both cores and therefore contains
+this position or both distinct end terms.  There are at most
+$7+7$ such representatives.  Thus the total crooked members
+of size seven in this case are bounded by
+\[
+    \min\{43+n-2,\ \max(43+36,37+M+11,14+2M+4)\}.
+\]
+The weaker $43+\min(n-2,\max(36,2M+4))$ also follows.
+Either count bounds the one-label members of size seven.  If $M$
+is a trial bound, the alternative of a larger multiplicity
+must be treated separately.
+
+\paragraph{Short members at $k=7$.}
+For this calculation allow any number of short members in the
+first alternative of Lemma~\ref{lg:witness}.  Use the
+minimum-seven prices at threshold two on measured crooked
+members of size at least seven.  If there are zero,
+one, or two through seven short members, reserve zero, one
+or seven respectively.  Use two seven-members meeting in
+two through five positions, a short member and a minimum
+avoider of one of its points other than $c$, or two short
+members, respectively.  In the last case use sizes six and
+six and overlaps two through five.
+
+With more than seven short members, if one has size at most
+five, use both the avoider bound at sizes five and seven with
+overlaps one through four, and the bound from this member and
+another short member at sizes five and six with overlaps two
+through five.  Overlap five allows containment, in which case
+the first difference is empty and misses cost zero.
+If no member has size at most five, all short members have size six.
+Use a pair meeting in two through four positions if possible.
+If all overlaps are five, the common five-term support and
+the partial witness of Section~\ref{lg:structured} apply.
+In either case use the joint short reserve $s_*$ from the
+proof of Lemma~\ref{lg:threshold} on the given board if it is
+smaller.  When all short members have size six, also use the
+corresponding regular allowance from Section~\ref{lg:structured}
+with $n-2$ for the crooked members.  Each saving of one in the
+reserve reduces the adjusted cost by two.
+
+\paragraph{A six-term core of large multiplicity at $k=7$.}
+Here is a complementary test for a trial bound $M\ge7$.
+Suppose some six-term core $P$ has at least $M+1$ distinct
+one-label extensions.  Every member of size at most seven
+meets $P$, since otherwise it must contain all the labels.
+For $h>7$ the core contains $c$.  Take a minimum avoider of
+a point of $P$ other than $c$.  It has size at most seven and
+meets $P$ in $1\le b\le5$ positions.  Put $r=7$ for $h=7$
+and $r=6$ otherwise.  Charge only crooked members of size at
+least seven.  At threshold two, with $C$ the ordered price
+for minimum size seven, those meeting $P$ cost at most
+\[
+  C(h)+(b-1)C(r)-r\binom b2
+        +(6-b)C(7-b)-(7-b)\left(15-\binom b2\right).
+\]
+Indeed use the partial-witness ordering on $P$, starting at $c$
+when $h>7$.  The members missing $P$ cost at most $C(1)-6$
+and also admit the compulsory-position bound of
+Section~\ref{lg:dense8} with six exclusions and $M+1$
+prescribed labels.  That bound uses only the fixed pair,
+the exclusions and the prescribed terms.
+
+If a central ordinary interval meets $P$, the central saving
+applies to the hitting classes.  Otherwise the interval
+contains all the labels, so its radius $q$ satisfies
+$M+1\le2q+1$.  Apply the saving to the missing class at
+$C(1)-6$.  Take the smaller of this reduced price and the
+independent compulsory-position and covered-pair bounds there,
+without deducting the saving from the latter bounds.
+
+\paragraph{A variant allowing intersections of size three.}
+In a separate test retain a subfamily of the crooked
+$k$-members, where $k=7$ or $8$.  Apply the partial-intersection
+test to intersections of size at least four, up to $k-2$, assuming
+there are no intersections of size $k-1$ between the retained
+members.  The third member in this test can be any member of
+the original family of size at most $k$.  In the absence of
+a partial witness such intersections
+are again disjoint support blocks.  Let $s$ be their number,
+necessarily zero for $h>k$.  Delete members meeting any such
+block at a cost of at most $ks$.  The remaining members use at most
+$v=n-4s$ positions and have pairwise intersections of size at
+most three.
+
+Through a pair $x,y$ there are at most
+$d=\max(0,\lfloor(v-2)/(k-3)\rfloor)$ remaining members.
+Indeed a further common term must belong to
+\[
+ T(x,y)=\{x,y,2x-y,(x+y)/2,2y-x\}.
+\]
+Keep even the formal rational positions in this notation.
+If $r\le3$ of the three possible completions lie on the
+remaining board, let $u_X$ count the completions in $X$
+for each $X$ through the pair.  Then
+$\sum_X(u_X-1)_+\le\binom r2$, as no pair of completions
+can be shared.  Off $T(x,y)$ the sets are disjoint, so their
+number $b$ satisfies
+\[
+             (k-3)b\le v-2-r+\binom r2\le v-2
+\]
+when the pair occurs.  If $h>k$ use $hd$ by meeting a
+minimum avoider of $c$.  If $s>0$ each remaining member must
+meet both disjoint differences of a defining pair of a deleted
+block, giving the further bound $(k-4)^2d$.
+
+Suppose $h=k$ and $v\ge k$.  An independent bound for the
+remaining members is
+\[
+ L(v)=
+ \begin{cases}
+ k^2d,&d\le k,\\
+ \max\{k^3,25d,5k^2+14(d-k)\},&d>k .
+ \end{cases}
+\]
+Take $L(v)=0$ for $v<k$.  Call a pair frequent if it occurs
+more than $k$ times.  If members remain but no pair is frequent,
+take hits on one remaining member and on a minimum avoider of each hit.
+This gives $k^2\min(k,d)$.  For a frequent pair, every member
+of size at most $k$ hits its set $T$, by disjointness outside
+$T$.  If two frequent pairs have sets meeting in $j\le2$
+positions, all remaining members can be covered by at most
+$jk+(5-j)^2\le25$ pairs, using minimum avoiders for the common
+hits.  Otherwise fix one such $T$.  Its hits and their minimum avoiders
+use at most $5k$ pairs.  Of these at most ten are internal to
+$T$, and at most four further pairs can be frequent.
+Indeed normalize $T=\{-2,0,1,2,4\}$.  For $x\in T$, $y\notin T$
+with $|T(x,y)\cap T|\ge3$, take any common term $z\ne x$.
+Trying $y=2x-z,2z-x,(x+z)/2$ for each $x,z$ gives only
+$(0,-4),(0,-1),(2,3),(2,6)$.  This proves the bound.
+Maximize the sum of $ks$ and the applicable bound on remaining
+members over $0\le s\le\lfloor n/4\rfloor$.
+
+\paragraph{Repeated six-term cores at size eight.}
+One may start with the eight-members having at least two
+labels.  Each has at most one six-term progression, since two
+would overlap in at least four positions, lie on the same grid,
+and give at least seven consecutive terms.  For any such core
+the pairs extending it are disjoint, since an intersection of size
+seven would itself be a progression.  Keep one representative
+per repeated six-term core and every other member of this
+collection.  Intersections of the representatives have size
+at most five, so the preceding variant applies, trying partial
+intersections of sizes four and five.
+
+If two repeated cores meet in $1\le j\le4$ points, use the
+two-witness bound with sizes six and six for members meeting
+both.  Add $8(C_t(1)-6)$, since a member missing one core
+hits two disjoint extension pairs after excluding the six core
+positions.  For $h>8$ both cores contain $c$ as the
+intersections of their defining members.
+
+In the absence of such a pair, distinct repeated cores meet in
+five points or are disjoint.  As for the one-label argument they
+form classes of at most two adjacent translates, with disjoint
+unions across classes.  There are at most $b=\lfloor n/6\rfloor$
+classes, reduced to $b=1$ for $h>8$ since each repeated core
+then contains $c$.
+
+A core with at least nine extensions meets every eight-member,
+by disjointness of the extension pairs.  At most three classes
+have such a core.  Indeed, choosing one in each such class, an
+extension pair on a chosen core must hit all the others.
+Each core has at most $D=\lfloor(n-6)/2\rfloor$
+extensions.  Thus for $n\ge22$ the omitted members number at
+most
+\[
+      2\min(3,b)(D-1)+14(b-3)_+ .
+\]
+Add this to the representative bound to count eight-members
+of fringe at least two.  In this separate test all one-label
+members are paid directly.
+
+\paragraph{Disjoint pairs on adjacent six-term cores.}
+The extension pairs within each class are disjoint, even across
+the two adjacent translates.  Neither end term specific to one
+translate can label the other, as that would produce a seven-term
+progression.  A common label would extend the five common terms
+to an intersection of length six or seven.  Its step is forced,
+since different steps permit at most four common positions.
+Neither of the immediate end extensions belongs to the intersection,
+a contradiction.  Consequently the whole class has at most
+$D=\lfloor(n-6)/2\rfloor$ members.  If it has at least nine, every
+eight-member hits its core union, of size at most seven.
+Each other class has disjoint core union from this one, and its
+disjoint extension pairs must all hit these seven or fewer positions.
+If all classes have size at most eight, each contributes at
+most seven omissions.  Otherwise the large class contributes at
+most $D-1$ omissions, and each other class at most six.
+Thus with at most $b$ classes the omitted count satisfies
+\[
+                   D_*\le\max\{7b,D-1+6(b-1)\}.
+\]
+In the test for two repeated six-term cores meeting in one through
+four terms one may use $4C_t(2)-52$ in place of $8(C_t(1)-6)$.
+For each missed core take first hits on two disjoint extension
+pairs after excluding the core, costing $2C_t(2)-2(12+1)$.
+If a central ordinary interval misses that core, choose its hits
+in the two pairs first.  Here two partners and six earlier
+exclusions still admit the central saving.
+
+\paragraph{Two further representative bounds for eight-members.}
+Suppose $k=h=8$ and $66\le n\le149$.  In the rank estimates
+$v$ counts the original positions still available after deletion.
+Equal incidence columns can simply be left in place.  Indeed
+$2AA^\top-3{\bf J}=A(2I-3{\bf J}/64)A^\top$ for eight-members,
+with the all-ones matrices of the respective dimensions.
+For $m>0$ remaining representatives with intersections of size
+one or two the trace inequality above gives
+$169m^2\le vm(168+m)$.  Thus $m\le G(v,8)$ since $v\le149<169$.
+No independence of the columns is needed.
+
+First consider all crooked eight-members, as in
+\texttt{cedar.dual}.  Use the partial-witness
+test for intersections of sizes three through six, allowing every
+choice of representatives.  For repeated seven-term cores it suffices
+here to test intersections of sizes one and two, allowing
+$2C_t(1)$ for members missing a core.  In the complementary
+case the total number of crooked eight-members is at most
+\[
+ n+\max_{0\le s\le\lfloor n/3\rfloor}
+       \{8s+G(n-3s,8)\}.
+\]
+Only the allowance $n$ for omissions needs proof.  In counting
+extensions here consider only crooked eight-members with one
+label.  If two distinct repeated cores $P,Q$ meet, they share at least
+three terms.  Any two extensions, one from each, meet in at
+most six terms by uniqueness of the seven-term core.  Their
+intersection is a support block.  Every extension on either
+core hits this block and hence contains it, so it is exactly
+$P\cap Q$.  In particular no label is shared or lies on the
+opposite core.
+
+Join two repeated cores when they share a label $x$.
+They are disjoint, and all other labels on either lie
+on the opposite core by intersection with its extension by $x$.
+Thus the pair shares only one label.  A label used on three
+cores would force another label of the first to lie on both
+of the disjoint others.  If $P$ shares $x$ with $Q$ and $y$
+with $R$, then $x\in R$ and $x$ labels $Q$, so $Q,R$ are disjoint.
+Every further label on $P$ would lie in $Q\cap R$.  Thus the
+graph has maximum degree two.  The number of label occurrences
+on repeated cores exceeds the number of distinct labels there
+by the number of edges, at most the number of vertices.
+Keeping one extension per vertex leaves at most $n$ omissions.
+
+Next count only eight-members of fringe at least two, as in
+\texttt{maple.mass} and \texttt{ashfall.repcount}.
+Retain one representative for each repeated six-term core
+and every other member in this count.  Use the partial-witness
+test at sizes four and five for any choice of representatives.
+For repeated six-term cores test intersections of sizes
+\emph{zero through three}, allowing $8C_t(1)$ for members
+missing a core.  For disjoint cores the cost for hitting both
+is at most $6C_t(6)-6\binom62$ by first hits.
+In the complementary case every two distinct repeated cores
+share four or five terms.  Different steps would allow at most
+three common positions, so these are translates on the same
+grid by one or two steps.  Extensions from different cores
+meet in a progression of length at most six containing the
+four or five common consecutive terms.  Its step must be the
+same, since subdividing even three gaps requires at least
+seven terms.  Neither immediate end extension is possible,
+as it would produce a seven-term progression in one member.
+Thus this intersection is exactly the common segment.
+All extension pairs on repeated cores are disjoint and
+avoid the union of those cores.  Hence there are at most
+$D=\lfloor(n-6)/2\rfloor$ omissions in total.
+
+In the last test one can sharpen $L(v)$ for $v=n-4s\ge8$.
+Put $a=\min(8,d)$.  In the absence of frequent pairs replace
+$64a$ by
+\[
+              \max\{\min(G(v,8),64a),49a-4\}.
+\]
+Indeed if no two remaining members meet in three points
+apply the rank bound directly.  Otherwise fix two meeting
+in three.  Cover by at most $3\cdot8$ pairs using the three common
+hits and their minimum avoiders and by $5^2$ pairs across
+the disjoint differences.  Each defining member occurs at
+least three times in this count, since it meets an avoider
+of each common hit.  Keep pair multiplicities in making the
+count and deduct at least four.  For $d>8$ retain the other
+two terms of the maximum in $L(v)$, and for $s>0$ one can
+still take the minimum with $16d$.  Use zero for $v<8$.
+Writing $L_s$ for this revised remaining count, the resulting
+bound for eight-members of fringe at least two is
+\[
+             D+\max_{0\le s\le\lfloor n/4\rfloor}(8s+L_s).
+\]
+
+For $k=h=8$ at threshold $t=2$ there is a further option in
+the two-label partial-witness case with two differences of
+equal size $r=3,4$.
+Choose as the first list the one containing the least of the
+$2r$ positions.  That particular anchor has all its partners
+to its right, irrespective of its index in the order of first
+hits.  In the located minimum-eight cost replace the excess
+over the base price at that anchor by the one-sided maximum
+if smaller.  Deduct the smaller of the improvements for $r$
+and $r-1$ partners so that the saving remains valid when one
+central partner is priced separately.
+
+\paragraph{Charges when only the larger fringes are counted.}
+For $q=32,42$ let $b_i,d_i$ be the positive parts of $q$
+minus the two respective entries of the nominal rate table,
+at one label and at two or more labels.  Use $U_1,T_2$ for
+the measured crooked members of minimum size $L\ge7$, with
+$R=\min(T_2,C_2(h))$.  The total shortage before the aggregate
+exceptions is at most
+\[
+ \tfrac12\left(d_L T_2+
+       \max_{i\ge L}(2b_i-d_i)U_1\right).
+\]
+When $h>L$ one can replace $d_LT_2$ by
+$d_hT_2+(d_L-d_h)R$, since all members below $h$ contain $c$.
+If $m$ bounds the size-$L$ members with at least two labels,
+set $e=d_{L+1}$.  Another bound is
+\[
+ eT_2/2+(d_L-e)m+
+ \max\{b_L-e/2,\max_{i>L}(b_i-d_i/2)\}U_1.
+\]
+When $h>L+1$ use $R$ in place of $T_2$ in this last expression,
+since $d_i=0$ for $i\ge h$.  The formulas follow term by
+term, a member paying one or two clipped units according to
+its column.  Only sizes through nine need be tested.
+
+For the last two alternatives of Lemma~\ref{lg:witness} the
+following credit also applies when $L=k+1$, $k=7,8$.  Let $r$
+bound all $k$-members and
+\[
+   r_0=\sum_{s\ge2}\min\{2,(2+\lfloor(n-1)/s\rfloor-k)_+\}
+\]
+bound the nonordinary regular ones.  Keep ordinary members
+in their ordinary count.  Set $p=(r-r_0)_+$.  In the preceding
+price calculation replace $qr$ by $qr-11p$, and subtract $p$
+from $T_2$ and from $R$ when used, provided the initial
+clipped bounds also include the crooked $k$-members.  For $R$
+this is required only when $h>L$, and all $k$-members then
+contain $c$.
+
+Indeed each reserved crooked member consumes at least one
+clipped unit and contributes at least eleven private triples.
+For the latter assertion take a crooked consecutive window of
+seven terms, which retains all its unspanned triples, and use
+the seven-term bound proved in Section~\ref{lg:dense8}.
+If only $u<p$ reserved members are crooked, at most $u+r_0$
+places in the reserve are needed, leaving at least $p-u$ unused.
+The combined coefficients of $T_2$ and $R$ in any one bound
+sum to at most $d_L/2$.  Thus each of the remaining credits
+is covered by one unused place since $q\ge11+d_L/2$.
+
+\paragraph{A central pair in the preceding witness bounds.}
+At $K=k$ the ordered size-sensitive prices below for $t=2$
+have consecutive differences at least $n-1-q-(k-4)$ from
+$q-1$ to $q$ partners, by monotonicity of the excess above
+the base costs.  Assume the central interval and pair bound
+of \eqref{lg:low-bonus} are available.  Separating one central pair in a list
+of $q$ partners with $s$ earlier exclusions saves at least
+$n-1-q-s-(k-4)$ before paying for that pair.  We may arrange
+$q+s\le h$.  For a partial intersection take a central hit
+on the part shared with the third member first, or immediately
+after $c$ when required.  The first list has $q\le h$.  When $h>k$,
+the list after $c$ has $q\le k-1$.  If only the remaining
+part of the intersection meets the central member, take
+such a hit first after the $b$ shared points, with $q\le k-b$.  Its partner
+on the third member is central.  If the entire intersection
+misses the central member, take a central hit first in either
+difference and a central partner from the other.  For repeated
+cores meeting the central member the same argument uses just
+the common part and the differences.  If the central member
+misses a core, it supplies both hits for a missing-core pair
+class, where $q=1$ and $s\le k-1$, or $q=2$ and $s=6$
+for the refined six-term calculation.  Thus when the saving
+in \eqref{lg:low-bonus} is positive it may be increased by
+three in these estimates, still applying it only once to each
+complete witness bound.
+
+\paragraph{The two alternatives starting at size $k+1$.}
+The partial witness formula \eqref{lg:part150}, its split
+at $2k+1$ members for $h=k$ and the unused-length test of
+Section~\ref{lg:rank150} apply also on the smaller boards
+here, with $k=7$ on $42\le n\le149$ or $k=8$ on
+$66\le n\le149$, and $h\le10$.  The bounds on list lengths and prior
+exclusions follow from the ordered-price calculation below.  In the last two
+alternatives of Lemma~\ref{lg:witness} use $j=1,k-1$,
+respectively.  With $j=k-1$ and $h>k$ there is always a
+partial witness, by avoiding a common point other than $c$.
+In the large-count case at $h=k$ the cost for missing either
+of the two disjoint intersections of size $j$ may be reduced
+from $C_t(1)$ to $C_t(1)-j$ for each.  The two compulsory
+extension labels are outside the $j$ excluded positions.
+Paying twice for a member missing both is harmless.
+These bounds on the measured members may use the ordered
+prices at minimum size $k+1$ throughout for $t=2$.
+
+For a two-witness estimate using two $k$-members arrange
+the relevant central list to have at most $h$ partners and
+earlier exclusions combined.  In fact a common central point
+can be taken first, or immediately after $c$ with at most
+$k-1$ partners if $h>k$ and $c$ is not central.  Otherwise
+both differences meet the central interval, and one can take
+such a hit first in its difference.  Thus with pair price $D'$
+and minimum size $k+1$ the saving at threshold two can be
+$(n-1-h-(k-3)-D')_+$.  In particular a positive saving
+$n-h-k-D'$ may be increased by two.
+
+In the second alternative at $k=7$ the upper bound $r_0$
+for the regular nonordinary seven-members may also be
+decreased to the clique number of the following graph if
+smaller.  List all progressions of length seven and step at
+least two in $[n]$, joining two when they meet in exactly
+one point.  The members under consideration form a clique
+by hypothesis.  For the maximum, branch on taking a vertex
+and restricting to its remaining neighbours, or deleting
+it.  A proper colouring of the remaining vertices bounds
+the number of further choices, so a branch that could at
+best tie the current record may be dropped.
+
+At $L=8$ one may use the uniform rates $21$ for one label
+and $32$ for two or more labels at every size from eight
+upwards, decreasing the exceptional deficits before colouring
+as in \eqref{lg:shapeaggregate}.  At price $q=32,42$ this
+uses at most
+\[
+ \frac{(q-32)(T_2-p)+(q-10)U_1}{2}+qr-11p
+\]
+besides the exceptions, with $p=(r-r_0)_+$ as above.
+Indeed the single clipped unit and the one-label term together
+pay $q-21$, while two clipped units pay $q-32$.
+Here $U_1$ bounds the one-label members from size eight,
+and $T_2$ must include the crooked seven-members before
+deducting $p$.  In the small-count case of the $2k+1$ split
+one may instead use
+$q=32$, $r=2k+1$ and $p=0$.
+
+\paragraph{Ordered prices with a minimum size.}
+In addition to \eqref{lg:fee}, when all charged members have
+size at least $K$, we use Lemma~\ref{lem:pairs-clipped} for
+$t=1,2$.  Here are the modifications used for exact placements.
+Write $x<y=x+g$ in zero-based coordinates.  For an order $a$
+put $d=g/a$ and replace the upper bound on the total truncated
+exterior reach by
+\[
+        \min(t,\lfloor x/d\rfloor)
+             +\min(t,\lfloor(n-1-y)/d\rfloor).
+\]
+In the eligibility test for a pure order $u$, the grid of
+step $d'=g/u$ must have
+$1+\lfloor x/d'\rfloor+\lfloor(n-1-x)/d'\rfloor\ge K-t+1$.
+The tests for a left partner use the reflected anchor.
+These changes only bound available positions.
+
+There is also an additional deduction from the unlocated
+bound \eqref{lg:fee}.  Write $w_*$ for the maximum size of a
+set of pairwise incomparable elements of $D\setminus\{1\}$
+under divisibility.  All assignments to the same exterior
+point use incomparable trace orders.  Indeed if the two
+orders were $u\mid v$, the common progression through the
+anchors would contain the entire section of order $u$ and
+the assigned point.  This would force the missing extension
+at order $u$.  The same argument precludes equal orders.
+For any collection $\mathcal A$ of the extending orders
+with $\nu_j>0$ closed downwards within this list, put
+$S=\sum_{j\in\mathcal A}\nu_j z_j$.  At most $S$ assignments
+occur in these groups, and $v$ assignments use at least
+$\lceil v/w_*\rceil$ distinct positions.  None of the positions
+can be a compulsory position of reduced denominator $j$ for
+an unselected group, since its denominator divides a selected
+order.  The net cost of the selected groups is thus at most
+$S-\lceil S/w_*\rceil$ by monotonicity.  Take the smaller
+of this bound and the ordinary bound on the same groups,
+skipping this deduction if $w_*=0$.
+
+For an ordered partner list it is also possible to calculate
+the largest total excess exactly subject to step disjointness.
+At a single anchor and direction make one item per gap and
+ideal, marked with the set $\{g/i:i\in D\}$.  Give it the positive
+excess over the base cost $m_0-K+t$ of
+Lemma~\ref{lem:pairs-clipped}, where here $m_0$ denotes available
+positions.  Use the following recursion, with $r$ available
+partner slots and $S$ the set of steps used so far.
+\begin{verbatim}
+on item (price, marks):
+    take the value obtained by skipping this item
+    if r > 0 and S has no mark of this item:
+        also try price plus the value on later items
+              with r-1 slots and S union marks
+    return the larger applicable value
+on an empty list return zero
+\end{verbatim}
+A dominated item can be dropped if some other item with a
+subset of its marks has at least the same value.  Retain one
+in a tie.  Split the slots in all ways between the two directions,
+taking the maximum.  This gives a nondecreasing excess as a
+function of the slot count.  Adding the base costs is valid
+provided that even the last padded class has at least $K$
+available positions.  For $42\le n\le119$ the ordered lists here have
+at most ten earlier exclusions and at most ten partners. Even the
+last partner therefore leaves at least
+$n-1-10-9=n-20\ge1+\lfloor n/2\rfloor$ available positions.
+This suffices both for the lists with $K\le9$ and for the
+refinements using $K=h$ by Proposition~\ref{prop:pairs-pre}.
+In the window calculations at $60\le n\le149$ the same list
+limits suffice even for $K=10$.
+
+\paragraph{Compatibility of prices in estimates at different thresholds.}
+Here is the finite comparison for $k=7,8$, $k<h\le10$, on
+individual boards through $119$.  In \eqref{lg:mix} or its
+version sharing the one-label allowance the class missing $c$
+is charged at threshold $s=2,3$.  We check explicitly the
+convention of forming its charge by subtracting the initial
+list at $c$ from a full witness estimate, even when the price
+being subtracted is larger than the one used in that estimate.
+Only the combined count will use this comparison.
+
+Locally put $B(r)=r(n-2)-\binom r2$.  Write $D_s(r)$ for
+\eqref{lg:Ct} with the doubly listed fees, allowing the
+following multiplier trials when $r\le\lfloor 2n/25\rfloor$.
+Use scale $120$, start all step multipliers at zero and
+take the least bound at rounds $i=0,\ldots,12$.  For the
+update keep the best strictly positive adjusted fee per gap,
+preferring an ideal containing the least divisor where tied
+ideals differ.  Attach its list of steps $g/u$ in order of
+increasing $u>1$, with $g$ last.  Duplicate these entries
+and sort decreasingly by adjusted fee and then by the list
+in lexicographic order.  If step $d$ occurs $m_d$ times in
+the first $\lfloor4\sqrt n/5\rfloor$ entries (or all if fewer),
+add $\lfloor100(s-1)(m_d-2)/(8+3i)\rfloor$ to its multiplier
+and truncate below at zero.
+
+Let $A_s(r)$ be $B(r)$ plus the maximum excess under
+disjointness of steps on each side, using \eqref{lg:fee}
+and maximizing the deduction over all downward-closed
+collections of groups as above.  Each disjoint choice is
+bounded by both the doubly listed fees and every multiplier
+trial even before this deduction, so $D_s(r)\ge A_s(r)$.
+Take $A_1(r)=B(r)$.  Let $H_s(K,r)$ be the second entry
+of $F_s(K,r)$ in Section~\ref{lg:low-window}, namely
+\[
+        H_s(K,r)=r(n-K+s)-\binom r2+\mathcal E_s(K,r).
+\]
+Use the three bounds there with the same downward-closed
+deduction in the first bound.  The differences
+$D_s(r)-B(r)$, $A_s(r)-B(r)$ and $H_s(K,r)-B(r)$
+are the entries at index $r$ of
+\texttt{toll.tolls}, \texttt{evergreen.ten} and
+\texttt{trellis.direct}, respectively, at $s=2,3$.
+Use the same fee recursion for formal lists of up to fourteen
+slots in the doubling comparison below.
+For the minimum-size calculation, including its extension
+to $s=3$, the occupancy deduction for a group $a$ is
+\[
+ \min_{i+j=r_a,\ 0\le i,j\le s}\bigl(F_a(i)+F_a(j)\bigr)
+\]
+in the notation of \eqref{lg:fee}.  Indeed the first $i$
+occupied positions on one side give $F_a(i)$ positions of
+exact denominator $a$, and adding a reach position cannot
+decrease the net allowance in a nonempty group.  At $s=1$
+this deducts $r_a$ for every $a$, since a positive reach on
+either side consists of a single step.  The private
+removal, volume bound, order tests and chain reservation of
+Lemma~\ref{lem:pairs-clipped} use only $1\le b_X\le s$ and
+the two bounds on the remaining rows there.  Drop occupancy
+deductions for the chain estimate as in
+Section~\ref{lg:low-window}.  We retain the order of partners
+by distance on each side, after any separate central payment.
+
+Put $v(r)=(A_s(r)-H_s(h,r))_+$, as all members missing $c$
+have size at least $h$.  At $s=2$ put $g_0=g_1=0$.  At
+$s=3$ the class containing $c$ is always charged at a
+threshold $t=1$ or $2$.  With $L=k$ in the first alternative
+and $L=k+1$ otherwise, set
+\[
+ g_d=3\min_{t=1,2}
+ \left\lfloor\frac{(A_t(h-d)-H_t(L,h-d))_+}{t}\right\rfloor
+ \qquad(d=0,1).
+\]
+These are savings in units of the second charge, allowing
+the first term to be rounded down before addition.  The
+minimum-size estimate bounds even the charge using
+$f_{cy}$ for the first hit $y$, so the one-label correction
+through $c$ can be retained.
+
+For an ordered list $Q=(q_1,\ldots,q_l)$ of later list lengths
+and the individual credit $\gamma$, compare
+\[
+ \begin{split}
+ o&=\sum_{i=1}^l (A_s(q_i)-i q_i)-s\gamma,\\
+ o'&=o-\sum_i v(q_i)-
+ \min\left(g_0,\ g_1+k-1,
+    g_0+k-1-\max_i(v(q_i)-v(q_i-1))_+\right).
+ \end{split}
+\]
+The three entries allow no central payment, a separate
+payment through $c$, or a separate one on a later list.
+For the last two, if the deduction \eqref{lg:low-bonus} is
+positive, at least $k-1$ further units are saved relative
+to the original prices, before shortening.  Indeed we can
+keep the sum of partners and prior exclusions at most $h$.
+If $c$ is central, use its entire initial list of length $h$.
+Otherwise choose a central hit first after $c$ in the common
+part, or first in its difference when the common part misses
+the central interval.  For the single witness take a central
+hit first after $c$ if needed.  Thus for a later central
+hit $q_i+i\le k\le h$.  Let $C$ be the central pair price,
+$\rho=n-h-k-C>0$, and $r=q_i$.  Pay $C$ first and use the
+improved price on $r-1$ partners.  The extra exclusion of
+the separately paid partner can be ignored.  Relative to
+$A_s(r)-ir$ the saving is at least
+\[
+ A_s(r)-A_s(r-1)-i-C+v(r-1)
+ \ \ge\ \rho+k-1+v(r-1),
+\]
+since the excess over $B(r)$ is nondecreasing.
+This explains the possible loss $v(r)-v(r-1)$ in $o'$.
+At the initial list use $r=h$, $i=0$ and the increment of
+$A_t$, giving $\rho+k-1$ before the shortened-list saving
+$g_1$.  This deduction is made only in the combined estimate
+before division, so its contribution in units of the second
+charge is multiplied by $s/t\ge1$.
+
+For one witness take $k-1$ copies of $k-1$ with zero credit.
+A minimum avoider of the second distinguished point has size
+$k$ and contains $c$.  Every member missing $c$ contains at
+least one of its other $k-1$ terms.  At each such first hit a
+minimum avoider has size at most $k$ and contains the excluded
+$c$.
+For two witnesses with parameters $(u,w,j)$ take $j-1$ copies
+of $k-1$, followed by $u-j$ copies of $w-j$, and allow the
+reverse choice of the two differences.  Indeed the first
+difference starts after $j$ exclusions, giving total deduction
+$(w-j)(j(u-j)+\binom{u-j}2)$ on these lists.
+For the first alternative let $P_0$ be the short reserve $P$
+of Section~\ref{lg:rank150} at $n_-=n_+=n$.  Use the four lines
+of the first table in Section~\ref{lg:structured} in their
+displayed order, with credits
+\[
+  0,\quad P_0-1,\quad
+  \left(P_0-(n-2)-\max_{1\le g<n}
+    \sum_{\substack{d\mid g\\ d>1}}(k-1-g/d)_+\right)_+,
+  \quad P_0 .
+\]
+For the second or third alternative use $(k,k,1)$ or
+$(k,k,k-1)$ respectively, with zero credit.
+If $u=w$ we can decrease $o'$ further.  Put
+\[
+ b(r)=\left(\min(A_s(r),H_s(h,r))-B(r)-
+       \left\lfloor\frac{H_s(h,2r)-B(2r)}2\right\rfloor\right)_+ .
+\]
+Subtract $\min(b(u-j),b(u-j-1))$.  To see this, write $P(r)$
+for the maximum total positive excess over the minimum-size
+base on one side, with at most $r$ disjoint-step items.  The
+item list here is independent of the location and direction
+of the anchor.  Thus \texttt{trellis.direct} uses
+\[
+ H_s(h,l)-B(l)
+   =\max_{0\le i\le l}\{P(i)+P(l-i)\}-(h-2-s)l.
+\]
+The split $r,r$ at $l=2r$ gives
+\[
+ \left\lfloor\frac{H_s(h,2r)-B(2r)}2\right\rfloor
+           \ge P(r)-(h-2-s)r .
+\]
+Only the item selection is duplicated.  There is no need
+for two reflected sets of positions to fit simultaneously.
+The same identity for $A_s$ uses the excess above $B$ and
+has zero linear correction.
+
+Enlarge the two differences disjointly to their stated
+sizes using fresh board positions if needed.  Both required
+hits persist.  Choose the difference containing the least
+point of their union for the anchors.  When $u=w$ the two
+orientations have identical ordinary prices.  At that least
+point all partners are to the right, whatever the order of
+the anchors, so we may still take a central anchor first
+in this difference if required.  In the remaining list order
+the partners by distance, omitting a separately paid central
+partner if present.  An earlier exclusion costs one unit per
+partner under either bound.  Thus the improvement at this
+anchor is at least $b(u-j)$ or $b(u-j-1)$ according as its
+list is intact or shortened.  At zero partners both the
+price and improvement are zero.
+
+For each column $o,o'$ separately take the cheaper orientation,
+then the maximum over witness triples, then the minimum with
+the single-witness value, giving $O,O'$.  The finite comparison is
+\[
+                 O-O'\ge D_s(h)-A_s(h).
+\]
+The first column is a lower bound for the recorded later-list
+price before accounting for any excess initial subtraction.  In
+particular allowing $k$ partners at later common hits, or
+using $D_s$ instead of $A_s$ on some lists, only increases it.
+Indeed an extra partner after $i$ exclusions costs at least
+$n-1-k-i>0$ on increasing from $k-1$ to $k$ partners.
+In detail the full single-witness charge is at least $A_s(h)$
+plus the single-witness entry.  The full two-witness charge
+is at least $A_s(h)$ plus the maximum used in that column,
+including both orientations through their minimum.  In
+\texttt{Twin.cost} and \texttt{Joint.cost} the maximum over
+both $j=1,k-1$ also covers either of them.  The additional
+minimum in \texttt{Slender.cost} uses $j=k-1$ only in the
+third alternative.  Thus every full estimate being used is at
+least $A_s(h)+O$.  The direct
+single-witness charge without the initial list is at least
+$O$.  After subtracting $D_s(h)$ where appropriate all these
+charges are at least $O'$.  This latter value is available
+with the stated savings at the initial list included, also
+when preserving the central deduction once.
+
+To reproduce the finite comparison let $\lambda=1,2,3$ index
+the alternatives of Lemma~\ref{lg:witness}.  Take $k<h\le10$,
+restricting to $h\le8$ for $n<60$.  Use $51\le n\le119$ at
+$k=7$ and $66\le n\le119$ at $k=8$.  In \texttt{coreplan.txt}
+omit precisely the cells in this range assigned to
+\texttt{check80/willowrun.py} with $h>8$.  In those cells
+\texttt{timber.cut} changes prices only up to eight partners,
+so the initial price remains $D_s(h)$ and the subtraction
+uses the same price.
+
+Equivalently take all indicated cells below $80$ and, from
+$80$ through $119$, all with $h=8$.  At these latter board
+sizes the additional choices with $h>8$ are $10h+\lambda=91$
+for $k=8$ on every board, and the following for $k=7$.
+\[
+\begin{array}{c|l}
+ n&10h+\lambda\\ \hline
+ 80,82,83&91,101\\
+ 81&91,93,101\\
+ 85,86&91,92,101\\
+ 87,91&91
+\end{array}
+\]
+This gives $27+54+210+120+40+17=468$ choices of
+$(n,k,h,\lambda)$.  In \texttt{check\_extreme.py} both
+thresholds $s=2,3$ give $D_s(h)>A_s(h)$ for every choice.
+Among the $936$ comparisons the smallest value of
+$O-O'-(D_s(h)-A_s(h))$ is $4$, at
+$(n,k,h,\lambda,s)=(97,7,8,3,3)$, where $O-O'=50$
+and $D_s(h)-A_s(h)=46$.
+
+\input{seven}
+
+\input{bay}
+
+\input{interior}
+

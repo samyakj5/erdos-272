@@ -1,0 +1,216 @@
+\newcommand{\DoNotLoadEpstopdf}{}
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[expansion=false]{microtype}
+\usepackage{booktabs,enumitem}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdftitle={Families with arithmetic progression intersections},
+  pdfsubject={Erdős problem 272. Version 3.7.2.},pdfauthor={Samyak Jain},
+  bookmarksnumbered=true,bookmarksdepth=2}
+\setlist{topsep=4pt,itemsep=2pt,leftmargin=*}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathcal F}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\pp}[1]{\bigl(#1\bigr)_{+}}
+\newcommand{\reviewnote}[1]{\par\smallskip\noindent #1\par\smallskip}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\allowdisplaybreaks[1]
+
+\title{Families with arithmetic progression intersections}
+\author{Samyak Jain\\[2pt]
+  \small University of Illinois Urbana-Champaign}
+\date{\small Version 3.7.2 \quad December 2026\\[2pt]
+  \small Preprint for review}
+\begin{document}
+\maketitle
+\begin{abstract}
+We determine the largest size of a family of subsets of
+$\{1,\ldots,n\}$ in which the intersection of any two distinct
+members is a nonempty arithmetic progression. For every positive
+integer $n$ the maximum is $\binom n2+\lceil n/4\rceil$.
+Thus Szab\'o's construction is optimal, as conjectured by Yang.
+The proof is computer-assisted. We classify families by the two
+largest minimum sizes of members avoiding a point and count triples
+that can occur in only one member. These bounds reduce the range
+$22\le n\le299$ to finite comparisons. We use a clique certificate
+at $n=21$ and Lean proofs for $1\le n\le20$ and $n\ge300$.
+\end{abstract}
+
+\section{Introduction}\label{sec:introduction}
+For a positive integer $n$ write $[n]=\{1,\ldots,n\}$.  A progression is a set
+$\{a+jd:j\in\mathbb Z,\ 0\le j<r\}$ with $a$ an integer and $d,r$ positive integers.
+Thus a singleton and a pair are progressions.  A family $\F\subseteq 2^{[n]}$
+is \emph{admissible} if $X\cap Y$ is a nonempty progression whenever
+$X,Y\in\F$ and $X\ne Y$.  There is no condition on $X\cap X$.
+Let $t(n)$ denote the largest size of such a family.  Determining
+$t(n)$ is Erd\H os problem~272~\cite{ep}. Yang's conjecture
+\cite[Conjecture 1.3]{yang} asks whether
+\begin{equation}\label{eq:target}
+  t(n)=B(n),\qquad
+  B(n):=\binom n2+\left\lceil\frac n4\right\rceil
+       =\binom n2+1+\left\lfloor\frac{n-1}4\right\rfloor
+       \qquad(n\ge 1).
+\end{equation}
+The construction attaining $B(n)$ has a common point.
+Small extremizers need not have a common point. For $n=3$ the
+three pairs and $[3]$ form an admissible family of size $4=B(3)$
+with empty total intersection.
+
+Simonovits and S\'os~\cite{ss} gave a quadratic upper bound.
+Szab\'o~\cite{sz} found the construction giving $B(n)$ and determined
+the leading term of $t(n)$.  Yang~\cite{yang} proved the matching
+upper bound when all members contain one point, and computed the
+unrestricted values for $3\le n\le12$. Further small values through
+$n=15$ have been reported in~\cite{bie,alp}.  Wu~\cite{wu} and
+Li~\cite{li} report large-order results. Other recent work includes
+restrictions on intersection lengths~\cite{alp2} and families admitting
+a two-point transversal~\cite{davis}.
+
+\begin{theorem}\label{thm:ranges}
+For every positive integer $n$,
+\[
+                 t(n)=\binom n2+\left\lceil\frac n4\right\rceil.
+\]
+\end{theorem}
+\begin{proof}
+The construction in Section~\ref{sec:star} gives the lower bound for
+every $n$. Proposition~\ref{prop:outer} gives equality for $n\le20$
+and $n\ge300$. For $n=21$, Proposition~\ref{prop:twentyone} gives
+$t(21)=216=\binom{21}2+6$. For $22\le n\le299$,
+Proposition~\ref{prop:middle-finish} gives the matching upper bound.
+\end{proof}
+
+\paragraph{Reduction on the middle range.}
+For $22\le n\le299$ suppose throughout that $\F$ is admissible
+and $|\F|\ge B(n)+1$.
+Every member is nonempty, and there is no singleton since it would
+give a common point.  For each $x\in[n]$ choose a member of minimum
+size $m(x)$ missing $x$.  These choices exist by the common-point
+bound. Pick distinct $c,d$ with the two largest values and write
+$h=m(c)\ge k=m(d)$.  Thus each member of size less than $h$ contains
+$c$, and each member of size less than $k$ contains \emph{both} $c,d$.
+The preliminary estimate in Proposition~\ref{prop:pairs-pre} leaves
+\[
+  3\le k\le h\le 1+\lfloor n/2\rfloor.
+\]
+Corollary~\ref{cor:pairs-finished} treats $k=3$.
+
+\paragraph{Method of proof.}
+Two observations in Section~\ref{lg:large} explain the counts.
+The interval hulls intersect pairwise, so the greatest left endpoint
+is a pivot common to all the hulls. If a member contains three points
+but omits a term of their least containing progression, no other
+member contains those three points. Otherwise the intersection
+would contain the whole progression. Counting such triples
+limits the number of members that are not progressions.
+
+For $k\ge4$, start with the partition in
+Section~\ref{sec:coverage-map}. Lemma~\ref{lg:witness} separates
+the possibilities for smaller members and intersections of
+$k$-members. Propositions~\ref{lg:high} and~\ref{lg:seven}
+address large minima. For the remaining triples $(n,k,h)$ use
+Section~\ref{four:account} at $k=4$. At $k=5,6$ follow
+Section~\ref{sec:middle} through $n=59$, in particular
+Sections~\ref{mid:ledger5} and~\ref{mid:ledger6}.
+For the same two values of $k$ and $h\le10$ use
+Proposition~\ref{lg:low80-result} on $80\le n\le149$.
+On $60\le n\le79$ use Proposition~\ref{lg:low60-result} for alternatives two and three,
+and Section~\ref{lg:first-ledger} for alternative one, including
+the separate comparison in Proposition~\ref{lg:ten-six}.
+
+To check a finite comparison, identify the required alternatives
+and placements, then verify the inequalities on the entire range
+assigned to each. For example, in the geometric calculations
+\eqref{lg:geometry} expresses the interval count by a deficit.
+On each box one must justify the bounds in \eqref{lg:box} or the
+corresponding comparison \eqref{lg:strict}. If a box is subdivided,
+every possibility still allowed must lie in a child box.
+Section~\ref{sec:index} compares the partition with the numerical
+index. Section~\ref{sec:coverage-status} records the comparisons
+and proves Proposition~\ref{prop:middle-finish}.
+\par\medskip
+\noindent\textit{Convention.} All finite counts use exact integers or
+one-sided rational bounds. In algorithm descriptions a translation to
+$0,\ldots,n-1$ applies to every point, including the pivot and the witnesses.
+
+\medskip
+\setcounter{tocdepth}{1}
+\tableofcontents
+\clearpage
+\input{star}
+\input{outer}
+\input{twentyone}
+\input{pairs}
+\input{large}
+\input{four}
+\input{middle}
+\input{coverage}
+\clearpage
+\appendix
+\input{low80}
+\input{low60}
+\input{short-proof}
+\input{spike}
+\input{field6}
+\input{field6plus}
+\input{third61}
+\input{overlap61}
+\input{track61}
+\input{nearest61}
+\input{strata61}
+\input{tide61}
+\input{first61}
+\input{delta61}
+\input{root61}
+\input{scalar61}
+\input{northproof}
+\input{ten}
+\input{first-ledger}
+\clearpage
+\section{A diagnostic in the common-pair computation}\label{app:spark}
+\input{diagnostic}
+\bigskip
+
+\phantomsection
+\addcontentsline{toc}{section}{Acknowledgments and references}
+\paragraph{Acknowledgments.}
+GPT-6.3 Astra agents developed most of the mathematical arguments,
+wrote and tested verification programs, and conducted internal audits.
+The author also used these and other AI tools to formalize parts of
+the proof in Lean and prepare the manuscript.
+The finite calculations for $21\le n\le299$ are part of the
+computer-assisted proof and are separate from the formal results
+in Section~\ref{sec:outer}.
+
+\begin{thebibliography}{99}
+\bibitem{ep} T. F. Bloom, \href{https://www.erdosproblems.com/272}{Erd\H os problem 272}, problem record and discussion.
+\bibitem{ss} M. Simonovits and V. T. S\'os, Intersection properties of subsets of integers, \emph{European Journal of Combinatorics} \textbf{2} (1981), 363--372.
+\bibitem{sz} T. Szab\'o, Intersection properties of subsets of integers, \emph{European Journal of Combinatorics} \textbf{20} (1999), 429--444. See especially \S\S5--6.
+\bibitem{yang} Z. Yang, \emph{Exact values and exact upper bounds for families of integers with arithmetic progression intersections (Erd\H os Problem \#272)}, \href{https://arxiv.org/html/2607.23004v1}{arXiv:2607.23004v1} (2026). The star bound, private pairs and grid-primitive counting are from this source.
+\bibitem{bie} J. Bie, A signed-incidence approach to Erd\H os Problem \#272,
+\href{https://doi.org/10.5281/zenodo.24877040}{Zenodo 24877040} (2026).
+\bibitem{alp} A. Albayrak, The values $t(13)=82$, $t(14)=95$ and $t(15)=109$
+in Erd\H os Problem 272, \href{https://doi.org/10.5281/zenodo.24894954}{Zenodo 24894954} (2026).
+\bibitem{wu} P. Wu, \href{https://github.com/TheJustinSunPrize/awards/pull/5526}{Independent partial proof for $N\ge4000$}, submission JSP-000233 (2026).
+\bibitem{li} Li Xiang, \href{https://github.com/lixiang90/Erdos272/tree/c9191399940f0fd6fc38039ff8ee2496eb8a9b3e}{Erd\H os problem 272, partial results}, development revision \texttt{c9191399}, 14 December 2026. The declaration \texttt{exact\_value} has hypothesis $736\le N$.
+\bibitem{alp2} A. Albayrak, An endpoint dichotomy for Erd\H os Problem \#272 and a rank bound for non-starred families with short intersections,
+\href{https://doi.org/10.5281/zenodo.25113895}{Zenodo 25113895} (2026).
+\bibitem{davis} C. Davis, \href{https://github.com/1337isnot1337/solved-conjectures/issues/1474}{Erd\H os 272 and arithmetic progression intersections}, public research notes, December 2026.
+\end{thebibliography}
+\end{document}

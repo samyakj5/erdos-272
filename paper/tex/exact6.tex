@@ -1,0 +1,251 @@
+\subsection{Refinements at fixed arm lengths}\label{mid:exact6}
+
+We describe three local refinements for \(35\le n\le53\)
+and \(h=k=K=6\). They can be applied independently.
+The first two bound \(\chi\). The third
+bounds the entire number of measured members other than the \(A\)
+intervals. Throughout, a bound given as a function of the number
+\(\nu=at-A\) of absent cells is valid for each \(\nu\) in the current
+range. In particular we can use a constant function.
+
+\subsubsection{Cell restrictions on pairs of vertices}
+Use the vertex list of Section~\ref{mid:forced}. Write \(\mathcal M\)
+for the cells of length less than six. For a vertex \(X\) let
+\[
+ \begin{split}
+ N_X&=\{I:I\text{ is a cell and }X\cap I
+                  \text{ is empty or crooked}\},\\
+ D_X&=\{I:I\text{ is a cell and }X\cap I\text{ is crooked}\}.
+ \end{split}
+\]
+Every cell of \(N_X\) is absent and every cell of \(D_X\) is
+unmarked if \(X\) occurs. The latter assertion follows by restricting
+a progression to an interval. Thus for any actual vertices \(X,Y\)
+we have
+\begin{equation}\label{eq:joint6}
+ |\mathcal M\cup N_X\cup N_Y|\le Q,\qquad |D_X\cup D_Y|\le Z .
+\end{equation}
+Discard vertices violating these conditions by themselves. Join
+two vertices only when their intersection is a nonempty progression
+and \eqref{eq:joint6} holds. Both copies of a measured progression
+are joined. The selected \(\chi\) vertices still form a clique.
+
+One further restriction works with any modulus \(m\). Try each
+\(r\bmod m\) and allow a progression of step \(d\) and start \(x\)
+only if \(x\equiv r\pmod{\gcd(m,d)}\). Use zero-based positions.
+As in Section~\ref{mid:triple6}, simultaneous congruences give at
+least one valid choice for all actual progressions. This test applies
+to the progression vertices alone. No congruence is imposed on a
+crooked row through its generating progression. Take the maximum
+over residues.
+
+For the test called \texttt{fir6}, colour this graph greedily as
+before and optionally repeat after reversing class order and reversing
+insertion order within each class. Retain the least count. To certify
+a bound \(g\) when a colouring remains too large, one may search as
+follows. Given an ordered vertex set and target \(b\), colour in that
+order, keeping each class in insertion order. If at most \(b\) classes
+are used, return success. Otherwise process the classes from the
+last down to the \((b+1)\)-st. For every vertex \(v\) of the current
+class, require success on its neighbours in strictly earlier classes
+with target \(b-1\). The ordering inherited in a child is the
+restriction of the input ordering at that node. This suffices by
+taking the last occupied class of a putative clique of size \(b+1\).
+At target zero only the empty vertex set succeeds. At the root one
+may group vertices by a best colouring before beginning the search.
+A cutoff in depth or number of calls leaves only the earlier bound.
+When there are no prescribed intervals the same calculation uses
+empty cell sets.
+
+\subsubsection{The boundary of the marked cells}\label{mid:heights6}
+For the test called \texttt{sumac6} assume \(a,t>0\). In row
+\(i\), \(0\le i<a\), the marked indices form an initial segment
+of length \(m_i\). We have
+\[
+       t=m_0\ge m_1\ge\cdots\ge m_{a-1}\ge1,\qquad
+       z_0\le at-\sum_i m_i\le Z .
+\]
+Maintain nonincreasing lower and upper bounds \(l_i,u_i\)
+on \(m_i\), starting at \(l_0=t,\ l_i=1\) for \(i>0\) and
+\(u_i=t\) for all \(i\). For every undecided cell \((i,j)\)
+test the two possibilities.
+\begin{itemize}
+\item Marking increases \(l_b\) to at least \(j+1\) for
+\(b\le i\). This is impossible if the sum of the lower bounds
+would exceed \(at-z_0\).
+\item Leaving the cell unmarked decreases \(u_b\) to at most
+\(j\) for \(b\ge i\). This is impossible if the sum of the
+upper bounds would be less than \(at-Z\).
+\end{itemize}
+Apply forced moves until stable. Discard inconsistent ranges.
+Let \(F,G\) be the cells now required to be marked and unmarked,
+respectively. For any selection of vertices let \(N,D\) be the
+unions of their \(N_X,D_X\). We must have \(D\cap F=\varnothing\)
+and
+\[
+   q_*:=|G\cup\mathcal M\cup N|\le Q,\quad
+   z_*:=|G\cup D|\le Z,\quad
+   e_*:=|F\cap(\mathcal M\cup N)|\le E .
+\]
+Use these tests individually and on pairs, in addition to
+the intersection and residue tests. For each vertex also compute
+the lower bound
+\[
+               \nu_X=\max\{q_*,\max(z_0,z_*)+e_*\}
+\]
+from its individual tests. Discard it if \(\nu_X>Q\).
+
+Colour again. For each \(\nu\) count only classes containing a
+vertex with \(\nu_X\le\nu\). This is a nondecreasing upper bound
+on \(\chi\) as a function of \(\nu\). One may order the list by
+increasing \(|D_X\setminus G|\) or by increasing
+\(|N_X\setminus(G\cup\mathcal M)|\) before colouring, breaking
+ties by the input order. The calculation also allows repeated
+colouring in reversed order as above.
+
+To branch, choose an undecided cell for which the two possible
+updates would fix \(g_1,g_2\) new cells, respectively. Maximize
+\(100\min(g_1,g_2)+g_1+g_2\), taking the first tied cell in increasing
+lexicographic order. Visit the unmarked choice first. In either child
+retain the pointwise minimum with the parent bound. Combine the two
+children by pointwise maximum. At any stopping point, including an
+unvisited child, the parent bound still applies. Use pointwise maximum
+also over the congruence choices.
+
+
+\subsubsection{Charging two exterior positions}\label{mid:exterior6}
+The third test, called \texttt{flare}, uses zero-based coordinates
+and the exterior set \(O=[0,n-1]\setminus[L,R]\) with \(|O|\le12\).
+We charge six units per measured member other than the \(A\) intervals. For distinct
+\(x,y\in O\) and a forbidden set \(J\subseteq O\setminus\{x,y\}\),
+let \(f(x,y;J)\) bound the total payment
+\[
+ b_{xy}(X)=\min\{2,|X|-\lambda_{xy}(X)\}
+\]
+on any collection of measured crooked members through \(x,y\)
+avoiding \(J\). Here \(\lambda_{xy}\) is the longest progression
+length through these positions in \(X\).
+For \(|X|\ge6\) this is the price of
+Lemma~\ref{lem:anchoredprice} with parameter four.
+In \eqref{mid:more} and \eqref{mid:masktest} one can use
+\(b_{xy}(X)\) in place of \(b(X)\). Indeed each progression
+\(P_X\) or progression \(A_X\) used to pay for a row there
+contains \(x,y\).
+
+Here are the bounds used to compute \(f\). Put \(m=n-|J|\).
+Start with \(m-4+\gamma(x,y)\) from
+Lemma~\ref{lem:anchoredprice}, allowing the larger corrections
+\(3,1,5,1,1\) at gaps \(6,10,12,18,30\), respectively, and
+zero elsewhere. For each other available position \(u\), let
+\(H_u\) be the progression hull of \(x,y,u\). Retain \(u\) in
+a list \(C\) if \(H_u\cap J=\varnothing\). If \(r=|C|<4\), use
+also
+\[
+              2\left\lfloor\frac{m-2-r}{4-r}\right\rfloor .
+\]
+Each row needs at least \(4-r\) positions outside \(C\) and
+the anchors. If two such rows shared a position \(u\) outside
+\(C\) and the anchors, their intersection would contain \(H_u\)
+and hence meet \(J\), a contradiction.
+Use \eqref{mid:more} with \(J\) and all positions completing the
+pair to a three-term progression unavailable as private positions.
+When \(|O|\le8\), one can use \eqref{mid:masktest} with the same
+restriction and omit putative cores meeting \(J\).
+
+For each \(u\in C\cap[L,R]\) also compute the conditional bound
+for \(u\) spanned, using \(H_u\) in \eqref{mid:more}.
+Forbid all positions of this list with conditional bound above
+an integer \(w\). If a measured interval of length at most \(l\)
+avoids them, then
+\[
+                       f(x,y;J)\le\max(w,2l)
+\]
+is available. Indeed, either some position of that interval is
+spanned or all rows have a private hit there. Use \(2l\) alone
+when the entire list can be avoided. For this test count cells
+of lengths six through \(l\) avoiding the specified positions.
+If their number exceeds \(Q-|\mathcal M|\), or their certified
+marked number exceeds \(E\) less the certified marked short
+count, such an interval exists.
+
+There are two ways of using the payments. Both select in advance
+a total allowance \(B_0\) and cover any remaining cost by colouring.
+\begin{enumerate}
+\item In the ordered calculation choose the first exterior hit
+\(x\) and then the first remaining exterior hit \(y\), allowing
+an order for the second choice that depends on the first. Forbid
+all exterior positions passed over in making either choice.
+Pay \(3b_{xy}(X)\) for a crooked row with two or more exterior
+terms. The least allowance \(B_0\) from these orders is obtained
+by the recursions
+\[
+ \begin{split}
+  F_x(D)&=\min_{y\in D}
+       \bigl(f(x,y;O\setminus(D\cup\{x\}))+F_x(D\setminus\{y\})\bigr),\\
+  F(D)&=\min_{x\in D}
+       \bigl(F_x(D\setminus\{x\})+F(D\setminus\{x\})\bigr),\\
+  B_0&=3F(O),
+ \end{split}
+\]
+where both empty-set values are zero. Use a minimizing order,
+breaking ties by increasing position.
+\item In the all-pairs calculation pay \(b_{xy}(X)\) at every
+unordered pair of exterior hits, with
+\(B_0=\sum_{\{x,y\}\subseteq O}f(x,y;\varnothing)\).
+\end{enumerate}
+
+In either calculation list each progression of step at least two
+and length at least six with weight six. Also list every measured
+crooked candidate with at most one exterior term at weight six.
+To specify further entries, a crooked set \(X\) with \(b(X)=1\)
+has a unique progression of length \(|X|-1\). Two such progressions
+would have the same step and their union would be a progression,
+as in the proof of Lemma~\ref{lem:crossprojection}. Call the other
+position its extra term. Then \(b_{xy}(X)=1\) exactly when both
+anchors are on that progression, and is two otherwise.
+For \(b(X)=2\) every pair pays two.
+
+In the ordered calculation the only remaining entries have weight
+three. They are the crooked candidates with \(b(X)=1\), at least
+two exterior terms and both chosen hits on their long progression.
+In the all-pairs calculation the remaining list is
+\[
+\begin{array}{c|l|c}
+ |X\cap O|&\text{Condition on a crooked candidate}&\text{Weight}\\ \hline
+ 2&\text{all}&4\\
+ 2&b(X)=1,\ \text{extra term inside }[L,R]&5\\
+ 3&b(X)=1,\ \text{extra term inside }[L,R]&3\\
+ 3&b(X)=1,\ \text{extra term in }O&1 .
+\end{array}
+\]
+Use only the larger weight if both entries for two terms apply.
+For example, with three exterior terms including the extra one,
+two pairs pay two apiece and the other pays one. Four exterior
+terms already give at least six pairs.
+
+To generate the unrestricted crooked entries, list all pairs of
+empty or progression traces on the closed arms agreeing at \(p\),
+as in Section~\ref{mid:upper5}, then adjoin the specified exterior
+terms. For \(b(X)=1\) use the progression and extra term directly.
+Retain the hull and interval tests. Colour in decreasing weight
+using the incompatibilities of \eqref{eq:joint6}, so the selected
+vertices have distinct colours. If two entries were listed for
+one member only the required one is selected. In particular
+the entry of weight five suffices for a row also listed at weight four.
+
+For each vertex put
+\[
+    j_X=\max\{|\mathcal M\cup N_X|,\ |D_X|+\alpha_X\delta_X\},
+\]
+where \(\alpha_X,\delta_X\) are the two distances of
+Section~\ref{mid:forced}. The second expression counts disjoint
+absent cells, so \(\nu\ge j_X\) for an actual vertex. Let \(C_*(\nu)\)
+sum, over the classes, the greatest weight with \(j_X\le\nu\)
+in that class, taking zero for an empty choice. Then
+\[
+     |\F|-A-S\ \le\
+          \left\lfloor\frac{B_0+C_*(\nu)}6\right\rfloor .
+\]
+The right side is nondecreasing in \(\nu\). Add the short-member
+bound \(S_i\) before comparing with the two estimates in
+Section~\ref{mid:triple6}.

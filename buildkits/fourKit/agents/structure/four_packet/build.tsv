@@ -1,0 +1,92 @@
+directory	command
+agents/algebra	c++ -std=c++17 -O3 -fPIC -shared anchorage6.cpp -o libanchorage6.so
+agents/algebra	c++ -std=c++17 -O3 -fPIC -shared portside6.cpp -o libportside6.so
+agents/algebra	c++ -std=c++17 -O3 -fPIC -shared tidecluster6.cpp -o libtidecluster6.so
+agents/algebra/check42	c++ -std=c++17 -O3 -fPIC -shared atlas.cpp -o libatlas.so
+agents/algebra/check42	c++ -std=c++17 -O3 -fPIC -shared flank.cpp -o libflank.so
+agents/algebra/check42	c++ -std=c++17 -O3 -fPIC -shared reactor.cpp -o libreactor.so
+agents/algebra/check42	sh makeonion.sh
+agents/pairs/gap22/quad/arch	sh build.sh
+agents/pairs/gap22/quad/arch52	sh build.sh
+agents/pairs/gap22/quad/auditramp4	sh build.sh
+agents/pairs/gap22/quad/coast	sh build.sh
+agents/pairs/gap22/quad/cruise	sh build.sh
+agents/pairs/gap22/quad/dock2	sh build.sh
+agents/pairs/gap22/quad/dune4	sh build.sh
+agents/pairs/gap22/quad/floor	sh build.sh
+agents/pairs/gap22/quad/harbor2	sh build.sh
+agents/pairs/gap22/quad/jetty4	sh build.sh
+agents/pairs/gap22/quad/join4	sh build.sh
+agents/pairs/gap22/quad/lake4	sh build.sh
+agents/pairs/gap22/quad/level	sh build.sh
+agents/pairs/gap22/quad/lock2	sh build.sh
+agents/pairs/gap22/quad/port52	sh build.sh
+agents/pairs/gap22/quad/pulse	sh build.sh
+agents/pairs/gap22/quad/spark	sh build.sh
+agents/pairs/gap22/quad/spur4	sh build.sh
+agents/pairs/gap22/quad/stern4	sh build.sh
+agents/pairs/gap22/quad/tiller	sh build.sh
+agents/pairs/gap22/quad/trip	sh build.sh
+agents/pairs/gap22/quad/vault	sh build.sh
+agents/pairs/gap22/quad/vault1	sh build.sh
+agents/pairs/gap22/quad/wake	sh build.sh
+agents/structure	c++ -std=c++17 -O3 -fPIC -shared hush84.cpp -o libhush84.so
+agents/structure	c++ -std=c++17 -O3 -fPIC -shared hush91.cpp -o libhush91.so
+agents/structure	c++ -std=c++17 -O3 -fPIC -shared support104.cpp -o libsupport104.so
+agents/structure	sh make245.sh
+agents/structure	sh make262.sh
+agents/structure	sh make264.sh
+agents/structure	sh make290.sh
+agents/structure	sh make295.sh
+agents/structure	sh make305.sh
+agents/structure	sh make311.sh
+agents/structure	sh make312.sh
+agents/structure	sh make314.sh
+agents/structure	sh make315.sh
+agents/structure	sh make328.sh
+agents/structure	sh make329.sh
+agents/structure	sh make334.sh
+agents/structure	sh make335.sh
+agents/structure	sh make338.sh
+agents/structure	sh make339.sh
+agents/structure	sh make340.sh
+agents/structure	sh make341.sh
+agents/structure	sh make342.sh
+agents/structure	sh make345.sh
+agents/structure	sh make364.sh
+agents/structure	sh make390.sh
+agents/structure	sh make391.sh
+agents/structure	sh make393.sh
+agents/structure	sh make396.sh
+agents/structure	sh make398.sh
+agents/structure	sh make401.sh
+agents/structure	sh make403.sh
+agents/structure	sh make428.sh
+independent	c++ -std=c++17 -O3 -fPIC -shared keystone.cpp -o libkeystone.so
+independent	c++ -std=c++17 -O3 -fPIC -shared masonry.cpp -o libmasonry.so
+independent/evo01/agents/algebra	c++ -std=c++17 -O3 -fPIC -shared anchorage6.cpp -o libanchorage6.so
+independent/evo01/agents/algebra	c++ -std=c++17 -O3 -fPIC -shared portside6.cpp -o libportside6.so
+independent/evo01/agents/algebra	c++ -std=c++17 -O3 -fPIC -shared tidecluster6.cpp -o libtidecluster6.so
+independent/evo01/agents/structure	c++ -std=c++17 -O3 -fPIC -shared hush84.cpp -o libhush84.so
+independent/evo01/agents/structure	c++ -std=c++17 -O3 -fPIC -shared hush91.cpp -o libhush91.so
+independent/evo01/agents/structure	c++ -std=c++17 -O3 -fPIC -shared support104.cpp -o libsupport104.so
+independent/evo01/independent	c++ -std=c++17 -O3 -fPIC -shared keystone.cpp -o libkeystone.so
+independent/evo01/independent	c++ -std=c++17 -O3 -fPIC -shared lockbow.cpp -o liblockbow.so
+independent/evo01/independent	c++ -std=c++17 -O3 -fPIC -shared lockcover.cpp -o liblockcover.so
+independent/evo01/independent	c++ -std=c++17 -O3 -fPIC -shared lockdual.cpp -o liblockdual.so
+independent/evo01/independent	c++ -std=c++17 -O3 -fPIC -shared lockhull.cpp -o liblockhull.so
+independent/evo01/independent	c++ -std=c++17 -O3 -fPIC -shared lockother.cpp -o liblockother.so
+independent/evo01/independent	c++ -std=c++17 -O3 -fPIC -shared lockport.cpp -o liblockport.so
+independent/evo01/independent	c++ -std=c++17 -O3 -fPIC -shared lockrent.cpp -o liblockrent.so
+independent/evo01/independent	c++ -std=c++17 -O3 -fPIC -shared masonry.cpp -o libmasonry.so
+independent/next279/fjord/algebra	c++ -std=c++17 -O3 -fPIC -shared atlas.cpp -o libatlas.so
+independent/next279/fjord/algebra	c++ -std=c++17 -O3 -fPIC -shared flank.cpp -o libflank.so
+independent/next279/fjord/algebra	c++ -std=c++17 -O3 -fPIC -shared reactor.cpp -o libreactor.so
+independent/next279/shoal/algebra	c++ -std=c++17 -O3 -fPIC -shared atlas.cpp -o libatlas.so
+independent/next279/shoal/algebra	c++ -std=c++17 -O3 -fPIC -shared flank.cpp -o libflank.so
+independent/next279/shoal/algebra	c++ -std=c++17 -O3 -fPIC -shared reactor.cpp -o libreactor.so
+independent/ramp5	sh build.sh
+independent/ramp6	sh build.sh
+independent/side42b	c++ -std=c++17 -O3 -fPIC -shared atlas.cpp -o libatlas.so
+independent/side42b	c++ -std=c++17 -O3 -fPIC -shared flank.cpp -o libflank.so
+independent/side42b	c++ -std=c++17 -O3 -fPIC -shared reactor.cpp -o libreactor.so

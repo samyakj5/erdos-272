@@ -1,0 +1,8 @@
+Joint(N=267, M=267, K=13, U=13, H=13, V=13, through=False, branch=1) 28363 None 19.88
+Joint(N=267, M=267, K=13, U=13, H=14, V=15, through=False, branch=1) 20351 None 32.83
+Joint(N=267, M=267, K=13, U=13, H=13, V=15, through=False, branch=2) 50291 None 45.87
+Joint(N=267, M=267, K=14, U=14, H=14, V=14, through=False, branch=1) 43876 None 66.55
+Joint(N=267, M=267, K=14, U=14, H=15, V=15, through=False, branch=1) 11 None 66.57
+Joint(N=267, M=267, K=14, U=14, H=14, V=15, through=False, branch=2) 7 None 66.76
+Trial 267 267 142899 0 failures 66.76
+Checked narrow 267 267 13 14 15 142899

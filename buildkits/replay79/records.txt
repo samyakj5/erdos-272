@@ -1,0 +1,684 @@
+PASS 60 5 5 1 rim 20051 {'boxes': 20051, 'descent': 16040, 'split': 2005, 'field': 355, 'reserve': 1503, 'parity': 127, 'deficit': 3, 'supply': 2, 'holes': 16, 'checked4': 1243}
+PASS 60 5 5 2 ray 1465 {'boxes': 1465, 'descent': 1088, 'split': 188, 'reserve': 110, 'field': 65, 'parity': 2, 'holes': 12, 'checked4': 1607}
+PASS 60 5 5 3 ray 1163 {'boxes': 1163, 'descent': 838, 'split': 162, 'reserve': 102, 'parity': 5, 'field': 47, 'holes': 9, 'checked4': 1451}
+PASS 60 5 6 1 support 29114 {'boxes': 29114, 'descent': 23659, 'split': 2730, 'field': 543, 'reserve': 1038, 'combined': 681, 'parity': 346, 'mix': 77, 'deficit': 1, 'supply': 29, 'mixed': 5, 'holes': 5, 'checked4': 1243}
+PASS 60 5 6 2 ray 2083 {'boxes': 2083, 'descent': 1554, 'split': 264, 'field': 77, 'reserve': 167, 'parity': 4, 'holes': 15, 'mixed': 2, 'checked4': 1667}
+PASS 60 5 6 3 ray 912 {'boxes': 912, 'descent': 633, 'split': 139, 'rebate': 87, 'field': 42, 'parity': 1, 'holes': 8, 'mixed': 2, 'checked4': 1451}
+PASS 60 5 7 1 grain 17653 {'boxes': 17653, 'descent': 14290, 'split': 1682, 'field': 473, 'reserve': 218, 'mix': 91, 'parity': 208, 'combined': 601, 'supply': 67, 'deficit': 4, 'mixed': 14, 'holes': 5, 'checked4': 1243}
+PASS 60 5 7 2 ray 3198 {'boxes': 3198, 'descent': 2353, 'split': 422, 'field': 123, 'reserve': 259, 'parity': 14, 'combined': 2, 'mixed': 21, 'holes': 4, 'checked4': 1663}
+PASS 60 5 7 3 ray 1474 {'boxes': 1474, 'descent': 1031, 'split': 221, 'rebate': 141, 'field': 62, 'parity': 1, 'mixed': 13, 'holes': 5, 'checked4': 1451}
+PASS 60 5 8 1 grain 28188 {'boxes': 28188, 'descent': 23269, 'split': 2460, 'mix': 36, 'field': 677, 'combined': 806, 'parity': 461, 'reserve': 169, 'deficit': 117, 'supply': 186, 'holes': 5, 'mixed': 2, 'checked4': 1243}
+PASS 60 5 8 2 ray 4329 {'boxes': 4329, 'descent': 3193, 'split': 568, 'field': 198, 'reserve': 276, 'combined': 22, 'mix': 2, 'parity': 27, 'mixed': 40, 'holes': 3, 'checked4': 1659}
+PASS 60 5 8 3 ray 2485 {'boxes': 2485, 'descent': 1721, 'split': 382, 'rebate': 206, 'field': 130, 'parity': 12, 'mix': 3, 'mixed': 28, 'holes': 3, 'checked4': 1451}
+PASS 60 5 9 1 grain 53890 {'boxes': 53890, 'descent': 44323, 'split': 4783, 'mix': 43, 'field': 955, 'parity': 1555, 'combined': 709, 'reserve': 105, 'supply': 370, 'deficit': 1044, 'located': 1, 'holes': 2, 'checked4': 1243}
+PASS 60 5 9 2 ray 7115 {'boxes': 7115, 'descent': 5176, 'split': 969, 'field': 349, 'combined': 121, 'reserve': 376, 'mix': 4, 'parity': 43, 'mixed': 72, 'holes': 5, 'checked4': 1655}
+PASS 60 5 9 3 ray 3626 {'boxes': 3626, 'descent': 2565, 'split': 530, 'rebate': 287, 'field': 177, 'parity': 26, 'mix': 5, 'mixed': 32, 'holes': 4, 'checked4': 1451}
+PASS 60 5 10 1 grain 80381 {'boxes': 80381, 'descent': 66064, 'split': 7158, 'mix': 28, 'field': 1154, 'parity': 2597, 'combined': 725, 'deficit': 2039, 'reserve': 68, 'supply': 305, 'located': 231, 'mixed': 9, 'holes': 3, 'checked4': 1243}
+PASS 60 5 10 2 ray 8804 {'boxes': 8804, 'descent': 6587, 'split': 1108, 'field': 398, 'mix': 2, 'reserve': 304, 'combined': 245, 'parity': 74, 'mixed': 74, 'holes': 11, 'deficit': 1, 'checked4': 1651}
+PASS 60 5 10 3 ray 4189 {'boxes': 4189, 'descent': 3026, 'split': 581, 'rebate': 322, 'mix': 2, 'field': 187, 'parity': 30, 'mixed': 37, 'holes': 4, 'checked4': 1451}
+PASS 60 6 6 1 stem 94420 {'boxes': 94420, 'descent': 77925, 'split': 8247, 'field': 1649, 'reserve': 2075, 'deficit': 1658, 'parity': 2275, 'band': 309, 'supply': 82, 'lift': 56, 'step2': 34, 'holes': 110, 'checked4': 1383}
+PASS 60 6 6 2 expanse 13836 {'boxes': 13836, 'descent': 10710, 'split': 1563, 'field': 994, 'reserve': 135, 'parity': 186, 'supply': 187, 'deficit': 37, 'prime': 24, 'checked4': 1727}
+PASS 60 6 6 3 expanse 10895 {'boxes': 10895, 'descent': 8532, 'split': 1181, 'field': 728, 'reserve': 115, 'parity': 106, 'supply': 189, 'deficit': 27, 'prime': 17, 'checked4': 1611}
+PASS 60 6 7 1 rim 92470 {'boxes': 92470, 'descent': 77768, 'split': 7351, 'field': 1926, 'combined': 1234, 'parity': 1867, 'reserve': 931, 'deficit': 1129, 'supply': 223, 'prime': 31, 'holes': 10, 'checked4': 1383}
+PASS 60 6 7 2 grain 14677 {'boxes': 14677, 'descent': 11231, 'split': 1723, 'field': 1129, 'reserve': 101, 'supply': 202, 'parity': 201, 'combined': 4, 'deficit': 86, 'checked4': 1823}
+PASS 60 6 7 3 expanse 4097 {'boxes': 4097, 'descent': 3056, 'split': 520, 'field': 280, 'rebate': 71, 'supply': 130, 'parity': 39, 'prime': 1, 'checked4': 1611}
+PASS 60 6 8 1 coast 86803 {'boxes': 86803, 'descent': 73098, 'split': 6852, 'field': 1663, 'mix': 1, 'combined': 975, 'parity': 1675, 'reserve': 622, 'deficit': 1119, 'supply': 542, 'prime': 256, 'checked4': 1383}
+PASS 60 6 8 2 grain 1362 {'boxes': 1362, 'descent': 1001, 'split': 180, 'field': 85, 'supply': 95, 'parity': 1, 'checked4': 1819}
+PASS 60 6 8 3 expanse 829 {'boxes': 829, 'descent': 622, 'split': 103, 'field': 35, 'supply': 63, 'parity': 5, 'rebate': 1, 'checked4': 1611}
+PASS 60 6 9 1 coast 40501 {'boxes': 40501, 'descent': 33500, 'split': 3500, 'field': 1032, 'parity': 506, 'combined': 574, 'reserve': 225, 'prime': 348, 'deficit': 11, 'located': 1, 'supply': 803, 'mix': 1, 'checked4': 1383}
+PASS 60 6 9 2 grain 143 {'boxes': 143, 'descent': 102, 'split': 20, 'supply': 20, 'field': 1, 'checked4': 1815}
+PASS 60 6 9 3 grain 281 {'boxes': 281, 'descent': 190, 'split': 45, 'field': 8, 'supply': 37, 'parity': 1, 'checked4': 1611}
+PASS 60 6 10 1 coast 73211 {'boxes': 73211, 'descent': 60000, 'split': 6605, 'field': 1936, 'parity': 1326, 'reserve': 153, 'combined': 1248, 'step2': 23, 'deficit': 88, 'located': 17, 'prime': 666, 'mix': 4, 'supply': 1145, 'checked4': 1383}
+PASS 60 6 10 2 grain 194 {'boxes': 194, 'descent': 135, 'split': 29, 'field': 8, 'supply': 22, 'checked4': 1811}
+PASS 60 6 10 3 grain 418 {'boxes': 418, 'descent': 295, 'split': 61, 'field': 13, 'supply': 49, 'checked4': 1611}
+PASS 61 5 5 1 cover 117691 {'boxes': 117691, 'descent': 97084, 'split': 10303, 'field': 1213, 'reserve': 3228, 'deficit': 3888, 'parity': 1871, 'step2': 28, 'holes': 76, 'checked4': 1143}
+PASS 61 5 5 2 ray 5108 {'boxes': 5108, 'descent': 3727, 'split': 690, 'field': 157, 'reserve': 489, 'parity': 18, 'holes': 27, 'checked4': 1523}
+PASS 61 5 5 3 ray 4140 {'boxes': 4140, 'descent': 2885, 'split': 627, 'field': 151, 'reserve': 438, 'parity': 12, 'holes': 27, 'checked4': 1363}
+PASS 61 5 6 1 support 197998 {'boxes': 197998, 'descent': 161772, 'split': 18113, 'field': 1703, 'reserve': 1235, 'combined': 2942, 'parity': 6556, 'deficit': 5154, 'mix': 158, 'step2': 269, 'supply': 48, 'mixed': 20, 'holes': 28, 'checked4': 1144}
+PASS 61 5 6 2 ray 9466 {'boxes': 9466, 'descent': 6914, 'split': 1276, 'field': 266, 'reserve': 951, 'parity': 23, 'holes': 32, 'combined': 1, 'mixed': 3, 'checked4': 1583}
+PASS 61 5 6 3 ray 2896 {'boxes': 2896, 'descent': 1975, 'split': 460, 'rebate': 314, 'field': 119, 'parity': 6, 'holes': 21, 'mixed': 1, 'checked4': 1363}
+PASS 61 5 7 1 grain 145215 {'boxes': 145215, 'descent': 120154, 'split': 12530, 'field': 2064, 'mix': 267, 'reserve': 470, 'deficit': 5612, 'combined': 1286, 'parity': 2637, 'supply': 117, 'step2': 1, 'mixed': 47, 'holes': 30, 'checked4': 1143}
+PASS 61 5 7 2 ray 18241 {'boxes': 18241, 'descent': 13439, 'split': 2401, 'reserve': 1681, 'field': 470, 'combined': 119, 'parity': 60, 'mixed': 42, 'holes': 24, 'deficit': 5, 'checked4': 1579}
+PASS 61 5 7 3 ray 5490 {'boxes': 5490, 'descent': 3751, 'split': 869, 'rebate': 557, 'field': 236, 'parity': 21, 'mixed': 19, 'holes': 36, 'deficit': 1, 'checked4': 1363}
+PASS 61 5 8 1 support 234472 {'boxes': 234472, 'descent': 186007, 'split': 24232, 'field': 2503, 'deficit': 8680, 'combined': 1400, 'mix': 178, 'parity': 9840, 'reserve': 139, 'located': 471, 'step2': 726, 'supply': 213, 'prime': 67, 'holes': 10, 'mixed': 6, 'checked4': 1144}
+PASS 61 5 8 2 ray 20313 {'boxes': 20313, 'descent': 15444, 'split': 2436, 'field': 816, 'mix': 22, 'reserve': 923, 'parity': 99, 'combined': 429, 'mixed': 101, 'holes': 20, 'deficit': 23, 'checked4': 1575}
+PASS 61 5 8 3 ray 9892 {'boxes': 9892, 'descent': 6974, 'split': 1459, 'field': 435, 'rebate': 857, 'mix': 4, 'parity': 58, 'mixed': 60, 'deficit': 22, 'holes': 23, 'checked4': 1363}
+PASS 61 5 9 1 support 323692 {'boxes': 323692, 'descent': 243458, 'split': 40117, 'field': 2772, 'parity': 16579, 'mix': 390, 'deficit': 7003, 'combined': 1721, 'located': 7908, 'step2': 3053, 'reserve': 97, 'supply': 427, 'prime': 152, 'holes': 7, 'mixed': 8, 'checked4': 1144}
+PASS 61 5 9 2 ray 36799 {'boxes': 36799, 'descent': 28645, 'split': 4077, 'mix': 92, 'field': 1315, 'reserve': 855, 'combined': 1271, 'parity': 283, 'deficit': 103, 'mixed': 139, 'holes': 19, 'checked4': 1571}
+PASS 61 5 9 3 ray 14274 {'boxes': 14274, 'descent': 10296, 'split': 1989, 'rebate': 1166, 'field': 598, 'mix': 31, 'parity': 74, 'mixed': 74, 'deficit': 27, 'holes': 19, 'checked4': 1363}
+PASS 61 5 10 1 joint 207214 {'boxes': 207214, 'descent': 167992, 'split': 19611, 'field': 2145, 'deficit': 1712, 'mix': 145, 'located': 5459, 'parity': 7828, 'reserve': 55, 'combined': 725, 'supply': 212, 'step2': 1236, 'prime': 73, 'mixed': 14, 'holes': 7, 'checked4': 1144}
+PASS 61 5 10 2 ray 49003 {'boxes': 49003, 'descent': 38374, 'split': 5315, 'field': 1731, 'mix': 110, 'combined': 2200, 'reserve': 531, 'parity': 405, 'mixed': 152, 'deficit': 170, 'holes': 15, 'checked4': 1567}
+PASS 61 5 10 3 ray 17070 {'boxes': 17070, 'descent': 12550, 'split': 2260, 'mix': 22, 'field': 667, 'rebate': 1316, 'parity': 98, 'mixed': 82, 'deficit': 54, 'holes': 20, 'located': 1, 'checked4': 1363}
+PART 61 6 6 1 azure 5 5 40407 {'boxes': 40407, 'descent': 31962, 'split': 4222, 'reserve': 509, 'deficit': 3202, 'field': 333, 'step2': 29, 'band': 133, 'supply': 2, 'lift': 5, 'holes': 10, 'checked4': 1296}
+PART 61 6 6 1 azure 3 3 48929 {'boxes': 48929, 'descent': 38403, 'split': 5263, 'field': 447, 'deficit': 4113, 'reserve': 415, 'band': 116, 'supply': 7, 'step2': 148, 'lift': 2, 'holes': 13, 'prime': 2, 'checked4': 1296}
+PART 61 6 6 1 azure 4 4 49711 {'boxes': 49711, 'descent': 39548, 'split': 5081, 'supply': 4, 'reserve': 391, 'deficit': 4051, 'field': 448, 'band': 89, 'lift': 2, 'step2': 86, 'holes': 11, 'checked4': 1296}
+PART 61 6 6 1 bloom 1 1 53591 {'boxes': 53591, 'descent': 36885, 'split': 8354, 'reserve': 342, 'deficit': 5209, 'field': 354, 'band': 90, 'supply': 16, 'lift': 384, 'step2': 781, 'trace': 1126, 'holes': 44, 'prime': 6, 'checked4': 1296}
+PART 61 6 6 1 bloom 2 2 70854 {'boxes': 70854, 'descent': 45654, 'split': 12615, 'reserve': 369, 'deficit': 8623, 'field': 408, 'band': 114, 'supply': 9, 'lift': 732, 'step2': 1084, 'trace': 1198, 'holes': 45, 'prime': 3, 'checked4': 1296}
+PART 61 6 6 1 coral 6 6 55746 {'boxes': 55746, 'descent': 38249, 'split': 8762, 'reserve': 403, 'deficit': 6972, 'field': 363, 'step2': 801, 'band': 88, 'holes': 11, 'supply': 2, 'lift': 95, 'checked4': 1296}
+PART 61 6 6 1 reef 0 0 21050 {'boxes': 21050, 'descent': 11961, 'split': 4549, 'field': 168, 'reserve': 198, 'trace': 4011, 'deficit': 91, 'band': 21, 'supply': 14, 'step2': 10, 'lift': 4, 'holes': 23, 'checked4': 1296}
+PART 61 6 6 1 reef 7 9 126555 {'boxes': 126555, 'split': 15923, 'descent': 94743, 'reserve': 1071, 'deficit': 11796, 'field': 924, 'step2': 1245, 'band': 302, 'lift': 544, 'holes': 7, 'checked4': 1296}
+PART 61 6 6 1 reef 24 61 128051 {'boxes': 128051, 'descent': 101048, 'split': 13512, 'field': 715, 'reserve': 718, 'deficit': 4495, 'step2': 7435, 'band': 128, 'checked4': 1296}
+PART 61 6 6 1 reef 10 14 142542 {'boxes': 142542, 'split': 12909, 'descent': 116765, 'reserve': 1209, 'deficit': 9814, 'field': 908, 'step2': 608, 'band': 325, 'lift': 4, 'checked4': 1296}
+PART 61 6 6 1 reef 15 23 239363 {'boxes': 239363, 'split': 27117, 'descent': 185222, 'reserve': 1770, 'field': 922, 'deficit': 15061, 'step2': 9028, 'band': 243, 'checked4': 1296}
+PASS 61 6 6 2 halves 185850 {'boxes': 185850, 'descent': 107150, 'split': 39371, 'field': 4785, 'parity': 14672, 'reserve': 311, 'supply': 242, 'deficit': 15582, 'step2': 3619, 'prime': 118, 'checked4': 1656}
+PASS 61 6 6 3 cape 122272 {'boxes': 122272, 'descent': 75085, 'split': 23607, 'field': 3490, 'reserve': 305, 'parity': 8566, 'deficit': 8358, 'supply': 230, 'prime': 97, 'step2': 2534, 'checked4': 1536}
+PART 61 6 7 1 north 31 61 6595 {'boxes': 6595, 'descent': 5587, 'split': 504, 'field': 98, 'reserve': 24, 'step2': 116, 'deficit': 249, 'combined': 17, 'checked4': 1295}
+PART 61 6 7 1 north 12 12 23191 {'boxes': 23191, 'descent': 19836, 'split': 1677, 'reserve': 103, 'deficit': 1228, 'combined': 71, 'field': 179, 'step2': 97, 'checked4': 1295}
+PART 61 6 7 1 north 24 30 52239 {'boxes': 52239, 'descent': 42557, 'split': 4847, 'field': 399, 'combined': 101, 'reserve': 193, 'step2': 2553, 'deficit': 1589, 'checked4': 1295}
+PART 61 6 7 1 north 16 18 68291 {'boxes': 68291, 'descent': 55169, 'split': 6563, 'reserve': 256, 'deficit': 3946, 'combined': 117, 'field': 383, 'step2': 1857, 'checked4': 1295}
+PART 61 6 7 1 north 13 15 69005 {'boxes': 69005, 'split': 5308, 'descent': 58417, 'reserve': 272, 'deficit': 3771, 'field': 442, 'combined': 210, 'step2': 585, 'checked4': 1295}
+PART 61 6 7 1 north 19 23 71613 {'boxes': 71613, 'descent': 59941, 'split': 5836, 'field': 375, 'step2': 2776, 'reserve': 210, 'deficit': 2269, 'combined': 206, 'checked4': 1295}
+PART 61 6 7 1 north 9 11 102064 {'boxes': 102064, 'split': 10994, 'descent': 80091, 'field': 701, 'deficit': 8615, 'reserve': 403, 'combined': 352, 'step2': 875, 'supply': 9, 'prime': 24, 'checked4': 1295}
+PART 61 6 7 1 north 0 8 173399 {'boxes': 173399, 'split': 15454, 'descent': 142527, 'combined': 1126, 'field': 2522, 'reserve': 1457, 'deficit': 9882, 'step2': 146, 'supply': 212, 'prime': 72, 'holes': 1, 'checked4': 1296}
+PASS 61 6 7 2 cove 91334 {'boxes': 91334, 'descent': 65021, 'split': 13160, 'field': 3490, 'reserve': 204, 'parity': 4226, 'combined': 21, 'supply': 251, 'deficit': 3468, 'step2': 1372, 'prime': 121, 'checked4': 1752}
+PASS 61 6 7 3 sum 26973 {'boxes': 26973, 'descent': 20929, 'split': 3023, 'field': 1574, 'rebate': 199, 'supply': 221, 'parity': 340, 'deficit': 567, 'prime': 96, 'step2': 24, 'checked4': 1535}
+PART 61 6 8 1 north 31 61 925 {'boxes': 925, 'descent': 784, 'split': 70, 'field': 27, 'mix': 4, 'deficit': 25, 'step2': 4, 'combined': 8, 'reserve': 3, 'checked4': 1295}
+PART 61 6 8 1 north 24 30 16440 {'boxes': 16440, 'descent': 13545, 'split': 1452, 'field': 246, 'mix': 1, 'step2': 519, 'deficit': 530, 'combined': 109, 'reserve': 38, 'checked4': 1295}
+PART 61 6 8 1 north 12 12 27827 {'boxes': 27827, 'descent': 21774, 'split': 3026, 'reserve': 19, 'deficit': 1561, 'combined': 127, 'field': 176, 'step2': 1063, 'supply': 5, 'prime': 76, 'checked4': 1295}
+PART 61 6 8 1 north 19 23 49265 {'boxes': 49265, 'descent': 40668, 'split': 4300, 'combined': 243, 'field': 411, 'step2': 2161, 'deficit': 1438, 'reserve': 42, 'located': 2, 'checked4': 1295}
+PART 61 6 8 1 north 16 18 60609 {'boxes': 60609, 'descent': 48672, 'split': 5969, 'field': 396, 'deficit': 2213, 'combined': 326, 'reserve': 27, 'step2': 2948, 'prime': 54, 'supply': 1, 'located': 3, 'checked4': 1295}
+PART 61 6 8 1 north 13 15 68875 {'boxes': 68875, 'descent': 56760, 'split': 6077, 'combined': 367, 'deficit': 3043, 'field': 471, 'reserve': 41, 'step2': 1773, 'supply': 24, 'prime': 319, 'checked4': 1295}
+PART 61 6 8 1 north 9 11 108477 {'boxes': 108477, 'descent': 80359, 'split': 14065, 'reserve': 84, 'combined': 405, 'field': 578, 'deficit': 7843, 'step2': 4750, 'supply': 63, 'prime': 330, 'checked4': 1295}
+PART 61 6 8 1 north 0 8 115359 {'boxes': 115359, 'descent': 92668, 'split': 11355, 'reserve': 361, 'field': 1538, 'deficit': 6128, 'combined': 733, 'supply': 378, 'step2': 1856, 'prime': 342, 'checked4': 1296}
+PASS 61 6 8 2 grain 10603 {'boxes': 10603, 'descent': 8348, 'split': 1127, 'field': 631, 'deficit': 93, 'combined': 5, 'supply': 336, 'parity': 62, 'reserve': 1, 'checked4': 1747}
+PASS 61 6 8 3 expanse 3388 {'boxes': 3388, 'descent': 2663, 'split': 362, 'field': 171, 'rebate': 49, 'supply': 135, 'parity': 6, 'prime': 2, 'checked4': 1535}
+PASS 61 6 9 1 strata 292922 {'boxes': 292922, 'descent': 222201, 'split': 35360, 'field': 3892, 'parity': 13237, 'step2': 11745, 'prime': 3053, 'deficit': 749, 'combined': 1408, 'mix': 23, 'located': 44, 'reserve': 167, 'supply': 1043, 'checked4': 1296}
+PASS 61 6 9 2 grain 579 {'boxes': 579, 'descent': 426, 'split': 76, 'field': 27, 'supply': 50, 'checked4': 1743}
+PASS 61 6 9 3 grain 1331 {'boxes': 1331, 'descent': 950, 'split': 190, 'field': 68, 'supply': 122, 'parity': 1, 'checked4': 1535}
+board 61 large 3168 room 24509 margin 10685 c 7 p 30
+PASS 61 6 10 2 grain 944 {'boxes': 944, 'descent': 703, 'split': 120, 'field': 49, 'supply': 72, 'checked4': 1739}
+PASS 61 6 10 3 grain 2376 {'boxes': 2376, 'descent': 1713, 'split': 331, 'field': 122, 'supply': 201, 'rebate': 2, 'parity': 7, 'checked4': 1535}
+PASS 62 5 5 1 rim 24947 {'boxes': 24947, 'descent': 20313, 'split': 2318, 'reserve': 1662, 'field': 396, 'parity': 213, 'deficit': 16, 'supply': 8, 'holes': 21, 'checked4': 1259}
+PASS 62 5 5 2 ray 2251 {'boxes': 2251, 'descent': 1653, 'split': 299, 'field': 85, 'reserve': 196, 'parity': 7, 'holes': 11, 'checked4': 1643}
+PASS 62 5 5 3 ray 1690 {'boxes': 1690, 'descent': 1181, 'split': 254, 'reserve': 165, 'field': 70, 'parity': 8, 'holes': 12, 'checked4': 1479}
+PASS 62 5 6 1 grain 42132 {'boxes': 42132, 'descent': 34787, 'split': 3673, 'field': 799, 'reserve': 1020, 'combined': 970, 'parity': 574, 'mix': 119, 'deficit': 133, 'supply': 34, 'mixed': 12, 'holes': 11, 'checked4': 1259}
+PASS 62 5 6 2 ray 3385 {'boxes': 3385, 'descent': 2472, 'split': 456, 'field': 107, 'reserve': 314, 'parity': 14, 'holes': 21, 'mixed': 1, 'checked4': 1703}
+PASS 62 5 6 3 ray 1262 {'boxes': 1262, 'descent': 893, 'split': 184, 'field': 55, 'rebate': 114, 'parity': 6, 'holes': 8, 'mixed': 2, 'checked4': 1479}
+PASS 62 5 7 1 grain 31741 {'boxes': 31741, 'descent': 26489, 'split': 2626, 'field': 728, 'mix': 106, 'reserve': 280, 'parity': 389, 'combined': 881, 'deficit': 135, 'supply': 75, 'mixed': 21, 'holes': 11, 'checked4': 1259}
+PASS 62 5 7 2 ray 6086 {'boxes': 6086, 'descent': 4479, 'split': 803, 'reserve': 555, 'field': 182, 'parity': 33, 'combined': 4, 'holes': 5, 'mixed': 25, 'checked4': 1699}
+PASS 62 5 7 3 ray 2245 {'boxes': 2245, 'descent': 1549, 'split': 348, 'field': 96, 'rebate': 213, 'parity': 16, 'mixed': 15, 'holes': 8, 'checked4': 1479}
+PASS 62 5 8 1 grain 57976 {'boxes': 57976, 'descent': 48825, 'split': 4575, 'field': 1040, 'mix': 55, 'combined': 856, 'parity': 1314, 'reserve': 127, 'deficit': 977, 'supply': 191, 'holes': 11, 'mixed': 5, 'checked4': 1259}
+PASS 62 5 8 2 ray 6414 {'boxes': 6414, 'descent': 4709, 'split': 852, 'mix': 8, 'field': 316, 'reserve': 407, 'combined': 48, 'parity': 23, 'mixed': 45, 'holes': 6, 'checked4': 1695}
+PASS 62 5 8 3 ray 3770 {'boxes': 3770, 'descent': 2662, 'split': 554, 'rebate': 305, 'field': 196, 'mix': 2, 'parity': 10, 'mixed': 35, 'holes': 6, 'checked4': 1479}
+PASS 62 5 9 1 grain 83879 {'boxes': 83879, 'descent': 69456, 'split': 7213, 'field': 1298, 'parity': 2534, 'mix': 56, 'combined': 749, 'deficit': 2165, 'reserve': 59, 'supply': 324, 'located': 19, 'holes': 5, 'mixed': 1, 'checked4': 1259}
+PASS 62 5 9 2 ray 9569 {'boxes': 9569, 'descent': 7086, 'split': 1241, 'mix': 19, 'field': 435, 'combined': 207, 'reserve': 441, 'parity': 55, 'mixed': 76, 'holes': 9, 'checked4': 1691}
+PASS 62 5 9 3 ray 5026 {'boxes': 5026, 'descent': 3549, 'split': 738, 'field': 237, 'mix': 10, 'rebate': 412, 'parity': 25, 'mixed': 46, 'holes': 9, 'checked4': 1479}
+PASS 62 5 10 1 grain 114391 {'boxes': 114391, 'descent': 94270, 'split': 10060, 'field': 1554, 'mix': 37, 'deficit': 2671, 'parity': 3774, 'combined': 643, 'located': 1102, 'reserve': 55, 'supply': 211, 'mixed': 12, 'holes': 2, 'checked4': 1259}
+PASS 62 5 10 2 ray 12454 {'boxes': 12454, 'descent': 9471, 'split': 1491, 'field': 520, 'reserve': 325, 'combined': 438, 'mix': 9, 'parity': 98, 'mixed': 89, 'deficit': 4, 'holes': 9, 'checked4': 1687}
+PASS 62 5 10 3 ray 6041 {'boxes': 6041, 'descent': 4289, 'split': 876, 'field': 266, 'rebate': 515, 'mix': 1, 'parity': 39, 'mixed': 48, 'holes': 6, 'deficit': 1, 'checked4': 1479}
+PASS 62 6 6 1 patch 203029 {'boxes': 203029, 'split': 19776, 'descent': 163479, 'field': 2285, 'parity': 7236, 'reserve': 3196, 'deficit': 4142, 'band': 491, 'supply': 99, 'lift': 155, 'trace': 1953, 'step2': 79, 'holes': 138, 'checked4': 1411}
+PASS 62 6 6 2 sum 33421 {'boxes': 33421, 'descent': 25979, 'split': 3722, 'field': 2018, 'reserve': 135, 'supply': 195, 'parity': 738, 'deficit': 571, 'prime': 56, 'step2': 7, 'checked4': 1775}
+PASS 62 6 6 3 expanse 21738 {'boxes': 21738, 'descent': 16974, 'split': 2382, 'field': 1316, 'reserve': 129, 'parity': 430, 'supply': 214, 'deficit': 252, 'prime': 39, 'step2': 2, 'checked4': 1651}
+PASS 62 6 7 1 sand 157803 {'boxes': 157803, 'split': 13085, 'descent': 131633, 'reserve': 1098, 'field': 2336, 'parity': 4699, 'combined': 1264, 'deficit': 3308, 'supply': 194, 'prime': 37, 'trace': 88, 'step2': 45, 'holes': 16, 'checked4': 1411}
+PASS 62 6 7 2 expanse 21492 {'boxes': 21492, 'descent': 16987, 'split': 2252, 'field': 1342, 'reserve': 123, 'supply': 190, 'parity': 362, 'combined': 8, 'deficit': 191, 'prime': 37, 'checked4': 1871}
+PASS 62 6 7 3 expanse 7166 {'boxes': 7166, 'descent': 5517, 'split': 824, 'field': 471, 'rebate': 83, 'parity': 72, 'supply': 169, 'deficit': 14, 'prime': 16, 'checked4': 1651}
+PASS 62 6 8 1 coast 192774 {'boxes': 192774, 'descent': 160042, 'split': 16366, 'mix': 2, 'field': 3226, 'combined': 1286, 'deficit': 4881, 'parity': 5237, 'reserve': 928, 'supply': 522, 'prime': 282, 'step2': 2, 'checked4': 1411}
+PASS 62 6 8 2 grain 3353 {'boxes': 3353, 'descent': 2568, 'split': 392, 'field': 209, 'supply': 160, 'combined': 3, 'deficit': 3, 'parity': 18, 'checked4': 1867}
+PASS 62 6 8 3 expanse 1736 {'boxes': 1736, 'descent': 1317, 'split': 209, 'field': 85, 'rebate': 19, 'supply': 103, 'parity': 3, 'checked4': 1651}
+PASS 62 6 9 1 coast 102696 {'boxes': 102696, 'descent': 85405, 'split': 8645, 'field': 2025, 'parity': 2288, 'mix': 8, 'combined': 978, 'deficit': 612, 'step2': 190, 'reserve': 269, 'prime': 1233, 'supply': 1004, 'located': 39, 'checked4': 1411}
+PASS 62 6 9 2 grain 354 {'boxes': 354, 'descent': 253, 'split': 50, 'field': 12, 'supply': 39, 'checked4': 1863}
+PASS 62 6 9 3 grain 653 {'boxes': 653, 'descent': 460, 'split': 96, 'field': 26, 'supply': 71, 'checked4': 1651}
+PASS 62 6 10 1 coast 253918 {'boxes': 253918, 'descent': 200407, 'split': 26755, 'field': 4401, 'mix': 34, 'deficit': 1737, 'located': 725, 'parity': 9681, 'step2': 4546, 'combined': 1891, 'prime': 2355, 'reserve': 139, 'supply': 1247, 'checked4': 1411}
+PASS 62 6 10 2 grain 537 {'boxes': 537, 'descent': 394, 'split': 71, 'field': 23, 'supply': 49, 'checked4': 1859}
+PASS 62 6 10 3 grain 1011 {'boxes': 1011, 'descent': 730, 'split': 140, 'field': 45, 'supply': 95, 'parity': 1, 'checked4': 1651}
+PASS 63 5 5 1 rim 14124 {'boxes': 14124, 'descent': 11418, 'split': 1353, 'field': 316, 'reserve': 961, 'parity': 61, 'holes': 15, 'checked4': 1311}
+PASS 63 5 5 2 ray 1370 {'boxes': 1370, 'descent': 989, 'split': 190, 'reserve': 122, 'field': 57, 'parity': 3, 'holes': 9, 'checked4': 1699}
+PASS 63 5 5 3 ray 1184 {'boxes': 1184, 'descent': 843, 'split': 170, 'reserve': 107, 'field': 45, 'parity': 7, 'holes': 12, 'checked4': 1531}
+PASS 63 5 6 1 grain 23611 {'boxes': 23611, 'descent': 19389, 'split': 2112, 'field': 481, 'reserve': 797, 'combined': 564, 'mix': 83, 'parity': 137, 'deficit': 5, 'supply': 26, 'mixed': 9, 'holes': 8, 'checked4': 1311}
+PASS 63 5 6 2 ray 2085 {'boxes': 2085, 'descent': 1556, 'split': 264, 'reserve': 171, 'field': 72, 'parity': 5, 'holes': 14, 'mixed': 3, 'checked4': 1759}
+PASS 63 5 6 3 ray 888 {'boxes': 888, 'descent': 627, 'split': 130, 'rebate': 88, 'field': 35, 'holes': 6, 'mixed': 2, 'checked4': 1531}
+PASS 63 5 7 1 grain 19426 {'boxes': 19426, 'descent': 15997, 'split': 1715, 'field': 496, 'reserve': 235, 'mix': 57, 'combined': 618, 'parity': 164, 'supply': 76, 'deficit': 39, 'mixed': 22, 'holes': 7, 'checked4': 1311}
+PASS 63 5 7 2 ray 3855 {'boxes': 3855, 'descent': 2866, 'split': 494, 'field': 145, 'reserve': 316, 'parity': 9, 'mixed': 22, 'holes': 2, 'combined': 1, 'checked4': 1755}
+PASS 63 5 7 3 ray 1577 {'boxes': 1577, 'descent': 1110, 'split': 233, 'field': 80, 'rebate': 135, 'parity': 1, 'mixed': 13, 'holes': 5, 'checked4': 1531}
+PASS 63 5 8 1 grain 35951 {'boxes': 35951, 'descent': 30105, 'split': 2923, 'field': 877, 'mix': 41, 'reserve': 137, 'combined': 914, 'parity': 331, 'deficit': 442, 'supply': 166, 'holes': 8, 'mixed': 7, 'checked4': 1311}
+PASS 63 5 8 2 ray 4377 {'boxes': 4377, 'descent': 3282, 'split': 547, 'field': 225, 'reserve': 257, 'parity': 10, 'mix': 2, 'combined': 9, 'mixed': 41, 'holes': 4, 'checked4': 1751}
+PASS 63 5 8 3 ray 2396 {'boxes': 2396, 'descent': 1687, 'split': 354, 'field': 112, 'rebate': 195, 'parity': 12, 'mix': 1, 'mixed': 30, 'holes': 5, 'checked4': 1531}
+PASS 63 5 9 1 grain 48612 {'boxes': 48612, 'descent': 40890, 'split': 3861, 'mix': 42, 'field': 948, 'combined': 714, 'reserve': 75, 'supply': 304, 'parity': 670, 'deficit': 1098, 'holes': 4, 'mixed': 6, 'checked4': 1311}
+PASS 63 5 9 2 ray 6361 {'boxes': 6361, 'descent': 4744, 'split': 808, 'mix': 8, 'field': 307, 'reserve': 292, 'combined': 103, 'parity': 24, 'mixed': 70, 'holes': 5, 'checked4': 1747}
+PASS 63 5 9 3 ray 3262 {'boxes': 3262, 'descent': 2333, 'split': 464, 'rebate': 241, 'field': 158, 'mix': 5, 'parity': 12, 'mixed': 45, 'holes': 4, 'checked4': 1531}
+PASS 63 5 10 1 grain 69099 {'boxes': 69099, 'descent': 58028, 'split': 5535, 'field': 1099, 'mix': 30, 'deficit': 1971, 'combined': 617, 'parity': 1412, 'reserve': 65, 'located': 98, 'supply': 221, 'mixed': 20, 'holes': 3, 'checked4': 1311}
+PASS 63 5 10 2 ray 8414 {'boxes': 8414, 'descent': 6351, 'split': 1031, 'mix': 3, 'field': 398, 'combined': 236, 'reserve': 285, 'parity': 23, 'mixed': 79, 'holes': 7, 'deficit': 1, 'checked4': 1743}
+PASS 63 5 10 3 ray 4103 {'boxes': 4103, 'descent': 3018, 'split': 542, 'field': 186, 'rebate': 298, 'parity': 18, 'mixed': 34, 'deficit': 1, 'holes': 6, 'checked4': 1531}
+PASS 63 6 6 1 stem 98387 {'boxes': 98387, 'descent': 81564, 'split': 8412, 'reserve': 2268, 'field': 1462, 'deficit': 1719, 'parity': 2256, 'band': 300, 'supply': 90, 'lift': 142, 'holes': 116, 'step2': 58, 'checked4': 1464}
+PASS 63 6 6 2 expanse 20940 {'boxes': 20940, 'descent': 16381, 'split': 2280, 'field': 1463, 'reserve': 112, 'deficit': 253, 'supply': 212, 'parity': 160, 'prime': 79, 'checked4': 1831}
+PASS 63 6 6 3 expanse 15785 {'boxes': 15785, 'descent': 12496, 'split': 1644, 'field': 1043, 'reserve': 102, 'supply': 183, 'parity': 115, 'deficit': 143, 'prime': 59, 'checked4': 1703}
+PASS 63 6 7 1 rim 113075 {'boxes': 113075, 'descent': 94932, 'split': 9072, 'field': 2111, 'reserve': 1112, 'parity': 1574, 'combined': 1462, 'deficit': 2494, 'supply': 225, 'prime': 62, 'step2': 15, 'holes': 16, 'checked4': 1463}
+PASS 63 6 7 2 expanse 15486 {'boxes': 15486, 'descent': 12227, 'split': 1629, 'field': 1062, 'reserve': 107, 'deficit': 113, 'supply': 211, 'parity': 76, 'prime': 59, 'combined': 2, 'checked4': 1927}
+PASS 63 6 7 3 expanse 5194 {'boxes': 5194, 'descent': 3950, 'split': 622, 'rebate': 63, 'field': 357, 'parity': 42, 'supply': 132, 'deficit': 12, 'prime': 16, 'checked4': 1703}
+PASS 63 6 8 1 coast 85631 {'boxes': 85631, 'descent': 72593, 'split': 6519, 'mix': 1, 'field': 1864, 'combined': 1022, 'deficit': 1544, 'reserve': 586, 'parity': 867, 'supply': 403, 'prime': 232, 'checked4': 1463}
+PASS 63 6 8 2 grain 2562 {'boxes': 2562, 'descent': 1939, 'split': 311, 'field': 154, 'reserve': 3, 'supply': 140, 'combined': 5, 'parity': 9, 'deficit': 1, 'checked4': 1923}
+PASS 63 6 8 3 expanse 1361 {'boxes': 1361, 'descent': 1050, 'split': 155, 'field': 66, 'rebate': 8, 'supply': 80, 'parity': 2, 'checked4': 1703}
+PASS 63 6 9 1 coast 56308 {'boxes': 56308, 'descent': 47285, 'split': 4511, 'mix': 7, 'field': 1284, 'combined': 498, 'deficit': 310, 'parity': 470, 'reserve': 330, 'prime': 886, 'supply': 727, 'checked4': 1463}
+PASS 63 6 9 2 grain 351 {'boxes': 351, 'descent': 254, 'split': 48, 'field': 10, 'supply': 39, 'checked4': 1919}
+PASS 63 6 9 3 grain 582 {'boxes': 582, 'descent': 411, 'split': 85, 'field': 22, 'supply': 64, 'checked4': 1703}
+PASS 63 6 10 1 coast 116250 {'boxes': 116250, 'descent': 96297, 'split': 9976, 'field': 2630, 'deficit': 1596, 'combined': 1042, 'parity': 1435, 'located': 198, 'step2': 199, 'prime': 1680, 'reserve': 249, 'supply': 941, 'mix': 7, 'checked4': 1463}
+PASS 63 6 10 2 grain 525 {'boxes': 525, 'descent': 376, 'split': 74, 'field': 22, 'supply': 53, 'checked4': 1915}
+PASS 63 6 10 3 grain 831 {'boxes': 831, 'descent': 588, 'split': 121, 'field': 32, 'supply': 90, 'checked4': 1703}
+PASS 64 5 5 1 rim 12807 {'boxes': 12807, 'descent': 10198, 'split': 1304, 'field': 280, 'reserve': 950, 'parity': 54, 'supply': 6, 'holes': 15, 'checked4': 1351}
+PASS 64 5 5 2 ray 1010 {'boxes': 1010, 'descent': 745, 'split': 132, 'reserve': 84, 'field': 39, 'parity': 2, 'holes': 8, 'checked4': 1747}
+PASS 64 5 5 3 ray 885 {'boxes': 885, 'descent': 642, 'split': 121, 'field': 47, 'reserve': 68, 'holes': 6, 'parity': 1, 'checked4': 1575}
+PASS 64 5 6 1 grain 17490 {'boxes': 17490, 'descent': 14093, 'split': 1698, 'field': 397, 'reserve': 723, 'combined': 336, 'parity': 144, 'mix': 51, 'supply': 29, 'holes': 6, 'mixed': 13, 'checked4': 1351}
+PASS 64 5 6 2 ray 1562 {'boxes': 1562, 'descent': 1169, 'split': 196, 'field': 62, 'reserve': 122, 'parity': 3, 'mixed': 3, 'holes': 7, 'checked4': 1807}
+PASS 64 5 6 3 ray 652 {'boxes': 652, 'descent': 455, 'split': 98, 'rebate': 61, 'field': 33, 'parity': 2, 'holes': 2, 'mixed': 1, 'checked4': 1575}
+PASS 64 5 7 1 grain 15707 {'boxes': 15707, 'descent': 12958, 'split': 1374, 'field': 404, 'reserve': 227, 'combined': 480, 'mix': 38, 'parity': 150, 'supply': 49, 'deficit': 5, 'mixed': 15, 'holes': 7, 'checked4': 1351}
+PASS 64 5 7 2 ray 2608 {'boxes': 2608, 'descent': 1933, 'split': 337, 'reserve': 204, 'field': 102, 'parity': 8, 'mixed': 21, 'holes': 2, 'combined': 1, 'checked4': 1803}
+PASS 64 5 7 3 ray 1161 {'boxes': 1161, 'descent': 834, 'split': 163, 'rebate': 95, 'field': 52, 'parity': 5, 'mixed': 10, 'holes': 2, 'checked4': 1575}
+PASS 64 5 8 1 grain 26804 {'boxes': 26804, 'descent': 22304, 'split': 2250, 'field': 645, 'combined': 781, 'reserve': 134, 'parity': 392, 'mix': 21, 'deficit': 117, 'supply': 154, 'holes': 4, 'mixed': 2, 'checked4': 1351}
+PASS 64 5 8 2 ray 3053 {'boxes': 3053, 'descent': 2268, 'split': 392, 'reserve': 183, 'field': 158, 'mix': 2, 'combined': 6, 'parity': 7, 'mixed': 36, 'holes': 1, 'checked4': 1799}
+PASS 64 5 8 3 ray 1911 {'boxes': 1911, 'descent': 1356, 'split': 277, 'field': 99, 'rebate': 150, 'parity': 4, 'mix': 2, 'mixed': 22, 'holes': 1, 'checked4': 1575}
+PASS 64 5 9 1 grain 41926 {'boxes': 41926, 'descent': 35144, 'split': 3391, 'field': 877, 'mix': 26, 'combined': 645, 'parity': 895, 'supply': 259, 'deficit': 588, 'reserve': 95, 'holes': 2, 'mixed': 4, 'checked4': 1351}
+PASS 64 5 9 2 ray 4929 {'boxes': 4929, 'descent': 3704, 'split': 612, 'field': 244, 'reserve': 241, 'combined': 52, 'mix': 3, 'parity': 13, 'mixed': 56, 'holes': 4, 'checked4': 1795}
+PASS 64 5 9 3 ray 2776 {'boxes': 2776, 'descent': 1983, 'split': 396, 'field': 145, 'rebate': 208, 'mix': 2, 'parity': 4, 'mixed': 35, 'holes': 3, 'checked4': 1575}
+PASS 64 5 10 1 grain 52907 {'boxes': 52907, 'descent': 44972, 'split': 3967, 'field': 920, 'mix': 17, 'deficit': 1040, 'combined': 512, 'reserve': 55, 'parity': 1164, 'supply': 233, 'located': 6, 'mixed': 18, 'holes': 3, 'checked4': 1351}
+PASS 64 5 10 2 ray 5814 {'boxes': 5814, 'descent': 4338, 'split': 738, 'field': 274, 'reserve': 208, 'combined': 146, 'parity': 36, 'mix': 2, 'mixed': 66, 'holes': 6, 'checked4': 1791}
+PASS 64 5 10 3 ray 2967 {'boxes': 2967, 'descent': 2173, 'split': 397, 'rebate': 204, 'field': 139, 'parity': 17, 'mixed': 32, 'holes': 5, 'checked4': 1575}
+PASS 64 6 6 1 petal 56614 {'boxes': 56614, 'descent': 47094, 'split': 4760, 'field': 1439, 'reserve': 1469, 'parity': 955, 'supply': 89, 'deficit': 639, 'lift': 15, 'holes': 141, 'step2': 13, 'checked4': 1507}
+PASS 64 6 6 2 expanse 12274 {'boxes': 12274, 'descent': 9675, 'split': 1299, 'field': 831, 'reserve': 77, 'supply': 188, 'parity': 120, 'deficit': 53, 'prime': 31, 'checked4': 1887}
+PASS 64 6 6 3 expanse 10282 {'boxes': 10282, 'descent': 8069, 'split': 1106, 'field': 697, 'reserve': 69, 'parity': 112, 'supply': 172, 'deficit': 41, 'prime': 16, 'checked4': 1755}
+PASS 64 6 7 1 rim 63232 {'boxes': 63232, 'descent': 53417, 'split': 4907, 'reserve': 975, 'field': 1472, 'combined': 675, 'parity': 1038, 'supply': 171, 'deficit': 538, 'prime': 20, 'holes': 19, 'checked4': 1507}
+PASS 64 6 7 2 grain 14701 {'boxes': 14701, 'descent': 11401, 'split': 1650, 'field': 1057, 'reserve': 72, 'supply': 191, 'parity': 218, 'deficit': 110, 'combined': 2, 'checked4': 1983}
+PASS 64 6 7 3 ray 12729 {'boxes': 12729, 'descent': 9781, 'split': 1474, 'rebate': 126, 'field': 805, 'parity': 196, 'deficit': 88, 'holes': 243, 'mixed': 16, 'checked4': 1755}
+PASS 64 6 8 1 coast 47388 {'boxes': 47388, 'descent': 39957, 'split': 3715, 'field': 1274, 'parity': 642, 'reserve': 398, 'combined': 799, 'deficit': 169, 'supply': 353, 'prime': 81, 'checked4': 1507}
+PASS 64 6 8 2 grain 2109 {'boxes': 2109, 'descent': 1592, 'split': 258, 'field': 132, 'reserve': 3, 'supply': 110, 'combined': 4, 'parity': 10, 'checked4': 1979}
+PASS 64 6 8 3 expanse 1216 {'boxes': 1216, 'descent': 923, 'split': 146, 'field': 62, 'rebate': 5, 'parity': 2, 'supply': 78, 'checked4': 1755}
+PASS 64 6 9 1 coast 39548 {'boxes': 39548, 'descent': 33115, 'split': 3216, 'mix': 1, 'field': 938, 'combined': 372, 'parity': 580, 'reserve': 318, 'deficit': 101, 'prime': 293, 'supply': 614, 'checked4': 1507}
+PASS 64 6 9 2 grain 400 {'boxes': 400, 'descent': 293, 'split': 53, 'field': 17, 'supply': 37, 'checked4': 1975}
+PASS 64 6 9 3 grain 498 {'boxes': 498, 'descent': 351, 'split': 73, 'field': 19, 'supply': 54, 'parity': 1, 'checked4': 1755}
+PASS 64 6 10 1 coast 67003 {'boxes': 67003, 'descent': 55924, 'split': 5539, 'mix': 6, 'field': 1726, 'parity': 1253, 'combined': 596, 'deficit': 433, 'reserve': 232, 'prime': 557, 'supply': 737, 'checked4': 1507}
+PASS 64 6 10 2 grain 573 {'boxes': 573, 'descent': 428, 'split': 72, 'field': 23, 'supply': 50, 'checked4': 1971}
+PASS 64 6 10 3 grain 763 {'boxes': 763, 'descent': 536, 'split': 113, 'field': 36, 'supply': 78, 'checked4': 1755}
+PASS 65 5 5 1 rim 14623 {'boxes': 14623, 'descent': 11710, 'split': 1456, 'field': 348, 'reserve': 1055, 'parity': 36, 'supply': 6, 'holes': 12, 'checked4': 1347}
+PASS 65 5 5 2 ray 1220 {'boxes': 1220, 'descent': 905, 'split': 157, 'reserve': 92, 'field': 52, 'parity': 4, 'holes': 10, 'checked4': 1755}
+PASS 65 5 5 3 ray 1090 {'boxes': 1090, 'descent': 791, 'split': 149, 'reserve': 84, 'field': 55, 'holes': 10, 'parity': 1, 'checked4': 1579}
+PASS 65 5 6 1 grain 23364 {'boxes': 23364, 'descent': 19085, 'split': 2141, 'field': 518, 'reserve': 912, 'combined': 485, 'parity': 133, 'mix': 36, 'deficit': 7, 'supply': 30, 'mixed': 10, 'holes': 7, 'checked4': 1347}
+PASS 65 5 6 2 ray 1859 {'boxes': 1859, 'descent': 1396, 'split': 231, 'reserve': 134, 'field': 73, 'parity': 6, 'holes': 15, 'mixed': 4, 'checked4': 1815}
+PASS 65 5 6 3 ray 898 {'boxes': 898, 'descent': 646, 'split': 126, 'rebate': 79, 'field': 40, 'holes': 6, 'mixed': 1, 'checked4': 1579}
+PASS 65 5 7 1 grain 16692 {'boxes': 16692, 'descent': 13656, 'split': 1518, 'reserve': 212, 'field': 497, 'mix': 32, 'combined': 557, 'parity': 110, 'supply': 53, 'deficit': 23, 'mixed': 26, 'holes': 8, 'checked4': 1347}
+PASS 65 5 7 2 ray 3177 {'boxes': 3177, 'descent': 2388, 'split': 394, 'field': 139, 'reserve': 225, 'parity': 5, 'combined': 3, 'mixed': 20, 'holes': 3, 'checked4': 1811}
+PASS 65 5 7 3 ray 1492 {'boxes': 1492, 'descent': 1071, 'split': 210, 'field': 76, 'rebate': 117, 'mixed': 11, 'holes': 4, 'parity': 3, 'checked4': 1579}
+PASS 65 5 8 1 grain 33539 {'boxes': 33539, 'descent': 28164, 'split': 2688, 'mix': 21, 'field': 768, 'reserve': 131, 'combined': 881, 'parity': 351, 'deficit': 390, 'supply': 131, 'holes': 10, 'mixed': 4, 'checked4': 1347}
+PASS 65 5 8 2 ray 4067 {'boxes': 4067, 'descent': 3090, 'split': 488, 'mix': 4, 'field': 215, 'reserve': 205, 'combined': 14, 'parity': 14, 'mixed': 36, 'holes': 1, 'checked4': 1807}
+PASS 65 5 8 3 ray 2265 {'boxes': 2265, 'descent': 1622, 'split': 321, 'rebate': 163, 'field': 118, 'parity': 9, 'mixed': 29, 'holes': 3, 'checked4': 1579}
+PASS 65 5 9 1 grain 53760 {'boxes': 53760, 'descent': 45332, 'split': 4214, 'field': 1074, 'mix': 34, 'combined': 781, 'parity': 757, 'supply': 224, 'reserve': 88, 'deficit': 1250, 'holes': 3, 'mixed': 3, 'checked4': 1347}
+PASS 65 5 9 2 ray 6389 {'boxes': 6389, 'descent': 4850, 'split': 769, 'mix': 4, 'field': 302, 'reserve': 247, 'combined': 104, 'parity': 33, 'mixed': 75, 'holes': 4, 'deficit': 1, 'checked4': 1803}
+PASS 65 5 9 3 ray 3762 {'boxes': 3762, 'descent': 2735, 'split': 513, 'mix': 1, 'rebate': 253, 'field': 201, 'parity': 3, 'mixed': 52, 'holes': 4, 'checked4': 1579}
+PASS 65 5 10 1 grain 76368 {'boxes': 76368, 'descent': 64197, 'split': 6085, 'field': 1201, 'deficit': 2683, 'combined': 570, 'mix': 28, 'parity': 1345, 'reserve': 49, 'supply': 147, 'located': 38, 'mixed': 22, 'holes': 3, 'checked4': 1347}
+PASS 65 5 10 2 ray 8750 {'boxes': 8750, 'descent': 6757, 'split': 997, 'field': 370, 'mix': 7, 'combined': 232, 'reserve': 250, 'parity': 48, 'mixed': 75, 'deficit': 5, 'holes': 9, 'checked4': 1799}
+PASS 65 5 10 3 ray 4457 {'boxes': 4457, 'descent': 3324, 'split': 566, 'rebate': 302, 'field': 201, 'mix': 1, 'parity': 18, 'mixed': 37, 'holes': 7, 'deficit': 1, 'checked4': 1579}
+PASS 65 6 6 1 petal 93791 {'boxes': 93791, 'descent': 76900, 'split': 8446, 'reserve': 1669, 'field': 1920, 'parity': 2415, 'supply': 84, 'deficit': 1965, 'lift': 68, 'holes': 197, 'step2': 127, 'checked4': 1512}
+PASS 65 6 6 2 expanse 14758 {'boxes': 14758, 'descent': 11582, 'split': 1588, 'field': 1031, 'reserve': 71, 'supply': 161, 'parity': 143, 'deficit': 137, 'prime': 45, 'checked4': 1899}
+PASS 65 6 6 3 expanse 12552 {'boxes': 12552, 'descent': 9883, 'split': 1334, 'field': 850, 'reserve': 59, 'parity': 120, 'supply': 160, 'deficit': 115, 'prime': 29, 'holes': 2, 'checked4': 1763}
+PASS 65 6 7 1 rim 104036 {'boxes': 104036, 'descent': 86003, 'split': 9016, 'field': 1866, 'combined': 947, 'parity': 1850, 'reserve': 747, 'supply': 212, 'deficit': 3232, 'prime': 54, 'holes': 37, 'step2': 72, 'checked4': 1511}
+PASS 65 6 7 2 grain 22788 {'boxes': 22788, 'descent': 17408, 'split': 2690, 'field': 1475, 'reserve': 57, 'supply': 194, 'parity': 415, 'combined': 3, 'deficit': 546, 'checked4': 1995}
+PASS 65 6 7 3 ray 15853 {'boxes': 15853, 'descent': 12151, 'split': 1851, 'field': 924, 'rebate': 114, 'parity': 256, 'deficit': 278, 'holes': 263, 'mixed': 16, 'checked4': 1763}
+PASS 65 6 8 1 coast 69483 {'boxes': 69483, 'descent': 58564, 'split': 5460, 'field': 2023, 'combined': 748, 'deficit': 1072, 'reserve': 430, 'parity': 604, 'supply': 380, 'prime': 202, 'checked4': 1511}
+PASS 65 6 8 2 grain 2501 {'boxes': 2501, 'descent': 1897, 'split': 302, 'field': 165, 'reserve': 4, 'supply': 125, 'parity': 4, 'combined': 4, 'checked4': 1991}
+PASS 65 6 8 3 expanse 1365 {'boxes': 1365, 'descent': 1020, 'split': 172, 'rebate': 10, 'field': 80, 'parity': 2, 'supply': 81, 'checked4': 1763}
+PASS 65 6 9 1 coast 57032 {'boxes': 57032, 'descent': 47964, 'split': 4534, 'mix': 3, 'field': 1542, 'deficit': 547, 'combined': 462, 'reserve': 281, 'prime': 650, 'parity': 398, 'supply': 651, 'checked4': 1511}
+PASS 65 6 9 2 grain 487 {'boxes': 487, 'descent': 362, 'split': 62, 'field': 23, 'supply': 40, 'checked4': 1987}
+PASS 65 6 9 3 grain 612 {'boxes': 612, 'descent': 435, 'split': 88, 'field': 28, 'supply': 59, 'parity': 2, 'checked4': 1763}
+PASS 65 6 10 1 coast 148483 {'boxes': 148483, 'descent': 122480, 'split': 13001, 'field': 3498, 'deficit': 3316, 'reserve': 196, 'parity': 2085, 'combined': 1087, 'prime': 1286, 'located': 363, 'step2': 323, 'supply': 847, 'mix': 1, 'checked4': 1511}
+PASS 65 6 10 2 grain 780 {'boxes': 780, 'descent': 569, 'split': 105, 'field': 36, 'supply': 69, 'parity': 1, 'checked4': 1983}
+PASS 65 6 10 3 grain 924 {'boxes': 924, 'descent': 651, 'split': 136, 'field': 35, 'supply': 100, 'parity': 2, 'checked4': 1763}
+PASS 66 5 5 1 rim 6397 {'boxes': 6397, 'descent': 4948, 'split': 724, 'field': 155, 'reserve': 526, 'parity': 31, 'supply': 4, 'holes': 9, 'checked4': 1435}
+PASS 66 5 5 2 ray 738 {'boxes': 738, 'descent': 545, 'split': 96, 'reserve': 54, 'parity': 1, 'field': 37, 'holes': 5, 'checked4': 1851}
+PASS 66 5 5 3 ray 635 {'boxes': 635, 'descent': 464, 'split': 85, 'reserve': 50, 'field': 30, 'holes': 6, 'checked4': 1671}
+PASS 66 5 6 1 grain 9757 {'boxes': 9757, 'descent': 7764, 'split': 997, 'field': 247, 'reserve': 525, 'parity': 57, 'mix': 14, 'combined': 128, 'supply': 19, 'mixed': 3, 'holes': 3, 'checked4': 1435}
+PASS 66 5 6 2 ray 1132 {'boxes': 1132, 'descent': 841, 'split': 145, 'reserve': 77, 'field': 53, 'parity': 4, 'mixed': 3, 'holes': 9, 'checked4': 1911}
+PASS 66 5 6 3 ray 537 {'boxes': 537, 'descent': 388, 'split': 74, 'rebate': 35, 'field': 31, 'mixed': 1, 'holes': 8, 'checked4': 1671}
+PASS 66 5 7 1 support 7523 {'boxes': 7523, 'descent': 6052, 'split': 735, 'reserve': 179, 'field': 228, 'combined': 212, 'mix': 31, 'parity': 37, 'supply': 37, 'mixed': 10, 'holes': 2, 'checked4': 1435}
+PASS 66 5 7 2 ray 1708 {'boxes': 1708, 'descent': 1295, 'split': 206, 'reserve': 120, 'field': 65, 'parity': 3, 'mixed': 15, 'holes': 3, 'combined': 1, 'checked4': 1907}
+PASS 66 5 7 3 ray 834 {'boxes': 834, 'descent': 603, 'split': 115, 'rebate': 63, 'field': 42, 'parity': 2, 'mixed': 7, 'holes': 2, 'checked4': 1671}
+PASS 66 5 8 1 grain 14215 {'boxes': 14215, 'descent': 11729, 'split': 1244, 'mix': 10, 'field': 391, 'reserve': 86, 'combined': 492, 'parity': 149, 'supply': 100, 'deficit': 10, 'holes': 3, 'mixed': 1, 'checked4': 1435}
+PASS 66 5 8 2 ray 2112 {'boxes': 2112, 'descent': 1575, 'split': 268, 'reserve': 114, 'field': 123, 'mix': 2, 'combined': 5, 'parity': 2, 'mixed': 22, 'holes': 1, 'checked4': 1903}
+PASS 66 5 8 3 ray 1341 {'boxes': 1341, 'descent': 976, 'split': 182, 'field': 71, 'rebate': 94, 'parity': 2, 'mixed': 15, 'holes': 1, 'checked4': 1671}
+PASS 66 5 9 1 grain 21613 {'boxes': 21613, 'descent': 18102, 'split': 1755, 'field': 558, 'combined': 555, 'parity': 281, 'mix': 11, 'reserve': 91, 'supply': 176, 'deficit': 81, 'holes': 1, 'mixed': 2, 'checked4': 1435}
+PASS 66 5 9 2 ray 3403 {'boxes': 3403, 'descent': 2542, 'split': 430, 'mix': 4, 'field': 172, 'combined': 25, 'reserve': 153, 'mixed': 50, 'parity': 26, 'holes': 1, 'checked4': 1899}
+PASS 66 5 9 3 ray 1988 {'boxes': 1988, 'descent': 1441, 'split': 273, 'rebate': 130, 'field': 110, 'parity': 4, 'mix': 1, 'mixed': 26, 'holes': 3, 'checked4': 1671}
+PASS 66 5 10 1 grain 31411 {'boxes': 31411, 'descent': 26761, 'split': 2325, 'field': 673, 'mix': 19, 'combined': 514, 'deficit': 323, 'parity': 541, 'reserve': 78, 'supply': 162, 'mixed': 14, 'holes': 1, 'checked4': 1435}
+PASS 66 5 10 2 ray 4398 {'boxes': 4398, 'descent': 3369, 'split': 514, 'field': 195, 'combined': 82, 'reserve': 158, 'mix': 2, 'parity': 25, 'mixed': 51, 'holes': 2, 'checked4': 1895}
+PASS 66 5 10 3 ray 2432 {'boxes': 2432, 'descent': 1801, 'split': 315, 'field': 125, 'parity': 10, 'rebate': 151, 'mix': 2, 'mixed': 22, 'holes': 6, 'checked4': 1671}
+PASS 66 6 6 1 zipper 37098 {'boxes': 37098, 'descent': 30859, 'split': 3119, 'field': 1052, 'reserve': 919, 'parity': 544, 'supply': 72, 'deficit': 404, 'lift': 7, 'holes': 122, 'checked4': 1603}
+PASS 66 6 6 2 expanse 7968 {'boxes': 7968, 'descent': 6125, 'split': 921, 'field': 601, 'reserve': 61, 'parity': 79, 'supply': 140, 'deficit': 28, 'prime': 12, 'holes': 1, 'checked4': 1999}
+PASS 66 6 6 3 expanse 7040 {'boxes': 7040, 'descent': 5535, 'split': 752, 'reserve': 51, 'field': 472, 'supply': 139, 'parity': 55, 'deficit': 26, 'prime': 7, 'holes': 3, 'checked4': 1859}
+PASS 66 6 7 1 rim 38399 {'boxes': 38399, 'descent': 32370, 'split': 3014, 'reserve': 621, 'field': 1098, 'parity': 459, 'combined': 388, 'supply': 127, 'deficit': 287, 'prime': 10, 'holes': 25, 'checked4': 1603}
+PASS 66 6 7 2 grain 9929 {'boxes': 9929, 'descent': 7627, 'split': 1151, 'field': 766, 'reserve': 60, 'supply': 155, 'parity': 121, 'combined': 4, 'deficit': 45, 'checked4': 2095}
+PASS 66 6 7 3 ray 6483 {'boxes': 6483, 'descent': 4910, 'split': 786, 'rebate': 100, 'field': 443, 'parity': 72, 'holes': 151, 'deficit': 14, 'mixed': 7, 'checked4': 1859}
+PASS 66 6 8 1 coast 27903 {'boxes': 27903, 'descent': 23330, 'split': 2286, 'field': 903, 'combined': 503, 'reserve': 295, 'parity': 248, 'supply': 275, 'deficit': 32, 'prime': 31, 'checked4': 1603}
+PASS 66 6 8 2 grain 2084 {'boxes': 2084, 'descent': 1593, 'split': 245, 'field': 123, 'reserve': 9, 'supply': 106, 'combined': 2, 'parity': 6, 'checked4': 2091}
+PASS 66 6 8 3 ray 18058 {'boxes': 18058, 'descent': 13709, 'split': 2174, 'field': 1053, 'rebate': 139, 'parity': 451, 'deficit': 274, 'holes': 202, 'mixed': 56, 'checked4': 1859}
+PASS 66 6 9 1 coast 26280 {'boxes': 26280, 'descent': 21892, 'split': 2194, 'field': 758, 'mix': 1, 'deficit': 37, 'reserve': 226, 'combined': 311, 'parity': 300, 'prime': 94, 'supply': 467, 'checked4': 1603}
+PASS 66 6 9 2 grain 560 {'boxes': 560, 'descent': 421, 'split': 69, 'field': 24, 'supply': 46, 'checked4': 2087}
+PASS 66 6 9 3 grain 554 {'boxes': 554, 'descent': 401, 'split': 76, 'rebate': 2, 'field': 23, 'supply': 52, 'checked4': 1859}
+PASS 66 6 10 1 coast 48543 {'boxes': 48543, 'descent': 40626, 'split': 3958, 'mix': 1, 'field': 1405, 'parity': 767, 'reserve': 221, 'combined': 444, 'deficit': 286, 'prime': 260, 'supply': 575, 'checked4': 1603}
+PASS 66 6 10 2 grain 860 {'boxes': 860, 'descent': 637, 'split': 111, 'field': 37, 'supply': 74, 'parity': 1, 'checked4': 2083}
+PASS 66 6 10 3 grain 884 {'boxes': 884, 'descent': 633, 'split': 125, 'field': 41, 'supply': 83, 'parity': 2, 'checked4': 1859}
+PASS 67 5 5 1 rim 11251 {'boxes': 11251, 'descent': 8930, 'split': 1160, 'field': 267, 'reserve': 849, 'parity': 27, 'supply': 5, 'holes': 13, 'checked4': 1407}
+PASS 67 5 5 2 ray 911 {'boxes': 911, 'descent': 680, 'split': 115, 'reserve': 64, 'field': 42, 'holes': 9, 'parity': 1, 'checked4': 1831}
+PASS 67 5 5 3 ray 835 {'boxes': 835, 'descent': 608, 'split': 113, 'reserve': 63, 'field': 42, 'holes': 8, 'parity': 1, 'checked4': 1647}
+PASS 67 5 6 1 grain 17778 {'boxes': 17778, 'descent': 14366, 'split': 1706, 'field': 441, 'combined': 342, 'reserve': 737, 'mix': 50, 'parity': 91, 'supply': 26, 'holes': 6, 'mixed': 11, 'deficit': 2, 'checked4': 1407}
+PASS 67 5 6 2 ray 1502 {'boxes': 1502, 'descent': 1131, 'split': 185, 'field': 66, 'reserve': 106, 'parity': 1, 'holes': 9, 'mixed': 4, 'checked4': 1891}
+PASS 67 5 6 3 ray 698 {'boxes': 698, 'descent': 501, 'split': 98, 'rebate': 59, 'field': 33, 'holes': 6, 'mixed': 1, 'checked4': 1647}
+PASS 67 5 7 1 grain 14176 {'boxes': 14176, 'descent': 11597, 'split': 1289, 'reserve': 179, 'field': 401, 'combined': 463, 'mix': 37, 'parity': 120, 'supply': 50, 'deficit': 18, 'mixed': 17, 'holes': 5, 'checked4': 1407}
+PASS 67 5 7 2 ray 2364 {'boxes': 2364, 'descent': 1767, 'split': 298, 'field': 104, 'reserve': 170, 'parity': 3, 'mixed': 18, 'combined': 2, 'holes': 2, 'checked4': 1887}
+PASS 67 5 7 3 ray 1161 {'boxes': 1161, 'descent': 834, 'split': 163, 'rebate': 94, 'field': 56, 'mixed': 10, 'holes': 3, 'parity': 1, 'checked4': 1647}
+PASS 67 5 8 1 grain 27708 {'boxes': 27708, 'descent': 23211, 'split': 2248, 'field': 655, 'combined': 792, 'mix': 19, 'reserve': 102, 'deficit': 237, 'parity': 317, 'supply': 111, 'holes': 10, 'mixed': 6, 'checked4': 1407}
+PASS 67 5 8 2 ray 3248 {'boxes': 3248, 'descent': 2427, 'split': 410, 'reserve': 181, 'field': 183, 'mix': 5, 'combined': 7, 'parity': 7, 'mixed': 27, 'holes': 1, 'checked4': 1883}
+PASS 67 5 8 3 ray 1793 {'boxes': 1793, 'descent': 1276, 'split': 258, 'rebate': 138, 'field': 92, 'parity': 2, 'mixed': 25, 'holes': 2, 'checked4': 1647}
+PASS 67 5 9 1 grain 37268 {'boxes': 37268, 'descent': 31571, 'split': 2849, 'field': 806, 'mix': 22, 'combined': 668, 'parity': 516, 'supply': 175, 'reserve': 72, 'deficit': 578, 'mixed': 5, 'holes': 6, 'checked4': 1407}
+PASS 67 5 9 2 ray 4297 {'boxes': 4297, 'descent': 3252, 'split': 522, 'field': 209, 'mix': 4, 'combined': 61, 'reserve': 163, 'parity': 24, 'mixed': 59, 'holes': 3, 'checked4': 1879}
+PASS 67 5 9 3 ray 2678 {'boxes': 2678, 'descent': 1947, 'split': 365, 'rebate': 168, 'field': 158, 'parity': 1, 'mix': 1, 'mixed': 34, 'holes': 4, 'checked4': 1647}
+PASS 67 5 10 1 grain 50611 {'boxes': 50611, 'descent': 43021, 'split': 3795, 'field': 945, 'deficit': 1337, 'combined': 442, 'mix': 19, 'reserve': 48, 'parity': 851, 'supply': 115, 'mixed': 22, 'located': 11, 'holes': 5, 'checked4': 1407}
+PASS 67 5 10 2 ray 6340 {'boxes': 6340, 'descent': 4811, 'split': 764, 'reserve': 242, 'mix': 5, 'field': 266, 'combined': 143, 'parity': 36, 'mixed': 67, 'holes': 6, 'checked4': 1875}
+PASS 67 5 10 3 ray 3202 {'boxes': 3202, 'descent': 2397, 'split': 402, 'rebate': 205, 'field': 157, 'mix': 1, 'parity': 7, 'mixed': 28, 'holes': 5, 'checked4': 1647}
+PASS 67 6 6 1 petal 55505 {'boxes': 55505, 'descent': 46278, 'split': 4613, 'reserve': 1186, 'field': 1323, 'parity': 1010, 'supply': 76, 'deficit': 813, 'lift': 23, 'holes': 162, 'step2': 21, 'checked4': 1580}
+PASS 67 6 6 2 expanse 12620 {'boxes': 12620, 'descent': 9929, 'split': 1345, 'field': 881, 'reserve': 62, 'parity': 115, 'supply': 151, 'deficit': 102, 'prime': 29, 'holes': 6, 'checked4': 1983}
+PASS 67 6 6 3 expanse 11407 {'boxes': 11407, 'descent': 9004, 'split': 1201, 'field': 759, 'reserve': 60, 'parity': 123, 'supply': 137, 'deficit': 89, 'prime': 19, 'holes': 15, 'checked4': 1839}
+PASS 67 6 7 1 rim 69771 {'boxes': 69771, 'descent': 58740, 'split': 5515, 'field': 1473, 'combined': 645, 'reserve': 815, 'parity': 789, 'supply': 139, 'deficit': 1589, 'prime': 29, 'holes': 35, 'step2': 2, 'checked4': 1579}
+PASS 67 6 7 2 grain 22199 {'boxes': 22199, 'descent': 17043, 'split': 2578, 'field': 1356, 'reserve': 61, 'parity': 388, 'supply': 173, 'combined': 4, 'deficit': 596, 'checked4': 2079}
+PASS 67 6 7 3 ray 10561 {'boxes': 10561, 'descent': 8186, 'split': 1188, 'rebate': 105, 'field': 659, 'parity': 113, 'deficit': 92, 'holes': 206, 'mixed': 12, 'checked4': 1839}
+PASS 67 6 8 1 coast 53341 {'boxes': 53341, 'descent': 45347, 'split': 3997, 'field': 1510, 'reserve': 414, 'deficit': 361, 'combined': 886, 'parity': 380, 'supply': 300, 'prime': 146, 'checked4': 1579}
+PASS 67 6 8 2 grain 3190 {'boxes': 3190, 'descent': 2453, 'split': 368, 'field': 214, 'reserve': 13, 'combined': 5, 'supply': 128, 'parity': 9, 'checked4': 2075}
+PASS 67 6 8 3 expanse 1535 {'boxes': 1535, 'descent': 1172, 'split': 181, 'rebate': 17, 'field': 86, 'supply': 77, 'parity': 2, 'checked4': 1839}
+PASS 67 6 9 1 coast 45476 {'boxes': 45476, 'descent': 38305, 'split': 3585, 'field': 1161, 'mix': 2, 'combined': 494, 'deficit': 352, 'parity': 294, 'reserve': 320, 'prime': 396, 'supply': 567, 'checked4': 1579}
+PASS 67 6 9 2 grain 834 {'boxes': 834, 'descent': 629, 'split': 102, 'field': 33, 'supply': 70, 'checked4': 2071}
+PASS 67 6 9 3 grain 804 {'boxes': 804, 'descent': 577, 'split': 113, 'field': 38, 'supply': 75, 'parity': 1, 'checked4': 1839}
+PASS 67 6 10 1 coast 110176 {'boxes': 110176, 'descent': 92185, 'split': 8996, 'field': 2534, 'mix': 4, 'deficit': 2342, 'combined': 969, 'parity': 1230, 'reserve': 281, 'prime': 947, 'supply': 687, 'step2': 1, 'checked4': 1579}
+PASS 67 6 10 2 grain 1353 {'boxes': 1353, 'descent': 1008, 'split': 172, 'field': 63, 'supply': 109, 'parity': 1, 'checked4': 2067}
+PASS 67 6 10 3 grain 1273 {'boxes': 1273, 'descent': 926, 'split': 173, 'field': 63, 'supply': 108, 'rebate': 1, 'parity': 2, 'checked4': 1839}
+PASS 68 5 5 1 rim 4267 {'boxes': 4267, 'descent': 3272, 'split': 498, 'field': 113, 'reserve': 359, 'parity': 16, 'supply': 2, 'holes': 7, 'checked4': 1535}
+PASS 68 5 5 2 ray 451 {'boxes': 451, 'descent': 334, 'split': 58, 'reserve': 29, 'field': 23, 'parity': 1, 'holes': 6, 'checked4': 1963}
+PASS 68 5 5 3 ray 424 {'boxes': 424, 'descent': 305, 'split': 59, 'reserve': 33, 'field': 21, 'parity': 2, 'holes': 4, 'checked4': 1775}
+PASS 68 5 6 1 grain 5775 {'boxes': 5775, 'descent': 4543, 'split': 616, 'field': 166, 'reserve': 334, 'combined': 61, 'parity': 29, 'mix': 10, 'supply': 12, 'mixed': 3, 'holes': 1, 'checked4': 1535}
+PASS 68 5 6 2 ray 681 {'boxes': 681, 'descent': 508, 'split': 86, 'reserve': 51, 'field': 29, 'parity': 3, 'mixed': 2, 'holes': 2, 'checked4': 2023}
+PASS 68 5 6 3 ray 340 {'boxes': 340, 'descent': 249, 'split': 45, 'rebate': 25, 'field': 15, 'parity': 2, 'mixed': 1, 'holes': 3, 'checked4': 1775}
+PASS 68 5 7 1 grain 5130 {'boxes': 5130, 'descent': 4048, 'split': 541, 'field': 193, 'reserve': 151, 'mix': 17, 'parity': 12, 'combined': 130, 'supply': 29, 'mixed': 9, 'checked4': 1535}
+PASS 68 5 7 2 ray 1042 {'boxes': 1042, 'descent': 775, 'split': 133, 'reserve': 70, 'field': 52, 'mixed': 11, 'combined': 1, 'checked4': 2019}
+PASS 68 5 7 3 ray 520 {'boxes': 520, 'descent': 375, 'split': 72, 'rebate': 38, 'field': 30, 'parity': 1, 'mixed': 4, 'checked4': 1775}
+PASS 68 5 8 1 grain 8990 {'boxes': 8990, 'descent': 7338, 'split': 826, 'mix': 9, 'combined': 307, 'parity': 37, 'field': 287, 'reserve': 105, 'supply': 74, 'deficit': 1, 'holes': 3, 'mixed': 3, 'checked4': 1535}
+PASS 68 5 8 2 ray 1394 {'boxes': 1394, 'descent': 1027, 'split': 183, 'field': 77, 'reserve': 87, 'parity': 2, 'mixed': 17, 'combined': 1, 'checked4': 2015}
+PASS 68 5 8 3 ray 841 {'boxes': 841, 'descent': 612, 'split': 114, 'rebate': 60, 'field': 40, 'mixed': 12, 'holes': 1, 'parity': 2, 'checked4': 1775}
+PASS 68 5 9 1 grain 12631 {'boxes': 12631, 'descent': 10384, 'split': 1123, 'field': 367, 'combined': 432, 'mix': 8, 'reserve': 69, 'supply': 146, 'parity': 93, 'deficit': 5, 'holes': 2, 'mixed': 2, 'checked4': 1535}
+PASS 68 5 9 2 ray 1839 {'boxes': 1839, 'descent': 1374, 'split': 232, 'field': 102, 'reserve': 88, 'parity': 10, 'combined': 9, 'mixed': 23, 'holes': 1, 'checked4': 2011}
+PASS 68 5 9 3 ray 1142 {'boxes': 1142, 'descent': 837, 'split': 152, 'rebate': 75, 'field': 59, 'parity': 4, 'mixed': 14, 'holes': 1, 'checked4': 1775}
+PASS 68 5 10 1 grain 17904 {'boxes': 17904, 'descent': 15153, 'split': 1375, 'field': 409, 'combined': 469, 'parity': 240, 'mix': 6, 'supply': 107, 'reserve': 63, 'deficit': 62, 'mixed': 18, 'holes': 2, 'checked4': 1535}
+PASS 68 5 10 2 ray 2564 {'boxes': 2564, 'descent': 1955, 'split': 304, 'reserve': 108, 'combined': 31, 'field': 120, 'parity': 12, 'mixed': 33, 'holes': 1, 'checked4': 2007}
+PASS 68 5 10 3 ray 1447 {'boxes': 1447, 'descent': 1064, 'split': 191, 'field': 79, 'rebate': 87, 'parity': 5, 'mixed': 20, 'holes': 1, 'checked4': 1775}
+PASS 68 6 6 1 rim 16696 {'boxes': 16696, 'descent': 13677, 'split': 1509, 'field': 614, 'reserve': 460, 'parity': 170, 'supply': 47, 'deficit': 130, 'holes': 89, 'checked4': 1707}
+PASS 68 6 6 2 ray 11557 {'boxes': 11557, 'descent': 8771, 'split': 1393, 'reserve': 86, 'field': 811, 'holes': 242, 'parity': 184, 'deficit': 70, 'checked4': 2115}
+PASS 68 6 6 3 ray 8908 {'boxes': 8908, 'descent': 6775, 'split': 1068, 'reserve': 78, 'field': 636, 'parity': 126, 'holes': 189, 'deficit': 36, 'checked4': 1967}
+PASS 68 6 7 1 rim 16986 {'boxes': 16986, 'descent': 14091, 'split': 1447, 'field': 611, 'reserve': 414, 'combined': 118, 'parity': 134, 'supply': 99, 'deficit': 51, 'holes': 21, 'checked4': 1707}
+PASS 68 6 7 2 grain 5656 {'boxes': 5656, 'descent': 4364, 'split': 646, 'field': 421, 'reserve': 29, 'supply': 131, 'parity': 37, 'deficit': 24, 'combined': 1, 'holes': 3, 'checked4': 2211}
+PASS 68 6 7 3 ray 3315 {'boxes': 3315, 'descent': 2442, 'split': 436, 'rebate': 55, 'field': 245, 'parity': 19, 'deficit': 4, 'mixed': 13, 'holes': 101, 'checked4': 1967}
+PASS 68 6 8 1 coast 16036 {'boxes': 16036, 'descent': 13183, 'split': 1426, 'reserve': 292, 'field': 547, 'combined': 271, 'parity': 101, 'supply': 206, 'prime': 6, 'deficit': 4, 'checked4': 1707}
+PASS 68 6 8 2 grain 1436 {'boxes': 1436, 'descent': 1069, 'split': 183, 'field': 90, 'reserve': 5, 'supply': 82, 'parity': 7, 'checked4': 2207}
+PASS 68 6 8 3 ray 7588 {'boxes': 7588, 'descent': 5779, 'split': 905, 'rebate': 73, 'field': 532, 'parity': 96, 'holes': 127, 'mixed': 51, 'deficit': 25, 'checked4': 1967}
+PASS 68 6 9 1 coast 13970 {'boxes': 13970, 'descent': 11388, 'split': 1291, 'field': 441, 'combined': 250, 'reserve': 182, 'parity': 77, 'supply': 337, 'prime': 4, 'checked4': 1707}
+PASS 68 6 9 2 grain 469 {'boxes': 469, 'descent': 340, 'split': 64, 'field': 18, 'supply': 47, 'checked4': 2203}
+PASS 68 6 9 3 grain 444 {'boxes': 444, 'descent': 319, 'split': 62, 'field': 26, 'supply': 36, 'parity': 1, 'checked4': 1967}
+PASS 68 6 10 1 coast 27470 {'boxes': 27470, 'descent': 23013, 'split': 2228, 'field': 714, 'combined': 492, 'mix': 2, 'reserve': 205, 'deficit': 24, 'parity': 327, 'supply': 421, 'prime': 44, 'checked4': 1707}
+PASS 68 6 10 2 grain 683 {'boxes': 683, 'descent': 508, 'split': 87, 'field': 33, 'supply': 53, 'parity': 2, 'checked4': 2199}
+PASS 68 6 10 3 grain 642 {'boxes': 642, 'descent': 465, 'split': 88, 'field': 24, 'supply': 62, 'parity': 3, 'checked4': 1967}
+PASS 69 5 5 1 rim 3586 {'boxes': 3586, 'descent': 2775, 'split': 405, 'field': 90, 'reserve': 299, 'parity': 9, 'supply': 3, 'holes': 5, 'checked4': 1555}
+PASS 69 5 5 2 ray 561 {'boxes': 561, 'descent': 408, 'split': 76, 'reserve': 43, 'field': 28, 'parity': 2, 'holes': 4, 'checked4': 1991}
+PASS 69 5 5 3 ray 504 {'boxes': 504, 'descent': 355, 'split': 74, 'reserve': 47, 'field': 21, 'holes': 6, 'parity': 1, 'checked4': 1799}
+PASS 69 5 6 1 grain 5736 {'boxes': 5736, 'descent': 4527, 'split': 605, 'field': 175, 'reserve': 330, 'combined': 51, 'parity': 21, 'mix': 8, 'supply': 15, 'mixed': 3, 'holes': 1, 'checked4': 1555}
+PASS 69 5 6 2 ray 859 {'boxes': 859, 'descent': 630, 'split': 114, 'field': 44, 'reserve': 64, 'holes': 5, 'mixed': 2, 'checked4': 2051}
+PASS 69 5 6 3 ray 405 {'boxes': 405, 'descent': 288, 'split': 58, 'field': 19, 'rebate': 37, 'holes': 3, 'checked4': 1799}
+PASS 69 5 7 1 grain 4131 {'boxes': 4131, 'descent': 3326, 'split': 402, 'reserve': 79, 'field': 152, 'combined': 99, 'mix': 9, 'parity': 30, 'supply': 27, 'mixed': 6, 'holes': 1, 'checked4': 1555}
+PASS 69 5 7 2 ray 1424 {'boxes': 1424, 'descent': 1059, 'split': 182, 'reserve': 113, 'field': 56, 'parity': 4, 'mixed': 9, 'holes': 1, 'checked4': 2047}
+PASS 69 5 7 3 ray 642 {'boxes': 642, 'descent': 459, 'split': 91, 'rebate': 55, 'field': 30, 'parity': 1, 'mixed': 6, 'checked4': 1799}
+PASS 69 5 8 1 support 5661 {'boxes': 5661, 'descent': 4574, 'split': 543, 'field': 187, 'combined': 180, 'parity': 27, 'reserve': 82, 'mix': 5, 'supply': 58, 'holes': 3, 'prime': 1, 'mixed': 1, 'checked4': 1556}
+PASS 69 5 8 2 ray 1660 {'boxes': 1660, 'descent': 1239, 'split': 210, 'reserve': 97, 'field': 88, 'mix': 2, 'parity': 4, 'combined': 2, 'mixed': 18, 'checked4': 2043}
+PASS 69 5 8 3 ray 968 {'boxes': 968, 'descent': 691, 'split': 138, 'rebate': 78, 'field': 45, 'mixed': 13, 'parity': 2, 'holes': 1, 'checked4': 1799}
+PASS 69 5 9 1 grain 10634 {'boxes': 10634, 'descent': 8739, 'split': 947, 'field': 325, 'combined': 368, 'mix': 9, 'reserve': 48, 'supply': 99, 'parity': 88, 'deficit': 7, 'holes': 2, 'mixed': 2, 'checked4': 1555}
+PASS 69 5 9 2 ray 2091 {'boxes': 2091, 'descent': 1584, 'split': 253, 'field': 116, 'combined': 15, 'reserve': 94, 'mixed': 28, 'parity': 1, 'checked4': 2039}
+PASS 69 5 9 3 ray 1233 {'boxes': 1233, 'descent': 896, 'split': 168, 'rebate': 78, 'field': 74, 'mixed': 16, 'holes': 1, 'checked4': 1799}
+PASS 69 5 10 1 grain 15884 {'boxes': 15884, 'descent': 13369, 'split': 1257, 'field': 396, 'mix': 10, 'combined': 426, 'parity': 187, 'reserve': 41, 'deficit': 100, 'supply': 79, 'mixed': 17, 'holes': 2, 'checked4': 1555}
+PASS 69 5 10 2 ray 2826 {'boxes': 2826, 'descent': 2169, 'split': 328, 'field': 129, 'combined': 45, 'reserve': 111, 'mix': 1, 'parity': 9, 'mixed': 29, 'deficit': 1, 'holes': 4, 'checked4': 2035}
+PASS 69 5 10 3 ray 1515 {'boxes': 1515, 'descent': 1124, 'split': 195, 'rebate': 89, 'field': 78, 'mix': 1, 'parity': 8, 'mixed': 17, 'holes': 3, 'checked4': 1799}
+PASS 69 6 6 1 rim 21663 {'boxes': 21663, 'descent': 17943, 'split': 1860, 'reserve': 699, 'field': 719, 'supply': 53, 'parity': 119, 'deficit': 193, 'holes': 77, 'checked4': 1731}
+PASS 69 6 6 2 ray 10699 {'boxes': 10699, 'descent': 8184, 'split': 1258, 'field': 764, 'reserve': 75, 'parity': 113, 'holes': 228, 'deficit': 77, 'checked4': 2143}
+PASS 69 6 6 3 ray 8561 {'boxes': 8561, 'descent': 6502, 'split': 1029, 'reserve': 59, 'field': 619, 'holes': 205, 'parity': 96, 'deficit': 51, 'checked4': 1991}
+PASS 69 6 7 1 rim 23479 {'boxes': 23479, 'descent': 19594, 'split': 1943, 'field': 802, 'reserve': 570, 'combined': 222, 'parity': 86, 'supply': 90, 'deficit': 139, 'holes': 28, 'prime': 5, 'checked4': 1731}
+PASS 69 6 7 2 grain 5931 {'boxes': 5931, 'descent': 4566, 'split': 682, 'field': 461, 'reserve': 26, 'supply': 138, 'deficit': 36, 'parity': 16, 'holes': 6, 'checked4': 2239}
+PASS 69 6 7 3 ray 3272 {'boxes': 3272, 'descent': 2404, 'split': 434, 'rebate': 48, 'field': 259, 'parity': 14, 'deficit': 3, 'holes': 99, 'mixed': 11, 'checked4': 1991}
+PASS 69 6 8 1 coast 21132 {'boxes': 21132, 'descent': 17509, 'split': 1811, 'reserve': 346, 'mix': 1, 'field': 718, 'combined': 405, 'parity': 82, 'supply': 214, 'deficit': 15, 'prime': 31, 'checked4': 1731}
+PASS 69 6 8 2 grain 1529 {'boxes': 1529, 'descent': 1152, 'split': 188, 'field': 97, 'reserve': 4, 'supply': 87, 'parity': 1, 'checked4': 2235}
+PASS 69 6 8 3 ray 7798 {'boxes': 7798, 'descent': 5979, 'split': 909, 'rebate': 64, 'field': 526, 'parity': 73, 'deficit': 39, 'mixed': 62, 'holes': 146, 'checked4': 1991}
+PASS 69 6 9 1 coast 18659 {'boxes': 18659, 'descent': 15476, 'split': 1591, 'field': 543, 'combined': 397, 'mix': 1, 'reserve': 206, 'parity': 74, 'supply': 360, 'prime': 11, 'checked4': 1731}
+PASS 69 6 9 2 grain 481 {'boxes': 481, 'descent': 360, 'split': 60, 'field': 23, 'supply': 38, 'checked4': 2231}
+PASS 69 6 9 3 grain 474 {'boxes': 474, 'descent': 339, 'split': 67, 'field': 24, 'supply': 43, 'parity': 1, 'checked4': 1991}
+PASS 69 6 10 1 coast 36358 {'boxes': 36358, 'descent': 30665, 'split': 2847, 'mix': 9, 'field': 924, 'deficit': 192, 'parity': 248, 'combined': 648, 'reserve': 257, 'supply': 449, 'prime': 119, 'checked4': 1731}
+PASS 69 6 10 2 grain 727 {'boxes': 727, 'descent': 534, 'split': 96, 'field': 35, 'supply': 60, 'parity': 2, 'checked4': 2227}
+PASS 69 6 10 3 grain 669 {'boxes': 669, 'descent': 478, 'split': 95, 'field': 33, 'supply': 63, 'checked4': 1991}
+PASS 70 5 5 1 ray 3216 {'boxes': 3216, 'descent': 2352, 'split': 432, 'field': 92, 'reserve': 327, 'parity': 9, 'holes': 4, 'checked4': 1639}
+PASS 70 5 5 2 ray 396 {'boxes': 396, 'descent': 295, 'split': 50, 'field': 22, 'reserve': 27, 'holes': 1, 'parity': 1, 'checked4': 2079}
+PASS 70 5 5 3 ray 348 {'boxes': 348, 'descent': 253, 'split': 47, 'reserve': 29, 'field': 16, 'holes': 3, 'checked4': 1883}
+PASS 70 5 6 1 ray 4733 {'boxes': 4733, 'descent': 3629, 'split': 552, 'field': 141, 'reserve': 341, 'parity': 18, 'combined': 39, 'mix': 8, 'mixed': 5, 'checked4': 1639}
+PASS 70 5 6 2 ray 564 {'boxes': 564, 'descent': 413, 'split': 75, 'reserve': 43, 'field': 26, 'parity': 1, 'holes': 6, 'checked4': 2139}
+PASS 70 5 6 3 ray 276 {'boxes': 276, 'descent': 199, 'split': 38, 'rebate': 21, 'field': 14, 'parity': 1, 'holes': 2, 'mixed': 1, 'checked4': 1883}
+PASS 70 5 7 1 ray 3466 {'boxes': 3466, 'descent': 2703, 'split': 381, 'field': 130, 'mix': 17, 'reserve': 132, 'combined': 79, 'parity': 10, 'mixed': 14, 'checked4': 1639}
+PASS 70 5 7 2 ray 818 {'boxes': 818, 'descent': 611, 'split': 103, 'field': 36, 'reserve': 58, 'parity': 3, 'mixed': 6, 'holes': 1, 'checked4': 2135}
+PASS 70 5 7 3 ray 404 {'boxes': 404, 'descent': 285, 'split': 59, 'rebate': 33, 'field': 22, 'mixed': 5, 'checked4': 1883}
+PASS 70 5 8 1 ray 5440 {'boxes': 5440, 'descent': 4295, 'split': 573, 'field': 189, 'reserve': 85, 'combined': 242, 'mix': 14, 'parity': 18, 'mixed': 22, 'holes': 2, 'checked4': 1639}
+PASS 70 5 8 2 ray 1091 {'boxes': 1091, 'descent': 830, 'split': 130, 'field': 52, 'reserve': 66, 'parity': 1, 'mixed': 11, 'holes': 1, 'checked4': 2131}
+PASS 70 5 8 3 ray 650 {'boxes': 650, 'descent': 471, 'split': 89, 'rebate': 53, 'field': 27, 'mixed': 10, 'checked4': 1883}
+PASS 70 5 9 1 ray 7511 {'boxes': 7511, 'descent': 6086, 'split': 712, 'field': 245, 'combined': 322, 'parity': 57, 'mix': 7, 'reserve': 40, 'mixed': 40, 'holes': 2, 'checked4': 1639}
+PASS 70 5 9 2 ray 1233 {'boxes': 1233, 'descent': 932, 'split': 150, 'field': 75, 'reserve': 50, 'combined': 4, 'parity': 2, 'mixed': 19, 'holes': 1, 'checked4': 2127}
+PASS 70 5 9 3 ray 796 {'boxes': 796, 'descent': 591, 'split': 102, 'field': 44, 'rebate': 49, 'parity': 2, 'mixed': 7, 'holes': 1, 'checked4': 1883}
+PASS 70 5 10 1 ray 10595 {'boxes': 10595, 'descent': 8812, 'split': 891, 'field': 289, 'mix': 5, 'combined': 393, 'reserve': 36, 'parity': 116, 'mixed': 45, 'deficit': 6, 'holes': 2, 'checked4': 1639}
+PASS 70 5 10 2 ray 1799 {'boxes': 1799, 'descent': 1364, 'split': 217, 'field': 83, 'combined': 12, 'reserve': 85, 'mix': 2, 'parity': 10, 'mixed': 25, 'holes': 1, 'checked4': 2123}
+PASS 70 5 10 3 ray 1030 {'boxes': 1030, 'descent': 753, 'split': 138, 'field': 52, 'rebate': 72, 'mixed': 14, 'holes': 1, 'checked4': 1883}
+PASS 70 6 6 1 ray 22357 {'boxes': 22357, 'descent': 17822, 'split': 2267, 'parity': 165, 'field': 619, 'reserve': 1306, 'deficit': 61, 'holes': 117, 'checked4': 1815}
+PASS 70 6 6 2 ray 5238 {'boxes': 5238, 'descent': 3943, 'split': 647, 'field': 400, 'reserve': 45, 'holes': 152, 'parity': 44, 'deficit': 7, 'checked4': 2231}
+PASS 70 6 6 3 ray 4448 {'boxes': 4448, 'descent': 3346, 'split': 551, 'reserve': 38, 'field': 319, 'parity': 32, 'holes': 152, 'deficit': 10, 'checked4': 2075}
+PASS 70 6 7 1 coast 12280 {'boxes': 12280, 'descent': 10023, 'split': 1130, 'field': 474, 'reserve': 359, 'parity': 84, 'combined': 60, 'supply': 104, 'deficit': 27, 'holes': 18, 'prime': 1, 'checked4': 1815}
+PASS 70 6 7 2 ray 6474 {'boxes': 6474, 'descent': 4886, 'split': 794, 'reserve': 49, 'field': 495, 'mixed': 15, 'parity': 71, 'deficit': 12, 'holes': 150, 'combined': 2, 'checked4': 2327}
+PASS 70 6 7 3 ray 1942 {'boxes': 1942, 'descent': 1405, 'split': 268, 'rebate': 28, 'field': 155, 'parity': 13, 'mixed': 7, 'holes': 66, 'checked4': 2075}
+PASS 70 6 8 1 coast 10907 {'boxes': 10907, 'descent': 8859, 'split': 1024, 'reserve': 242, 'field': 407, 'parity': 59, 'combined': 152, 'supply': 163, 'deficit': 1, 'checked4': 1815}
+PASS 70 6 8 2 grain 1080 {'boxes': 1080, 'descent': 801, 'split': 139, 'field': 71, 'reserve': 2, 'supply': 65, 'parity': 2, 'checked4': 2323}
+PASS 70 6 8 3 ray 3671 {'boxes': 3671, 'descent': 2731, 'split': 470, 'rebate': 44, 'field': 281, 'deficit': 2, 'parity': 23, 'mixed': 58, 'holes': 62, 'checked4': 2075}
+PASS 70 6 9 1 coast 9546 {'boxes': 9546, 'descent': 7687, 'split': 929, 'field': 329, 'combined': 162, 'reserve': 148, 'supply': 254, 'parity': 37, 'checked4': 1815}
+PASS 70 6 9 2 grain 367 {'boxes': 367, 'descent': 266, 'split': 50, 'field': 16, 'supply': 35, 'checked4': 2319}
+PASS 70 6 9 3 ray 6291 {'boxes': 6291, 'descent': 4740, 'split': 775, 'rebate': 45, 'field': 497, 'mixed': 111, 'parity': 55, 'deficit': 21, 'holes': 47, 'checked4': 2075}
+PASS 70 6 10 1 coast 18724 {'boxes': 18724, 'descent': 15497, 'split': 1613, 'field': 513, 'combined': 426, 'reserve': 178, 'parity': 131, 'supply': 354, 'mix': 2, 'prime': 10, 'checked4': 1815}
+PASS 70 6 10 2 grain 546 {'boxes': 546, 'descent': 405, 'split': 70, 'field': 27, 'supply': 44, 'checked4': 2315}
+PASS 70 6 10 3 ray 11613 {'boxes': 11613, 'descent': 9023, 'split': 1295, 'rebate': 70, 'field': 749, 'parity': 192, 'mixed': 131, 'deficit': 108, 'holes': 40, 'located': 5, 'checked4': 2075}
+PASS 71 5 5 1 grain 3100 {'boxes': 3100, 'descent': 2369, 'split': 365, 'field': 88, 'reserve': 267, 'parity': 4, 'supply': 4, 'holes': 3, 'checked4': 1619}
+PASS 71 5 5 2 ray 440 {'boxes': 440, 'descent': 321, 'split': 59, 'reserve': 37, 'field': 19, 'parity': 1, 'holes': 3, 'checked4': 2071}
+PASS 71 5 5 3 ray 395 {'boxes': 395, 'descent': 276, 'split': 59, 'field': 16, 'reserve': 38, 'holes': 6, 'checked4': 1871}
+PASS 71 5 6 1 ray 5579 {'boxes': 5579, 'descent': 4275, 'split': 653, 'field': 175, 'reserve': 384, 'combined': 48, 'parity': 21, 'mix': 14, 'mixed': 8, 'holes': 1, 'checked4': 1619}
+PASS 71 5 6 2 ray 682 {'boxes': 682, 'descent': 495, 'split': 93, 'reserve': 54, 'field': 32, 'parity': 1, 'mixed': 3, 'holes': 4, 'checked4': 2131}
+PASS 71 5 6 3 ray 325 {'boxes': 325, 'descent': 230, 'split': 47, 'rebate': 30, 'field': 14, 'holes': 4, 'checked4': 1871}
+PASS 71 5 7 1 ray 4398 {'boxes': 4398, 'descent': 3494, 'split': 452, 'field': 148, 'mix': 27, 'reserve': 146, 'combined': 96, 'parity': 21, 'mixed': 14, 'checked4': 1619}
+PASS 71 5 7 2 ray 1138 {'boxes': 1138, 'descent': 823, 'split': 157, 'reserve': 100, 'field': 48, 'parity': 1, 'mixed': 7, 'holes': 2, 'checked4': 2127}
+PASS 71 5 7 3 ray 506 {'boxes': 506, 'descent': 365, 'split': 70, 'rebate': 39, 'field': 28, 'mixed': 2, 'holes': 1, 'parity': 1, 'checked4': 1871}
+PASS 71 5 8 1 ray 6110 {'boxes': 6110, 'descent': 4886, 'split': 612, 'field': 220, 'reserve': 85, 'combined': 225, 'mix': 11, 'parity': 37, 'mixed': 33, 'holes': 1, 'checked4': 1619}
+PASS 71 5 8 2 ray 1255 {'boxes': 1255, 'descent': 942, 'split': 156, 'reserve': 77, 'field': 68, 'mix': 2, 'mixed': 9, 'holes': 1, 'checked4': 2123}
+PASS 71 5 8 3 ray 780 {'boxes': 780, 'descent': 565, 'split': 107, 'field': 33, 'rebate': 60, 'mixed': 13, 'holes': 1, 'parity': 1, 'checked4': 1871}
+PASS 71 5 9 1 ray 10579 {'boxes': 10579, 'descent': 8730, 'split': 924, 'field': 356, 'mix': 5, 'combined': 415, 'parity': 56, 'reserve': 50, 'mixed': 32, 'deficit': 8, 'holes': 3, 'checked4': 1619}
+PASS 71 5 9 2 ray 1653 {'boxes': 1653, 'descent': 1270, 'split': 191, 'reserve': 69, 'field': 90, 'combined': 7, 'mixed': 24, 'parity': 1, 'holes': 1, 'checked4': 2119}
+PASS 71 5 9 3 ray 1023 {'boxes': 1023, 'descent': 750, 'split': 136, 'rebate': 70, 'field': 52, 'parity': 1, 'mixed': 13, 'holes': 1, 'checked4': 1871}
+PASS 71 5 10 1 ray 13915 {'boxes': 13915, 'descent': 11607, 'split': 1154, 'field': 372, 'mix': 9, 'combined': 468, 'parity': 163, 'reserve': 34, 'deficit': 53, 'mixed': 53, 'holes': 2, 'checked4': 1619}
+PASS 71 5 10 2 ray 2202 {'boxes': 2202, 'descent': 1675, 'split': 263, 'reserve': 86, 'combined': 24, 'field': 112, 'mix': 1, 'mixed': 33, 'parity': 7, 'holes': 1, 'checked4': 2115}
+PASS 71 5 10 3 ray 1229 {'boxes': 1229, 'descent': 912, 'split': 158, 'rebate': 71, 'field': 66, 'parity': 2, 'mixed': 17, 'holes': 3, 'checked4': 1871}
+PASS 71 6 6 1 coast 15623 {'boxes': 15623, 'descent': 12778, 'split': 1422, 'field': 567, 'reserve': 497, 'parity': 95, 'supply': 47, 'deficit': 127, 'holes': 90, 'checked4': 1803}
+PASS 71 6 6 2 ray 8415 {'boxes': 8415, 'descent': 6464, 'split': 977, 'field': 591, 'reserve': 87, 'holes': 198, 'parity': 58, 'deficit': 40, 'checked4': 2235}
+PASS 71 6 6 3 ray 7065 {'boxes': 7065, 'descent': 5345, 'split': 860, 'field': 533, 'reserve': 77, 'holes': 188, 'deficit': 27, 'parity': 35, 'checked4': 2075}
+PASS 71 6 7 1 coast 18040 {'boxes': 18040, 'descent': 14970, 'split': 1535, 'field': 612, 'reserve': 536, 'combined': 78, 'parity': 77, 'supply': 104, 'deficit': 98, 'holes': 28, 'prime': 2, 'checked4': 1803}
+PASS 71 6 7 2 ray 11016 {'boxes': 11016, 'descent': 8563, 'split': 1226, 'field': 775, 'reserve': 102, 'parity': 84, 'deficit': 61, 'holes': 189, 'combined': 1, 'mixed': 15, 'checked4': 2331}
+PASS 71 6 7 3 ray 2985 {'boxes': 2985, 'descent': 2206, 'split': 389, 'rebate': 50, 'field': 237, 'parity': 12, 'deficit': 1, 'holes': 80, 'mixed': 10, 'checked4': 2075}
+PASS 71 6 8 1 coast 12861 {'boxes': 12861, 'descent': 10562, 'split': 1150, 'field': 480, 'reserve': 255, 'combined': 185, 'parity': 44, 'supply': 167, 'prime': 11, 'deficit': 7, 'checked4': 1803}
+PASS 71 6 8 2 grain 1884 {'boxes': 1884, 'descent': 1450, 'split': 217, 'field': 117, 'reserve': 13, 'supply': 85, 'parity': 2, 'checked4': 2327}
+PASS 71 6 8 3 ray 5627 {'boxes': 5627, 'descent': 4270, 'split': 678, 'rebate': 77, 'field': 403, 'deficit': 14, 'parity': 29, 'holes': 105, 'mixed': 51, 'checked4': 2075}
+PASS 71 6 9 1 coast 12685 {'boxes': 12685, 'descent': 10342, 'split': 1171, 'field': 432, 'mix': 2, 'combined': 264, 'reserve': 173, 'supply': 268, 'parity': 31, 'prime': 2, 'checked4': 1803}
+PASS 71 6 9 2 grain 774 {'boxes': 774, 'descent': 577, 'split': 98, 'field': 32, 'supply': 66, 'parity': 1, 'checked4': 2323}
+PASS 71 6 9 3 ray 15068 {'boxes': 15068, 'descent': 11750, 'split': 1659, 'rebate': 117, 'field': 885, 'parity': 170, 'deficit': 304, 'mixed': 124, 'holes': 59, 'checked4': 2075}
+PASS 71 6 10 1 coast 25123 {'boxes': 25123, 'descent': 21140, 'split': 1991, 'field': 697, 'mix': 4, 'combined': 539, 'reserve': 194, 'parity': 104, 'prime': 66, 'supply': 376, 'deficit': 12, 'checked4': 1803}
+PASS 71 6 10 2 grain 1231 {'boxes': 1231, 'descent': 920, 'split': 155, 'field': 55, 'supply': 98, 'parity': 3, 'checked4': 2319}
+PASS 71 6 10 3 grain 948 {'boxes': 948, 'descent': 677, 'split': 135, 'field': 49, 'rebate': 3, 'supply': 82, 'parity': 2, 'checked4': 2075}
+PASS 72 5 5 1 ray 1602 {'boxes': 1602, 'descent': 1187, 'split': 207, 'field': 53, 'reserve': 143, 'parity': 10, 'holes': 2, 'checked4': 1755}
+PASS 72 5 5 2 ray 223 {'boxes': 223, 'descent': 164, 'split': 29, 'reserve': 19, 'field': 9, 'holes': 2, 'checked4': 2211}
+PASS 72 5 5 3 ray 203 {'boxes': 203, 'descent': 146, 'split': 28, 'reserve': 18, 'field': 9, 'holes': 2, 'checked4': 2007}
+PASS 72 5 6 1 ray 2191 {'boxes': 2191, 'descent': 1660, 'split': 265, 'field': 78, 'reserve': 174, 'parity': 5, 'mix': 3, 'combined': 4, 'mixed': 2, 'checked4': 1755}
+PASS 72 5 6 2 ray 355 {'boxes': 355, 'descent': 266, 'split': 44, 'field': 18, 'reserve': 26, 'holes': 1, 'checked4': 2271}
+PASS 72 5 6 3 ray 174 {'boxes': 174, 'descent': 129, 'split': 22, 'rebate': 15, 'field': 7, 'holes': 1, 'checked4': 2007}
+PASS 72 5 7 1 ray 2108 {'boxes': 2108, 'descent': 1647, 'split': 230, 'field': 85, 'mix': 6, 'reserve': 95, 'parity': 5, 'combined': 33, 'mixed': 7, 'checked4': 1755}
+PASS 72 5 7 2 ray 555 {'boxes': 555, 'descent': 412, 'split': 71, 'reserve': 39, 'field': 29, 'mixed': 4, 'checked4': 2267}
+PASS 72 5 7 3 ray 275 {'boxes': 275, 'descent': 202, 'split': 36, 'rebate': 25, 'field': 9, 'parity': 1, 'mixed': 2, 'checked4': 2007}
+PASS 72 5 8 1 ray 2490 {'boxes': 2490, 'descent': 1957, 'split': 266, 'field': 103, 'mix': 2, 'reserve': 52, 'combined': 87, 'parity': 4, 'mixed': 19, 'checked4': 1755}
+PASS 72 5 8 2 ray 629 {'boxes': 629, 'descent': 468, 'split': 80, 'reserve': 39, 'field': 31, 'parity': 2, 'mixed': 9, 'checked4': 2263}
+PASS 72 5 8 3 ray 370 {'boxes': 370, 'descent': 267, 'split': 51, 'rebate': 27, 'field': 20, 'mixed': 5, 'checked4': 2007}
+PASS 72 5 9 1 ray 4113 {'boxes': 4113, 'descent': 3294, 'split': 410, 'field': 147, 'combined': 152, 'reserve': 59, 'mix': 2, 'parity': 35, 'mixed': 14, 'checked4': 1755}
+PASS 72 5 9 2 ray 794 {'boxes': 794, 'descent': 601, 'split': 96, 'reserve': 38, 'field': 43, 'parity': 7, 'mixed': 9, 'checked4': 2259}
+PASS 72 5 9 3 ray 510 {'boxes': 510, 'descent': 375, 'split': 67, 'rebate': 31, 'field': 30, 'parity': 1, 'mixed': 6, 'checked4': 2007}
+PASS 72 5 10 1 ray 5466 {'boxes': 5466, 'descent': 4443, 'split': 511, 'field': 184, 'mix': 3, 'combined': 221, 'parity': 30, 'reserve': 36, 'mixed': 35, 'holes': 3, 'checked4': 1755}
+PASS 72 5 10 2 ray 1053 {'boxes': 1053, 'descent': 790, 'split': 131, 'reserve': 49, 'field': 52, 'combined': 9, 'parity': 4, 'mixed': 17, 'holes': 1, 'checked4': 2255}
+PASS 72 5 10 3 ray 676 {'boxes': 676, 'descent': 501, 'split': 87, 'rebate': 47, 'field': 29, 'parity': 4, 'mixed': 8, 'checked4': 2007}
+PASS 72 6 6 1 ray 10360 {'boxes': 10360, 'descent': 8107, 'split': 1126, 'field': 311, 'reserve': 695, 'parity': 43, 'deficit': 11, 'holes': 67, 'checked4': 1939}
+PASS 72 6 6 2 ray 3272 {'boxes': 3272, 'descent': 2434, 'split': 419, 'field': 250, 'reserve': 40, 'holes': 110, 'deficit': 2, 'parity': 17, 'checked4': 2375}
+PASS 72 6 6 3 ray 2725 {'boxes': 2725, 'descent': 2000, 'split': 363, 'reserve': 45, 'field': 205, 'holes': 100, 'parity': 11, 'deficit': 1, 'checked4': 2211}
+PASS 72 6 7 1 ray 14533 {'boxes': 14533, 'descent': 11523, 'split': 1505, 'field': 403, 'reserve': 894, 'combined': 39, 'parity': 74, 'mixed': 47, 'deficit': 17, 'holes': 31, 'checked4': 1939}
+PASS 72 6 7 2 ray 4022 {'boxes': 4022, 'descent': 3006, 'split': 508, 'reserve': 51, 'field': 297, 'parity': 22, 'holes': 111, 'deficit': 6, 'mixed': 20, 'combined': 1, 'checked4': 2471}
+PASS 72 6 7 3 ray 1266 {'boxes': 1266, 'descent': 917, 'split': 174, 'rebate': 25, 'field': 93, 'holes': 46, 'parity': 4, 'mixed': 7, 'checked4': 2211}
+PASS 72 6 8 1 ray 13706 {'boxes': 13706, 'descent': 11052, 'split': 1327, 'reserve': 380, 'field': 549, 'parity': 106, 'mix': 5, 'combined': 154, 'mixed': 83, 'deficit': 31, 'holes': 19, 'checked4': 1939}
+PASS 72 6 8 2 ray 7585 {'boxes': 7585, 'descent': 5793, 'split': 896, 'reserve': 55, 'field': 568, 'parity': 73, 'combined': 8, 'deficit': 19, 'mixed': 77, 'holes': 96, 'checked4': 2467}
+PASS 72 6 8 3 ray 2121 {'boxes': 2121, 'descent': 1530, 'split': 295, 'rebate': 29, 'field': 181, 'mixed': 33, 'deficit': 1, 'parity': 10, 'holes': 42, 'checked4': 2211}
+PASS 72 6 9 1 ray 21612 {'boxes': 21612, 'descent': 17713, 'split': 1949, 'field': 744, 'reserve': 346, 'combined': 365, 'mix': 1, 'parity': 239, 'mixed': 112, 'deficit': 122, 'holes': 21, 'checked4': 1939}
+PASS 72 6 9 2 ray 13334 {'boxes': 13334, 'descent': 10433, 'split': 1450, 'reserve': 84, 'field': 882, 'parity': 164, 'combined': 22, 'deficit': 87, 'mixed': 167, 'holes': 45, 'checked4': 2463}
+PASS 72 6 9 3 ray 3740 {'boxes': 3740, 'descent': 2761, 'split': 489, 'rebate': 55, 'field': 294, 'parity': 25, 'deficit': 5, 'mixed': 78, 'holes': 33, 'checked4': 2211}
+PASS 72 6 10 1 coast 9075 {'boxes': 9075, 'descent': 7294, 'split': 890, 'parity': 40, 'field': 317, 'combined': 167, 'reserve': 145, 'supply': 222, 'checked4': 1939}
+PASS 72 6 10 2 grain 610 {'boxes': 610, 'descent': 448, 'split': 81, 'field': 26, 'supply': 54, 'parity': 1, 'checked4': 2459}
+PASS 72 6 10 3 ray 5951 {'boxes': 5951, 'descent': 4521, 'split': 715, 'rebate': 65, 'field': 450, 'parity': 56, 'deficit': 23, 'mixed': 90, 'holes': 31, 'checked4': 2211}
+PASS 73 5 5 1 grain 3695 {'boxes': 3695, 'descent': 2870, 'split': 412, 'field': 101, 'reserve': 294, 'parity': 12, 'holes': 6, 'checked4': 1643}
+PASS 73 5 5 2 ray 518 {'boxes': 518, 'descent': 377, 'split': 70, 'field': 27, 'reserve': 39, 'holes': 5, 'checked4': 2115}
+PASS 73 5 5 3 ray 472 {'boxes': 472, 'descent': 337, 'split': 67, 'reserve': 42, 'field': 22, 'holes': 4, 'checked4': 1907}
+PASS 73 5 6 1 ray 7601 {'boxes': 7601, 'descent': 5937, 'split': 832, 'reserve': 469, 'field': 225, 'combined': 87, 'parity': 26, 'mix': 11, 'mixed': 13, 'holes': 1, 'checked4': 1643}
+PASS 73 5 6 2 ray 777 {'boxes': 777, 'descent': 572, 'split': 102, 'reserve': 59, 'field': 38, 'mixed': 1, 'holes': 5, 'checked4': 2175}
+PASS 73 5 6 3 ray 360 {'boxes': 360, 'descent': 265, 'split': 47, 'rebate': 28, 'field': 15, 'parity': 2, 'holes': 3, 'checked4': 1907}
+PASS 73 5 7 1 ray 5583 {'boxes': 5583, 'descent': 4487, 'split': 548, 'mix': 30, 'field': 181, 'reserve': 139, 'combined': 139, 'parity': 37, 'mixed': 20, 'holes': 2, 'checked4': 1643}
+PASS 73 5 7 2 ray 1373 {'boxes': 1373, 'descent': 1028, 'split': 172, 'reserve': 103, 'field': 58, 'parity': 1, 'mixed': 9, 'holes': 1, 'combined': 1, 'checked4': 2171}
+PASS 73 5 7 3 ray 573 {'boxes': 573, 'descent': 410, 'split': 81, 'rebate': 50, 'field': 26, 'mixed': 5, 'holes': 1, 'checked4': 1907}
+PASS 73 5 8 1 ray 10373 {'boxes': 10373, 'descent': 8590, 'split': 891, 'field': 320, 'mix': 15, 'combined': 375, 'reserve': 114, 'parity': 10, 'mixed': 43, 'deficit': 12, 'holes': 3, 'checked4': 1643}
+PASS 73 5 8 2 ray 1514 {'boxes': 1514, 'descent': 1147, 'split': 183, 'reserve': 87, 'field': 78, 'mix': 1, 'mixed': 14, 'parity': 1, 'combined': 1, 'holes': 2, 'checked4': 2167}
+PASS 73 5 8 3 ray 929 {'boxes': 929, 'descent': 682, 'split': 123, 'rebate': 62, 'field': 51, 'mixed': 10, 'holes': 1, 'checked4': 1907}
+PASS 73 5 9 1 ray 12289 {'boxes': 12289, 'descent': 10152, 'split': 1068, 'field': 382, 'combined': 479, 'mix': 7, 'reserve': 38, 'parity': 109, 'deficit': 16, 'mixed': 34, 'holes': 4, 'checked4': 1643}
+PASS 73 5 9 2 ray 1882 {'boxes': 1882, 'descent': 1431, 'split': 225, 'reserve': 70, 'mix': 1, 'field': 109, 'combined': 10, 'parity': 1, 'mixed': 35, 'checked4': 2163}
+PASS 73 5 9 3 ray 1161 {'boxes': 1161, 'descent': 860, 'split': 150, 'rebate': 64, 'field': 71, 'mixed': 15, 'holes': 1, 'checked4': 1907}
+PASS 73 5 10 1 ray 20336 {'boxes': 20336, 'descent': 17327, 'split': 1504, 'field': 496, 'mix': 13, 'combined': 572, 'reserve': 42, 'parity': 136, 'deficit': 187, 'mixed': 56, 'holes': 3, 'checked4': 1643}
+PASS 73 5 10 2 ray 2939 {'boxes': 2939, 'descent': 2280, 'split': 329, 'field': 148, 'combined': 31, 'reserve': 106, 'mixed': 37, 'parity': 7, 'holes': 1, 'checked4': 2159}
+PASS 73 5 10 3 ray 1492 {'boxes': 1492, 'descent': 1119, 'split': 186, 'rebate': 89, 'field': 76, 'parity': 4, 'mixed': 16, 'holes': 2, 'checked4': 1907}
+PASS 73 6 6 1 coast 22107 {'boxes': 22107, 'descent': 18216, 'split': 1945, 'field': 747, 'reserve': 569, 'parity': 175, 'supply': 46, 'deficit': 298, 'holes': 111, 'checked4': 1839}
+PASS 73 6 6 2 ray 9969 {'boxes': 9969, 'descent': 7687, 'split': 1141, 'field': 732, 'reserve': 110, 'deficit': 51, 'parity': 62, 'holes': 186, 'checked4': 2291}
+PASS 73 6 6 3 ray 8391 {'boxes': 8391, 'descent': 6414, 'split': 988, 'reserve': 92, 'field': 621, 'deficit': 42, 'holes': 178, 'parity': 56, 'checked4': 2123}
+PASS 73 6 7 1 coast 27836 {'boxes': 27836, 'descent': 23345, 'split': 2246, 'field': 758, 'combined': 153, 'reserve': 562, 'parity': 210, 'supply': 122, 'deficit': 380, 'holes': 57, 'prime': 3, 'checked4': 1839}
+PASS 73 6 7 2 ray 13879 {'boxes': 13879, 'descent': 10835, 'split': 1522, 'field': 924, 'reserve': 133, 'combined': 4, 'deficit': 113, 'holes': 203, 'parity': 126, 'mixed': 19, 'checked4': 2387}
+PASS 73 6 7 3 ray 3336 {'boxes': 3336, 'descent': 2483, 'split': 426, 'field': 247, 'rebate': 58, 'parity': 15, 'deficit': 6, 'holes': 90, 'mixed': 11, 'checked4': 2123}
+PASS 73 6 8 1 coast 18618 {'boxes': 18618, 'descent': 15472, 'split': 1573, 'reserve': 246, 'field': 727, 'combined': 239, 'parity': 75, 'supply': 188, 'prime': 58, 'deficit': 40, 'checked4': 1839}
+PASS 73 6 8 2 grain 2434 {'boxes': 2434, 'descent': 1867, 'split': 283, 'field': 164, 'reserve': 15, 'supply': 99, 'combined': 2, 'parity': 4, 'checked4': 2383}
+PASS 73 6 8 3 ray 7327 {'boxes': 7327, 'descent': 5601, 'split': 863, 'rebate': 83, 'field': 522, 'deficit': 39, 'parity': 49, 'holes': 127, 'mixed': 43, 'checked4': 2123}
+PASS 73 6 9 1 coast 16213 {'boxes': 16213, 'descent': 13428, 'split': 1392, 'field': 538, 'mix': 2, 'combined': 288, 'reserve': 191, 'parity': 53, 'supply': 280, 'deficit': 4, 'prime': 37, 'checked4': 1839}
+PASS 73 6 9 2 grain 1060 {'boxes': 1060, 'descent': 797, 'split': 131, 'field': 47, 'supply': 82, 'parity': 1, 'reserve': 2, 'checked4': 2379}
+PASS 73 6 9 3 ray 19543 {'boxes': 19543, 'descent': 15135, 'split': 2204, 'field': 1005, 'rebate': 104, 'parity': 314, 'mixed': 124, 'deficit': 596, 'holes': 60, 'located': 1, 'checked4': 2123}
+PASS 73 6 10 1 coast 36638 {'boxes': 36638, 'descent': 31120, 'split': 2759, 'mix': 6, 'combined': 621, 'field': 1048, 'reserve': 208, 'parity': 215, 'deficit': 163, 'supply': 349, 'prime': 149, 'checked4': 1839}
+PASS 73 6 10 2 grain 1798 {'boxes': 1798, 'descent': 1363, 'split': 217, 'field': 86, 'supply': 122, 'combined': 4, 'parity': 4, 'reserve': 2, 'checked4': 2375}
+PASS 73 6 10 3 grain 1252 {'boxes': 1252, 'descent': 915, 'split': 168, 'field': 71, 'rebate': 3, 'supply': 94, 'parity': 1, 'checked4': 2123}
+PASS 74 5 5 1 ray 1914 {'boxes': 1914, 'descent': 1425, 'split': 244, 'field': 66, 'reserve': 168, 'parity': 9, 'holes': 2, 'checked4': 1783}
+PASS 74 5 5 2 ray 271 {'boxes': 271, 'descent': 206, 'split': 32, 'reserve': 19, 'field': 12, 'parity': 1, 'holes': 1, 'checked4': 2259}
+PASS 74 5 5 3 ray 241 {'boxes': 241, 'descent': 178, 'split': 31, 'reserve': 22, 'field': 9, 'holes': 1, 'checked4': 2047}
+PASS 74 5 6 1 ray 2932 {'boxes': 2932, 'descent': 2221, 'split': 356, 'field': 101, 'reserve': 223, 'parity': 5, 'combined': 18, 'mix': 4, 'mixed': 4, 'checked4': 1783}
+PASS 74 5 6 2 ray 433 {'boxes': 433, 'descent': 320, 'split': 56, 'reserve': 35, 'field': 18, 'parity': 1, 'holes': 3, 'checked4': 2319}
+PASS 74 5 6 3 ray 201 {'boxes': 201, 'descent': 148, 'split': 26, 'rebate': 13, 'field': 12, 'holes': 2, 'checked4': 2047}
+PASS 74 5 7 1 ray 2476 {'boxes': 2476, 'descent': 1956, 'split': 260, 'mix': 12, 'field': 97, 'reserve': 84, 'combined': 47, 'parity': 9, 'mixed': 11, 'checked4': 1783}
+PASS 74 5 7 2 ray 648 {'boxes': 648, 'descent': 481, 'split': 83, 'reserve': 50, 'field': 28, 'mixed': 6, 'checked4': 2315}
+PASS 74 5 7 3 ray 322 {'boxes': 322, 'descent': 231, 'split': 45, 'rebate': 31, 'field': 13, 'mixed': 1, 'holes': 1, 'checked4': 2047}
+PASS 74 5 8 1 ray 3765 {'boxes': 3765, 'descent': 2992, 'split': 386, 'field': 143, 'combined': 137, 'mix': 5, 'reserve': 78, 'parity': 10, 'mixed': 13, 'holes': 1, 'checked4': 1783}
+PASS 74 5 8 2 ray 857 {'boxes': 857, 'descent': 644, 'split': 106, 'field': 47, 'reserve': 46, 'parity': 1, 'mixed': 13, 'checked4': 2311}
+PASS 74 5 8 3 ray 493 {'boxes': 493, 'descent': 362, 'split': 65, 'rebate': 34, 'field': 25, 'mixed': 7, 'checked4': 2047}
+PASS 74 5 9 1 ray 4803 {'boxes': 4803, 'descent': 3862, 'split': 470, 'field': 195, 'combined': 179, 'parity': 13, 'mix': 3, 'reserve': 47, 'mixed': 33, 'holes': 1, 'checked4': 1783}
+PASS 74 5 9 2 ray 867 {'boxes': 867, 'descent': 666, 'split': 100, 'field': 46, 'reserve': 36, 'combined': 2, 'parity': 1, 'mixed': 15, 'holes': 1, 'checked4': 2307}
+PASS 74 5 9 3 ray 593 {'boxes': 593, 'descent': 446, 'split': 73, 'field': 35, 'rebate': 30, 'parity': 2, 'mixed': 7, 'checked4': 2047}
+PASS 74 5 10 1 ray 7108 {'boxes': 7108, 'descent': 5861, 'split': 623, 'combined': 288, 'field': 233, 'parity': 33, 'reserve': 26, 'mix': 4, 'mixed': 38, 'deficit': 1, 'holes': 1, 'checked4': 1783}
+PASS 74 5 10 2 ray 1275 {'boxes': 1275, 'descent': 976, 'split': 149, 'reserve': 46, 'field': 68, 'combined': 12, 'mixed': 20, 'parity': 2, 'holes': 2, 'checked4': 2303}
+PASS 74 5 10 3 ray 807 {'boxes': 807, 'descent': 608, 'split': 99, 'rebate': 49, 'field': 33, 'parity': 5, 'mixed': 13, 'checked4': 2047}
+PASS 74 6 6 1 ray 12873 {'boxes': 12873, 'descent': 10213, 'split': 1330, 'reserve': 760, 'field': 388, 'parity': 73, 'deficit': 23, 'holes': 86, 'checked4': 1979}
+PASS 74 6 6 2 ray 3631 {'boxes': 3631, 'descent': 2710, 'split': 461, 'reserve': 53, 'field': 282, 'parity': 25, 'holes': 98, 'deficit': 2, 'checked4': 2435}
+PASS 74 6 6 3 ray 3020 {'boxes': 3020, 'descent': 2269, 'split': 375, 'reserve': 40, 'parity': 12, 'field': 230, 'deficit': 3, 'holes': 91, 'checked4': 2263}
+PASS 74 6 7 1 coast 8878 {'boxes': 8878, 'descent': 7236, 'split': 821, 'field': 366, 'reserve': 257, 'supply': 77, 'parity': 54, 'combined': 28, 'deficit': 14, 'holes': 25, 'checked4': 1979}
+PASS 74 6 7 2 ray 4471 {'boxes': 4471, 'descent': 3361, 'split': 555, 'reserve': 51, 'field': 342, 'parity': 32, 'holes': 118, 'deficit': 3, 'mixed': 9, 'checked4': 2531}
+PASS 74 6 7 3 ray 1421 {'boxes': 1421, 'descent': 1034, 'split': 193, 'rebate': 31, 'field': 109, 'holes': 43, 'parity': 4, 'mixed': 7, 'checked4': 2263}
+PASS 74 6 8 1 ray 20532 {'boxes': 20532, 'descent': 17004, 'split': 1764, 'field': 729, 'combined': 218, 'reserve': 390, 'parity': 207, 'mix': 8, 'deficit': 111, 'mixed': 79, 'holes': 22, 'checked4': 1979}
+PASS 74 6 8 2 ray 9125 {'boxes': 9125, 'descent': 7015, 'split': 1055, 'reserve': 73, 'field': 669, 'parity': 99, 'combined': 10, 'deficit': 29, 'mixed': 68, 'holes': 107, 'checked4': 2527}
+PASS 74 6 8 3 ray 2648 {'boxes': 2648, 'descent': 1959, 'split': 345, 'rebate': 40, 'field': 204, 'parity': 15, 'mixed': 39, 'holes': 46, 'checked4': 2263}
+PASS 74 6 9 1 coast 6105 {'boxes': 6105, 'descent': 4882, 'split': 611, 'reserve': 90, 'field': 264, 'combined': 72, 'parity': 29, 'supply': 157, 'checked4': 1979}
+PASS 74 6 9 2 ray 16341 {'boxes': 16341, 'descent': 12904, 'split': 1719, 'field': 1024, 'reserve': 99, 'parity': 241, 'combined': 19, 'deficit': 137, 'mixed': 161, 'holes': 37, 'checked4': 2523}
+PASS 74 6 9 3 ray 4254 {'boxes': 4254, 'descent': 3173, 'split': 540, 'rebate': 53, 'field': 351, 'parity': 30, 'mixed': 78, 'deficit': 7, 'holes': 22, 'checked4': 2263}
+PASS 74 6 10 1 coast 11967 {'boxes': 11967, 'descent': 9807, 'split': 1080, 'field': 425, 'combined': 209, 'reserve': 127, 'parity': 82, 'supply': 225, 'deficit': 3, 'prime': 9, 'checked4': 1979}
+PASS 74 6 10 2 grain 894 {'boxes': 894, 'descent': 667, 'split': 113, 'field': 40, 'supply': 71, 'parity': 3, 'checked4': 2519}
+PASS 74 6 10 3 ray 7026 {'boxes': 7026, 'descent': 5383, 'split': 821, 'rebate': 81, 'field': 524, 'parity': 58, 'deficit': 33, 'mixed': 102, 'holes': 24, 'checked4': 2263}
+PASS 75 5 5 1 grain 1100 {'boxes': 1100, 'descent': 855, 'split': 122, 'field': 48, 'reserve': 69, 'parity': 2, 'supply': 4, 'checked4': 1847}
+PASS 75 5 5 2 ray 214 {'boxes': 214, 'descent': 159, 'split': 27, 'reserve': 16, 'field': 11, 'holes': 1, 'checked4': 2327}
+PASS 75 5 5 3 ray 196 {'boxes': 196, 'descent': 143, 'split': 26, 'reserve': 19, 'field': 7, 'holes': 1, 'checked4': 2111}
+PASS 75 5 6 1 ray 2063 {'boxes': 2063, 'descent': 1572, 'split': 245, 'field': 76, 'reserve': 158, 'mix': 1, 'combined': 5, 'parity': 2, 'mixed': 4, 'checked4': 1847}
+PASS 75 5 6 2 ray 319 {'boxes': 319, 'descent': 242, 'split': 38, 'field': 14, 'reserve': 20, 'parity': 1, 'holes': 3, 'mixed': 1, 'checked4': 2387}
+PASS 75 5 6 3 ray 162 {'boxes': 162, 'descent': 119, 'split': 21, 'rebate': 12, 'field': 8, 'holes': 2, 'checked4': 2111}
+PASS 75 5 7 1 ray 1792 {'boxes': 1792, 'descent': 1391, 'split': 200, 'reserve': 68, 'field': 74, 'mix': 6, 'combined': 41, 'parity': 4, 'mixed': 8, 'checked4': 1847}
+PASS 75 5 7 2 ray 480 {'boxes': 480, 'descent': 357, 'split': 61, 'reserve': 31, 'field': 28, 'mixed': 3, 'checked4': 2383}
+PASS 75 5 7 3 ray 241 {'boxes': 241, 'descent': 180, 'split': 30, 'rebate': 17, 'field': 11, 'parity': 1, 'mixed': 2, 'checked4': 2111}
+PASS 75 5 8 1 ray 2550 {'boxes': 2550, 'descent': 2037, 'split': 256, 'field': 94, 'reserve': 43, 'combined': 89, 'mix': 1, 'parity': 15, 'mixed': 15, 'checked4': 1847}
+PASS 75 5 8 2 ray 638 {'boxes': 638, 'descent': 485, 'split': 76, 'reserve': 35, 'field': 31, 'mixed': 11, 'checked4': 2379}
+PASS 75 5 8 3 ray 368 {'boxes': 368, 'descent': 271, 'split': 48, 'rebate': 26, 'field': 18, 'parity': 1, 'mixed': 4, 'checked4': 2111}
+PASS 75 5 9 1 ray 3596 {'boxes': 3596, 'descent': 2876, 'split': 360, 'combined': 129, 'field': 140, 'mix': 2, 'reserve': 42, 'parity': 19, 'mixed': 26, 'holes': 2, 'checked4': 1847}
+PASS 75 5 9 2 ray 692 {'boxes': 692, 'descent': 525, 'split': 83, 'field': 35, 'reserve': 33, 'combined': 2, 'mixed': 14, 'checked4': 2375}
+PASS 75 5 9 3 ray 455 {'boxes': 455, 'descent': 340, 'split': 57, 'rebate': 28, 'field': 22, 'mixed': 7, 'parity': 1, 'checked4': 2111}
+PASS 75 5 10 1 ray 4565 {'boxes': 4565, 'descent': 3767, 'split': 399, 'field': 147, 'combined': 158, 'mix': 2, 'reserve': 28, 'parity': 32, 'deficit': 2, 'mixed': 29, 'holes': 1, 'checked4': 1847}
+PASS 75 5 10 2 ray 994 {'boxes': 994, 'descent': 751, 'split': 121, 'reserve': 43, 'field': 51, 'combined': 7, 'mixed': 17, 'parity': 2, 'holes': 2, 'checked4': 2371}
+PASS 75 5 10 3 ray 629 {'boxes': 629, 'descent': 472, 'split': 78, 'rebate': 39, 'field': 29, 'mixed': 11, 'checked4': 2111}
+PASS 75 6 6 1 coast 5277 {'boxes': 5277, 'descent': 4218, 'split': 529, 'reserve': 168, 'field': 257, 'parity': 21, 'supply': 22, 'holes': 48, 'deficit': 14, 'checked4': 2043}
+PASS 75 6 6 2 ray 2801 {'boxes': 2801, 'descent': 2106, 'split': 347, 'field': 209, 'reserve': 38, 'deficit': 3, 'parity': 9, 'holes': 89, 'checked4': 2503}
+PASS 75 6 6 3 ray 2381 {'boxes': 2381, 'descent': 1762, 'split': 309, 'reserve': 33, 'field': 184, 'parity': 11, 'deficit': 1, 'holes': 81, 'checked4': 2327}
+PASS 75 6 7 1 coast 6064 {'boxes': 6064, 'descent': 4907, 'split': 578, 'field': 270, 'reserve': 173, 'parity': 20, 'supply': 62, 'combined': 15, 'deficit': 15, 'holes': 22, 'prime': 2, 'checked4': 2043}
+PASS 75 6 7 2 ray 3458 {'boxes': 3458, 'descent': 2590, 'split': 434, 'reserve': 40, 'field': 272, 'deficit': 2, 'holes': 90, 'parity': 14, 'mixed': 15, 'combined': 1, 'checked4': 2599}
+PASS 75 6 7 3 ray 1075 {'boxes': 1075, 'descent': 782, 'split': 146, 'rebate': 23, 'field': 82, 'holes': 38, 'parity': 1, 'mixed': 3, 'checked4': 2327}
+PASS 75 6 8 1 coast 5108 {'boxes': 5108, 'descent': 4093, 'split': 507, 'field': 234, 'reserve': 121, 'combined': 46, 'supply': 95, 'parity': 11, 'prime': 1, 'checked4': 2043}
+PASS 75 6 8 2 ray 6440 {'boxes': 6440, 'descent': 4921, 'split': 759, 'field': 516, 'reserve': 47, 'parity': 34, 'deficit': 19, 'mixed': 69, 'combined': 1, 'holes': 74, 'checked4': 2595}
+PASS 75 6 8 3 ray 1908 {'boxes': 1908, 'descent': 1398, 'split': 255, 'rebate': 29, 'field': 156, 'deficit': 1, 'mixed': 33, 'holes': 31, 'parity': 5, 'checked4': 2327}
+PASS 75 6 9 1 coast 4453 {'boxes': 4453, 'descent': 3600, 'split': 426, 'field': 171, 'combined': 56, 'reserve': 67, 'supply': 126, 'parity': 7, 'checked4': 2043}
+PASS 75 6 9 2 ray 10669 {'boxes': 10669, 'descent': 8330, 'split': 1169, 'field': 790, 'reserve': 65, 'parity': 67, 'combined': 14, 'deficit': 57, 'mixed': 139, 'holes': 38, 'checked4': 2591}
+PASS 75 6 9 3 ray 3081 {'boxes': 3081, 'descent': 2294, 'split': 393, 'rebate': 37, 'field': 254, 'parity': 4, 'deficit': 4, 'mixed': 74, 'holes': 21, 'checked4': 2327}
+PASS 75 6 10 1 coast 8006 {'boxes': 8006, 'descent': 6511, 'split': 747, 'field': 333, 'combined': 140, 'reserve': 87, 'supply': 170, 'parity': 11, 'prime': 7, 'checked4': 2043}
+PASS 75 6 10 2 grain 723 {'boxes': 723, 'descent': 546, 'split': 88, 'field': 30, 'supply': 58, 'parity': 1, 'checked4': 2587}
+PASS 75 6 10 3 ray 4774 {'boxes': 4774, 'descent': 3642, 'split': 566, 'rebate': 53, 'field': 374, 'deficit': 23, 'parity': 13, 'mixed': 81, 'holes': 22, 'checked4': 2327}
+PASS 76 5 5 1 ray 1249 {'boxes': 1249, 'descent': 924, 'split': 162, 'reserve': 120, 'field': 40, 'parity': 2, 'holes': 1, 'checked4': 1899}
+PASS 76 5 5 2 ray 173 {'boxes': 173, 'descent': 130, 'split': 21, 'reserve': 11, 'field': 10, 'holes': 1, 'checked4': 2387}
+PASS 76 5 5 3 ray 157 {'boxes': 157, 'descent': 118, 'split': 19, 'reserve': 11, 'field': 8, 'holes': 1, 'checked4': 2167}
+PASS 76 5 6 1 ray 1740 {'boxes': 1740, 'descent': 1337, 'split': 201, 'field': 58, 'reserve': 133, 'parity': 6, 'combined': 3, 'mix': 1, 'mixed': 1, 'checked4': 1899}
+PASS 76 5 6 2 ray 250 {'boxes': 250, 'descent': 191, 'split': 29, 'reserve': 18, 'field': 11, 'holes': 1, 'checked4': 2447}
+PASS 76 5 6 3 ray 136 {'boxes': 136, 'descent': 101, 'split': 17, 'rebate': 10, 'field': 8, 'checked4': 2167}
+PASS 76 5 7 1 ray 1802 {'boxes': 1802, 'descent': 1401, 'split': 200, 'field': 78, 'reserve': 86, 'mix': 6, 'parity': 3, 'combined': 23, 'mixed': 5, 'checked4': 1899}
+PASS 76 5 7 2 ray 406 {'boxes': 406, 'descent': 307, 'split': 49, 'reserve': 23, 'field': 22, 'mixed': 4, 'parity': 1, 'checked4': 2443}
+PASS 76 5 7 3 ray 204 {'boxes': 204, 'descent': 153, 'split': 25, 'rebate': 11, 'field': 10, 'parity': 1, 'mixed': 4, 'checked4': 2167}
+PASS 76 5 8 1 ray 2335 {'boxes': 2335, 'descent': 1852, 'split': 241, 'field': 101, 'mix': 1, 'reserve': 44, 'combined': 75, 'parity': 8, 'mixed': 13, 'checked4': 1899}
+PASS 76 5 8 2 ray 495 {'boxes': 495, 'descent': 368, 'split': 63, 'reserve': 28, 'field': 22, 'parity': 2, 'mixed': 12, 'checked4': 2439}
+PASS 76 5 8 3 ray 287 {'boxes': 287, 'descent': 210, 'split': 38, 'rebate': 23, 'field': 12, 'mixed': 4, 'checked4': 2167}
+PASS 76 5 9 1 ray 3121 {'boxes': 3121, 'descent': 2473, 'split': 325, 'field': 121, 'combined': 123, 'reserve': 41, 'parity': 17, 'holes': 3, 'mixed': 18, 'checked4': 1899}
+PASS 76 5 9 2 ray 581 {'boxes': 581, 'descent': 446, 'split': 67, 'reserve': 26, 'field': 27, 'parity': 2, 'mixed': 13, 'checked4': 2435}
+PASS 76 5 9 3 ray 364 {'boxes': 364, 'descent': 273, 'split': 45, 'rebate': 24, 'field': 17, 'parity': 1, 'mixed': 4, 'checked4': 2167}
+PASS 76 5 10 1 ray 4163 {'boxes': 4163, 'descent': 3370, 'split': 396, 'field': 143, 'combined': 159, 'parity': 30, 'reserve': 34, 'mixed': 28, 'holes': 3, 'checked4': 1899}
+PASS 76 5 10 2 ray 811 {'boxes': 811, 'descent': 620, 'split': 95, 'reserve': 29, 'field': 47, 'mixed': 15, 'combined': 4, 'parity': 1, 'checked4': 2431}
+PASS 76 5 10 3 ray 488 {'boxes': 488, 'descent': 373, 'split': 57, 'rebate': 24, 'field': 24, 'mixed': 8, 'parity': 2, 'checked4': 2167}
+PASS 76 6 6 1 ray 5742 {'boxes': 5742, 'descent': 4514, 'split': 614, 'field': 229, 'reserve': 295, 'parity': 23, 'deficit': 6, 'holes': 61, 'checked4': 2099}
+PASS 76 6 6 2 ray 2383 {'boxes': 2383, 'descent': 1778, 'split': 302, 'reserve': 37, 'field': 185, 'parity': 8, 'holes': 73, 'checked4': 2567}
+PASS 76 6 6 3 ray 2113 {'boxes': 2113, 'descent': 1567, 'split': 273, 'field': 158, 'reserve': 34, 'parity': 12, 'holes': 69, 'checked4': 2387}
+PASS 76 6 7 1 ray 8705 {'boxes': 8705, 'descent': 6954, 'split': 875, 'reserve': 412, 'field': 314, 'parity': 48, 'combined': 17, 'deficit': 13, 'mixed': 50, 'holes': 22, 'checked4': 2099}
+PASS 76 6 7 2 ray 3061 {'boxes': 3061, 'descent': 2300, 'split': 380, 'field': 239, 'reserve': 38, 'parity': 11, 'holes': 78, 'mixed': 13, 'deficit': 2, 'checked4': 2663}
+PASS 76 6 7 3 ray 1016 {'boxes': 1016, 'descent': 752, 'split': 132, 'rebate': 19, 'field': 75, 'parity': 3, 'holes': 31, 'mixed': 4, 'checked4': 2387}
+PASS 76 6 8 1 ray 9606 {'boxes': 9606, 'descent': 7797, 'split': 904, 'field': 428, 'reserve': 227, 'mix': 3, 'combined': 70, 'parity': 67, 'deficit': 26, 'mixed': 70, 'holes': 14, 'checked4': 2099}
+PASS 76 6 8 2 ray 5650 {'boxes': 5650, 'descent': 4293, 'split': 678, 'reserve': 52, 'field': 441, 'parity': 36, 'deficit': 13, 'combined': 4, 'holes': 68, 'mixed': 65, 'checked4': 2659}
+PASS 76 6 8 3 ray 1717 {'boxes': 1717, 'descent': 1258, 'split': 229, 'rebate': 26, 'field': 139, 'parity': 11, 'mixed': 28, 'holes': 26, 'checked4': 2387}
+PASS 76 6 9 1 ray 13412 {'boxes': 13412, 'descent': 11057, 'split': 1177, 'field': 516, 'reserve': 168, 'combined': 161, 'mix': 2, 'parity': 147, 'mixed': 102, 'deficit': 63, 'holes': 19, 'checked4': 2099}
+PASS 76 6 9 2 ray 9013 {'boxes': 9013, 'descent': 7029, 'split': 992, 'reserve': 64, 'field': 656, 'combined': 14, 'parity': 69, 'mixed': 134, 'deficit': 25, 'holes': 30, 'checked4': 2655}
+PASS 76 6 9 3 ray 2681 {'boxes': 2681, 'descent': 1994, 'split': 343, 'field': 204, 'rebate': 45, 'parity': 12, 'mixed': 62, 'holes': 20, 'deficit': 1, 'checked4': 2387}
+PASS 76 6 10 1 ray 21331 {'boxes': 21331, 'descent': 17786, 'split': 1772, 'reserve': 149, 'field': 730, 'combined': 365, 'mix': 1, 'parity': 275, 'deficit': 142, 'mixed': 99, 'holes': 12, 'checked4': 2099}
+PASS 76 6 10 2 ray 16652 {'boxes': 16652, 'descent': 13107, 'split': 1773, 'reserve': 85, 'field': 946, 'parity': 317, 'mixed': 150, 'combined': 18, 'deficit': 224, 'holes': 32, 'checked4': 2651}
+PASS 76 6 10 3 ray 4046 {'boxes': 4046, 'descent': 3059, 'split': 493, 'parity': 22, 'rebate': 54, 'field': 320, 'mixed': 73, 'holes': 19, 'deficit': 6, 'checked4': 2387}
+PASS 77 5 5 1 grain 999 {'boxes': 999, 'descent': 776, 'split': 111, 'reserve': 73, 'field': 36, 'parity': 1, 'supply': 1, 'holes': 1, 'checked4': 1923}
+PASS 77 5 5 2 ray 204 {'boxes': 204, 'descent': 149, 'split': 27, 'reserve': 17, 'field': 10, 'holes': 1, 'checked4': 2419}
+PASS 77 5 5 3 ray 197 {'boxes': 197, 'descent': 140, 'split': 28, 'reserve': 17, 'field': 11, 'holes': 1, 'checked4': 2195}
+PASS 77 5 6 1 ray 1782 {'boxes': 1782, 'descent': 1360, 'split': 211, 'field': 72, 'reserve': 132, 'mix': 1, 'parity': 2, 'combined': 2, 'mixed': 2, 'checked4': 1923}
+PASS 77 5 6 2 ray 290 {'boxes': 290, 'descent': 217, 'split': 36, 'reserve': 21, 'field': 15, 'holes': 1, 'checked4': 2479}
+PASS 77 5 6 3 ray 148 {'boxes': 148, 'descent': 113, 'split': 17, 'rebate': 10, 'field': 8, 'checked4': 2195}
+PASS 77 5 7 1 ray 1581 {'boxes': 1581, 'descent': 1241, 'split': 170, 'combined': 24, 'field': 61, 'reserve': 70, 'mix': 5, 'parity': 4, 'mixed': 6, 'checked4': 1923}
+PASS 77 5 7 2 ray 492 {'boxes': 492, 'descent': 365, 'split': 63, 'field': 22, 'reserve': 37, 'parity': 1, 'mixed': 4, 'checked4': 2475}
+PASS 77 5 7 3 ray 238 {'boxes': 238, 'descent': 177, 'split': 30, 'rebate': 18, 'field': 10, 'parity': 1, 'mixed': 2, 'checked4': 2195}
+PASS 77 5 8 1 ray 2007 {'boxes': 2007, 'descent': 1594, 'split': 206, 'reserve': 53, 'field': 77, 'mix': 2, 'combined': 58, 'parity': 8, 'mixed': 9, 'checked4': 1923}
+PASS 77 5 8 2 ray 516 {'boxes': 516, 'descent': 389, 'split': 63, 'reserve': 26, 'field': 27, 'mixed': 8, 'parity': 2, 'combined': 1, 'checked4': 2471}
+PASS 77 5 8 3 ray 328 {'boxes': 328, 'descent': 235, 'split': 46, 'field': 19, 'rebate': 23, 'mixed': 5, 'checked4': 2195}
+PASS 77 5 9 1 ray 2818 {'boxes': 2818, 'descent': 2234, 'split': 292, 'field': 111, 'combined': 115, 'reserve': 30, 'mixed': 24, 'parity': 10, 'holes': 2, 'checked4': 1923}
+PASS 77 5 9 2 ray 630 {'boxes': 630, 'descent': 477, 'split': 76, 'reserve': 23, 'field': 32, 'parity': 7, 'combined': 2, 'mixed': 13, 'checked4': 2467}
+PASS 77 5 9 3 ray 400 {'boxes': 400, 'descent': 299, 'split': 50, 'rebate': 24, 'field': 22, 'mixed': 4, 'parity': 1, 'checked4': 2195}
+PASS 77 5 10 1 ray 3891 {'boxes': 3891, 'descent': 3178, 'split': 356, 'field': 130, 'combined': 150, 'reserve': 25, 'mix': 1, 'parity': 23, 'mixed': 26, 'holes': 2, 'checked4': 1923}
+PASS 77 5 10 2 ray 862 {'boxes': 862, 'descent': 655, 'split': 103, 'reserve': 29, 'field': 52, 'combined': 5, 'mixed': 17, 'holes': 1, 'checked4': 2463}
+PASS 77 5 10 3 ray 541 {'boxes': 541, 'descent': 408, 'split': 66, 'rebate': 35, 'field': 24, 'parity': 1, 'mixed': 7, 'checked4': 2195}
+PASS 77 6 6 1 coast 4525 {'boxes': 4525, 'descent': 3615, 'split': 455, 'field': 214, 'reserve': 159, 'supply': 22, 'parity': 9, 'holes': 46, 'deficit': 5, 'checked4': 2127}
+PASS 77 6 6 2 ray 2396 {'boxes': 2396, 'descent': 1795, 'split': 300, 'field': 189, 'reserve': 35, 'parity': 6, 'holes': 69, 'deficit': 2, 'checked4': 2599}
+PASS 77 6 6 3 ray 2023 {'boxes': 2023, 'descent': 1514, 'split': 254, 'reserve': 33, 'field': 156, 'deficit': 1, 'holes': 62, 'parity': 3, 'checked4': 2415}
+PASS 77 6 7 1 coast 5759 {'boxes': 5759, 'descent': 4642, 'split': 558, 'field': 260, 'reserve': 185, 'supply': 53, 'combined': 12, 'parity': 15, 'deficit': 12, 'holes': 21, 'mixed': 1, 'checked4': 2127}
+PASS 77 6 7 2 ray 2947 {'boxes': 2947, 'descent': 2223, 'split': 362, 'reserve': 32, 'field': 229, 'deficit': 4, 'parity': 13, 'holes': 76, 'mixed': 8, 'checked4': 2695}
+PASS 77 6 7 3 ray 1020 {'boxes': 1020, 'descent': 753, 'split': 133, 'rebate': 20, 'field': 77, 'holes': 32, 'parity': 1, 'mixed': 4, 'checked4': 2415}
+PASS 77 6 8 1 coast 4752 {'boxes': 4752, 'descent': 3833, 'split': 459, 'field': 213, 'reserve': 119, 'combined': 31, 'supply': 88, 'prime': 1, 'parity': 8, 'checked4': 2127}
+PASS 77 6 8 2 ray 5281 {'boxes': 5281, 'descent': 4005, 'split': 639, 'field': 415, 'reserve': 50, 'mixed': 59, 'combined': 4, 'deficit': 14, 'parity': 29, 'holes': 66, 'checked4': 2691}
+PASS 77 6 8 3 ray 1711 {'boxes': 1711, 'descent': 1252, 'split': 229, 'rebate': 30, 'field': 144, 'parity': 5, 'holes': 25, 'mixed': 25, 'deficit': 1, 'checked4': 2415}
+PASS 77 6 9 1 coast 4348 {'boxes': 4348, 'descent': 3479, 'split': 434, 'field': 191, 'reserve': 70, 'combined': 48, 'supply': 121, 'parity': 5, 'checked4': 2127}
+PASS 77 6 9 2 ray 8006 {'boxes': 8006, 'descent': 6267, 'split': 869, 'reserve': 61, 'field': 596, 'parity': 34, 'combined': 10, 'deficit': 32, 'mixed': 114, 'holes': 23, 'checked4': 2687}
+PASS 77 6 9 3 ray 2615 {'boxes': 2615, 'descent': 1943, 'split': 336, 'rebate': 35, 'field': 210, 'deficit': 4, 'mixed': 60, 'parity': 8, 'holes': 19, 'checked4': 2415}
+PASS 77 6 10 1 coast 7533 {'boxes': 7533, 'descent': 6123, 'split': 705, 'reserve': 83, 'mix': 1, 'combined': 136, 'field': 305, 'supply': 157, 'parity': 20, 'prime': 3, 'checked4': 2127}
+PASS 77 6 10 2 ray 15441 {'boxes': 15441, 'descent': 12299, 'split': 1571, 'field': 910, 'reserve': 63, 'parity': 136, 'mixed': 141, 'combined': 19, 'deficit': 274, 'holes': 28, 'checked4': 2683}
+PASS 77 6 10 3 ray 4037 {'boxes': 4037, 'descent': 3086, 'split': 475, 'rebate': 41, 'field': 311, 'deficit': 15, 'parity': 11, 'mixed': 79, 'holes': 19, 'checked4': 2415}
+PASS 78 5 5 1 grain 613 {'boxes': 613, 'descent': 462, 'split': 75, 'reserve': 48, 'field': 25, 'supply': 2, 'parity': 1, 'checked4': 2031}
+PASS 78 5 5 2 ray 142 {'boxes': 142, 'descent': 109, 'split': 16, 'field': 10, 'reserve': 7, 'checked4': 2535}
+PASS 78 5 5 3 ray 129 {'boxes': 129, 'descent': 98, 'split': 15, 'reserve': 8, 'field': 8, 'checked4': 2307}
+PASS 78 5 6 1 ray 968 {'boxes': 968, 'descent': 753, 'split': 107, 'field': 42, 'reserve': 59, 'parity': 4, 'combined': 1, 'mixed': 2, 'checked4': 2031}
+PASS 78 5 6 2 ray 224 {'boxes': 224, 'descent': 163, 'split': 30, 'field': 12, 'reserve': 17, 'mixed': 1, 'holes': 1, 'checked4': 2595}
+PASS 78 5 6 3 ray 97 {'boxes': 97, 'descent': 76, 'split': 10, 'rebate': 7, 'field': 4, 'checked4': 2307}
+PASS 78 5 7 1 ray 870 {'boxes': 870, 'descent': 689, 'split': 90, 'field': 33, 'reserve': 43, 'mix': 2, 'combined': 9, 'parity': 1, 'mixed': 3, 'checked4': 2031}
+PASS 78 5 7 2 ray 324 {'boxes': 324, 'descent': 245, 'split': 39, 'field': 15, 'reserve': 20, 'mixed': 4, 'parity': 1, 'checked4': 2591}
+PASS 78 5 7 3 ray 161 {'boxes': 161, 'descent': 120, 'split': 20, 'rebate': 12, 'field': 7, 'mixed': 2, 'checked4': 2307}
+PASS 78 5 8 1 ray 1164 {'boxes': 1164, 'descent': 915, 'split': 124, 'reserve': 39, 'parity': 4, 'field': 44, 'combined': 26, 'mixed': 12, 'checked4': 2031}
+PASS 78 5 8 2 ray 334 {'boxes': 334, 'descent': 251, 'split': 41, 'reserve': 23, 'field': 14, 'mixed': 4, 'parity': 1, 'checked4': 2587}
+PASS 78 5 8 3 ray 208 {'boxes': 208, 'descent': 157, 'split': 25, 'rebate': 15, 'field': 9, 'mixed': 2, 'checked4': 2307}
+PASS 78 5 9 1 ray 1633 {'boxes': 1633, 'descent': 1280, 'split': 176, 'field': 80, 'reserve': 28, 'combined': 49, 'parity': 2, 'mixed': 18, 'checked4': 2031}
+PASS 78 5 9 2 ray 416 {'boxes': 416, 'descent': 317, 'split': 49, 'reserve': 18, 'field': 23, 'mixed': 8, 'parity': 1, 'checked4': 2583}
+PASS 78 5 9 3 ray 280 {'boxes': 280, 'descent': 209, 'split': 35, 'rebate': 20, 'field': 12, 'mixed': 4, 'checked4': 2307}
+PASS 78 5 10 1 ray 2128 {'boxes': 2128, 'descent': 1711, 'split': 208, 'field': 76, 'reserve': 16, 'combined': 89, 'parity': 8, 'mixed': 19, 'holes': 1, 'checked4': 2031}
+PASS 78 5 10 2 ray 557 {'boxes': 557, 'descent': 428, 'split': 64, 'reserve': 26, 'field': 21, 'combined': 3, 'mixed': 13, 'parity': 2, 'checked4': 2579}
+PASS 78 5 10 3 ray 339 {'boxes': 339, 'descent': 254, 'split': 42, 'rebate': 26, 'field': 14, 'mixed': 3, 'checked4': 2307}
+PASS 78 6 6 1 coast 2693 {'boxes': 2693, 'descent': 2124, 'split': 284, 'field': 121, 'reserve': 109, 'supply': 20, 'parity': 12, 'holes': 23, 'checked4': 2239}
+PASS 78 6 6 2 ray 1303 {'boxes': 1303, 'descent': 974, 'split': 164, 'field': 105, 'reserve': 17, 'parity': 5, 'holes': 38, 'checked4': 2719}
+PASS 78 6 6 3 ray 1133 {'boxes': 1133, 'descent': 844, 'split': 144, 'reserve': 14, 'field': 92, 'holes': 38, 'parity': 1, 'checked4': 2531}
+PASS 78 6 7 1 coast 3343 {'boxes': 3343, 'descent': 2670, 'split': 336, 'field': 146, 'reserve': 116, 'parity': 19, 'supply': 36, 'combined': 8, 'holes': 11, 'mixed': 1, 'checked4': 2239}
+PASS 78 6 7 2 ray 1651 {'boxes': 1651, 'descent': 1233, 'split': 209, 'field': 127, 'reserve': 22, 'holes': 44, 'parity': 5, 'mixed': 11, 'checked4': 2815}
+PASS 78 6 7 3 ray 569 {'boxes': 569, 'descent': 418, 'split': 75, 'rebate': 10, 'field': 38, 'holes': 25, 'mixed': 3, 'checked4': 2531}
+PASS 78 6 8 1 coast 2789 {'boxes': 2789, 'descent': 2228, 'split': 280, 'field': 134, 'reserve': 79, 'combined': 11, 'parity': 4, 'supply': 53, 'checked4': 2239}
+PASS 78 6 8 2 ray 2704 {'boxes': 2704, 'descent': 2041, 'split': 332, 'reserve': 26, 'field': 211, 'mixed': 49, 'parity': 17, 'combined': 3, 'holes': 24, 'deficit': 1, 'checked4': 2811}
+PASS 78 6 8 3 ray 980 {'boxes': 980, 'descent': 737, 'split': 121, 'parity': 6, 'rebate': 15, 'field': 69, 'mixed': 21, 'holes': 11, 'checked4': 2531}
+PASS 78 6 9 1 coast 2748 {'boxes': 2748, 'descent': 2185, 'split': 281, 'field': 117, 'reserve': 47, 'parity': 8, 'supply': 91, 'combined': 19, 'checked4': 2239}
+PASS 78 6 9 2 ray 3583 {'boxes': 3583, 'descent': 2678, 'split': 452, 'reserve': 33, 'field': 292, 'combined': 11, 'deficit': 3, 'parity': 19, 'mixed': 83, 'holes': 12, 'checked4': 2807}
+PASS 78 6 9 3 ray 1403 {'boxes': 1403, 'descent': 1021, 'split': 191, 'rebate': 17, 'field': 118, 'parity': 8, 'mixed': 38, 'holes': 10, 'checked4': 2531}
+PASS 78 6 10 1 coast 4283 {'boxes': 4283, 'descent': 3420, 'split': 431, 'reserve': 51, 'field': 194, 'combined': 50, 'supply': 121, 'parity': 16, 'checked4': 2239}
+PASS 78 6 10 2 ray 5267 {'boxes': 5267, 'descent': 4000, 'split': 633, 'reserve': 40, 'field': 413, 'parity': 41, 'mixed': 107, 'combined': 6, 'deficit': 10, 'holes': 17, 'checked4': 2803}
+PASS 78 6 10 3 ray 1967 {'boxes': 1967, 'descent': 1459, 'split': 254, 'rebate': 22, 'field': 158, 'parity': 8, 'mixed': 50, 'holes': 15, 'deficit': 1, 'checked4': 2531}
+PASS 79 5 5 1 ray 986 {'boxes': 986, 'descent': 747, 'split': 119, 'reserve': 79, 'field': 38, 'parity': 1, 'holes': 2, 'checked4': 2003}
+PASS 79 5 5 2 ray 154 {'boxes': 154, 'descent': 117, 'split': 18, 'field': 12, 'reserve': 7, 'checked4': 2515}
+PASS 79 5 5 3 ray 141 {'boxes': 141, 'descent': 104, 'split': 18, 'reserve': 9, 'field': 9, 'holes': 1, 'checked4': 2283}
+PASS 79 5 6 1 ray 1344 {'boxes': 1344, 'descent': 1043, 'split': 150, 'field': 54, 'reserve': 89, 'parity': 5, 'combined': 1, 'mixed': 2, 'checked4': 2003}
+PASS 79 5 6 2 ray 238 {'boxes': 238, 'descent': 175, 'split': 31, 'reserve': 19, 'field': 12, 'parity': 1, 'checked4': 2575}
+PASS 79 5 6 3 ray 120 {'boxes': 120, 'descent': 89, 'split': 15, 'field': 7, 'rebate': 8, 'holes': 1, 'checked4': 2283}
+PASS 79 5 7 1 ray 1228 {'boxes': 1228, 'descent': 965, 'split': 131, 'field': 49, 'reserve': 53, 'mix': 2, 'parity': 2, 'combined': 19, 'mixed': 7, 'checked4': 2003}
+PASS 79 5 7 2 ray 347 {'boxes': 347, 'descent': 264, 'split': 41, 'reserve': 24, 'field': 13, 'mixed': 4, 'parity': 1, 'checked4': 2571}
+PASS 79 5 7 3 ray 180 {'boxes': 180, 'descent': 135, 'split': 22, 'field': 8, 'rebate': 12, 'parity': 1, 'mixed': 2, 'checked4': 2283}
+PASS 79 5 8 1 ray 1761 {'boxes': 1761, 'descent': 1390, 'split': 185, 'field': 83, 'combined': 48, 'reserve': 36, 'parity': 4, 'mixed': 15, 'checked4': 2003}
+PASS 79 5 8 2 ray 427 {'boxes': 427, 'descent': 328, 'split': 49, 'field': 24, 'reserve': 22, 'mixed': 4, 'checked4': 2567}
+PASS 79 5 8 3 ray 246 {'boxes': 246, 'descent': 185, 'split': 30, 'field': 14, 'rebate': 13, 'mixed': 4, 'checked4': 2283}
+PASS 79 5 9 1 ray 2382 {'boxes': 2382, 'descent': 1902, 'split': 240, 'field': 97, 'combined': 83, 'parity': 10, 'reserve': 28, 'mixed': 21, 'holes': 1, 'checked4': 2003}
+PASS 79 5 9 2 ray 496 {'boxes': 496, 'descent': 377, 'split': 59, 'reserve': 23, 'field': 31, 'mixed': 6, 'checked4': 2563}
+PASS 79 5 9 3 ray 321 {'boxes': 321, 'descent': 240, 'split': 40, 'rebate': 25, 'field': 14, 'mixed': 2, 'checked4': 2283}
+PASS 79 5 10 1 ray 3019 {'boxes': 3019, 'descent': 2452, 'split': 283, 'field': 116, 'combined': 110, 'reserve': 19, 'parity': 15, 'mixed': 22, 'holes': 2, 'checked4': 2003}
+PASS 79 5 10 2 ray 649 {'boxes': 649, 'descent': 492, 'split': 78, 'reserve': 27, 'field': 31, 'combined': 5, 'mixed': 15, 'holes': 1, 'checked4': 2559}
+PASS 79 5 10 3 ray 416 {'boxes': 416, 'descent': 311, 'split': 52, 'field': 22, 'rebate': 24, 'parity': 1, 'mixed': 6, 'checked4': 2283}
+PASS 79 6 6 1 ray 5113 {'boxes': 5113, 'descent': 3979, 'split': 567, 'field': 178, 'reserve': 318, 'parity': 12, 'holes': 58, 'deficit': 1, 'checked4': 2215}
+PASS 79 6 6 2 ray 1564 {'boxes': 1564, 'descent': 1173, 'split': 195, 'field': 125, 'reserve': 22, 'holes': 47, 'parity': 2, 'checked4': 2703}
+PASS 79 6 6 3 ray 1405 {'boxes': 1405, 'descent': 1022, 'split': 191, 'field': 112, 'reserve': 20, 'holes': 50, 'parity': 10, 'checked4': 2511}
+PASS 79 6 7 1 ray 7122 {'boxes': 7122, 'descent': 5619, 'split': 752, 'reserve': 376, 'field': 270, 'parity': 26, 'mix': 2, 'mixed': 41, 'combined': 9, 'deficit': 7, 'holes': 20, 'checked4': 2215}
+PASS 79 6 7 2 ray 2017 {'boxes': 2017, 'descent': 1492, 'split': 262, 'reserve': 22, 'field': 167, 'parity': 6, 'holes': 60, 'mixed': 8, 'checked4': 2799}
+PASS 79 6 7 3 ray 709 {'boxes': 709, 'descent': 514, 'split': 97, 'rebate': 12, 'field': 53, 'holes': 27, 'mixed': 6, 'checked4': 2511}
+PASS 79 6 8 1 ray 6671 {'boxes': 6671, 'descent': 5334, 'split': 668, 'field': 339, 'reserve': 168, 'mix': 3, 'combined': 43, 'parity': 24, 'mixed': 62, 'deficit': 15, 'holes': 15, 'checked4': 2215}
+PASS 79 6 8 2 ray 3623 {'boxes': 3623, 'descent': 2736, 'split': 443, 'reserve': 31, 'field': 295, 'deficit': 5, 'parity': 18, 'combined': 1, 'mixed': 50, 'holes': 44, 'checked4': 2795}
+PASS 79 6 8 3 ray 1249 {'boxes': 1249, 'descent': 922, 'split': 163, 'rebate': 19, 'field': 102, 'holes': 18, 'mixed': 22, 'parity': 2, 'deficit': 1, 'checked4': 2511}
+PASS 79 6 9 1 ray 9775 {'boxes': 9775, 'descent': 7997, 'split': 889, 'field': 441, 'reserve': 139, 'mix': 1, 'combined': 109, 'parity': 43, 'mixed': 81, 'deficit': 57, 'holes': 18, 'checked4': 2215}
+PASS 79 6 9 2 ray 5056 {'boxes': 5056, 'descent': 3895, 'split': 580, 'reserve': 43, 'field': 391, 'mixed': 98, 'deficit': 10, 'parity': 15, 'combined': 7, 'holes': 17, 'checked4': 2791}
+PASS 79 6 9 3 ray 1845 {'boxes': 1845, 'descent': 1337, 'split': 254, 'rebate': 26, 'field': 155, 'mixed': 53, 'parity': 4, 'holes': 14, 'deficit': 2, 'checked4': 2511}
+PASS 79 6 10 1 ray 13604 {'boxes': 13604, 'descent': 11249, 'split': 1177, 'reserve': 120, 'field': 536, 'combined': 231, 'parity': 79, 'mixed': 92, 'deficit': 107, 'holes': 13, 'checked4': 2215}
+PASS 79 6 10 2 ray 7890 {'boxes': 7890, 'descent': 6136, 'split': 877, 'reserve': 45, 'field': 555, 'parity': 56, 'mixed': 134, 'combined': 14, 'deficit': 50, 'holes': 23, 'checked4': 2787}
+PASS 79 6 10 3 ray 2673 {'boxes': 2673, 'descent': 2028, 'split': 322, 'rebate': 30, 'field': 205, 'deficit': 6, 'mixed': 60, 'holes': 15, 'parity': 7, 'checked4': 2511}

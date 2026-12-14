@@ -1,0 +1,1295 @@
+\subsection{Counting several labels at a fixed step}\label{lg:multifringe}
+
+Here are details of the bounds $W_s(L)$ used with
+\eqref{lg:two-sums} and \eqref{lg:mix}.  We count crooked members
+of size at least $L$ with $1\le f\le s$, where $L\ge3s+2$.
+Fix one longest progression per member and call its $f$ remaining
+points labels. Work on $N\le n\le M$, with $M$ now the board
+upper endpoint. Sum independently over core steps
+$1\le d\le (M-1)/(\ell-1)$, putting
+\[
+ \ell=L-s,\qquad a=L-2s-1,\qquad b=1+\lfloor(M-1)/d\rfloor .
+\]
+Thus a core has at least $\ell\ge2s+2$ terms and is an interval
+on a residue line of length at most $b$.  A class consists of
+the members on one such line.
+
+\paragraph{Where labels can occur.}
+For each label $y$ inside $J_0$, let $J_y$ be the union of
+ordinary members through $y$. It contains at most $f+1$ core
+terms. In fact two extreme intervals give the union. A gap
+between consecutive core terms in either interval must contain
+a label, since an intersection of step $d$ reaching $y$ would
+extend the core, and a finer step subdivides the gap. A gap
+contained in neither interval contains $y$. Hence at least $a$
+core terms lie outside $J_y$. Its complement has size at least
+$j=(a-2)d+2$ by counting the two tails. Thus a label inside
+$J_0$ has uncovered degree at least $j-o$.
+
+Here and below $E$ bounds the number of possible labels, all
+lying in two end intervals when using the following tests.
+Use $M$ unconditionally. For $t=j-o>0$ the two rectangles of
+uncovered pairs of degree at least $t$ give at most $t+z/t$
+interior positions. If $z<t^2$ the two side counts $x,y$ are
+less than $t$, and $t(x+y)-xy\le z$ gives at most
+$2t-2\sqrt{t^2-z}$. Add $o$ in either case. These tests may use
+upper $o,z$, which relax the degree test. Also if $D\le D_0$,
+$j<N$ and $j(2N-j)>D_0$, then $o<j$ and
+$z\le D_0/4-o(2N-o)/4\le (D_0/4)(j-o)/j$.
+This gives $E\le j+D_0/(4j)$.
+
+Put $u=\min(\lfloor(N+1)/2\rfloor,j-1)$. A label cannot lie
+in any ordinary member of length at least $n+1-u$.
+Among the $\binom{u+1}2$ intervals of these lengths at most
+$D_0/4$ are absent. Indeed with the pivot $p$
+numbered starting at one, the missing cells through $p$ number
+$p(n+1-p)-A$, and those intervals missing $p$ number at most
+$\binom{v+1}2\le(p-(n+1)/2)^2$ for
+$v=\max(0,u-p,u-n-1+p)$. If $2u^2>D_0$ the present intervals
+have a union with complement of size $x<u$. Hence
+$\binom{u+1}2-\binom{u-x+1}2\le D_0/4$ and we may take
+$E\le u-\sqrt{u^2-D_0/2}$, rounded upwards if necessary.
+For any of these choices at most
+$w=\min(b,\lfloor E/d\rfloor+2)$ possible labels lie in one
+residue. In incidence counts it suffices that $w$ bound label
+positions that occur in some core on that residue.
+
+\paragraph{Multiplicity.}
+Two cores carrying the same label overlap in at most
+$1+\min(f_X,f_Y)$ terms. With at least two terms in the
+overlap, an on-grid common label would extend a longest core,
+and otherwise each intervening gap needs a common label.
+Deleting the last $f+1$ terms of each core therefore gives
+disjoint intervals for a fixed label. Their lengths are at least
+$a$. Let $g,v$ bound the number of occurrences of any one label
+in total and per class, respectively. We can start with
+$g=\lfloor M/a\rfloor$, $v=\lfloor b/a\rfloor$, taking minima
+with the further bounds below. Deleting from the other end works
+as well. In a list for a label on a single line, starts are
+separated by at least $a$, ends have the same order, and no
+three intervals have a common term.
+
+Call an overlap of two or more terms thick. Fix a label $y$.
+In a thick overlap of cores carrying $y$, the intersection
+step of the members is $d/q$ with $2\le q\le s+1$, since
+each gap in the overlap needs $q-1$ shared labels. For any
+term $x$ of the overlap, $(y-x)/d$ has reduced denominator
+$r>1$ dividing both $d$ and $q$. Its fractional part determines
+the residue of $x$ modulo $d$. Thus at most
+$T=\sum_{r\mid d,\,2\le r\le s+1}\varphi(r)$ lines can exhibit
+a thick overlap for this $y$.
+The start of a thick overlap lies within $sd$ of the
+label. This is immediate if the label lies in the overlap span.
+Otherwise for $h$ overlap terms there are at least $h$ shared
+labels, including the $h-1$ gap fillers, so the intersection
+has at most $h+2s-h=2s$ points at step at most $d/2$.
+There are at most two such starts per residue by separation,
+and only one for $s=1$, when the label is the midpoint.
+Write $Q=2s$ for $s>1$, $Q=1$ otherwise. A list of $r>0$
+cores on a line loses at most $r-1+Q$ terms to overlaps,
+with $Q$ omitted on incompatible lines. This gives the
+additional bounds
+\[
+ g\le\left\lfloor\frac{M+QT}{\ell-1}\right\rfloor,\qquad
+ v\le\left\lfloor\frac{b+Q{\bf1}_{T>0}}{\ell-1}\right\rfloor.
+\]
+If every core must meet the same interval of length $I$, at
+most $r_0=\min(d,I)$ classes occur. In a list for a fixed
+label on one line with at least two cores, the first core
+reaches the interval. By the overlap bound the second start
+is at most $s$ grid steps to the left of the interval. The
+last start is at most its right end. Thus one can impose
+$v\le2+\lfloor(\lfloor(I-1)/d\rfloor+s)/a\rfloor$
+and $g\le r_0v$. Otherwise take $r_0=d$.
+
+\paragraph{Class sizes and incidences.}
+Write $m$ for the count at this step and $Z=\sum f$.
+We may assume $m>0$ when deriving upper bounds, so that
+the multiplicities are positive.
+At each position the sum of $f$ over cores through it is
+at most $2E$, by the two-occurrence limit per label. Put
+\[
+ H=(w+s)v,\quad
+ D_c=\min(Ev,\lfloor Eb/(L-3)\rfloor,2E+H),\qquad
+ D_w=\min(Ev,2E+sH).
+\]
+These bound a class size and its sum of $f$, respectively.
+For the middle bound in $D_c$, sum the disjoint shortened
+lengths for each label and use $f(L-2f-1)\ge L-3$.
+For the last bounds set aside at most $wv$ members having
+a label in a possible core position on their line. Choose
+a remaining core with latest start, if there is one, and set
+aside at most $sv$ members sharing any of its labels. Every
+remaining core meets this chosen core and contains its start.
+If $b\le2\ell-s-2$, any two cores in a class overlap in at
+least $s+2$ terms, so no label is repeated in that class.
+We may then replace $D_c$ by $\min(D_c,E)$.
+
+For ordered pairs with intersecting cores, including equal
+members, the count is at most $cEm$, where $c=4$, or $c=3$
+if $\ell\ge3s+2$. The same bound holds with weight
+$\min(f_X,f_Y)$. For $4$ order by start and at each start
+use the sum bound $2E$ on earlier cores, including the
+current core, then double. For $3$ compare two lists of
+cores bearing specified labels. The neighbors of a core
+in the other list are consecutive, concatenating the lines.
+At most two cores can meet both of two consecutive cores
+of the other list. Otherwise the last point of the first
+of three and the first point of the third would be separated
+by at least $\ell-1-2s>s$ steps, while the other two overlap
+in at most $s+1$ terms. For list sizes $r,u$ count first
+neighbors and consecutive neighbors to obtain at most $r+2u$
+pairs, or by averaging $3(r+u)/2$. Apply this to members
+with $f\le i$, sum over all ordered labels, then sum in $i$
+with weights $1/i-1/(i+1)$ for $i<s$ and $1/s$ for $i=s$.
+The pair multiplier becomes $f_X f_Y/\max(f_X,f_Y)$
+and the member multiplier becomes one. Counting just one
+designated label per member gives the unweighted version.
+
+In particular
+\[
+ m\le\min\{r_0D_c,Eg,\ \min(cE,D_c)+2wg+s(g-1)\}.
+\]
+Indeed two disjoint cores require a label hitting the other
+core in one of the two directions or a shared label. The
+directed count is at most $wg$ per target, and shared labels
+cost at most $s(g-1)$ per member. If no class exceeds $H$,
+counting ordered pairs by class instead gives
+$m\le(2s+1)H+s(g-1)$. If a class exceeds $H$, every outside
+member uses a label in a possible core position of that class.
+Otherwise at most $(w+s)v$ members there can meet it.
+Hence every other class has at most $wv$ members, and the
+outside count is bounded by
+\[
+ \min\{wg,(r_0-1)wv,(2s-1)wv+s(g-1)\}.
+\]
+For the third term repeat the ordered-pair argument outside,
+with only $s-1$ labels available for hits. For $s=1$ also
+use $\max(g,wv)$, since with two or more outside classes
+all outside members have the same label. Add $D_c$ for the
+large class and take the larger of the two alternatives.
+
+\paragraph{Weighted count.}
+Let $m_i$ count members with $f\ge i$, and let $F_i$ bound
+those with $f\le i$ for $i<s$, recursively with the same
+label restrictions and any required interval. Take zero
+if $\ell'=L-i>b$. Then $sm\le Eg+\sum_{i<s}F_i$ and the
+large class allowance can also use $(D_w+\sum_{i<s}F_i)/s$.
+With the preceding pair weights we have
+\[
+ \sum_{i=1}^s m_i^2\le
+ \min(cE,D_w)m+s(g-1)Z+2P,
+\]
+where the directed incidence weight $P$ is at most the
+minimum of
+\[
+ EZ+sg(Z+m),\qquad
+ \min(2E,wg)Z,\qquad
+ EZ+g\bigl(Z+(QT-1)_+E\bigr).
+\]
+For the first, shortened cores through a point have total
+weight at most $E$. Each removed position attracts at most
+$g$ label occurrences at weight at most $s$. For the second,
+sum either by source label or by target core. For the third,
+count by target labels. Each list contributes at most one
+core per position except for overlaps. A nonempty list of
+length $r$ has at most $r-1+QT$ excess incidences, each
+receiving at most $g$ source labels. The sum of the list
+lengths is $Z$. When $s=1$, using $Z=m$ in the first bound
+gives $m^2\le ((c+2)E+5g)m$ and hence $m\le(c+2)E+5g$.
+
+Writing the resulting bound as $A'm+BZ+C'$, we obtain
+\[
+ 4m^2-4(A'+B)m+\sum_{i=1}^{s-1}(2m_{i+1}-B)^2
+                  \le (s-1)B^2+4C'.
+\]
+Drop the squares or, given any upper bound $P_0$ on $m$,
+replace each by $2u_i(2m-2F_i-B)-u_i^2$ with
+$u_i=(2(P_0-F_i)-B)_+$. This follows from the tangent
+inequality and $m_{i+1}\ge m-F_i$. The positive quadratic
+root, rounded down, gives the bound in \texttt{slim}.
+Increasing a coefficient of $Z$ by one is harmless.
+
+\paragraph{A designated label.}
+If only a designated label per member is restricted to
+$E$ places, still bound all label multiplicities by $g,v$
+and the possible label positions on cores by $w$ per line.
+Let $g',v'$ be the corresponding multiplicities for designated
+occurrences. Use $D'=\min(Ev',2E+H)$ by the same latest-start
+argument, and $m\le\min(Eg',dD')$.
+If at most $b'$ labels per member can hit other cores, the
+bound with no large class becomes $(2b'+1)H+s(g-1)$.
+For a large class add to $D'$ the outside bound above with
+$r_0=d$ and $s$ replaced by $b'$ only in $2s-1$.
+When $b'=0$ just add $s(g-1)$, since outside members must
+share a label with each member of the class. Also
+\[
+ m\le\min(cE,D')+
+     2\min\{wg,2b'E,b'E+(s+1)g\}+s(g-1).
+\]
+Indeed at most $2E$ cores pass through a position and at
+most $E$ shortened cores do. The removed portions contribute
+at most $(s+1)g$ per target. For a designation outside all
+cores we can use $b'=s-1$. This proves the estimates used in
+\texttt{central\_rows} and \texttt{chosen}. When $s=1$ and
+$\ell\ge5$ in this last case, a single label gives at most
+$g'$ members. With multiple labels all cores are on one
+line, since differently labelled cores intersect. We can
+use $\min(Ev',\max(2E,E+v'-1))$, by the observation below.
+
+\paragraph{Multiplicity at one label.}
+For $s=1$, $\ell\ge5$, two cores carrying one label cannot
+both meet three cores carrying a second label. Indeed the
+three would be on one line and the first and last separated
+by at least $\ell-3\ge2$ steps. Both meeting cores would
+share at least three terms. For each label occurring at
+least three times choose three cores. Join two labels if
+either lies in two chosen cores of the other. Each label
+forbids at most $C=2+{\bf1}_{2\mid d}$ positions by the
+overlap bounds. A vertex of degree at most $2C$ exists in
+every nonempty induced subgraph. For nonadjacent labels
+exactly one chosen core in either list contains the other
+label. Otherwise two avoiding cores would have to meet
+three. Each of the two avoiding cores must meet both
+avoiding cores in the other list, so all four share a
+residue. The residue of the exceptional core is therefore
+fixed by the list, even if all three residues coincide.
+Thus all nonneighbors of any vertex lie in one residue
+and in core positions. At most $\min(E,w+2C+1)$ labels
+occur three or more times.
+
+A coloring with $2C+1$ colors gives a second bound. In any
+color of size at least three all labels have the same residue
+by the preceding assertion applied to each vertex. For an
+interior label the predecessor and successor must lie in
+different cores since the cores omit their own label. All
+three cores then have that residue by the constraint on
+the two remaining cores. Neither neighbor can lie in the
+middle core, since two cores of its list would have to meet
+the first and last. Thus the middle core lies between the
+neighbors. Summing the resulting distances of at least
+$\ell-3$ steps gives at most $2+\lfloor2(b-1)/(\ell-3)\rfloor$
+labels per color.
+
+For labels with four occurrences choose four cores. The
+analogous conflict graph is complete by the same observation
+and each vertex forbids at most $C+1$ positions, giving at
+most $2C+3$ vertices. If a label occurs at least five times,
+all others occur at most three times, since at most two cores
+per list contain the opposite label. Thus one can allow
+$2E$, the two counts of labels occurring at least three
+and at least four times, and $(g-4)_+$.
+
+\paragraph{Interior midpoint and third-point charges.}
+For the local prices $63,80$ of Section~\ref{lg:local},
+consider a charged label $y$ strictly inside the core span.
+For a midpoint with at most two labels, a third point
+with at most two, and the middle of three successive
+half-integers, take respectively
+\[
+ (f_0,m,\sigma)=(2,5d/2,d/2),\quad(2,3d,d/3),\quad(3,7d/2,d/2).
+\]
+The core has at least $2f_0+1$ terms. On one side of $y$
+there are $f_0+1$ terms within distance $m$. An ordinary
+interval through $y$ cannot contain them all, since the
+$f_0$ gaps would need fillers besides $y$.
+Let $u=\min(\alpha,\beta)-m$, with the inclusive arms of
+\eqref{lg:geometry}. If $u>0$, a label on the left arm of
+$J_0$ either lies among its first $m$ positions or has at
+least $u$ uncovered partners inside $J_0$. Indeed the ordinary
+member reaching the left endpoint covers that arm, so in
+the latter case the forbidden terms are on the right.
+Reflect for the other arm.
+
+The two end strips inside $J_0$ therefore have widths at most
+$r=\max(m,\lfloor z/u\rfloor)$. If $z<u^2$ and both widths
+$i,j$ exceed $m$, then $i,j<u$ and $z\ge u(i+j)-ij$.
+Hence the combined width including exterior positions is at most
+\[
+ E=o+\min\{2r,\max(r+m,2u-\lceil2\sqrt{u^2-z}\rceil)\},
+\]
+using only $o+2r$ if $z\ge u^2$. For one residue at spacing
+$\sigma$ use the least of $1+\lfloor(M-1)/\sigma\rfloor$,
+$E$ and $2+\lfloor(E-2)_+/\sigma\rfloor$, or just the first
+bound if $u\le0$. If this gives $n_3$ possible middle positions
+for three half-integers, the two parities in the two strips
+give at most four runs, thus at most $\lfloor(n_3+8)/3\rfloor$
+blocks of three. Retain the unrestricted bound if smaller.
+These are the restrictions used by \texttt{mand} in
+\texttt{sixty.py}.
+
+\subsection{Using both ends of the ordinary union}\label{lg:oriented}
+
+We refine the step counts of Section~\ref{lg:multifringe}.
+Retain $L,s,d,\ell,a,b$ from that section. Write $J_0=[l,r]$,
+$A=p-l+1$, $T=r-p+1$, so here $A,T$ denote the two arm lengths.
+Use $o,z,e$ of \eqref{lg:geometry}. For comparisons on a box we
+use lower arm lengths and upper $o,z,e$ unless specified otherwise.
+We take $A\le T$ by reflection, retaining both directions of
+every test that distinguishes them. Put
+\[
+  a_0=a-1,\qquad m_0'=(s+1)d,\qquad C=(s+2)d.
+\]
+The following refinements of the general count require a nonempty
+ordinary union. A core $P$ with $f$ labels is of type I if
+$|P\cap J_0|\ge f+3$, and of type II otherwise.
+
+\begin{lemma}\label{lg:sharp-inner}
+In type I the labels inside $J_0$, if present, are all on
+one strict side of $p$. Let $y$ be the one nearest $p$.
+If
+\begin{equation}\label{lg:sharp-test}
+ A,T\ge 2d-1,\qquad z<(A-2d+2)(T-2d+2),
+\end{equation}
+then $J_y$ contains at most one core term.
+\end{lemma}
+\begin{proof}
+A label at $p$ would give $J_p=J_0$, which contains at most
+$f+1$ core terms by the gap argument in Section~\ref{lg:multifringe}.
+With labels on opposite sides, take an ordinary member through $l$
+and one through $r$. Each contains a label. Each consecutive core
+gap contained in either requires a label strictly inside it. At
+most one gap crosses between the two exclusive portions. Hence
+there are at most $f+1$ gaps in $J_0$, also impossible.
+
+Suppose the labels are on the left. The ordinary member through
+$l$ contains the whole left arm, so at most $f+1$ core terms
+are on it. At least two terms in $J_0$ are beyond $p$.
+There cannot be two terms after $y$ in $J_y$. The ordinary
+member through $y$ reaching farthest right would contain two
+consecutive such terms, needing another label after $y$ in
+$J_0$. If there is a core term before $y$ in $J_y$, then $y$
+lies strictly between successive core terms. The second term
+after $y$ is at most $y+2d-1$, so $\max J_y\le y+2d-2$.
+Since $p\in J_y$ and $y<p$, we have
+$y-l+1\ge A-2d+2$ and $r-\max J_y\ge T-2d+2$.
+All pairs between $[l,y]$ and $(\max J_y,r]$ are uncovered,
+contradicting \eqref{lg:sharp-test}. Reflection proves the other
+case.
+\end{proof}
+
+For the rest of this section assume $\min(A,T)>m_0'$.
+Use $m=m_0'$, or $m=d$ under \eqref{lg:sharp-test}.
+The latter choice will be called the strengthened test. The
+original arm hypotheses are retained even then.
+
+\paragraph{An ordinary member near the pivot.}
+For $r_0\ge0$ seek an actual ordinary member in
+$[p-u,p+u]$ with $u\le R=\min(A,T)-r_0-1$. If $R<0$ omit
+this estimate. At $u=R$ at most $v=z+e$ endpoint pairs of
+the square are missing. Alternatively, take the largest $u\le R$
+with $(A-u)(T-u)>z$ and use $v=e$, since an uncovered pair
+would force at least this product of uncovered pairs. This
+second radius is
+\[
+  \min\left(R,\left\lfloor
+   \frac{A+T-\sqrt{(A-T)^2+4z+4}}2\right\rfloor\right).
+\]
+Require $(u+1)^2>v$ and $u\ge0$. Put $i=\lfloor\sqrt{2v}\rfloor$.
+If $i\le u$, the $\binom{i+2}2>v$ cells with sum of endpoint
+distances at most $i$ give an interval of length at most $i+1$.
+Otherwise take the greatest $j$ with
+$\binom{j+1}2\le (u+1)^2-v-1$, necessarily $j\le u+1$.
+Deleting this corner triangle leaves a length bound $2u+1-j$.
+Use the least available bound, including $2q+1$ if a radius
+$q\le R$ is known from Section~\ref{lg:second}. Denote this
+length bound by $I(r_0)$ when available.
+
+\paragraph{Type II.}
+At least $a_0$ terms are exterior. They are on one side since
+$|J_0|\ge 2(s+1)d+1>(s+3)d$ and at most $s+2$ intervening
+core terms belong to $J_0$. Thus this type is impossible if
+$o<(a_0-1)d+1$. Otherwise, use the split only when $I(C)$
+is available. Each core lies in one exterior strip enlarged
+by at most $C$ positions into $J_0$. The chosen ordinary member
+therefore misses every such core and supplies a designated
+label for each row. Deleting $f+2$ terms from the end nearest
+$p$ leaves at least $a_0$ exterior terms. For each label these
+shortened cores are disjoint, by the overlap bound on each
+side and separation of the sides. Use the central count below
+with $E=I(C)$ and both additional strip widths zero.
+
+\paragraph{Left and right restrictions in type I.}
+For an innermost left label $y$ write $u=y-l+1$ and
+$\rho=r-\max J_y$. Since $J_y=[l,r-\rho]$ contains at most
+$m/d$ core terms, the first core term in $J_0$ is at least
+$r-\rho+1-m$. Thus
+\begin{equation}\label{lg:innermost-cells}
+   z\ge u\rho,\qquad e\ge (A-u)(T-m-\rho)_+.
+\end{equation}
+Indeed the second rectangle uses starts in $(y,p]$ and ends
+from $p$ through $r-\rho-m$. Its cells are covered but their
+intervals miss the given row. Reflect for a right label.
+
+We give two bounds on the possible positions. For the first,
+put $P_*=A(T-m)$ and $D_*=(P_*-z-e)^2-4ze$.
+When $P_*>z+e$ and $D_*>0$, define
+\[
+ x=A\frac{P_*+z-e-\sqrt{D_*}}{2P_*},\qquad
+ c=A\frac{P_*+e-z-\sqrt{D_*}}{2P_*}.
+\]
+Equation~\eqref{lg:innermost-cells} gives
+$z/u+e/(A-u)\ge T-m$, so either $u\le x$ or $A-u\le c$.
+Write $x',c'$ for the reflected widths. Both widths decrease
+weakly as either arm increases and increase weakly with $z,e$.
+For example increasing $A$ preserves the strict infeasibility
+of any fixed $u$ between the old roots. This gives monotonicity
+of $x$, and exchanging $z,e$ gives that of $c$. Use continuity
+when either numerator vanishes. Classify the labels by the
+two alternatives at the actual roots before relaxing the
+widths. The enlarged ranges may overlap. Use the actual arm
+length in the distance $A-u$.
+
+The fractions $x/A,c/A$ also decrease weakly in $P_*$.
+On $N\le n\le M$, with $o_-\le o\le o_+$ and
+$\delta_-\le T-A\le\delta_+$, put $W=N-o_++1$ and $U=M-o_-+1$.
+For both directions one may substitute
+\[
+ P_*\ge\left\lfloor
+ \frac{W^2-\delta_+^2-2m(W+\delta_+)}4\right\rfloor .
+\]
+This follows by expanding the products and using $W>m$.
+Require the same discriminant and positivity tests. Multiply
+the resulting fractions by $(U-\delta_-)/2$ on the left,
+$(U+\delta_+)/2$ on the right. For $x+x'$ one may instead
+multiply the common first fraction by $U$. Each bound can
+be used with the preceding bounds, since they bound the same
+actual roots. Replacing a subtracted square root by its floor
+and then taking integer parts gives upper bounds for the
+integer widths. Omit this split if either side lacks bounds
+or any width reaches its corresponding lower arm length.
+
+\paragraph{The two outer strips.}
+Count first the type I rows without interior labels and those
+using the first alternative on their side. All labels lie in
+the two end strips of total width at most $o+x+x'$. To improve
+the sum of the two inner widths, take
+\[
+ h_0=\min\left(T-m-\left\lfloor e/(A-x)\right\rfloor,
+               A-m-\left\lfloor e/(T-x')\right\rfloor\right).
+\]
+Each outer alternative forces at least this uncovered degree
+throughout its used strip by \eqref{lg:innermost-cells}. Thus if
+$h_0>0$ and $z<h_0^2$, use the degree bound
+$2h_0-\lceil2\sqrt{h_0^2-z}\rceil$ on their sum.
+Apply the general step count to the smaller of the resulting
+mask and the general end mask. If $A>x+q$ and $T>x'+q$ for a
+known central radius $q$, every such core meets the chosen
+ordinary interval of length at most $2q+1$.
+
+\paragraph{Central labels.}
+In the second alternative on the left, with the actual parameters,
+\[
+ u\ge A-c=\frac{P_*+z-e+\sqrt{D_*}}{2(T-m)}>\frac{z}{T-m},
+\]
+since $P_*>z+e$. Thus $\rho\le z/u<T-m$, and the core starts in
+$J_0$ strictly after $p$. A term to the left of $J_0$ would
+force the first interior term to be at most $l+d-1\le p$.
+For an upper bound on $\rho$ use $\tau=\lfloor z/(A-c)\rfloor$,
+now allowing upper $z,c$ and lower $A$. Deleting the first
+$f+1$ terms leaves at least $a$ terms in the right exterior
+or the last $\tau$ positions of $J_0$.
+If $c=0$ or $o+\tau<(a-1)d+1$, discard this alternative
+and set $c=\tau=0$. Otherwise allow
+$c\lfloor(o+\tau)/a\rfloor$ rows by disjointness for a fixed
+label. Use $c',\tau'$ on the right. Sum these two counts and
+the separate type II estimate.
+
+There are two optional improvements. When type II is allowed
+and $q$ satisfies $\min(A,T)>C+q$, one can instead start with
+$(2q+1)\lfloor o/a_0\rfloor$ for type II. On the left add
+\[
+ (c-q)_+\left\lfloor\frac{o+\tau}{a}\right\rfloor
+ +\min(c,q)\left(
+   \left\lfloor\frac{o+(\tau-d)_+}{a_0}\right\rfloor
+             -\left\lfloor\frac{o}{a_0}\right\rfloor\right).
+\]
+Indeed on the common label positions shorten both types by
+$f+2$ terms toward the exterior, leaving the smaller interior
+width $(\tau-d)_+$. The second coefficient counts the positions
+at distances $1,\ldots,\min(c,q)$ from $p$, whether used or
+not. Reflect and add the two sides.
+
+For the other improvement take $q=0$ if type II is impossible.
+Require
+\[
+ A>\max(q,c)+C+\tau',\qquad T>\max(q,c')+C+\tau .
+\]
+These ensure that all designated labels miss every core in the
+combined group. With type II use $E=\max(q,c)+\max(q,c')+1$
+and $a_*=a_0$, otherwise $E=c+c'$ and $a_*=a$.
+The following parameters also apply to the separate type II
+estimate above with $a_*=a_0$.
+Put $R_0=o+\tau+\tau'$, $R_1=o+\max(\tau,\tau')$. Use
+\[
+ \begin{aligned}
+ g&=\lfloor R_0/a_*\rfloor,&
+ v&=\lfloor(\lfloor R_0/d\rfloor+2)/a_*\rfloor,\\
+ g'&=\lfloor R_1/a_*\rfloor,&
+ v'&=\lfloor(\lfloor R_1/d\rfloor+2)/a_*\rfloor,\\
+ w&=\min(b,\lfloor R_0/d\rfloor+2+2(s+2)).
+ \end{aligned}
+\]
+Indeed the shortened cores have at least $a_*$ terms, deleting
+$f+2$ when type II is included and $f+1$ otherwise. They lie
+in the two end strips of total length at most $R_0$. For any
+fixed designated label only one type I direction can occur,
+giving $R_1$ instead. At most $s+2$ terms per side per residue
+are added back to bound possible full core positions. Use the
+designated-label count of Section~\ref{lg:multifringe} with
+$b'=s-1$. The deletion of $f+2$ terms when type II is included
+serves to locate the shortened cores for the multiplicity bounds.
+For the directed incidence estimate with allowance $(s+1)g$
+per target, start afresh and delete the last $f+1$ terms of
+every core. For each fixed designated label the resulting
+cores are disjoint by the original overlap bound, and the
+incidence estimate needs no restriction on their location.
+This gives the calculation in \texttt{central\_rows}.
+
+\paragraph{The combined number of innermost labels.}
+Here is the second way to use \eqref{lg:innermost-cells},
+independently of the roots. Let $u,v$ count the possible
+innermost left and right labels in type I. At start $i$ indexed
+from $l$, let $H_i$ count covered cells. These numbers increase
+weakly with $i$ and are at most $T$. At a possible innermost
+left label $i$, the next start $i+1$ has at most
+$m+H_{i+1}-H_i$ actual cells, by the missing rectangle in
+\eqref{lg:innermost-cells}. Thus at most $mu+T$ actual cells
+occur in those rows and similarly at most $mv+A$ in the marked
+columns. This gives
+\[
+ u(T-m)\le z+e+T,\qquad
+ AT-z-e\le(A-u)(T-v)+m(u+v)+A+T .
+\]
+For $D\le D_0$ put
+\[
+ V=W-2m,\qquad
+ B=\min\{\delta_+^2+4(z+e),D_0-o_-(2N+2-o_-)\}+4U .
+\]
+If $V>0$ and $V^2>B+4m^2$, then
+$u+v\le V-\lceil\sqrt{V^2-B}\rceil$.
+Indeed $(A-m-u)(T-m-v)\ge(A-m)(T-m)-z-e-A-T>m^2$,
+so the two factors are positive. Use their arithmetic and
+geometric means, \eqref{lg:geometry}, and monotonicity of
+$t-\sqrt{t^2-B}$ in $t$. Otherwise use the board size.
+Designate an innermost label, or any exterior label if none
+lies inside. Apply the designated count with $E=o+u+v$ and
+$b'=s$, retaining $g,v$ of the general count for all labels
+and $g'=g,v'=v$. Here $v$ in the multiplicity parameters
+again means the per-class occurrence bound. Keep $w$ from
+the general end mask, since other labels need not be innermost.
+If $b\le2\ell-s-2$, a repeated designation in a class would
+force overlap in at least $s+2$ terms, so also use $D'\le E$.
+For $s=1$ the designation is the only label. Add type II
+separately.
+
+\paragraph{Separating the two directions.}
+For the last two partitions require $d$ odd or
+\[
+ z<\min\{(A-2d+2)(T-d+1),(T-2d+2)(A-d+1)\}.
+\]
+Consider type I with interior labels on the left. Its first
+core term in $J_0$ is at least $p-sd$. Otherwise exactly $s+1$
+core terms lie on the left arm. The ordinary member reaching
+$l$ then forces $s$ labels, one per core gap. They must be the
+midpoints, so $d$ is even. The last midpoint $y$ is at least
+$p-2d+2$, and the next core term, at most $p+d-1$, lies
+outside $J_y$. This contradicts the displayed test by counting
+the uncovered rectangle. No term precedes $J_0$ since it would
+force a first term in $J_0$ at most $l+d-1<p-sd$.
+In the strengthened test the first term is at least $p-d+1$
+by Lemma~\ref{lg:sharp-inner}.
+
+Let $o_2$ be the right exterior width, $R_2=T-1+o_2$.
+After removing the first $f+1$ core terms the remainder lies
+strictly beyond $p$, so impose
+\[
+ g\le\lfloor R_2/a\rfloor,\qquad
+ v\le\lfloor\lceil R_2/d\rceil/a\rfloor .
+\]
+Only the last $sd$ positions before $p$ or the right exterior
+can serve as labels on a core. Use $w=s+\lceil o_2/d\rceil$.
+Put $j=(a-1)d+1$. For the strengthened test replace $sd$
+by $d-1$, $s$ in $w$ by one and $j$ by $(\ell-2)d+1$.
+Indeed beyond $J_y$ there are at least $a$ core terms, or
+$\ell-1$ in the strengthened case. All other interior labels
+of that member have smaller or equal interval unions. Thus
+$R_2\ge j$, and each interior label needs uncovered degree
+at least $j-o_2$. Allow at most $A-1$ interior positions,
+also at most $\lfloor z/(j-o_2)\rfloor$ if $j>o_2$.
+In the strengthened test the general end mask for type I
+can likewise use the degree requirement $j-o$.
+
+For the first partition count type II separately, then rows
+having only exterior labels with the general count at $E=o$,
+using $I(0)$ as a required interval length when available.
+For each remaining direction apply the general count with
+the preceding multiplicities and widths. Add $o$ to the
+interior allowance for the full label set, retaining the
+original total mask as a further cap. Also try designating
+the innermost label, using just the interior allowance for
+$E$, further capped by the preceding bounds on the number
+of innermost labels. Use $b'=s$, $g'=g$, $v'=v$. The
+oriented bounds on $g,v,w$ remain valid for all subfamilies
+used in the recursive weighted count, since each shortening
+removes the actual $f+1$ initial terms.
+
+For the other partition again set aside type II. Take
+$u_0=sd$ or $d-1$ in the strengthened test. Group together
+all type I members with labels confined to the exterior or
+within $u_0$ of $p$. No label is at $p$. Use the general count
+with at most $o+2u_0$ positions, still capped by the general
+mask, and $w=\lceil o/d\rceil+2+2\lceil u_0/d\rceil$ or
+any larger allowance. On each remaining side designate an
+interior label farther than $u_0$ from $p$. It misses every
+core of that direction. Use $b'=s-1$ and cap the interior
+allowance also by $(A-1-u_0)_+$ on the left and its reflection
+on the right. No innermost-label deduction applies here.
+
+In both directional sums use the larger result from the two
+possibilities for the exterior widths, one at most
+$\lfloor o_+/2\rfloor$ and the other at most $o_+$ in either
+order. The upper bounds on $A-1,T-1$ are the integer parts
+of $(U-\delta_-)/2-1,(U+\delta_+)/2-1$. One can also use
+$R_2\le M-A$ and $A-1+o\le M-T$, with lower arm lengths on
+the right. All these counts can be minimized at a fixed step.
+The routines \texttt{combined}, \texttt{designated} and
+\texttt{more} in \texttt{sharp.py} implement these partitions
+using \texttt{chosen} and \texttt{sidecap} for the two
+directional sums.
+
+\paragraph{Use on the final bands.}
+For example, \texttt{checkband} uses \texttt{clusters} at
+$N=M=270$ for $6\le k\le14$, while \texttt{cert290} uses
+\texttt{joint} at $N=294,M=295$ for $7\le k\le14$.
+Both use the preceding step bounds in \texttt{joint290.trial}
+for $k\le h\le15$.
+The first witness alternative starts at $L=k$. The joint
+comparison of the last two starts at $L=k+1$ with the reserve
+of Section~\ref{lg:rank150}, even if $h=k$. For either
+choice the largest clipping threshold used in the count
+at size $L$ is at most $1+\lfloor(L-2)/3\rfloor$. Thus every
+nonzero label index $s$ needed there satisfies $L\ge3s+2$.
+When using \eqref{lg:mix} on a band with $h_->k$, the additional
+counts for members missing $c$ may start at $L=h_-$, with
+the clipping threshold limited by this new $L$.
+
+\subsection{Concentration on core residues for two labels}\label{lg:nested}
+
+We give the additional bound in \texttt{nested.py}, selected
+by \texttt{atlas.py} through \texttt{replace\_near} in the
+Python calculation.  Use Section~\ref{lg:multifringe} with
+$s=2$, $L\ge8$ and $\ell=L-2$.  Here $L$ is a lower bound for
+member size.  Fix a step $1\le d\le\lfloor(M-1)/(\ell-1)\rfloor$
+and count the crooked members with that chosen core step and
+one or two labels.  Write $p_d$ for the upper bound already
+obtained at this step for the one-label members of size at least
+$L$, taking zero if $(\ell)d>M-1$.  In this subsection $N\le n\le M$,
+$A,T$ are lower bounds on the two inclusive pivot arms, and
+$o,z$ are upper bounds on the exterior size and the number of
+uncovered pairs in the ordinary union $J$.
+
+\paragraph{A stronger set of eligible labels.}
+For a label $y\in J$ let $r$ be its actual uncovered degree
+inside $J$.  The union $J_y$ of ordinary intervals through $y$
+has length $|J|-r$ and contains at most three core terms by
+the gap argument of Section~\ref{lg:multifringe}.  Hence
+$o+r\ge(\ell-5)d+2$.  If $r<N-o-4d+1$, then $|J_y|\ge4d$.
+A core extending both before and after this interval would
+have at least four terms in it.  Thus at least $\ell-3$ terms
+lie outside on the same side and $o+r\ge(\ell-4)d+1$.
+
+Still under this last hypothesis on $r$, suppose also that
+\[
+ o\le(\ell-5)d,\qquad \min(A,T)\ge2d-1,\qquad
+ z<(A-2d+2)(T-2d+2).
+\]
+All core terms exterior to $J$ lie on one side, so at most
+$\ell-5$ are exterior.  At least five are in $J$.
+Lemma~\ref{lg:sharp-inner} applied to the innermost label in
+$J$ gives at most one core term in its ordinary union.
+The other label unions inside $J$ are contained in this one,
+since all those labels are on the same strict side of the pivot.
+Consequently $o+r\ge(\ell-2)d+1$.
+
+Use $v_0=(\ell-2)d+1-o$ when the three displayed tests hold,
+and $v_0=(\ell-4)d+1-o$ otherwise.  In both cases a lower
+bound on the uncovered degree required inside $J$ is
+\[
+ r_0=\max\{0,(\ell-5)d+2-o,\min(N-o-4d+1,v_0)\}.
+\]
+For $r_0>0$, the exterior positions and those of degree at
+least $r_0$ inside $J$ form two end intervals.  By
+\eqref{lg:rect} their total length is at most
+\[
+ o+\begin{cases}
+ r_0+\lfloor z/r_0\rfloor,&r_0^2\le z,\\
+ 2r_0-\lceil 2\sqrt{r_0^2-z}\rceil,&r_0^2>z .
+ \end{cases}
+\]
+Use also the two-end bounds of Section~\ref{lg:multifringe}
+at requirement $(\ell-5)d+2$, and denote the smallest applicable
+upper bound, including $M$, by $E$.  In a residue the number of
+possible labels is therefore at most
+\[
+ b=1+\lfloor(M-1)/d\rfloor,\qquad
+ w=\min\{b,\lfloor(E+2d-2)/d\rfloor\},
+\]
+where the second bound rounds up the two end lengths separately.
+
+\paragraph{One residue.}
+Let $v$ bound the number of occurrences of any fixed label in
+one core residue and $g$ its total number of occurrences. By
+the overlap estimates in Section~\ref{lg:multifringe} we may take
+\[
+\begin{aligned}
+ t_d&=\mathbf1_{2\mid d}+2\mathbf1_{3\mid d},\\
+ v&=\min\left\{\left\lfloor\frac b{\ell-3}\right\rfloor,
+       \left\lfloor\frac{b+4\mathbf1_{t_d>0}}{\ell-1}\right\rfloor\right\},\\
+ g&=\min\left\{\left\lfloor\frac M{\ell-3}\right\rfloor,
+       \left\lfloor\frac{M+4t_d}{\ell-1}\right\rfloor,dv\right\}.
+\end{aligned}
+\]
+For occurrences in the label's own residue, two cores sharing
+that label overlap in at most one term.  Otherwise the progression
+intersection through two consecutive terms and that label would
+extend a longest core on its grid.  Thus in this case use
+$j=\lfloor(b-1)/(\ell-1)\rfloor$.
+
+Group rows by their core residue, and say that a row points to
+a residue when one of its labels lies there.  Every class has
+size at most
+\[
+ B_* = \min\left\{Ev,\left\lfloor\frac{Ev+p_d}{2}\right\rfloor,
+                   E+\lfloor p_d/2\rfloor+jw+2v\right\}.
+\]
+The first two bounds count label incidences.
+For the third, discard at most $jw$ rows pointing to their own
+class.  If any remain, take one with latest core start and
+discard all rows sharing a label with it, including itself,
+at most $2v$.  Each remaining row meets the chosen core in its
+own core, since both sets of labels lie off the core residue.
+Thus every remaining core contains the chosen start.  At most
+two cores carrying a given label contain that point, giving
+at most $2E$ label incidences and the stated bound.
+
+\paragraph{Several residues.}
+A row of class $j'$ not pointing to another class $i$ forces
+all rows of $i$ to point to $j'$ or to share a label with
+the given row.  The latter option accounts for at most $2v$
+rows of $i$.  We use this observation twice.
+
+Take a largest class $i$, of size $m$, and let $\mathcal S$
+be the rows outside it pointing to $i$.  Its size is at most
+both $(d-1)wv$ and $wg$.  When it is nonempty take a largest
+class $j'$ within $\mathcal S$, of size $r\le wv$ there.
+First count rows of $\mathcal S$ outside $j'$ pointing also to
+$j'$.  Each has two labels, one in $i$ and one in $j'$.
+Represent these labels by an edge of a bipartite graph, with
+repetition allowed.  Rows of different core classes must share
+an endpoint.  If no two edges are disjoint all have a common
+endpoint, giving at most $g$ rows.  Otherwise two disjoint edges
+are in a single core class $t$.  Outside $t$ only the two cross
+edges are possible.  If neither occurs outside $t$, the bound
+$wv$ suffices.  If one occurs, the rows in $t$ must meet it,
+giving at most $2v$ there.  Outside $t$ either a single edge
+occurs, costing at most $g$, or both occur.  In the latter case
+they are disjoint, hence all these rows are in the same class
+and number at most $2v$.  This bounds the doubly pointing rows by
+\[
+ B_2=\begin{cases}
+ 0,&d\le2,\\
+ \max\{wv,2v+\max(g,2v)\},&d>2 .
+ \end{cases}
+\]
+
+If $r>4v$, any further class with a row of $\mathcal S$ not
+pointing to $j'$ requires more than half of the $r$ rows in
+$j'$ to point to it.  Each already points to $i$, so at most
+one such further class occurs.  Together with $j'$ this costs
+at most $2wv$.  If $r\le4v$, fix a row in $j'$ from $\mathcal S$.
+It points to at most one further class besides $i$.  The two
+classes together cost at most $8v$.  Rows of $\mathcal S$
+outside them not pointing to $j'$ share a label with the fixed
+row, giving at most $2g$ more.  Hence
+\[
+ |\mathcal S|\le S_*=
+  \min\{(d-1)wv,wg,B_2+\max(2wv,8v+2g)\}.
+\]
+
+If $m>(w+2)v$, every row outside $i$ points to $i$, since
+at most $wv$ rows in $i$ can point to any given other class.
+If $6v<m\le(w+2)v$, each other class with a row not pointing
+to $i$ requires more than two thirds of $i$ to point there.
+At most two such classes exist, as a row points to at most two
+residues.  Finally if $m\le6v$, take one row in $i$.
+Besides $i$ and the at most two other classes it points to,
+every row not in $\mathcal S$ shares a label with this row,
+giving at most $2g$ more.  A bound for the step is therefore
+\[
+ \min\left\{dB_*,\ S_*+
+ \max\left\{B_*,\min(3,d)\min\{(w+2)v,B_*\},
+                      \min(6dv,18v+2g)\right\}\right\}.
+\]
+Take the minimum with the earlier bounds at this same step,
+including the general estimate of Section~\ref{lg:multifringe}
+using the improved $E$, before summing over $d$.
+
+\subsection{Two labels and a long ordinary interval}\label{lg:portal}
+
+We give two refinements of Section~\ref{lg:multifringe} for
+$s=2$, $L\ge8$. Thus $\ell=L-2\ge6$. At each core step $d$
+bound both the number $m$ of members with one or two labels and
+their total number of labels $Z$. If $p_1$ bounds the number with
+exactly one label, then $2m\le Z+p_1$. This can also be used
+after summing over steps, with any bound on $W_1(L)$.
+
+\paragraph{A comparison between residue classes.}
+Suppose all labels lie in two end intervals of total size at most
+$E$. If $E=0$ or $b<\ell$ both answers are zero. Otherwise put
+\[
+\begin{split}
+ v_0&=\left\lfloor\frac{b-1}{\ell-1}\right\rfloor,\qquad
+ v=\min\left(\left\lfloor\frac{b-3}{\ell-3}\right\rfloor,
+  \left\lfloor\frac{b-1+4\mathbf1_{2\mid d\text{ or }3\mid d}}
+                        {\ell-1}\right\rfloor\right),\\
+ w&=\min(b,E,\lfloor E/d\rfloor+2),\qquad W=wv,\qquad
+ P=\min(W,\min(v,2)w+2(v-1)).
+\end{split}
+\]
+A label on its own core residue has at most $v_0$ occurrences
+in this class. The bound $v$ applies to every label. Indeed $r$
+cores on one line with the same label have at least
+$r\ell-3(r-1)$ positions in their union, and also at least
+$r\ell-(r-1)-4\mathbf1_{2\mid d\text{ or }3\mid d}$ by the
+thick-overlap argument of Section~\ref{lg:multifringe}. There is
+no thick overlap for a label on the line. At most $w$ label
+positions lie in any one residue.
+
+In a class of core residue $i$, at most $W$ members have a label
+in a prescribed different residue. At most $P$ have labels in
+two prescribed different residues other than $i$. To see the latter,
+choose among them a core with latest start. Set aside the other
+members sharing a label with this one, at most $2(v-1)$. Each
+remaining core contains the chosen start, since no label lies on
+the core residue. Each label on the first prescribed residue occurs
+at most twice there.
+
+For one class, bounds on the sum of label counts and on the number
+of members, respectively, are
+\[
+\begin{split}
+ S_0&=\min(Ev,\ 2E+2w(v_0-1)+4(v-1)),\\
+ B_0&=\min\left(2E+w(v_0-2)_++2(v-1),
+                         \left\lfloor(S_0+p_1)/2\right\rfloor\right).
+\end{split}
+\]
+Indeed let $u\le w$ be the number of available label positions
+on this line. Remove at most $uv_0$ members bearing such a label.
+From the others use the preceding latest-start argument, again
+setting aside at most $2(v-1)$ members. The members left have
+at most $2(E-u)$ label occurrences. Counting the removed members
+once for size and twice for label sum proves the formulas.
+
+Assign two points between every pair of classes $i,j$, including
+empty classes. If all members of $i$ have a label in $j$, give
+both points to $i$, and similarly with $i,j$ exchanged. Break ties
+arbitrarily. Otherwise give each class one point. In this last case
+at most $2v$ members of $i$ lack a label in $j$. Indeed fix a
+member of $j$ with no label in $i$. Each of those members of
+$i$ must share one of the fixed member's labels.
+
+If a class receives $r$ points, capped at six, the following list
+gives bounds on its size before taking minima with $B_0$.
+\[
+\begin{array}{c|cccccc}
+ r &1&2&3&4&5&6\\ \hline
+ &W+2v&\max(W,P+4v)&\max(P+2v,6v)&\max(P,4v)
+ &\lfloor10v/3\rfloor&3v
+\end{array}
+\]
+For two points, either one residue is compulsory, or all but $4v$
+members hit two specified residues. For three points, either one is
+compulsory and one further residue is hit with at most $2v$
+exceptions, or each member misses at least one of three. Generally
+with $a$ compulsory residues and $b'$ one-point comparisons, a
+nonempty class has $a\le2$. If $a+b'>2$, its size is at most
+$2vb'/(a+b'-2)$ by summing misses. This gives the last three
+entries, using $P$ when $a=2,b'=0$.
+Replace each entry by the maximum from its position to the end
+and then take the minimum with $B_0$. Write $B_r$ for the resulting
+nonincreasing bounds. The corresponding label-sum bounds are
+$\min(S_0,2B_r)$.
+
+The $j$ smallest uncapped totals sum to at least $j(j-1)$ by
+the points assigned within those classes. In particular at most
+six totals are below six. Try every nondecreasing list of length
+at most $\min(d,6)$ from $0,\ldots,5$ satisfying these prefix
+inequalities, then append sixes to length $d$. Maximize the sum
+of the $B_r$ over these lists, and independently the sum of the
+label-sum bounds. A list dominated coordinatewise by a smaller
+list can be omitted since both bounds are nonincreasing. This
+is the comparison in \texttt{duels.py}.
+
+\paragraph{The one-label input.}
+For $p_1$ use zero if $b<L-1$. Otherwise one may use either the
+single-step estimate of Section~\ref{lg:multifringe} at $s=1$
+on this mask or the following version of Section~\ref{lg:one}.
+Put $l=L-1$, $v' =\lfloor(b-2)/(l-2)\rfloor$,
+$a'=\min(2,v')$, $j=\lfloor(b-1)/(l-1)\rfloor$.
+The value $v'$ allows two terms in every successive overlap.
+For the first slot use the weaker eligibility requirement
+$(l-4)d+2$ when $d>1$ and $l-1$ at unit step. For the second
+slot, if $a'=2$, use $(2l-6)d+2$. Apply the separator and
+eligibility bounds separately to each slot. One may embed the
+board in $M$ positions, keeping the same actual ordinary intervals
+and using the lower bound $\max(0,m_0(N)+3-\lfloor D/4\rfloor)$
+on their number for an upper bound $D$ on the fourfold deficit.
+Add $C(j)$ for $d=1$ and otherwise
+\[
+ \max\bigl(C(j)+\max(2a',a'(d-1)),3a'\bigr)+d(v'-a').
+\]
+Indeed in the common-residue case the other residues require at
+most two extra retained labels for one other residue, or one
+per residue in the case of several others. A triangle requires at
+most three. The excess off each residue line costs at most $v'-a'$
+for labels outside that line, in addition to $C(j)$ for labels on
+their own core line. This yields the estimate in \texttt{deep.py}.
+
+\paragraph{Labels inside a long ordinary member.}
+Fix a long actual ordinary interval $I$ containing the pivot $p$,
+with complement size at most $V$ and length at least $N-V$.
+Write $A',T'$ for lower bounds on its two side lengths, both
+including $p$. In the triangular corner argument take
+$u=\lfloor\sqrt{2z}\rfloor$. When $u$ is smaller than both
+side lengths of the ordinary union, of the
+$\binom{u+2}2>z$ cells losing at most $u$ positions from that
+union at least one is covered. An interval covering it gives
+$V=o+u$ and permits both side bounds to be decreased by $u$.
+If unavailable use $V=M$ and omit this refinement.
+The members with no label in $I$ use the preceding mask bounds
+at $E=V$. We bound the number with a label in $I$ by $G$ as
+follows. Require $N-V\ge4d$, otherwise take $G=+\infty$.
+
+The intersection with $I$ contains at most three core terms.
+Indeed a trace containing a label and two consecutive core terms
+must refine their step, and each intervening gap needs a label.
+The core cannot extend beyond both ends of $I$ since then at
+least four core terms would belong to $I$. Thus at least
+$\ell-3$ terms are outside on one side. Take $G=0$ if
+$V<(\ell-4)d+1$. In the remaining calculation require $\ell\ge7$.
+
+First suppose two or three core terms lie in $I$. For left
+exterior cores, the trace is in the first $3d$ positions of $I$.
+Indeed its first core term is among the first $d$ positions.
+With three terms both labels fill the two gaps. With two terms
+the trace step is $d/2$ or $d/3$, leaving at most one further
+label beyond those terms. For each core residue and each
+refinement factor there is at most one such member. Two of
+them would share the first two grid terms in $I$, a subdivision
+of the gap and at least $\ell-3$ consecutive grid terms just
+outside. Their intersection would require more than two labels.
+All endpoint cells inside $I$ through $p$ are covered, of which
+at most $e$ are absent. Thus the left case is impossible if
+$(A'-3d)T'>e$ with positive factors, since a surviving interval
+beyond the strip would miss this member. With the reflected
+condition included, the allowance for these members is
+\[
+ G_0=d(\mathbf1_{2\mid d}+\mathbf1_{3\mid d})
+     \bigl(\epsilon(A'-3d,T')+\epsilon(T'-3d,A')\bigr),
+\]
+where $\epsilon(x,y)=0$ if $x,y>0$ and $xy>e$, and is one
+otherwise. If $V<(\ell-2)d+1$ take $G=G_0$, as a core with
+at most one term inside needs at least $\ell-1$ terms outside.
+
+For positive $x,y$ let $C_e(x,y)$ be the least $r$ such that
+more than $e$ pairs $0\le i<x$, $0\le j<y$ have $i+j+1\le r$.
+Use infinity when either side is nonpositive or $xy\le e$.
+The count is
+\[
+ H(r)-H(r-x)-H(r-y)+H(r-x-y),\qquad
+ H(t)=\binom{\max(t,0)+1}2 .
+\]
+For fixed sum of the sides this count is smallest for the
+least balanced split. Thus with $A'\le T'$ after sorting,
+$c(t)=C_e(A'-t,T')$ bounds the length of an actual interval
+through $p$ in $I$ after trimming $t$ positions from either
+specified end. This is the calculation in \texttt{cells}.
+
+For cores with at most one term in $I$, trim $d$ positions
+on the side of the exterior core. The resulting actual interval
+can only be hit by a label. Choose such a label and delete
+the innermost three terms of the core. For each fixed label
+and side, the shortened cores are disjoint and lie outside $I$.
+Alternatively trim $\lfloor3d/2\rfloor$ positions. Now two
+cores carrying the same chosen label on the same side overlap
+in at most one term. For example, for left exterior cores, if
+the overlap ends with $q-d,q$, the chosen label lies strictly
+beyond $q+d/2$. The intersection must have step $d/2$ or $d/3$.
+At step $d/2$ it needs the midpoint, $q+d/2$ and the label,
+all outside the core ending at $q$. At step $d/3$ both labels
+are already needed between $q-d$ and $q$. Both are impossible.
+Thus deleting only the innermost term suffices. The two sides
+may use different actual intervals, since the exterior lengths
+sum to at most $V$. We obtain
+\[
+ G=G_0+\min\left(
+  c(\lfloor3d/2\rfloor)\left\lfloor\frac V{\ell-1}\right\rfloor,
+  c(d)\left\lfloor\frac V{\ell-3}\right\rfloor\right).
+\]
+Add $G$ to the exterior count and $2G$ to the exterior label sum.
+Take minima with the unrestricted bounds, also using twice any
+count bound for the label sum. These are the two outputs used in
+\texttt{portal.py}.
+
+\subsection{A second moment for the clipped counts}\label{lg:rootmoment}
+
+Retain the board bounds $N,M$ of Section~\ref{lg:multifringe}.
+For the measured crooked members of size at least $L$, put
+$b_X=\min(t,f(X))$ for an integer $t\ge1$ with $L\ge3(t-1)+2$
+and $t\le L-2$.
+Choose either weight $p_X=b_X(L-1-t)$ or $b_X(L-1-b_X)$.
+Write $D_x=\sum_{X\ni x}p_X$ over these members.
+For $r_X=|X|$ and $q=|X\cap Y|\ge1$ we have
+$q\ge 1+2\binom q2/\sqrt{r_Xr_Y}$. Multiply by $p_Xp_Y$ and
+sum over ordered pairs including equality. The extra term is
+twice a sum of squares over board pairs, with weight
+$p_X/\sqrt{r_X}$ per incidence. Cauchy's inequality gives
+\[
+ \sum_x D_x^2\ge
+ \left(1+\frac{L(L-1)^2}{M(M-1)}\right)\left(\sum_Xp_X\right)^2 .
+\]
+Given an upper bound on $\sum_Xp_X$, add
+$\sum_{i=1}^{t-1}c_iW_i(L)$ with $c_i=L-1-t$ or $L-2i-2$,
+respectively, and divide by $t(L-1-t)$, rounding down.
+This follows by consecutive differences as in \eqref{lg:two-sums}.
+
+\paragraph{The cost at a point.}
+Let $C_x$ count pairs off $x$ whose triple with $x$ is in no
+ordinary member. In one measured $X$ through $x$, write
+$r=|X|,\ b=b_X$. For $y\in X\setminus\{x\}$ let $A_y$
+be the union of progressions in $X$ through $x,y$.
+Call $y$ bad if $A_y$ is crooked, good otherwise.
+Its degree in the graph of unspanned pairs at $x$ is
+$u_y=r-|A_y|$. The number $U$ of edges satisfies
+\[
+ b(r-1-b)\le U+\sum_{y\ {\rm bad}}(b-u_y/2)_+ .
+\]
+Indeed the $g$ good points have degree at least $b$,
+and split into classes of equal $A_y$ with all cross
+pairs unspanned. Indeed, if $z\in A_y$ is also good then
+$A_y\subseteq A_z$ since the former is a progression through
+$x,z$, and the reverse follows likewise. For $g\le2b$ sum all degrees and halve.
+For $g>2b$ with all classes of size at most $g-b$, the
+cross pairs alone number at least $b(g-b)$ by convexity.
+Add half the sum of the bad degrees. Otherwise take a largest
+class of size $l>g-b$ with progression of size $r-j$,
+$j\ge b$. Count the $lj$ edges from that class to the
+complement and the degrees of the $B'=r-j-l-1$ bad points
+in this progression. These latter edges also go outside
+the progression. The claim follows from
+$b(r-1-b)-lj=bB'+(j-b)(b-l)\le bB'$.
+
+Distribute the surplus $b(r-L)$ equally over the $r-1$
+points. The remaining cost at a bad point is at most
+\[
+ \min\{t,\ t(L-1)/(|A_y|-1),\ (t-(L-|A_y|)/2)_+\}.
+\]
+All edges counted by $U$ are private through $x$ and included
+in $C_x$. It remains to bound the costs at bad points.
+
+For each gap $g=|y-x|$ use the classification in
+Lemma~\ref{lg:fixed}, now on all the crooked unions $A_y$.
+These have progression intersections through the anchors,
+since for two original members their intersection through
+the anchors itself belongs to both unions.
+A trace that is not a single progression is assigned a distinct
+missing order $u\mid g$ with at least two different prime
+factors. All proper divisor grids occur, so
+$|A_y|\ge u+1-\varphi(u)$. Sum the first two cost bounds,
+taking their minimum per such $u$, to get $N_g$.
+For a single progression trace of order $u$, every progression
+through the anchors in $X$ has order dividing $u$. Take the
+maximal consecutive extension of the trace at step $g/u$ in
+$A_y$. The union $A_y$ is crooked, so choose a point beyond
+that extension, and a maximal extending order $h\mid u$ reaching
+the chosen point. Thus $h<u$. Put $m=g/h$, $q=u/h>1$. Then
+\[
+ u+2\le |A_y|\le 1+\lfloor(M-1)/(g/u)\rfloor ,
+\]
+since all the points are on one grid. For fixed $m\mid g$, $m>1$, and side, the possible
+$q\mid m$ used by different members are pairwise coprime.
+Split the minimum of the three cost bounds, using the displayed
+endpoints, equally among the distinct prime factors of $q$.
+Sum the largest share at each prime over possible $q$ and
+multiply by $\kappa_m=\min(2,\lfloor(M-1-g)/m\rfloor)$ for
+the sides. Sum over $m$ for $P_g$. This gives $P_g+N_g$.
+A simpler version drops the third cost bound, writes
+$h p$ in place of $u$ in its lower size bound for one prime
+$p\mid q$ and sums over all $p\mid m$.
+
+For the refined version the gap fee may be reduced to
+$\max(P_g,\min(P_g+N_g,J^*/2))$. Here
+\[
+ J^*=\sum_{\substack{u\mid g\\ u>1}}
+ \left(2t\,a_g(u)-\varphi(u)+
+  \sum_{\substack{p\mid u\\p\ \mathrm{prime}}}
+   \kappa_{gp/u}\big(2t-1/\omega(gp/u)\big)\right)_+ ,
+\]
+where $\omega$ counts distinct prime factors and $a_g(u)$
+counts primes $p\mid g/u$ no larger than the least prime of
+$u$ for which $pu$ is not a prime power.
+Fix $x$. Let $R_y$ be the sum of the remaining costs at $y$
+over the measured members through $x,y$ for which $y$ is bad.
+If an ordinary member contains $x,y$, its intersection with
+each such member gives a single progression on the segment
+between the anchors. Hence $R_y\le P_g$. In this case set
+$Z_y=\varnothing$.
+
+Otherwise let $Z_y$ be the union of the corresponding $A_y$
+with $x,y$ removed. Each $z\in Z_y$ gives a pair $\{y,z\}$
+counted by $C_x$. The triple $x,y,z$ is spanned in a measured
+member, so it cannot be unspanned in any member. An unordered
+pair occurs here in at most two orientations. Thus the sum of
+the edge counts $U$ over measured members through $x$, plus
+$\tfrac12\sum_{y\ne x}|Z_y|$, is at most $C_x$.
+
+For an uncovered anchor pair we claim $2R_y-|Z_y|\le J^*$.
+Charge a missing order to its quotient $u$ by its least prime.
+At most $a_g(u)$ charges arise this way, by distinctness of
+the missing orders. For a single progression trace choose one
+prime $p\mid q$ and charge $u=hp$. In either case the grid of
+order $u$ is present. For each index used, deduct once the
+$\varphi(u)$ interior points of reduced denominator $u$.
+These sets of points are disjoint for distinct indices.
+
+For a charge of the second kind, the extending step is $m=gp/u$.
+At each fixed step and side the chosen primes are distinct by
+coprimality and divide $m$. The first exterior point on this
+side at distance $m$ from the segment belongs to $Z_y$. Such
+points are distinct for different steps or sides, so we may
+deduct $1/\omega(m)$ per charge. For each $u,p$ there are at
+most $\kappa_m$ possible sides. Bounding each doubled cost
+by $2t$ and allowing zero at unused indices proves the claim.
+Together with $R_y\le P_g+N_g$ this gives the stated fee after
+allowing $|Z_y|/2$ for the uncovered pair.
+
+Let $E_x$ sum the chosen gap bounds over partners in $[M]$.
+Thus $D_x\le C_x+E_x$. The implementation rounds shares
+upwards in units of $1/2520$ and uses denominator $60$ before
+halving in $J^*$, sufficient for $g<300$. The Euclidean norm
+of the error uses both distance prefixes at each $x$.
+
+Put $q_x=k$ for $x\ne c$ and $q_c=h$. Take a smallest member
+avoiding $x$, of size at most $q_x$. Every measured member
+through $x$ meets it, so ordering the partners by distance gives
+$\sum_{X\ni x} b_X\le C_t(q_x)$ by \eqref{lg:Ct} and
+$f(X)\le f_{xy}(X)$ at each first hit $y$. Since $1\le b_X\le t$,
+we have $D_x\le T_x$ with $T_x=(L-1-t)C_t(q_x)$ or
+$T_x=(L-2)C_t(q_x)$ for the respective weights.
+Since also $D_x\le C_x+E_x$ and $E_x\ge0$, putting
+$\widehat C_x=\min(C_x,T_x)$ gives $D_x\le\widehat C_x+E_x$.
+Hence
+\[
+ \|(D_x)_x\|_2\le\|(\widehat C_x)_x\|_2+\|(E_x)_x\|_2 .
+\]
+The bounds below for sums of squares of $C_x$ also apply to
+$\widehat C_x$.
+
+\paragraph{Counting uncovered triples.}
+Write $R=|J_0|$, $z$ as in \eqref{lg:geometry}.
+A global bound is
+\[
+ \sum_x C_x^2\le\min\{n^5/4,(n^3D+3nD^2)/8\}.
+\]
+To see this, put $\delta=D/(4n^2),\,Z=z/n^2,\,w=\delta-Z$.
+Only $\delta<1/6$ needs proof. Then
+$1-(R/n)^2\le4w$ and $1-R/n\le2w+8w^2$.
+For $x$ in the union with uncovered degree $nu_x$,
+$2C_x/n^2\le B+2u_x-u_x^2$, $B=4w+2Z$.
+Indeed allow all pairs meeting the exterior, at most $z$
+triples with $x$ in the middle, and use distinct distances
+when $x$ is an extreme. Put $\psi(u)=u(2-u)^2$.
+The mean square of $2u_x-u_x^2$, using zero off the union,
+is the sum of $\psi(u)+\psi(v)$ over uncovered edges divided
+by $n^2$. As $u+v\le1$, the summand
+$\psi(u+v)+(8-3u-3v)uv$ is at most $32/27+8uv$.
+Also $\sum uv\le(nZ)^2$ by the two side sums.
+The mean square of $2C_x/n^2$ is therefore at most
+\[
+ 2w+8w^2+B^2+8BZ+32Z/27+8Z^2
+ =2\delta+24\delta^2+4Z^2-22Z/27\le2\delta+24\delta^2 .
+\]
+
+A second bound counts inside the union separately. The inside
+contribution is zero if $J_0$ is empty. Otherwise let
+$u_i$ denote the actual uncovered degree on each side indexed
+from the outer end by $i$. Put
+$V_i=\sum_{j<i}(u_j-u_i)$ within each side, and use
+$u_p=0,V_p=z$ at the pivot. Then
+\[
+ C_i=W+u_i(B-u_i/2)+V_i,\qquad
+ W=o(2n-o-3)/2,\quad B=R-3/2 .
+\]
+Indeed $W$ counts exterior pairs off $i$, and within $J_0$
+there are $\sum_{j\le u_i}(R-i-j)$ choices with $i$ extreme
+and $\sum_{j<i}u_j$ with $i$ in the middle, away from $p$.
+For $S=\sum u_i^2$ and $P=\sum_{\rm edges}uv$ we have
+\[
+ 0\le V_i\le z,\quad \sum V_i=Rz-S,\quad
+ \sum u_iV_i=2(z^2-P),\quad P\ge z^2/2 .
+\]
+The first sum follows since $\sum(2i-1)u_i$ on either side
+is the sum of squared opposite degrees. On each side
+$\sum u_iV_i$ counts ordered pairs of edges with one specified
+cross absent. At least one of the two crosses is present.
+
+Squaring gives, for $R\ge6$,
+\[
+\begin{split}
+ \sum_{i\in J_0} C_i^2\le{}&
+ RW^2+6(R-1)Wz+(4R-9/2)z^2-z^{5/2}/2\\
+ &+\sum_{\rm edges}(u+v)\big((B-(u+v)/2)^2-3W-z\big).
+\end{split}
+\]
+Use $\sum V_i^2\le z(Rz-S)$ and the mixed bound
+$4B(z^2-P)$. The terms from $u_i^2(B-u_i/2)^2$ sum over
+edges by adding $u(B-u/2)^2$ and its counterpart at $v$.
+Combining them at $u+v$ leaves $uv(2B-3(u+v)/4)$.
+Together with the mixed bound this gives $4Bz^2-2BP$
+less $\tfrac34\sum_{\rm edges}uv(u+v)$. Use $P\ge z^2/2$
+in the first expression. For $z>0$ the subtracted sum is at
+least $\tfrac32\sum_{\rm edges}(uv)^{3/2}\ge
+3P^{3/2}/(2\sqrt z)\ge z^{5/2}/2$.
+
+The edge summand is concave on $[0,R]$ for $R\ge6$.
+The edge sum vanishes for $z=0$. Otherwise the average
+argument is $S/z$. Since $S=2\sum_{\rm edges}(i+j-1)$, a lower
+bound is the mean of the $z$ smallest entries of the array
+$2(i+j-1)$ for positive integers $i,j$. In \texttt{tight.py},
+take $a$ maximal with $a(a+1)/2\le z$. The first $a$ diagonals
+sum to $a(a+1)(2a+1)/3$, and each remaining selected entry is
+$2(a+1)$. The mean is nondecreasing in $z$. Use its floor
+at the lower endpoint, or zero if that endpoint is zero.
+Maximize the concave cubic from this lower bound, using upper
+$R$ and lower $W,z$ in the summand. For four times the
+summand $v((p-v)^2-q)$ with $p=2R-3$ and $q=12W+4z$,
+use the left endpoint if the derivative there is nonpositive.
+Otherwise the derivative $(p-v)(p-3v)-q$ first vanishes at
+$(2p-\sqrt{p^2+3q})/3$. Round this argument up to $u$ and
+use $u((p-u+1)^2-q)_+$. Multiply by the upper number of edges
+for a nonnegative bound and the lower number otherwise. Replacing
+$\sqrt z$ in the subtracted $z^{5/2}/2$ by its floor is safe.
+
+At any width an alternative is to enlarge $W$ to $o(2n-o)/2$
+and $B$ to $R$ before squaring. This gives
+$RW^2+6RWz+4Rz^2$ plus $z$ times the maximum of the
+corresponding edge summand over integer arguments from zero
+through $R$, by dropping the last subtraction. For the exterior
+sum of $\widehat C_x^2$ one may use $\widehat C_x\le n^2/2$
+throughout or $\widehat C_x\le T_x$ with at most one exceptional
+position $c$.
+All these bounds use upper endpoints for positive contributions
+and lower endpoints in subtractions. In the two inside estimates
+one can use the upper endpoint of $R$ in the cubic, because
+$u+v\le R$ and the sharper version requires $R\ge6$.

@@ -1,0 +1,22 @@
+PASS 91 91 4 4 4 1 83 0.05 {'boxes': 83, 'descent': 42, 'split': 20, 'field': 11, 'peeled': 9, 'hull': 1}
+PASS 91 91 4 4 4 2 14 0.093 {'boxes': 14, 'descent': 11, 'split': 1, 'field': 2}
+PASS 91 91 4 4 4 3 17 0.111 {'boxes': 17, 'descent': 14, 'split': 1, 'field': 2}
+PASS 91 91 4 5 5 1 43 0.195 {'boxes': 43, 'descent': 34, 'split': 4, 'field': 2, 'peeled': 3}
+PASS 91 91 4 5 5 2 34 0.234 {'boxes': 34, 'descent': 27, 'split': 3, 'field': 3, 'center': 1}
+PASS 91 91 4 5 5 3 21 0.256 {'boxes': 21, 'descent': 16, 'split': 2, 'center': 2, 'peeled': 1}
+PASS 91 91 4 6 6 1 40 0.389 {'boxes': 40, 'descent': 27, 'split': 6, 'dice': 5, 'hull': 1, 'peeled': 1}
+PASS 91 91 4 6 6 2 59 0.5 {'boxes': 59, 'descent': 46, 'split': 6, 'dice': 1, 'field': 4, 'center': 1, 'clip': 1}
+PASS 91 91 4 6 6 3 41 0.572 {'boxes': 41, 'descent': 32, 'split': 4, 'field': 2, 'center': 1, 'clip': 1, 'peeled': 1}
+PASS 91 91 4 7 7 1 53 0.777 {'boxes': 53, 'descent': 32, 'split': 10, 'dice': 8, 'field': 1, 'peeled': 1, 'clip': 1}
+PASS 91 91 4 7 7 2 70 0.934 {'boxes': 70, 'descent': 55, 'split': 7, 'field': 2, 'dice': 6}
+PASS 91 91 4 7 7 3 62 1.053 {'boxes': 62, 'descent': 47, 'split': 7, 'dice': 4, 'center': 1, 'field': 3}
+PASS 91 91 4 8 8 1 62 1.312 {'boxes': 62, 'descent': 35, 'split': 13, 'dice': 14}
+PASS 91 91 4 8 8 2 75 1.527 {'boxes': 75, 'descent': 56, 'split': 9, 'dice': 8, 'field': 2}
+PASS 91 91 4 8 8 3 75 1.669 {'boxes': 75, 'descent': 56, 'split': 9, 'field': 2, 'dice': 5, 'radius': 1, 'away': 2}
+PASS 91 91 4 9 9 1 68 1.977 {'boxes': 68, 'descent': 33, 'split': 17, 'dice': 17, 'peeled': 1}
+PASS 91 91 4 9 9 2 79 2.21 {'boxes': 79, 'descent': 54, 'split': 12, 'dice': 12, 'away': 1}
+PASS 91 91 4 9 9 3 82 2.381 {'boxes': 82, 'descent': 57, 'split': 12, 'dice': 13}
+PASS 91 91 4 10 10 1 95 2.798 {'boxes': 95, 'descent': 42, 'split': 26, 'dice': 26, 'peeled': 1}
+PASS 91 91 4 10 10 2 114 3.186 {'boxes': 114, 'descent': 57, 'split': 28, 'dice': 25, 'field': 2, 'away': 2}
+PASS 91 91 4 10 10 3 114 3.458 {'boxes': 114, 'descent': 53, 'split': 30, 'dice': 28, 'field': 2, 'away': 1}
+Sweep 91 91 4 10 21 21 0 3.458

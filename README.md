@@ -1,0 +1,57 @@
+# Families with arithmetic progression intersections
+
+**Samyak Jain** · University of Illinois Urbana-Champaign · December 2026
+
+**Erdős #272 · Preprint for review.** The manuscript proposes a computer-assisted proof for every positive integer. A fresh end-to-end replay is in progress. The Lean development covers the outer ranges and parts of the reduction. No independent human review or all-range Lean verification is claimed.
+
+[Read the preprint](paper/Erdos-272.pdf) · [Paper, code and six archives](https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2) · [LaTeX](paper/tex/main.tex) · [Verification guide](REPLAY.md) · [Lean statements](docs/bridge.md)
+
+For a positive integer $n$, let $t(n)$ be the largest number of distinct subsets of $\{1,\ldots,n\}$ such that the intersection of each pair of distinct members is a nonempty arithmetic progression. A singleton counts as a progression.
+
+Theorem 1.1 asserts the exact maximum
+
+$$t(n)=\binom n2+\left\lceil\frac n4\right\rceil \qquad(n\ge 1).$$
+
+This is the value attained by Szabó's construction. The result addresses [Erdős problem 272](https://www.erdosproblems.com/272) and the conjecture in [Yang's paper](https://arxiv.org/abs/2607.23004). The theorem concerns the maximum size. It makes no assertion that every extremal family has a common point.
+
+## Proof and verification
+
+The argument uses three kinds of evidence.
+
+| Range | Where to read | What to check |
+| --- | --- | --- |
+| $1\le n\le20$ and $n\ge300$ | §3, Proposition 3.1 | [Lean sources and statement bridge](docs/lean.md) |
+| $n=21$ | §4, Proposition 4.1 | [Clique cover and branch certificates](docs/small.md) |
+| $22\le n\le299$ | §§5–9, especially Proposition 9.1 on p. 456, and Appendices A–C | [Counting arguments and finite comparisons](REPLAY.md) |
+
+Section 9 shows how a hypothetical counterexample enters the finite comparisons. The [Lean supplement](buildkits/Lean/supplement/Lean272.lean) formalizes part of that reduction. Its middle-range theorem has explicit hypotheses. The calculations on 21 through 299 remain external to Lean.
+
+See the [verification record](docs/status.md) for what has been checked and what remains. The [verification guide](REPLAY.md) distinguishes startup tests, archived reference data, fresh calculations and kernel checks.
+
+## Start here
+
+From a clean checkout, use 64-bit CPython 3.11 or later on Linux. The startup check needs only the files in Git and the Python standard library.
+
+```sh
+python3 -ISB verify.py smoke
+```
+
+This verifies source hashes, checks the adapted [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjectures/ErdosProblems/272.lean), loads the pivot inputs and works out a [61-point example](docs/example.md). It also checks the upper-range schedule, shared inputs and diagnostic placements. These tests do not run the full proof.
+
+Six archives accompany [version 3.7.2](https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2). The two `erdos-272-n21-*.tar` files hold certificates. The four `erdos-272-lean-*.tar.gz` files hold generated Lean source files and large proofs. Download all six assets from the matching release to a directory outside the checkout. For example, with the archives in `../assets`, run
+
+```sh
+python3 -ISB verify.py list
+python3 -ISB verify.py unpack ../assets
+python3 -ISB verify.py check
+```
+
+The command checks archive and member hashes against [FILES.json](FILES.json). To unpack one family, append `--only n21` or `--only lean`. Use the same option for `check`. The GitHub source ZIP alone omits the six archives. Allow at least 7 GB for the source and archive files together, plus separate workspace for builds, dependencies and logs. Follow the [verification guide](REPLAY.md) in a fresh working copy.
+
+## Paper
+
+The [typesetting instructions](paper/README.md) build the 525-page PDF without the verification archives. Section numbers and page references in this release refer to v3.7.2. GPT-6.3 Astra agents developed most of the argument, prepared code and performed internal audits. See the acknowledgments on page 525 for the role of AI in the manuscript and formalization.
+
+To report an error, please cite the page, statement, input or failing command, along with the version and any relevant output. [Open an issue](https://github.com/samyakj5/erdos-272/issues).
+
+The adaptation retains the [upstream license](buildkits/Lean/endpoint-review-v2/LICENSE-formal-conjectures.txt) and archived [question text](buildkits/Lean/endpoint-review-v2/source-272.lean.txt).

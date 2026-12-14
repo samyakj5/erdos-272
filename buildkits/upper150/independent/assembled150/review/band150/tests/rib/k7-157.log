@@ -1,0 +1,16 @@
+PASS 157 157 7 7 7 1 282 0.52 {'boxes': 282, 'descent': 151, 'split': 65, 'field': 49, 'breaklight': 5, 'rung': 2, 'private': 8, 'raise': 2}
+PASS 157 157 7 7 7 2 275 0.75 {'boxes': 275, 'descent': 146, 'split': 64, 'field': 36, 'tielight': 1, 'rung': 6, 'private': 20, 'bridge': 1, 'hull': 1}
+PASS 157 157 7 7 7 3 266 0.87 {'boxes': 266, 'descent': 135, 'split': 65, 'field': 40, 'private': 15, 'rung': 6, 'bridge': 2, 'hull': 2, 'breaklight': 1}
+PASS 157 157 7 8 8 1 305 1.24 {'boxes': 305, 'descent': 166, 'split': 69, 'field': 47, 'breaklight': 3, 'rung': 1, 'private': 14, 'raise': 2, 'hull': 3}
+PASS 157 157 7 8 8 2 415 1.57 {'boxes': 415, 'descent': 234, 'split': 90, 'field': 54, 'private': 22, 'rung': 7, 'bridge': 2, 'breaklight': 2, 'hull': 3, 'tielight': 1}
+PASS 157 157 7 8 8 3 143 1.72 {'boxes': 143, 'descent': 80, 'split': 31, 'field': 19, 'private': 5, 'breaklight': 2, 'hull': 1, 'rung': 4, 'bridge': 1}
+PASS 157 157 7 9 9 1 362 2.19 {'boxes': 362, 'descent': 213, 'split': 74, 'rung': 3, 'field': 44, 'away': 12, 'breaklight': 4, 'discount': 3, 'bridge': 1, 'private': 6, 'raise': 1, 'hull': 1}
+PASS 157 157 7 9 9 2 667 2.78 {'boxes': 667, 'descent': 360, 'split': 153, 'field': 81, 'tielight': 2, 'away': 11, 'rung': 29, 'private': 22, 'bridge': 7, 'breaklight': 1, 'exact': 1}
+PASS 157 157 7 9 9 3 174 2.91 {'boxes': 174, 'descent': 91, 'split': 41, 'rung': 6, 'field': 24, 'private': 9, 'exact': 1, 'breaklight': 1, 'hull': 1}
+PASS 157 157 7 10 10 1 342 3.21 {'boxes': 342, 'descent': 215, 'split': 63, 'field': 38, 'discount': 13, 'rung': 3, 'away': 9, 'bridge': 1}
+PASS 157 157 7 10 10 2 474 3.56 {'boxes': 474, 'descent': 273, 'split': 100, 'rung': 57, 'field': 29, 'away': 12, 'bridge': 1, 'exact': 2}
+PASS 157 157 7 10 10 3 171 3.69 {'boxes': 171, 'descent': 104, 'split': 33, 'rung': 18, 'field': 11, 'away': 4, 'bridge': 1}
+PASS 157 157 7 11 11 1 300 3.9 {'boxes': 300, 'descent': 205, 'split': 47, 'field': 27, 'discount': 14, 'rung': 2, 'away': 5}
+PASS 157 157 7 11 11 2 269 4.07 {'boxes': 269, 'descent': 166, 'split': 51, 'rung': 41, 'field': 7, 'away': 2, 'exact': 2}
+PASS 157 157 7 11 11 3 126 4.16 {'boxes': 126, 'descent': 77, 'split': 24, 'rung': 20, 'field': 4, 'away': 1}
+Sweep 157 157 7 11 15 15 0 4571 4.16

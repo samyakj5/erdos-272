@@ -1,0 +1,7 @@
+FAIL Thin(N=154, M=154, K=9, U=9, H=9, V=9, through=False, branch=1, pair=False) 1740 (Geo(D=9842, lo=27, hi=27, lz=312, hz=312, le=238, he=238, la=1, ha=1), 9849, (4841, 9, 'branch'))
+PASS 154 154 9 9 9 2 3277 7.33 {'boxes': 3277, 'descent': 2079, 'split': 599, 'field': 276, 'rung': 113, 'bank': 19, 'tariff': 144, 'sixty': 46, 'farstrip': 1}
+PASS 154 154 9 9 9 3 4256 11.01 {'boxes': 4256, 'descent': 2913, 'split': 672, 'field': 281, 'rung': 141, 'tariff': 144, 'bank': 52, 'sixty': 52, 'farstrip': 1}
+FAIL Thin(N=154, M=154, K=9, U=9, H=10, V=10, through=False, branch=1, pair=False) 2315 (Geo(D=9518, lo=25, hi=25, lz=308, hz=308, le=290, he=290, la=1, ha=1), 9521, (4759, 9, 'branch'))
+PASS 154 154 9 10 10 2 2330 17.99 {'boxes': 2330, 'descent': 1452, 'split': 439, 'field': 169, 'rung': 111, 'tariff': 112, 'sixty': 36, 'bank': 11}
+PASS 154 154 9 10 10 3 824 18.89 {'boxes': 824, 'descent': 511, 'split': 156, 'field': 38, 'rung': 81, 'tariff': 10, 'sixty': 27, 'farstrip': 1}
+Sweep 154 154 9 10 4 6 2 14742 18.89

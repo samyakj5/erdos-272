@@ -1,0 +1,35 @@
+PASS 37 1 6 {'checks': 7, 'nominal': 3, 'raw': 1} None 0.002
+PASS 37 1 7 {'checks': 11, 'nominal': 3, 'raw': 3} None 0.005
+PASS 37 1 8 {'checks': 29, 'nominal': 6, 'calls': 1, 'witness': 1, 'raw': 8} None 0.045
+PASS 37 1 9 {'checks': 31, 'nominal': 5, 'calls': 8, 'witness': 4, 'raw': 7} None 0.166
+PASS 37 1 10 {'checks': 65, 'nominal': 6, 'calls': 26, 'witness': 15, 'raw': 12} None 0.675
+PASS 37 1 11 {'checks': 85, 'nominal': 9, 'calls': 40, 'witness': 20, 'raw': 12, 'angle': 1, 'proj': 1} None 1.251
+part 37 1 12 100 (27, 40, 81, 107) {'checks': 100, 'nominal': 5, 'calls': 57, 'witness': 33, 'raw': 8, 'angle': 2} 2.41
+PASS 37 1 12 {'checks': 123, 'nominal': 5, 'calls': 65, 'witness': 37, 'raw': 13, 'angle': 4, 'proj': 3} None 2.699
+part 37 1 13 100 (57, 64, 0, 14) {'checks': 100, 'nominal': 3, 'calls': 68, 'witness': 35, 'raw': 6, 'angle': 5} 3.74
+PASS 37 1 13 {'checks': 147, 'nominal': 3, 'calls': 80, 'witness': 41, 'raw': 13, 'angle': 12, 'proj': 5} None 4.313
+part 37 1 14 100 (64, 67, 15, 29) {'checks': 100, 'nominal': 2, 'calls': 71, 'witness': 37, 'raw': 6, 'angle': 3} 4.98
+PASS 37 1 14 {'checks': 181, 'nominal': 2, 'calls': 89, 'witness': 46, 'raw': 12, 'angle': 27, 'angle5': 2, 'proj': 2} None 5.976
+part 37 1 15 100 (93, 107, 16, 30) {'checks': 100, 'calls': 78, 'witness': 40, 'raw': 7, 'root': 1} 6.82
+part 37 1 15 200 (47, 50, 43, 46) {'checks': 200, 'calls': 118, 'witness': 60, 'raw': 8, 'root': 1, 'angle': 10, 'angle5': 18} 10.13
+PASS 37 1 15 {'checks': 289, 'calls': 120, 'witness': 61, 'raw': 13, 'root': 1, 'angle': 34, 'angle5': 33, 'proj': 3} None 10.521
+part 37 1 16 100 (0, 15, 126, 188) {'checks': 100, 'calls': 78, 'witness': 39, 'root': 1, 'raw': 9} 5.14
+part 37 1 16 200 (67, 70, 32, 39) {'checks': 200, 'calls': 134, 'witness': 67, 'root': 1, 'raw': 10, 'angle': 10, 'angle5': 10} 11.89
+part 37 1 16 300 (48, 62, 32, 62) {'checks': 300, 'calls': 150, 'witness': 75, 'root': 1, 'raw': 13, 'angle': 21, 'angle5': 34, 'proj': 4} 13.58
+part 37 1 16 400 (36, 37, 56, 62) {'checks': 400, 'calls': 158, 'witness': 79, 'root': 1, 'raw': 13, 'angle': 26, 'angle5': 74, 'proj': 4} 15.66
+PASS 37 1 16 {'checks': 453, 'calls': 158, 'witness': 79, 'root': 1, 'raw': 13, 'angle': 53, 'angle5': 76, 'proj': 5} None 15.827
+part 37 1 17 100 (32, 63, 160, 191) {'checks': 100, 'calls': 84, 'witness': 42, 'raw': 6} 5.62
+part 37 1 17 200 (74, 75, 40, 43) {'checks': 200, 'calls': 160, 'witness': 80, 'raw': 11, 'angle': 3, 'angle5': 3} 14.27
+part 37 1 17 300 (48, 55, 64, 71) {'checks': 300, 'calls': 178, 'witness': 89, 'raw': 12, 'angle': 16, 'angle5': 31} 16.82
+part 37 1 17 400 (60, 61, 50, 51) {'checks': 400, 'calls': 206, 'witness': 103, 'raw': 16, 'angle': 26, 'angle5': 49, 'proj': 2} 19.45
+part 37 1 17 500 (44, 47, 40, 43) {'checks': 500, 'calls': 208, 'witness': 104, 'raw': 16, 'angle': 30, 'angle5': 95, 'proj': 2} 21.15
+PASS 37 1 17 {'checks': 537, 'calls': 208, 'witness': 104, 'raw': 16, 'angle': 51, 'angle5': 95, 'proj': 3} None 21.282
+part 37 1 18 100 (97, 128, 65, 128) {'checks': 100, 'calls': 76, 'witness': 38, 'raw': 9, 'root': 1} 7.18
+part 37 1 18 200 (66, 66, 53, 54) {'checks': 200, 'calls': 150, 'witness': 75, 'raw': 9, 'root': 1, 'angle': 6, 'angle5': 6} 16.79
+part 37 1 18 300 (65, 66, 41, 44) {'checks': 300, 'calls': 188, 'witness': 94, 'raw': 9, 'root': 1, 'angle': 6, 'angle5': 38} 22.7
+part 37 1 18 400 (49, 52, 65, 68) {'checks': 400, 'calls': 210, 'witness': 105, 'raw': 10, 'root': 1, 'angle': 19, 'angle5': 63} 25.52
+part 37 1 18 500 (57, 57, 59, 59) {'checks': 500, 'calls': 252, 'witness': 126, 'raw': 10, 'root': 1, 'angle': 19, 'angle5': 90} 30.01
+part 37 1 18 600 (56, 56, 59, 59) {'checks': 600, 'calls': 290, 'witness': 145, 'raw': 10, 'root': 1, 'angle': 19, 'angle5': 120} 34.95
+part 37 1 18 700 (33, 36, 41, 48) {'checks': 700, 'calls': 290, 'witness': 145, 'raw': 10, 'root': 1, 'angle': 29, 'angle5': 163} 36.69
+PASS 37 1 18 {'checks': 763, 'calls': 290, 'witness': 145, 'raw': 14, 'root': 1, 'angle': 51, 'angle5': 168, 'proj': 3} None 37.047
+total 37 1 6 18 0 99.807

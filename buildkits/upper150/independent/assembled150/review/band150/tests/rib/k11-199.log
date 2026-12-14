@@ -1,0 +1,4 @@
+PASS 199 199 11 11 11 1 44221 24.62 {'boxes': 44221, 'descent': 21402, 'split': 11415, 'rung': 10876, 'sixty': 314, 'high63': 155, 'field': 59}
+PASS 199 199 11 11 11 2 17664 33.88 {'boxes': 17664, 'descent': 8990, 'split': 4338, 'rung': 4176, 'exact': 124, 'field': 36}
+PASS 199 199 11 11 11 3 8772 37.22 {'boxes': 8772, 'descent': 4631, 'split': 2071, 'rung': 1982, 'exact': 74, 'field': 14}
+Sweep 199 199 11 11 3 3 0 70657 37.22

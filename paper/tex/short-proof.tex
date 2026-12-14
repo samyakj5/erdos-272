@@ -1,0 +1,224 @@
+\subsection{Short members and intersections which cannot be separated}
+\label{lg:short-support}
+
+We give three refinements for the first alternative of
+Lemma~\ref{lg:witness}.  A short member in this subsection has
+size strictly less than $k$.
+
+\begin{lemma}\label{lg:support-bound}
+Let $x,y$ be distinct positions and let $\mathcal H$ be the
+members containing both positions and having size below $k$.
+For $k=5,6$ we have, respectively,
+\[
+       |\mathcal H|\le n+2,\qquad |\mathcal H|\le n+7.
+\]
+In either case, if all members of $\mathcal H$ have size $k-1$,
+then $|\mathcal H|\le n-2$.
+\end{lemma}
+\begin{proof}
+If $z\in X\setminus\{x,y\}$ is on no progression contained
+in $X$ and containing $x,y$, then $z$ occurs in no other member
+of $\mathcal H$.  Indeed the intersection with such a member
+would be a progression of the required kind. Assign $X$ to $z$
+and set it aside.  We may do this for every $X$ with such a
+point. Each assigned position is private even relative to all
+the members still under consideration.
+
+Normalize $x,y$ to $0,D_0$, where
+$D_0=\operatorname{lcm}(1,\ldots,k-2)$. For every remaining
+extra position $z$, its ratio to $D_0$ in lowest terms is
+$i/d$, where
+\[
+      1\le d\le k-2,\qquad d+2-k\le i\le k-2.
+\]
+These inequalities follow by counting the steps from the
+first to the last of the three positions on a progression
+with at most $k-1$ terms.  In particular $z$ is an integer
+in the normalized coordinates.  All positions between the
+two extremes of $0,D_0,z$ at spacing $\gcd(D_0,|z|)$ must
+also be present.  In fact this progression lies in every
+one containing the three positions.
+
+Call the set of extra positions a support. List the integers
+above except $0,D_0$, take subsets of size at most $k-3$,
+and apply this last test to each of their entries.  This gives
+the following numbers, with the empty support included.
+\[
+\begin{array}{c|r|rrrr}
+ k&D_0&0&1&2&3\\\hline
+ 5&6 &1&3&8&0\\
+ 6&12&1&3&8&18
+\end{array}
+\]
+Here and below the short enumeration uses only the normalized
+coordinates.  The script \texttt{check\_support.py} reproduces it.
+
+For $k=5$ the eight supports of size two, in order, are
+\[
+ \{-12,-6\},\{-6,3\},\{-6,12\},\{-3,3\},
+ \{2,4\},\{3,9\},\{3,12\},\{12,18\}.
+\]
+Assign them respectively to $-12,-6,12,-3,2,9,3,18$.
+Thus at most four supports go unassigned, and none if all
+members have size four.
+
+For $k=6$ there are five supports containing $\{-12,6\}$
+and five containing $\{6,24\}$. The two lists overlap in
+one support. Any two distinct supports on the first list
+have intersection exactly $\{-12,6\}$, which together with
+$0,12$ does not form a progression. The same holds on the
+second list by reflection. At most two supports in the union
+of these lists can therefore occur. The eleven remaining
+supports of size three have the following distinct
+representatives, given in the right column of each pair.
+\[
+\begin{array}{c|r@{\qquad}c|r}
+ \{-36,-24,-12\}&-36&\{-24,-12,24\}&-24\\
+ \{-12,4,8\}&4&\{-12,24,36\}&36\\
+ \{-6,6,18\}&-6&\{-4,4,8\}&-4\\
+ \{3,6,9\}&3&\{4,6,8\}&6\\
+ \{4,8,16\}&16&\{4,8,24\}&8\\
+ \{24,36,48\}&48&&
+\end{array}
+\]
+We may also assign $\{-12\}$ to $-12$, $\{24\}$ to $24$
+and $\{6,18\}$ to $18$. This leaves at most $21-14+2=9$
+unassigned supports. If all members have size five, instead
+use $-12,24$ for the possible supports on the two exceptional
+lists. If one support lies on both lists, it is the only one
+needed there. In this case all present supports can be assigned.
+Only the assignments for supports actually present are used.
+There are at most $n-2$ distinct assigned positions, which
+proves the lemma.
+\end{proof}
+
+Apply Lemma~\ref{lg:support-bound} to $c,d$. If $P$ is the
+allowance in Section~\ref{lg:low-first}, we may save at least
+$P-(n+2)$ for $k=5$ or $P-(n+7)$ for $k=6$ on the short
+members. When they all have size $k-1$ we may save $P-(n-2)$.
+We take the maximum with earlier savings for the same members.
+In each group of alternatives in Section~\ref{lg:low-third} we
+use the minimum guaranteed saving within the group for estimates
+that require it uniformly.  It is also permissible to separate
+the cases of a member of size at most $k-2$, more than $k$
+short members all of size $k-1$, and two through $k$ short
+members all of size $k-1$, and to compute the minima separately.
+The case of a single short member of size $k-1$ retains its
+own allowance. In particular the latter case may be separated
+from a split with no short members. The respective savings
+against $P$ are $P-1$ and $P$. In the two-label comparison,
+after reducing the bound on $W_1(L)$ using missing regular
+members one may repeat the field estimate of
+Section~\ref{lg:low-field} with this improved bound.
+
+\begin{lemma}\label{lg:nosplit}
+Suppose $h=k$, there are no short members, and some two
+$k$-members meet in $2,\ldots,k-2$ positions.  Say that a
+$k$-member \emph{splits} an intersection of size $j$ if it
+meets it in $b$ positions with $1\le b<j$. If no intersection
+of two $k$-members is split, the number of $k$-members is at
+most $k+(k-2)^2$. For $k=6$ the bound improves to $21$, even if
+splits of type $(j,b)=(5,4)$ are permitted.
+\end{lemma}
+
+\begin{proof}
+First assume no intersection is split. Fix two $k$-members
+$E,Q$ with $P'=E\cap Q$ of size $j$ between $2$ and $k-2$.
+Every $k$-member contains or misses $P'$. Two containing it
+are disjoint outside it, since an extra point in their
+intersection would be missed by at least one of $E,Q$, giving
+a split. Since $h=k$, a $k$-member avoiding a given point of
+$P'$ exists. It misses $P'$ and meets all the disjoint
+remainders. This accounts for at most $k$ members containing
+$P'$. Each member missing $P'$ must contain some
+$(x,y)\in(E\setminus P')\times(Q\setminus P')$ in the sense
+of containing both entries. Two cannot use the same pair, as
+$E$ would split their intersection. This gives at most
+$(k-j)^2$ further members.
+
+For $k=6$, equality at $22$ would require $j=2$, six
+members through $P'$ and sixteen missing it. Each of the
+sixteen must choose exactly one point from each of the six
+disjoint four-element remainders. Any two of the sixteen
+agree in at most one choice, since otherwise the member
+through $P'$ at a position of agreement splits their
+intersection. At each of the six positions, convexity gives
+at least $4\binom42$ pairs making the same choice. This counts
+at least $144$ agreements among only $\binom{16}2=120$ pairs.
+
+It remains to consider an actual split of type $(5,4)$, all
+others being forbidden. Write $E=P'\cup\{x\}$,
+$Q=P'\cup\{y\}$, $|P'|=5$, and $R=P'\cap Y$ with $|R|=4$
+for a splitting six-member $Y$. The set $P'$ is a progression.
+If both $x,y$ belonged to $Y$, the four positions of $R$ would
+lie in three distinct progressions of length five, namely
+$P',E\cap Y,Q\cap Y$. This is impossible. The least gap of
+four positions in a five-term progression determines its step,
+and at that step at most two such progressions contain them.
+Consequently $R$ is itself an intersection of two six-members,
+and is unsplit.
+
+Every six-member hitting $P'$ contains $R$. Indeed it must
+contain all of $P'$ or at least four of its five points, and
+it cannot split $R$. Some six-member $D'$ avoids a point
+of $R$ and hence misses $P'$. Every such member must contain
+$x,y$. Two of them would have an intersection split by $E$
+in one position, so $D'$ is unique. The members through $R$
+meet $D'$ in pairwise disjoint nonempty sets, since otherwise
+two have an intersection of size five split in one position
+by $D'$. There are at most six of these members and at most
+seven in all.
+\end{proof}
+
+For $h=k=6$ we can therefore separate the split witnesses in
+Section~\ref{lg:low-third} other than type $(5,4)$, pricing
+each by \eqref{lg:low-three}. In the remaining case without
+short members, the allowance for all six-members can be taken to be $21$.
+One may use $\min(W_1(6),W_1(7)+21)$ in the corresponding
+crooked-member estimate. Alternatively start the count at $L=7$
+with $P=21$. A calculation using $22$ in place of $21$ is
+also valid. Retain the two witnesses with $2\le j\le4$
+and take $b=j$ in \eqref{lg:low-three}. This uses no
+single-point intersection assumption. When comparing the two
+thresholds, subtract the change of the right side of
+\eqref{lg:low-target} before taking a maximum over the cases.
+
+\paragraph{Two more comparisons for the first alternative.}
+For $60\le n\le63$, $k=6$, we may discard a box by a direct
+count, without using any savings on regular or crooked members.
+Use the two traces in Section~\ref{par:twotraces}, with $m=3$,
+$d=6$, and reserve $S=P$ or $S=\min(P,n+7)$ by
+Lemma~\ref{lg:support-bound}. The measured intervals are precisely
+the ordinary members. At fixed $o\le3$ and $a$, reflection permits
+$\alpha=(n+1-o-a)/2\le\beta$. Test only integral positive arms.
+For upper and lower box endpoints denoted by superscripts $+$ and
+$-$, respectively, use
+\[
+  Z=z^+,\qquad E=e^+,\qquad
+  Q=\min\{Z+E,\lfloor(D^+-o(2n+2-o)-a^2)/4\rfloor\}.
+\]
+If the returned bound, including $S$, is at most
+$B(n)-\alpha\beta+z^-+e^-$, the box is settled. For reuse of
+one calculation on several boxes one may round $Z,E,Q$ up,
+and $z^-+e^-$ down, to multiples of the same positive integer,
+including $4,8,16,32,64$ and $128$. A bound for nonintervals
+of size at least six computed with zero reserve is also valid
+at smaller $Z,E,Q$ for the same arms, provided we add the
+necessary reserve before comparing with $B(n)$. Test failure or exhaustion
+of storage gives no inequality.
+
+We may also split into ranges of $o$ before the ordinary
+subdivision. For $o=n$ use the empty-union convention of
+\eqref{lg:geometry}. Otherwise $w=n-o\ge3$,
+$0\le a\le w-1$ and $a\equiv w+1\pmod 2$. We have
+\[
+ z\le ((w-1)^2-a^2)/4,\qquad
+ e\ge 2+\mathbf1_{a<w-1},\qquad
+ z+e\le ((w+1)^2-a^2)/4-1-\mathbf1_{z>0}.
+\]
+Indeed the two closed arms are covered, leaving only the
+strictly crossing pairs as candidates for $z$. The central
+singleton and each adjacent length-two cell inside the union
+are absent but covered. A single ordinary member would cover the
+whole union. The displayed bounds may therefore be used to
+intersect a box with the indicated ranges before evaluating it.

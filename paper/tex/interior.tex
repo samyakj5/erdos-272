@@ -1,0 +1,345 @@
+\subsection{Interior triples and exterior payments at threshold five}
+\label{lg:mixed}
+Let \(N=|\mathcal G|\) count measured crooked members on an exact
+board, with \(k\in\{7,8\}\), \(k\le h\le10\) and minimum measured
+size \(L\ge8\).  The estimate applies in every alternative of
+Lemma~\ref{lg:witness} satisfying this minimum size.
+Write \(U\) for a bound on their one-label count.
+These estimates apply to the original measured count before any
+allowance for shorter members or deduction for regular deficits.
+Use upper bounds \(w_+,o_+,z_+\) for the width of \(J_0\), the
+number of exterior positions and the number of uncovered cells.
+
+For \(X\in\mathcal G\) put \(m=|X|\), \(Y=X\cap J_0\),
+\(s=m-|Y|\), \(I_X=v(Y)\), and
+\[
+ E_X=\sum_{x\in X\setminus Y}
+       \min\bigl(5,m-\max\{|P|:x\in P\subseteq X,\
+                                  P\text{ a progression}\}\bigr).
+\]
+Every triple counted by \(I_X\) remains unspanned in \(X\), as
+its least progression is inside \(J_0\).  Its endpoints are
+uncovered, and the triple is private.  Thus \(\sum_X I_X\le I\),
+where \(I\) is the sum of the largest \(z_+\) entries of the list
+having \(i+1\) copies of \(w_+-2-i\) for \(0\le i\le w_+-3\),
+padded with zeros.  Indeed the entries count possible middle
+positions for each endpoint pair, allowing the larger width by
+embedding the actual interval in one of that width.  Put
+\(j=\lfloor(\sqrt{1+8z_+}-1)/2\rfloor\).
+Through \(z_+\le\binom{w_+-1}2\) for \(w_+\ge2\) this gives
+\[
+ I=z_+(w_+-2-j)+\binom{j+2}3 .
+\]
+Use \(\binom{w_+}3\) above that threshold and zero at widths
+below two.
+
+At each exterior position take a minimum avoider for partners,
+ordered by distance.  At most one position needs more than \(k\)
+partners, and at most \(h\) suffice there.
+The term in \(E_X\) is bounded by the clipped cost through the
+position and its first partner.  By \eqref{lg:Ct},
+\[
+ \sum_X E_X\le E=o_+ C_5(k)
+       +{\bf1}_{o_+>0}\bigl(C_5(h)-C_5(k)\bigr).
+\]
+The incomparable-order deduction from \eqref{lg:fee} also applies
+at \(t=5\), since it uses only divisibility and the truncated
+reach.  One can use the simultaneous step prices following
+\eqref{lg:Ct} with these decreased excesses, taking the minimum
+over the trial prices and the original allowance.  In the case
+\(k=h=8\) with a member of size at most seven, use alternatively
+\[
+ E=\min(o_+,7)C_5(8)+(o_+-7)_+ C_5(7).
+\]
+Outside this short member its positions suffice as partners.
+This applies to each alternative assuming the existence of such
+a member.
+
+\paragraph{Four price comparisons.}
+For each column of the table use the indicated exceptional
+allowance \(F\) below.  We claim
+\[
+\begin{array}{c|rrrr}
+ q&88&88&96&72\\
+ a&4&4&4&3\\
+ b&11&11&11&8\\
+ c&55&33&41&32
+\end{array}
+ \qquad qN\le aI+bE+cU+F .
+\]
+The target for \(aI_X+bE_X\) is \(q\) when \(f(X)\ge2\)
+and \(q-c\) when \(f(X)=1\).  The charge of an exceptional
+shape is its greatest positive shortfall, trying all deletions
+of a prefix and suffix of the complete ordered shape to leave
+\(Y\).  Compute the longest progression through each position by
+extending every pair as first terms at its gap, and count \(v(Y)\)
+by testing the least progression of every triple.
+Normalize to minimum zero and gcd one, retain both orientations,
+and keep only the largest charge per shape.  Apply the colouring
+bound \eqref{lg:shapeaggregate} to this union for the column.
+Thus it suffices to specify the finite lists and show that they
+contain every possible shortfall.  We call a label outside a chosen
+longest progression \(P\) active if it lies in a progression in
+\(X\) with at least two terms of \(P\).
+
+\paragraph{Individual lower bounds.}
+With one label and at least \(r\) consecutive core terms the
+unspanned count has the following lower bounds, provided the
+label does not extend the core.
+\[
+\begin{array}{c|rrrrrr}
+ r&3&4&5&6&7&8\\ \hline
+ v&2&4&6&11&14&19
+\end{array}
+\]
+Normalize the core to consecutive integers.  For an on-grid label
+use the nearest \(r\) core terms, numbered \(1,\ldots,r\) after
+reflection.  Count the unspanned triples with label \(-i\) for
+\(1\le i<r\), since farther labels cannot span a triple with two
+of these terms.  Off the grid only midpoint pairs can be spanned,
+giving at least \(\binom r2-\lfloor r/2\rfloor\).
+
+For \(Y\) of size \(6,7,8\) with longest progression of length
+at most four, Lemma~\ref{lg:denominator} gives \(8,16,30\),
+respectively.  The active-set test preceding
+\eqref{lg:shapeaggregate} at
+\[
+ (\text{core length},\text{labels},\text{test price})
+      =(5,2,21),(5,3,32),(6,2,32)
+\]
+gives the individual bounds \(14,24,24\), respectively,
+taking the minimum of the test price and the costs on all
+returned shapes.  Thus for \(f(Y)\ge2\) the bounds at sizes
+seven and eight are \(14\) and \(24\).
+
+The bound \(24\) persists for arbitrary lists \(Y\) of larger
+size with \(f(Y)\ge2\).  For \(r=|Y|\ge9\), if an endpoint
+deletion leaves fringe at least two, use induction on the
+remaining window.  Its unspanned triples stay unspanned in
+\(Y\), since the deleted endpoint lies outside their hulls.
+If neither deletion works, each of the two windows contains
+a progression of length \(r-2\), the
+largest possible in \(Y\).  These progressions share at least
+\(r-4>\lceil(r-2)/2\rceil\) points.  In each progression
+two consecutive terms are therefore shared, so the minimum distance
+between shared terms equals both steps.  Distinct progressions
+would have a longer progression as their union.  If identical, they
+form the middle \(r-2\) terms.  Neither endpoint can extend
+this progression, since \(f(Y)\ge2\).  Each endpoint separately
+with the nearest seven core terms gives at least \(14\)
+unspanned triples by the one-label bound.  Each such triple
+uses that endpoint and two core terms.  All omitted terms lie
+outside its hull.  The two disjoint counts give at least \(28\)
+in total.
+Combining with the one-label bounds, for crooked \(Y\) at
+sizes at least \(6,7,8,9\) we may use \(I_X\ge6,11,14,19\),
+respectively.
+
+For \(f=f(X)=1,2\), a progression through a label meets the core
+in at most \(\max(\lceil(m-f)/2\rceil,f+1)\) terms.  With at
+least two common positions, write its step relative to that of
+the core in lowest terms.  Numerator at least two gives the
+first bound, and a proper reciprocal integer requires a filler
+in each common gap.  Equal steps with overlap would extend the
+core.  Add at most \(f\) labels to bound the length.  Each
+exterior term, whether a label or a core term, contributes at
+least \(\min(5,f)\) to \(E_X\).
+
+\paragraph{One label.}
+The first column needs only \(33\).  Three exterior positions
+suffice, as does an exterior label by the preceding overlap bound.
+Otherwise if \(s=1,2\) the interior contains the label and at
+least five consecutive core terms.  They give \(I_X\ge6\),
+since the label cannot immediately extend these terms on the
+same grid.  For \(s=0\) use \(I_X\ge14\).
+
+The other columns require \(55,55,40\), respectively.  Five
+exterior terms suffice.  At \(s=0\) the bound \(I_X\ge14\)
+again suffices.  For \(m\ge11\) an exterior label costs
+five.  If only core terms are exterior and \(1\le s\le4\),
+then \(I_X\ge11\) from the remaining six or more core terms
+and the label.  For \(8\le m\le10\) an inactive label costs five
+when exterior, and when interior gives \(I_X\ge\binom{7-s}2\).
+For \(0\le s\le4\) both \(4\binom{7-s}2+11s\ge55\) and
+\(3\binom{7-s}2+8s\ge40\).
+Thus include just the one-label candidates with
+\(P=\{1,\ldots,m-1\}\), \(8\le m\le10\), and
+label \(-i\) or \(i+1/2\), \(1\le i<m-1\), and their
+reflections.  These contain all active choices by the preceding
+integral and midpoint argument.  Try \(0\le s\le4\).
+
+\paragraph{At least three labels.}
+For \(s=0\) use \(I_X\ge24\), and for \(s\ge3\) use \(E_X\ge9\).
+At \(s=1\) the interior has at least seven terms and at least
+two labels.  At \(s=2\) it is crooked of size at least six.
+The lower bounds \((I_X,E_X)\ge(14,3),(6,6)\), respectively,
+pay both 88 columns.  If \(m\ge9\), the interior bounds improve
+to \(24\) and \(11\), respectively, paying the other two columns
+as well.  For those columns the only possible exceptions have
+\(m=8\) and either
+\[
+ s=1,\ I_X\le15,\ E_X=3,\qquad\text{or}\qquad
+ s=2,\ I_X\le7,\ E_X=6 .
+\]
+In the first case take the interior shapes from the active-set
+test \((5,2,16)\).  In the second use the one-label candidates
+on five core terms with \(v(Y)\le7\).  An inactive label in
+this interior would already give \(\binom52=10\) unspanned
+triples.  In each case the other core lengths are excluded by
+the individual bounds.
+In both cases \(E_X=3s\), and each exterior term costs at least
+three.  Its cost is therefore exactly three, strictly below the
+truncation.  Each exterior term lies on a five-term progression
+in \(X\), hence on one with at least three terms in \(Y\).
+Choose two interior terms and two ordered indices out of five
+to determine the progression.  Collect positions outside the
+hull of \(Y\) from every such progression meeting \(Y\) at
+least three times.  Try every \(s\)-subset of this list, dropping
+rows with a progression longer than five.
+
+\paragraph{Two labels.}
+Write \(P=\{1,\ldots,m-2\}\), with labels \(u,v\).
+For \(s=0\) use \(I_X\ge24\), for \(s\ge5\) use \(E_X\ge10\),
+and at \(s=4\) both 88 columns are paid by \(E_X\ge8\).
+At \(m\ge10\) with crooked interior and \(s=1,2,3,4\) use
+respectively
+\[
+ (I_X,E_X)\ \ge\ (19,2),\ (14,4),\ (11,6),\ (6,8).
+\]
+Still at \(m\ge10\) and \(1\le s\le4\), if \(Y\) is regular
+it contains at least four consecutive core terms, precluding a
+finer step with only two labels.
+At equal step no label can occur in \(Y\), so both are exterior.
+Each costs at least four, hence the 88 columns are paid.
+At \(m\ge12\) each costs five.  At \(m=10,11\) either
+inactive label costs five, since it lies on no progression of
+length greater than three.  This leaves just two active labels
+at \(m=10,11\) for the last two columns.
+
+At \(m=8,9\) retain all choices with both labels active.
+Otherwise let \(v\) be inactive.  It costs five if exterior.
+A progression through \(u\) with at least two core terms cannot
+use \(v\), so the one-label overlap argument gives exterior
+cost at least four for \(u\).  With at least one exterior label
+the bounds in each row of the table suffice in all columns.
+\[
+\begin{array}{c|l}
+ s&(I_X,E_X)\text{ lower bounds}\\ \hline
+ 1&(11,5),\ (15,4)\\
+ 2&(0,9),\ (6,7),\ (10,6)\\
+ 3&(0,9),\ (6,8)\\
+ 4&(0,10)
+\end{array}
+\]
+Indeed with only \(u\) exterior among the labels, count all
+pairs of the remaining core with \(v\).  With only \(v\)
+exterior use the one-label bound when \(s=1,2\).  With both
+exterior the two costs alone sum to at least nine.
+
+Suppose both labels are interior and \(r=m-2-s\) consecutive
+core terms remain.  Besides the \(\binom r2\) triples using
+\(v\) and two such terms, those using \(u\) and two core terms
+have the single-label bound, since using \(v\) to span one
+would contradict inactivity.  A mixed triple \(u,v,i\) with
+\(i\) in the core can be spanned only if itself a progression.
+At most two of \(2u-v,2v-u,(u+v)/2\) can be in the core,
+since the two outer positions together give a four-term
+progression.  Thus at \(s=1,2,3\) we get
+\(I_X\ge19,12,6\) respectively.  Together with \(E_X\ge2s\)
+these pay both 88 columns.
+
+For the last two columns, without a spanned mixed triple the
+same argument gives \(I_X\ge21,14,8,3\) for \(s=1,2,3,4\),
+using zero for the single-label bound on just two core terms.
+With both labels inactive and at most one spanned mixed triple
+use \(2\binom r2+r-1\).  These estimates suffice.
+If \(u\) is active it must be one of the single-label candidates
+on the full core, including both orientations.  For each such
+\(u\) try \(v=2i-u,2u-i,(u+i)/2\) for every core term \(i\).
+With two spanned mixed triples choose two distinct expressions
+from \(2u-v,2v-u,(u+v)/2\) and equate them to two distinct
+core positions in order.  Each system is nonsingular.  Include
+the solutions at \(m=8,9\).
+
+To generate the two-active choices at core length \(l=m-2\),
+take each pair of core terms and two of their indices on a
+progression of length at most \(l\).  Try a third term of this
+progression outside the core.  Record the terms outside \(P\)
+in the least progression through these three terms, provided
+there are at most two and neither \(0\) nor \(l+1\) occurs.
+Use all unions of two records of total union size two, permitting
+the records to coincide.  Two witnesses of activity give such
+a union.  For both 88 columns take \(m=8,9\) and \(1\le s\le3\).
+For the last two columns take \(8\le m\le11\) for two active
+labels and \(0\le s\le4\) on all their lists.  Require two
+distinct labels and reject any row with a longer progression
+than the specified core.  This completes the lists and proves
+the four inequalities.
+
+The four shape lists are generated in column order by
+\texttt{compress.shapes}, \texttt{plumshape.charges},
+\texttt{maplebook.charges96} and \texttt{maple72.charges72}.
+Use \texttt{fabric2.pack} on each and compare with the tables
+\texttt{BOOK2}, \texttt{BOOK3}, \texttt{BOOK96} and
+\texttt{BOOK72}, respectively.  For the last comparison use the
+supplementary \texttt{check\_mixed.py} taking the
+\texttt{middleCore} directory as its sole argument.
+It checks the individual lower bounds above and verifies that
+the \((5,2,16)\) list is exactly the part of the \((5,2,21)\)
+list with \(v(Y)<16\).
+For each shape returned by \texttt{maple72.charges72} it
+recomputes the shortfall over all cuts with \(0\le s\le4\)
+and checks the reflected charge.  It then compares the entire
+packed table with \texttt{BOOK72} in \texttt{alder.py}.
+The check at \(72\) gives \(115\) positive shapes of maximum
+primitive diameter \(20\) and terminal allowance \(744\).
+The comparisons for the first three columns are in
+\texttt{quill}, \texttt{plum} and \texttt{sycamore}.
+
+\paragraph{Geometric restriction of the exceptional lists.}
+The following optional improvement works on either of the
+last two lists and on the nominal lists of \eqref{lg:shapeaggregate}
+at minimum sizes seven and eight.  Each list is closed under
+reflection at equal charge.  Suppose the two inclusive arms have
+length at least \(A\), some ordinary interval lies within radius
+\(Q\) of the pivot, and \(o\le O,\ z\le Z\).  The central
+interval tests following \eqref{lg:geometry} suffice.
+Reflect so that the left exterior length \(\lambda\) is the
+smaller.  Split its range into the two parts
+\[
+ \lfloor iO/4\rfloor\le\lambda\le\lfloor(i+1)O/4\rfloor,
+ \qquad i=0,1 .
+\]
+Fix a part for all scales.  With \(u=\lfloor(i+1)O/4\rfloor\)
+and \(v=O-\lfloor iO/4\rfloor\), all positions from \(u\)
+through \(n-1-v\) belong to \(J_0\).
+
+For a primitive shape \(S\) at scale \(g\), let \(b=g\max S\).
+Try starts \(0\le x<n-b\).  Require a term of \(x+gS\) in
+\([A-1-Q,n-A+Q]\) by intersection with the central interval.
+If \(b<A-Q\), the whole row is in \(J_0\).  It is crooked
+and therefore has an unspanned triple.  Its hull strictly
+straddles the pivot.  If its endpoints are at distances
+\(j,l\) from the pivot, the rectangle of uncovered cells has
+size at least \((A-j)(A-l)\ge A(A-b)\).  Thus reject this
+scale for the shape when also \(A(A-b)>Z\).
+
+In every retained row find the inclusion-minimal hulls of
+unspanned triples.  For all such hulls \([i,j]\) inside
+\([u,n-1-v]\) require simultaneously
+\[
+ (i-u+1)(n-v-j)\le Z,\qquad i<p<j
+ \quad\text{for some common }p\in[A-1,n-A].
+\]
+These are necessary by the same rectangle argument.  At each
+scale the actual members lie in a single residue by intersection.
+Projecting board positions \(t\) to \(\lfloor t/g\rfloor\)
+is affine and injective on that residue.  Thus one may merge
+copies of a shape at the same projected start, even if the
+candidates came from different residues.  Colour the surviving
+projected rows directly in decreasing charge as in
+Proposition~\ref{lg:castle}.  Take the smaller of this bound
+and the unrestricted allowance at each scale, sum over scales
+and take the maximum over the two parts.  A minimum primitive
+span \(d\) allows stopping at \(\lfloor n/d\rfloor\), using
+\(d=7\) or \(8\) as checked on the respective lists.

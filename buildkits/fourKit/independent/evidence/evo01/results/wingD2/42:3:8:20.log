@@ -1,0 +1,21 @@
+PASS 42 3 8 {'checks': 7, 'nominal': 2, 'proj': 2} None 0.002
+PASS 42 3 9 {'checks': 9, 'nominal': 3, 'proj': 2} None 0.003
+PASS 42 3 10 {'checks': 27, 'nominal': 3, 'calls': 6, 'witness': 4, 'proj': 7} None 0.123
+PASS 42 3 11 {'checks': 47, 'nominal': 6, 'calls': 20, 'witness': 9, 'angle': 3, 'proj': 6} None 0.5
+PASS 42 3 12 {'checks': 59, 'nominal': 6, 'calls': 43, 'witness': 12, 'angle': 3, 'proj': 9} None 1.397
+PASS 42 3 13 {'checks': 59, 'calls': 66, 'witness': 21, 'proj': 7, 'angle': 2} None 2.942
+part 42 3 14 100 (24, 47, 0, 47) {'checks': 100, 'calls': 139, 'witness': 40, 'angle': 4, 'proj': 5} 7.07
+PASS 42 3 14 {'checks': 105, 'calls': 139, 'witness': 40, 'angle': 6, 'proj': 7} None 7.098
+part 42 3 15 100 (0, 49, 50, 99) {'checks': 100, 'calls': 154, 'witness': 43, 'proj': 5, 'angle': 1} 11.55
+PASS 42 3 15 {'checks': 119, 'calls': 178, 'witness': 49, 'proj': 9, 'angle': 2} None 13.582
+part 42 3 16 100 (27, 39, 144, 181) {'checks': 100, 'calls': 166, 'witness': 43, 'angle': 5} 15.65
+PASS 42 3 16 {'checks': 133, 'calls': 206, 'witness': 53, 'angle': 6, 'proj': 8} None 19.53
+part 42 3 17 100 (54, 80, 0, 53) {'checks': 100, 'calls': 184, 'witness': 43, 'proj': 3, 'fail0': 3, 'angle': 3} 28.74
+PASS 42 3 17 {'checks': 139, 'calls': 235, 'witness': 53, 'proj': 9, 'fail0': 6, 'angle': 8} None 53.161
+part 42 3 18 100 (63, 69, 21, 31) {'checks': 100, 'calls': 189, 'witness': 44, 'fail0': 4, 'angle': 4} 52.3
+PASS 42 3 18 {'checks': 153, 'calls': 242, 'witness': 56, 'fail0': 6, 'angle': 15, 'proj': 6} None 66.334
+part 42 3 19 100 (70, 83, 28, 55) {'checks': 100, 'calls': 177, 'witness': 43, 'proj': 3, 'fail0': 2, 'angle': 2} 25.57
+PASS 42 3 19 {'checks': 165, 'calls': 245, 'witness': 54, 'proj': 6, 'fail0': 15, 'angle': 21, 'angle5': 2} None 63.158
+part 42 3 20 100 (64, 70, 21, 41) {'checks': 100, 'calls': 93, 'witness': 44, 'angle': 4, 'fail0': 4} 34.06
+PASS 42 3 20 {'checks': 169, 'calls': 138, 'witness': 61, 'angle': 19, 'fail0': 12, 'angle5': 1, 'proj': 4} None 65.649
+total 42 3 8 20 0 293.48

@@ -1,0 +1,7 @@
+PASS 172 172 10 10 10 1 56159 225.78 {'boxes': 56159, 'descent': 45527, 'split': 5319, 'trio': 2704, 'field': 512, 'bank': 273, 'sixty': 1144, 'farstrip': 13, 'arc': 47, 'high63': 231, 'deep': 368, 'cavity': 21}
+PASS 172 172 10 10 10 2 505 226.89 {'boxes': 505, 'descent': 336, 'split': 84, 'field': 6, 'rung': 42, 'sixty': 37}
+PASS 172 172 10 10 10 3 645 228.03 {'boxes': 645, 'descent': 430, 'split': 107, 'rung': 71, 'field': 4, 'sixty': 32, 'farstrip': 1}
+PASS 172 172 10 11 11 1 2997 235.3 {'boxes': 2997, 'descent': 2071, 'split': 463, 'trio': 212, 'field': 53, 'sixty': 188, 'high63': 9, 'farstrip': 1}
+PASS 172 172 10 11 11 2 303 235.77 {'boxes': 303, 'descent': 208, 'split': 47, 'rung': 25, 'field': 2, 'sixty': 19, 'farstrip': 2}
+PASS 172 172 10 11 11 3 156 236.12 {'boxes': 156, 'descent': 107, 'split': 24, 'rung': 12, 'sixty': 13}
+Sweep 172 172 10 11 6 6 0 60765 236.12

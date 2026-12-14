@@ -1,0 +1,79 @@
+from blueedge import *
+def survival(B,G,goal,level=2,limit=8,dbg=False):
+    prev=previous(B,G,goal,level,limit,dbg)
+    if prev<=goal or B.K!=7 or B.branch!=1:return prev
+    n=B.N;h=B.H;X=Geometry(B,G,level)
+    assert n==B.M and h==B.V and not B.through and n<121
+    rho=lantern.bounty(X)
+    if rho>0:rho+=3
+    U=X.near(1)
+    A=max(0,nr.S.m(n)-G.D//4+3)
+    U8=nr.inward(n,7,h,A,G.hi,G.hz,G.he,n-G.lo,X.mid,X.A,X.T)
+    unrestricted=bay.rowprice(B,G,U,dbg)
+    reg=tariff.projected(n,n,G)
+    if not reg:return -1
+    def ok(c,g,u,m=None,d=0):
+        v=min(raw,(c-rho+u)//2)-g
+        held=[]
+        reserve=gain(B)-g
+        for i in range(7):
+            if v<=goal+sum(held):return True
+            need=goal+sum(held)+g+1
+            q=21
+            full=reg[0]+6*u+q*reserve+cutrate(n,q)
+            base=tariff.baseline(B,7,q,held)
+            score=(4*((full-base)//q+2)+1+B.budget4())//4+1
+            if score<=goal:return True
+            R=c-rho
+            if h>7:R=min(R,h*(n-2)-comb(h,2)+trellis.direct(n,2,7,10)[h])
+            q=32
+            extra=(11*R+23*u)//2
+            if m is not None:
+                extra=min(extra,11*u+11*m+6*d,11*U8+17*(m+d))
+            full=reg[0]+extra+q*reserve+cutrate(n,q)
+            base=tariff.baseline(B,7,q,held)
+            score=(4*((full-base)//q+2)+1+B.budget4())//4+1
+            if score<=goal:return True
+            z=pinecone.stepcosts(B,G,7,[need-1,2*need-u-1])
+            if held:z=[max(a,b)for a,b in zip(z,held)]
+            if z==held:break
+            held=z
+        if dbg:print('uneasy',c,g,u,v-goal-sum(held),'private',None if m is None else (m,d,score-goal))
+        return v<=goal+sum(held)
+    for i,(c,g)in enumerate(alternative(B,X)):
+        raw=newraw(B,G,U,i,unrestricted)
+        if ok(c,g,U):continue
+        if i==3 and ok(adjusted(B,g),g,U):continue
+        low=7;high=min(n-6,geom6(B,X))
+        while low<high:
+            mid=(low+high)//2
+            if ok(missing(B,G,X,mid,rho),g,U):high=mid
+            else:low=mid+1
+        M=high
+        cheap=min(U,reduced(B,G,X,M))
+        if ok(virtual(n,h),g,U):cheap=min(cheap,limited(B,G,X,M))
+        if ok(c,g,cheap) or (i==3 and ok(adjusted(B,g),g,cheap)):continue
+        partial=clipped7(n,h,bool(i))
+        if not ok(partial,g,cheap):
+            if dbg:print("bluewater witness",i,c,g,cheap,partial,raw,goal)
+            return prev
+        reps=gram7(n,h)
+        surplus=min(n-2,max(36,2*M+4))if h==7 else M-1
+        u=min(cheap,U8+reps+surplus)
+        if ok(c,g,u,reps,surplus):continue
+        if h>7:
+            val=(c-rho+min(cheap,U8+hasroot(n)+M-1))//2-g
+            held=0
+            for _ in range(7):
+                if val<=goal+held:break
+                need=goal+g+held+1
+                x=sum(pinecone.stepcosts(B,G,7,[need-1,2*need-cheap-1]))
+                if x<=held:break
+                held=x
+            if val<=goal+held:continue
+        if h==7 and ok(expanded(n,7,h,2),g,cheap):
+            if ok(c,g,min(cheap,U8+reduced_count(n,h,M)),43,surplus):continue
+        return prev
+    return goal
+
+stitch.price=survival

@@ -1,0 +1,33 @@
+Joint(N=271, M=271, K=6, U=6, H=6, V=8, through=False, branch=1) 9 None 0.16
+Joint(N=271, M=271, K=6, U=6, H=9, V=15, through=False, branch=1) 56 None 0.32
+Joint(N=271, M=271, K=6, U=6, H=6, V=15, through=False, branch=2) 59 None 0.38
+Joint(N=271, M=271, K=7, U=7, H=7, V=9, through=False, branch=1) 38 None 0.45
+Joint(N=271, M=271, K=7, U=7, H=10, V=15, through=False, branch=1) 113 None 0.75
+Joint(N=271, M=271, K=7, U=7, H=7, V=15, through=False, branch=2) 380 None 1.12
+Joint(N=271, M=271, K=8, U=8, H=8, V=10, through=False, branch=1) 244 None 1.56
+Joint(N=271, M=271, K=8, U=8, H=11, V=15, through=False, branch=1) 243 None 2.2
+Joint(N=271, M=271, K=8, U=8, H=8, V=15, through=False, branch=2) 424 None 2.55
+Joint(N=271, M=271, K=9, U=9, H=9, V=9, through=False, branch=1) 335 None 3.13
+Joint(N=271, M=271, K=9, U=9, H=10, V=11, through=False, branch=1) 435 None 3.91
+Joint(N=271, M=271, K=9, U=9, H=12, V=15, through=False, branch=1) 643 None 5.28
+Joint(N=271, M=271, K=9, U=9, H=9, V=15, through=False, branch=2) 1143 None 6.07
+Joint(N=271, M=271, K=10, U=10, H=10, V=10, through=False, branch=1) 1587 None 8.05
+Joint(N=271, M=271, K=10, U=10, H=11, V=12, through=False, branch=1) 2440 None 11.13
+Joint(N=271, M=271, K=10, U=10, H=13, V=15, through=False, branch=1) 1286 None 19.28
+Joint(N=271, M=271, K=10, U=10, H=10, V=15, through=False, branch=2) 3448 None 20.37
+Joint(N=271, M=271, K=11, U=11, H=11, V=11, through=False, branch=1) 3635 None 22.96
+Joint(N=271, M=271, K=11, U=11, H=12, V=13, through=False, branch=1) 4229 None 26.35
+Joint(N=271, M=271, K=11, U=11, H=14, V=15, through=False, branch=1) 2671 None 28.75
+Joint(N=271, M=271, K=11, U=11, H=11, V=15, through=False, branch=2) 8521 None 31.55
+Joint(N=271, M=271, K=12, U=12, H=12, V=12, through=False, branch=1) 8287 None 42.2
+Joint(N=271, M=271, K=12, U=12, H=13, V=14, through=False, branch=1) 8503 None 53.85
+Joint(N=271, M=271, K=12, U=12, H=15, V=15, through=False, branch=1) 799 None 55.11
+Joint(N=271, M=271, K=12, U=12, H=12, V=15, through=False, branch=2) 20862 None 65.39
+Joint(N=271, M=271, K=13, U=13, H=13, V=13, through=False, branch=1) 22927 None 84.28
+Joint(N=271, M=271, K=13, U=13, H=14, V=15, through=False, branch=1) 15580 None 93.32
+Joint(N=271, M=271, K=13, U=13, H=13, V=15, through=False, branch=2) 48246 None 109.02
+Joint(N=271, M=271, K=14, U=14, H=14, V=14, through=False, branch=1) 54323 None 148.76
+Joint(N=271, M=271, K=14, U=14, H=15, V=15, through=False, branch=1) 12 None 148.79
+Joint(N=271, M=271, K=14, U=14, H=14, V=15, through=False, branch=2) 8 None 148.82
+Trial 271 271 211486 0 failures 148.82
+Checked prior 271 271 6 14 15 211486

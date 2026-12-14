@@ -1,0 +1,16 @@
+Slender(N=170, M=171, K=7, U=7, H=7, V=7, through=False, branch=1, pair=False) 127 None 0.36
+Slender(N=170, M=171, K=7, U=7, H=8, V=8, through=False, branch=1, pair=False) 123 None 0.5
+Slender(N=170, M=171, K=7, U=7, H=9, V=9, through=False, branch=1, pair=False) 138 None 0.72
+Slender(N=170, M=171, K=7, U=7, H=10, V=10, through=False, branch=1, pair=False) 134 None 0.96
+Slender(N=170, M=171, K=7, U=7, H=11, V=11, through=False, branch=1, pair=False) 119 None 1.2
+Slender(N=170, M=171, K=7, U=7, H=7, V=7, through=False, branch=2, pair=False) 112 None 1.35
+Slender(N=170, M=171, K=7, U=7, H=8, V=8, through=False, branch=2, pair=False) 172 None 1.47
+Slender(N=170, M=171, K=7, U=7, H=9, V=9, through=False, branch=2, pair=False) 240 None 1.64
+Slender(N=170, M=171, K=7, U=7, H=10, V=10, through=False, branch=2, pair=False) 180 None 1.81
+Slender(N=170, M=171, K=7, U=7, H=11, V=11, through=False, branch=2, pair=False) 124 None 1.91
+Slender(N=170, M=171, K=7, U=7, H=7, V=7, through=False, branch=2, pair=True) 107 None 1.95
+Slender(N=170, M=171, K=7, U=7, H=8, V=8, through=False, branch=2, pair=True) 45 None 1.98
+Slender(N=170, M=171, K=7, U=7, H=9, V=9, through=False, branch=2, pair=True) 73 None 2.05
+Slender(N=170, M=171, K=7, U=7, H=10, V=10, through=False, branch=2, pair=True) 62 None 2.09
+Slender(N=170, M=171, K=7, U=7, H=11, V=11, through=False, branch=2, pair=True) 66 None 2.13
+Trial 170 171 7 7 11 1822 0 2.13

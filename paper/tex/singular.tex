@@ -1,0 +1,52 @@
+\paragraph{Depth from the board ends.}
+Here is an optional strengthening of the alignment test
+of Section~\ref{lg:low-alignment}.  Let $s$ be a lower bound
+on both ordinary arm lengths. When $m_b<T(g_b)$ let
+$D_b$ be the least nonnegative integer satisfying
+\[
+  \sum_{i=L}^{g_b}\bigl(\min(i,g_b-i+1)-D_b-1\bigr)_+
+        \le m_b .
+\]
+Here $0\le\lambda_b\le m_b$ by \eqref{lg:low-slack}, and
+$m_b<T(g_b)$ ensures that some measured regular members
+of step $b$ occur. They are pairwise intersecting intervals
+on one residue grid. Fix a point common to them. If the
+nearer end of this grid is $D$ grid steps
+away, an interval containing the point has at most $D+1$
+choices of the endpoint on that side. At each length $i$
+there are also at most $A_i(g_b)=\min(i,g_b-i+1)$ choices
+for $L\le i\le g_b$, even if the actual grid is shorter.
+Consequently
+\[
+ \sum_{i=L}^{g_b}\bigl(A_i(g_b)-D-1\bigr)_+
+        \le \lambda_b\le m_b ,
+\]
+so $D\ge D_b$. The point's depth in $[n]$ is therefore at
+least $1+bD_b$. Its depth in the ordinary union
+is at least $1+bD_b-o$ whenever this is positive, since at most
+$o$ positions are removed from either end of the board. The
+distance bound from the pivot also gives depth at least $s-r_b$
+when this is positive. In the label requirement $W_1(d)$
+of \eqref{lg:labels} use the core length threshold $M$ from
+Section~\ref{lg:low-parity}. The regular lengths on step $b$
+still start at $L$. If the ordinary union is empty then $o=n$
+and $W_1(d)\le n-1$ for every possible core, so the test is
+inapplicable. Otherwise the step may be used if
+\[
+ W_1(d)>o,\qquad
+ (W_1(d)-o)\max\{s-r_b,1+bD_b-o\}>z .
+\]
+The product test makes the indicated lower bound on depth
+positive, so a common point is inside the ordinary union. If it
+were a label, at least $W_1(d)-o>0$ unseen partners would lie
+in that union. Hence the label differs from the pivot and the
+partners are all on the opposite side. Moving the label outwards
+preserves all these unseen pairs, giving a missing rectangle
+larger than $z$. Thus the label cannot be common to all regular
+members of step $b$, and the core must hit one of them. This
+gives the same residue restriction modulo $\gcd(b,d)$.
+An upper bound for $m_b$ below $T(g_b)$ can only decrease
+$D_b$ and increase $r_b$. Upper bounds for $o,z$ also give
+a sufficient test. The routine \texttt{reduce\_d} in
+\texttt{aligned80.py} uses just $s-r_b$, which recovers
+the preceding test.

@@ -1,0 +1,3 @@
+PASS 183 183 10 10 10 1 34889 38.78 {'boxes': 34889, 'descent': 22839, 'split': 6025, 'trio': 4734, 'field': 248, 'farstrip': 45, 'sixty': 547, 'bank': 122, 'high63': 322, 'tie': 1, 'tielight': 1, 'deep': 5}
+PASS 183 183 10 11 11 1 6073 46.28 {'boxes': 6073, 'descent': 3611, 'split': 1231, 'trio': 1077, 'field': 34, 'sixty': 117, 'farstrip': 1, 'high63': 2}
+Sweep 183 183 10 11 2 2 0 40962 46.28

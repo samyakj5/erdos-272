@@ -1,0 +1,4 @@
+FAIL Thin(N=187, M=187, K=11, U=11, H=11, V=11, through=False, branch=1, pair=False) 2110 (Geo(D=26476, lo=56, hi=56, lz=1473, hz=1473, le=641, he=641, la=10, ha=10), 26477, (10227, 2, 'rung'))
+PASS 187 187 11 11 11 2 1305 5.82 {'boxes': 1305, 'descent': 826, 'split': 239, 'rung': 208, 'exact': 30, 'field': 2}
+PASS 187 187 11 11 11 3 925 6.12 {'boxes': 925, 'descent': 584, 'split': 170, 'rung': 147, 'exact': 21, 'field': 3}
+Sweep 187 187 11 11 2 3 1 4340 6.12

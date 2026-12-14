@@ -1,0 +1,26 @@
+PASS 159 159 4 4 4 1 0 0.0 {}
+PASS 159 159 4 4 4 2 0 0.0 {}
+PASS 159 159 4 4 4 3 0 0.001 {}
+PASS 159 159 4 5 5 1 0 0.001 {}
+PASS 159 159 4 5 5 2 0 0.001 {}
+PASS 159 159 4 5 5 3 0 0.001 {}
+PASS 159 159 4 6 6 1 0 0.001 {}
+PASS 159 159 4 6 6 2 2 0.001 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 159 159 4 6 6 3 0 0.002 {}
+PASS 159 159 4 7 7 1 2 0.002 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 159 159 4 7 7 2 2 0.121 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 159 159 4 7 7 3 2 0.121 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 159 159 4 8 8 1 2 0.154 {'boxes': 2, 'descent': 1, 'mix1': 1}
+PASS 159 159 4 8 8 2 2 0.177 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 159 159 4 8 8 3 2 0.18 {'boxes': 2, 'descent': 1, 'field': 1}
+PASS 159 159 4 9 9 1 2 0.207 {'boxes': 2, 'descent': 1, 'mix1': 1}
+PASS 159 159 4 9 9 2 2 0.229 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 159 159 4 9 9 3 2 0.233 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 159 159 4 10 10 1 2 0.406 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 159 159 4 10 10 2 3 0.453 {'boxes': 3, 'descent': 2, 'center': 1}
+PASS 159 159 4 10 10 3 2 0.456 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 159 159 4 11 11 1 2 0.646 {'boxes': 2, 'descent': 1, 'dice': 1}
+PASS 159 159 4 11 11 2 3 0.664 {'boxes': 3, 'descent': 2, 'dice': 1}
+PASS 159 159 4 11 11 3 3 0.783 {'boxes': 3, 'descent': 2, 'dice': 1}
+common 159 11 0 35 0.784
+imports accel_corr accel_sharp apex9 arc atlas beacon blade bridge cavity cellfight center certplus cloud44 clusters corr corrtest coupling crevice dart dart2 deep detailed dice26 duels economy field flank fleet focused gappair gate hull hunt inside14 joint290 lantern launch lens lensgrid lower march maskgrid mixed mosaic narrow narrowed nested newprice oriented oriented2 peel28 pivot plus plusfleet portal press prism private probe44 probe_lower ranker rates2 reach24 reactor reservoir resonance ribbon rods rungs seated sep80 sharp sharper shield sixty slices slim slotted small_center spectrum spindle step16 stride18 structured sweep tariff terrain tether tether9 tide28 tight tilt tiny toll trio turn twin veil verify_lower witnesses witnesshub fringe hcap highpaired shortboard strong strong_box tworoot crosscuts slotgraph

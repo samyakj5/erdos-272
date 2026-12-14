@@ -1,0 +1,124 @@
+"""Widen the upper coverage square by one row, conditional on the strip."""
+from pathlib import Path
+import sys
+base=Path(__file__).resolve().parents[2]/'independent'/'next279'/'fjord'/'algebra'
+sys.path.insert(0,str(base))
+from fern56 import *
+import fern56 as main
+from cloud56 import terms, priced, tail, ceiling
+
+# In an extended cut, leftward distances have upper cutoff Q+1,
+# rightward distances upper cutoff Q. Keep the true corner unchanged.
+@lru_cache(50000)
+def wider(n,L,A,T,z,r,s,p,q,Q):
+    corner=(A-Q)*(T-Q)
+    if min(A-r,T-s)**2<=z:return 10**12
+    def col(a,b,k,j,opp,l,i):
+        d=a-i
+        x=min(j,z//d,(z-corner)//(Q-i))
+        u=v=-10**9
+        for w in range(x+1):
+            c,b1=terms(n,L,a,b,k,opp,i,z,w,i+min(opp,i-1+l)if i else 0,Q)
+            if i:
+                prev=min(opp,i-1+l)
+                J=Q+l+p//i
+                if J<b-w:
+                    g=(J-prev)*(n+1-a-b+w)+z-w*d-(a-Q)*max(0,b-1-J-w)
+                    c=min(c,2*g)
+                    b1=min(b1,2*g)
+            u=max(u,q*c-2*p*w)
+            v=max(v,q*b1-2*p*w)
+        return u,max(0,u-v)
+    c0=col(A,T,r,0,s,0,0)
+    def calc(x,y):
+        tot=c0[0];delta=[[c0[1]],[]]
+        for k,side in ((r,0),(s,1)):
+            for j in range(1,k+1):
+                u,v=col(T,A,s,y,r,1,j)if side else col(A,T,r,x,s,0,j)
+                tot+=u
+                delta[j%2].append(v)
+        return (tot-min(sum(sorted(d,reverse=True)[:2])for d in delta))//2
+    if not r:return calc(0,z//(T-s))
+    return max(calc(x,(z-(A-r)*x)//(T-s-x))for x in range(z//(A-r)+1))
+
+@lru_cache(50000)
+def extra(A,T,z,Q,r,s,t,p,b):
+    if not t:return 0
+    u=(A-Q)*(T-Q)
+    count=(Q-r)*t
+    left=p-count
+    assert left>=0 and Q-1>s
+    best=0
+    for x in range(min(Q-1-s,(z-u)//(A-Q))+1):
+        charged=x*(A-Q)
+        span=Q-s-x
+        stride=span if left*b<=p*(Q-1-s) else 1
+        for D in range(charged,z-u+1,stride):
+            # D counts degrees on the right between s-t and Q.
+            # Use the larger stride only at nonpositive slope between changes of v.
+            v=(D-charged)//span
+            reb=b*count*v+left*D*b//(Q-1-s)-p*D
+            best=max(best,b*t*(T-Q+x)+min(0,reb))
+    return best
+
+def extend(n,L,A,T,z,e,Q,r,s,limit,dbg=False):
+    if s==0 or Q>=min(A,T):return False
+    o=n+1-A-T;u=(A-Q)*(T-Q)
+    if (A-Q)*(Q-s)<=z-u:return False
+    for j in range(s+1):
+        p=e-r*Q-j*(Q+1)+r*j
+        if p<(s-j)*(Q-r):continue
+        b=Q-1-max(r,j)
+        w=wider(n,L,A,T,z,r,j,p,b,Q)
+        fee=extra(A,T,z,Q,r,s,s-j,p,b)
+        v=(w+p*(z-u)+fee)//b+o*p
+        if dbg:print('extended',A,T,r,s,j,'H',p,'fee',fee//b,'cost',v)
+        if v>limit:return False
+    return True
+
+def test(n,L,o,z,e,a,limit,dbg=False):
+    if o>25 or n+1-o<2*a or a-isqrt(z)<=isqrt(e):return False
+    for Q in range(a-isqrt(z),a+1):
+        R=a-Q
+        if R*(n+1-o-a-Q)>z:continue
+        mmax=2*Q-ceiling(4*(Q*Q-e))
+        if mmax>=Q-1 or mmax>12:return False
+        for m in range(mmax+1):
+            for r in range(m+1):
+                s=m-r
+                H=e-m*Q+r*s
+                if H<0:continue
+                b=Q-1-max(r,s)
+                if (a-1-max(r,s))**2<=z:return False
+                for A in range(a,n+2-o-a):
+                    T=n+1-o-A
+                    U=(A-Q)*(T-Q) if R else 0
+                    if U>z:continue
+                    w=priced(n,L,A,T,z,r,s,H,b,Q if R else 0)
+                    val=(w+H*(z-U))//b+tail(o,e,Q,m,H)
+                    if val<=limit:continue
+                    if dbg:print('old',Q,A,T,r,s,H,val,limit)
+                    if R and (extend(n,L,A,T,z,e,Q,r,s,limit,dbg) or extend(n,L,T,A,z,e,Q,s,r,limit,dbg)):continue
+                    return False
+    return True
+
+old=main.gates
+def gates(B,G,limit=8,level=2,refined=True,dbg=False,early=None):
+    v=old(B,G,limit,level,refined,dbg,early)
+    n,k,h=B.N,B.K,B.H
+    goal=(B.budget4()+G.minimum(n))//4
+    if not level or v[0]<=goal or G.hi!=G.lo or k!=4 or h!=4:return v
+    if G.hz-G.lz>32 or G.he-G.le>32:return v
+    X=Geometry(B,G,level)
+    a=min(X.A,X.T);L=B.lower()
+    loss=dart3.loss(n,L,h)
+    lb=max(0,loss-dart3.long((n+1)//2,L)+dart3.long((n+1)//2,h))
+    rawcost=star(n,1,h)+star(n-1,1,3)+n-4
+    bonus=gain(B)-1 if B.branch==1 and rawcost<=goal+loss else 0
+    if test(n,L,G.hi,G.hz,G.he,a,goal+lb+bonus,dbg):return goal,0,'balcony'
+    return v
+step16.gates=main.gates=gates
+
+if __name__=='__main__':
+    n,k,*p=[int(v)for v in sys.argv if v.isdigit()]
+    main.sweep(n,k,p or [41,42,43])

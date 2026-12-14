@@ -1,0 +1,16 @@
+Slender(N=151, M=151, K=7, U=7, H=7, V=7, through=False, branch=1, pair=False) 88 (Geo(D=4396, lo=0, hi=0, lz=806, hz=806, le=289, he=289, la=4, ha=4), 4397, (3182, 2, 'center')) 0.3
+Slender(N=151, M=151, K=7, U=7, H=8, V=8, through=False, branch=1, pair=False) 113 (Geo(D=4296, lo=0, hi=0, lz=784, hz=784, le=289, he=289, la=2, ha=2), 4297, (3157, 2, 'discount')) 0.39
+Slender(N=151, M=151, K=7, U=7, H=9, V=9, through=False, branch=1, pair=False) 788 (Geo(D=4672, lo=1, hi=1, lz=815, hz=815, le=235, he=235, la=13, ha=13), 4673, (3251, 2, 'discount')) 0.88
+Slender(N=151, M=151, K=7, U=7, H=10, V=10, through=False, branch=1, pair=False) 1065 None 1.65
+Slender(N=151, M=151, K=7, U=7, H=11, V=11, through=False, branch=1, pair=False) 513 None 2.13
+Slender(N=151, M=151, K=7, U=7, H=7, V=7, through=False, branch=2, pair=False) 1128 None 2.58
+Slender(N=151, M=151, K=7, U=7, H=8, V=8, through=False, branch=2, pair=False) 410 (Geo(D=5264, lo=0, hi=0, lz=1044, hz=1044, le=268, he=268, la=4, ha=4), 5265, (3670, 2, 'discount')) 3.0
+Slender(N=151, M=151, K=7, U=7, H=9, V=9, through=False, branch=2, pair=False) 1308 (Geo(D=5556, lo=1, hi=1, lz=997, hz=997, le=226, he=226, la=19, ha=19), 5557, (3743, 2, 'discount')) 4.01
+Slender(N=151, M=151, K=7, U=7, H=10, V=10, through=False, branch=2, pair=False) 1131 None 5.07
+Slender(N=151, M=151, K=7, U=7, H=11, V=11, through=False, branch=2, pair=False) 406 None 5.56
+Slender(N=151, M=151, K=7, U=7, H=7, V=7, through=False, branch=2, pair=True) 808 None 6.18
+Slender(N=151, M=151, K=7, U=7, H=8, V=8, through=False, branch=2, pair=True) 241 None 6.59
+Slender(N=151, M=151, K=7, U=7, H=9, V=9, through=False, branch=2, pair=True) 388 None 7.07
+Slender(N=151, M=151, K=7, U=7, H=10, V=10, through=False, branch=2, pair=True) 297 None 7.62
+Slender(N=151, M=151, K=7, U=7, H=11, V=11, through=False, branch=2, pair=True) 189 None 7.98
+Trial 151 151 7 7 11 8873 5 7.98

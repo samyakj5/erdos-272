@@ -1,0 +1,356 @@
+\subsection{Which intervals are forced?}\label{mid:forced}
+The following notation allows us to keep only part of the information
+about the interval members. We use the common pivot of the convex
+hulls of \emph{all} the members. Such a pivot exists by the interval
+Helly theorem. Number the positions from $0$ to $n-1$ and put
+$L=p-a+1$, $R=p+t-1$. In a box, $a,t$ may be lower bounds on the two arms
+and $Z,E,Q$ upper bounds on $z,e,z+e$, respectively. In particular
+we need not suppose $Q=Z+E$. Restricting the endpoint rectangle to
+the two smaller arms only decreases the three counting functions.
+A measured interval proving that a cell is marked need not itself
+lie in the smaller rectangle. The tests using these arms assume
+$A>0$. When $A=0$ we still have the pivot condition on the hulls,
+but no covered segments are supplied by this argument.
+
+For $L\le u\le v\le R$ write $D(u,v)$ for the condition
+\begin{equation}\label{mid:covered}
+  v\le p\quad\text{or}\quad u\ge p\quad\text{or}\quad
+                 (u-L+1)(R-v+1)>Z .
+\end{equation}
+It certifies that some measured interval contains $[u,v]$. For
+the first two alternatives use the intervals reaching the ends of
+the arms. In the third alternative there are more than $Z$ cells
+containing $[u,v]$. We take $D(u,v)$ to be false if the segment
+is outside $[L,R]$.
+
+Here are three necessary tests on a proposed member $X$. They also
+apply to a measured interval itself, since its intersection with
+itself is a progression.
+\begin{enumerate}
+\item The hull of $X$ contains $p$. Let $\alpha$ be the distance from
+$p$ to the nearest hit at or to its left, truncated at $a$, with
+value $a$ if there is no hit. Define $\delta$ similarly on the right,
+truncating at $t$. Exactly $\alpha\delta$ cells miss $X$. These cells
+are absent, so $\alpha\delta\le Q$.
+\item Consider consecutive terms $u<v<w$ of $X\cap[L,R]$ with
+$v-u\ne w-v$. Necessarily $u<p<w$, since otherwise a whole arm
+would contain them. Cells containing all three are unmarked. Indeed
+the three terms would still be consecutive in the intersection with
+a measured interval containing the cell. For the union of these
+rectangles put
+\[
+ F_X=\sum_{\nu=1}^s (u_\nu-u_{\nu-1})(R-w_\nu+1),\qquad u_0=L-1 ,
+\]
+where the triples are listed in order. The formula counts just the
+new left endpoints at each step, since both $u_\nu$ and $w_\nu$
+increase. We must have $F_X\le Z$ and
+$F_X+\alpha\delta\le Q$ by disjointness.
+\item Let $m$ be the length threshold for measured intervals.
+This threshold stays fixed when we restrict attention to a class
+of larger crooked members.
+Among the cells known to be marked by \eqref{mid:covered}, those
+of length below $m$ and those missing $X$ are absent. The size of
+their union is at most $E$. In particular one may first count the
+short cells, then the cells of length at least $m$ in the rectangle
+$i<\alpha$, $j<\delta$.
+\end{enumerate}
+
+For bounding $\chi$, form a list with two copies of each progression
+of step at least two and length at least the measured threshold.
+Append one copy of each possible crooked set of size at least $K$
+obtained by adding a point to a progression. It suffices to try
+progressions of length at least $K-1$ and to omit additions extending
+one end at the same step. Retain candidates passing the tests above.
+Color this list so that two vertices in the same class have intersection
+which is empty or is not a progression. One may insert a vertex in
+the first available class, starting a new class if necessary. Repeated
+occurrences of a set are allowed in the list. Two copies of a progression
+must get distinct colors. On selecting the two copies of each actual
+progression and one occurrence of each actual crooked set in the
+count, all colors are distinct. The number of colors bounds $\chi$.
+Reordering the list and retaining the least bound is harmless.
+
+\subsection{Private positions in a class through two points}\label{mid:private}
+Fix $x<y$, put $g=y-x$, and consider any subclass $\mathcal U$ of
+crooked members of size at least $K$ through $x,y$. Write $A_X$ for
+the union of all progressions contained in $X$ that contain both
+points. Positions of $X\setminus A_X$ are called private. They belong
+to no other row of $\mathcal U$, since intersection with such a row
+would supply a progression through $x,y$. A position of $A_X$ is
+called spanned. No position spanned in one row is private in another.
+
+For $h\mid g$ let $R_h$ be the progression from $x$ through $y$ of
+step $g/h$. Define
+\[
+ D_X=\{h:R_h\subseteq X\}, \qquad \mathcal D=\bigcup_{X\in\mathcal U}D_X .
+\]
+For a nonempty class these sets contain $1$ and are closed under
+taking divisors. The spanned trace $A_X\cap[x,y]$ is exactly the
+union of the $R_h$ for $h\in D_X$. Write $M_0$ for the union of all
+the $R_h$ for $h\in\mathcal D$, with $x,y$ removed.
+
+\begin{lemma}\label{mid:charges}
+For a fixed $\mathcal D$, let $f$ count its minimal missing divisors
+of $g$ that have at least two distinct prime factors. Use $f=0$ if
+$D(x,y)$ holds. For each $h\in\mathcal D$ and prime $q$ with
+$hq\in\mathcal D$, put $w=g/h$, $d=w/q$. Make one list on each
+side, starting respectively at $x-w$ and $y+w$ and moving away in
+steps of $w$, stopping at the board boundary. On the left omit
+the initial terms $v$ for which $D(v,x+d)$ holds. On the right use
+$D(y-d,v)$.
+Let $b_1,b_2$ count lists with at least one, respectively at least
+two, remaining terms. Let $M_i$ be the union of $M_0$ and the first
+$i$ remaining terms of every list, using all available terms if
+fewer remain. If $O$ is any set of non-anchor positions unavailable
+as private positions, then
+\begin{equation}\label{mid:more}
+ \sum_{X\in\mathcal U} b(X)
+       \le n-2-|O\cup M_2|+2f+b_1+b_2 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+If $D_X$ has more than one maximal order, let $l$ be the least common
+multiple of its orders. Then $l\notin D_X$. A minimal missing divisor
+$m$ of $l$ has at least two distinct prime factors, since all the
+prime powers dividing $l$ belong to $D_X$. The progression hull of
+the proper divisor progressions of $m$ is $R_m$, since their steps
+have gcd $g/m$. Thus $m$ cannot be
+in any other $D_Y$, since the intersection with $Y$ would contain
+those proper divisor progressions. For the same reason two distinct
+rows cannot choose the same $m$. When $D(x,y)$ holds the trace of
+$X$ on $[x,y]$ is already a progression, so this case cannot occur.
+The total charge for such rows is at most $2f$.
+
+Otherwise let $u$ be the greatest order of $D_X$ and $P_X$ the
+maximal contiguous segment in $X$ of step $g/u$ containing $x,y$.
+We may pay $b(X)$ with up to two points outside $P_X$, since
+$L(X)\ge |P_X|$. Each such point is private or is a spanned point
+exterior to $[x,y]$. For each selected exterior spanned point choose,
+maximally under divisibility, an order $h$ of a progression in $X$
+through both anchors reaching that point. Then $h\mid u$ and $h<u$.
+
+For fixed $h$ and side, different rows with greatest orders $u,u'$
+give pairwise coprime quotients $u/h,u'/h$. In fact their intersection
+contains the nearer selected point and has order $\gcd(u,u')$
+between the anchors. Being a progression it reaches the nearer point
+at this order. Maximality of $h$ in the nearer row gives
+$\gcd(u,u')=h$. Assign to each participating row a prime $q$ dividing
+$u/h$, using the same prime for all its selections in this group.
+Each list now serves at most one row.
+
+A right selection $v$ cannot have $D(y-d,v)$. Otherwise $X$ has
+progression trace on $[y-d,v]$, including $y-g/u,y$.
+Its step divides $g/u$. Since $v-y$ is a multiple of $g/u$, the
+trace supplies all terms extending $P_X$ to $v$, a contradiction. The left argument
+uses $x,x+g/u$. With $c=1$ or $2$ selections from a list, its first
+$c$ remaining terms are therefore spanned, by extension to the
+most distant one. Use those $c$ terms as marks and add $c$ to the
+charge. All private payments come from distinct positions off $O$
+and the actual marks. Including unused marks only increases the
+bound, since each adds one to the charge and removes at most one
+position. This proves \eqref{mid:more}.
+\end{proof}
+
+The set $O$ may include all possible third terms of a three-term
+progression through $x,y$. We may also use, with the anchors removed,
+any interval known to lie in the union of the measured intervals
+containing $x,y$. On each of these intervals the trace spans every
+point it uses. If a point $v$ is known to be spanned, all positions
+of the smallest progression containing $x,y,v$, except the anchors,
+may be included. In this last test require the internal part of that
+progression to be contained in $M_0$. Maximize over the divisor
+ideals left by the test. The use of a known spanned progression
+also allows subtraction of $i$ prior exclusions when they are
+disjoint from it and no other obstacles are prescribed. Subtract
+$i$ before adding fictitious marks. The actual marks belong to rows
+that avoid these $i$ positions.
+
+\subsection{Two refinements of the private-position count}
+The following tests also use the lists in Lemma~\ref{mid:charges}.
+In each case maximize the bound over the same ideals $\mathcal D$.
+All sets of available positions below exclude $x,y$. Put
+$U=[0,n-1]\setminus(\{x,y\}\cup O\cup M_1)$.
+
+\paragraph{A segment met twice.}
+Suppose $D(l,r)$ and every progression on the board of step $d\mid g$
+through $x,y$ and of length
+\[
+                   s_d=\max(K-2,1+g/d)
+\]
+meets $I=[l,r]$ at least twice. For each $d$ this test uses only the
+leftmost and rightmost possibilities, since the overlap of two
+integer intervals is unimodal as one slides past the other on the
+grid. Omit $d$ if no such progression fits. For the remaining $d$
+put $J=\sum_d(\tau(d)-1)$, where $\tau$ counts positive divisors.
+Then
+\begin{equation}\label{mid:innertest}
+ 3\sum_{X\in\mathcal U} b(X)
+   \le 6(f+b_1)+2|U|+|U\setminus I|+2J .
+\end{equation}
+
+To see this, pay six for any row with $A_X$ crooked, using the
+nonpure allowance or just one exterior selection with its first
+mark. For $A_X$ a progression with at least three private points, two
+units per private point suffice. Otherwise $A_X$ is a progression
+of length at least $K-2$ and contains a segment of length $s_d$
+through the anchors, where $d$ is its step. We have allowed three
+units for each private point outside $I$. We need at most two
+additional units for a row with a private point inside $I$.
+
+Such a row has trace on $I$ of step $s$ properly dividing $d$.
+There are two consecutive $d$-terms in this trace. If $s=d$ the
+trace joins $A_X$ in a single progression through $x,y$ and the point
+is spanned. For each pair $(d,s)$ there is at most one such row.
+Indeed two such cores are intervals on the same $d$-grid. They
+overlap each other in at least two terms and each meets $I$ in at
+least two terms. Their common part in $I$ has at least two consecutive
+$d$-terms, by the interval property on that grid. Both traces contain
+the $s$-subdivision between these terms. The intersection of the two
+rows is a progression through $x,y$ of step dividing $s$. In either
+row the $s$-grid from the anchors to the common subdivision therefore
+joins the $s$-trace on $I$. This spans even the purported private
+point. Summing gives the term $2J$. As before, adding fictitious first
+marks cannot decrease the final bound.
+
+\paragraph{Locating the last two private positions.}
+For $h\in\mathcal D$ consider all progressions $H$ of step $g/h$
+through $x,y$ of length at least $K-2$. Form a set $V$ as follows.
+Add one or two positions outside $H\cup O$, omitting the immediate
+extensions of $H$ at its own step. Retain the added positions in
+$V$ whenever the resulting set has at least $K$ elements and passes
+the interval tests. One may omit the last of those tests. An equivalent
+way to compute a sufficient superset is to test an as yet unrecorded
+position first alone, then with every possible partner until success.
+Recorded positions remain eligible as partners.
+
+There is a useful preliminary deletion. If $D(l,r)$ and $H$ has
+$c\ge2$ terms in $[l,r]$, an added private point there would require
+the trace to have step $s$ properly dividing $d=g/h$. This already
+needs $(c-1)(d/s-1)$ extra terms between the old ones. Thus exclude
+such a point if $c\ge4$, or $c\ge3$ and $d$ is odd, or $c\ge2$
+and $\gcd(d,6)=1$.
+
+With the same notation we have
+\begin{equation}\label{mid:masktest}
+ 3\sum_{X\in\mathcal U}b(X)
+ \le 6f+4b_1+2b_2+2|U\setminus M_2|+|U\cap V|.
+\end{equation}
+For a progression $A_X$ with at least three private points, two
+units per point suffice. With only one or two, the points all belong
+to $V$ and can each be paid three units. For the pure trace with
+$A_X$ crooked, select two spanned points outside $P_X$ if possible,
+and one otherwise. Two selections on one list give six, and selections
+on two lists give eight. A single selection gives four. In that last
+case $P_X$ misses just one spanned position, so either $b(X)\le1$
+or a private position pays another two. First marks exclude all three
+units from the possible private payment, and second marks exclude
+only two. A first mark costs four and a second two, so both can be
+included even when unused. The nonpure case costs six as before.
+
+\subsection{Ordinary intervals through the two positions}
+There is a second bound independent of the private-point calculation.
+Let $J_{xy}$ be the union of measured intervals containing $x,y$,
+and suppose it is nonempty. For any row in $\mathcal U$ the trace
+on $J_{xy}$ is a progression. The two intervals reaching furthest
+to the left and right agree on the trace between the anchors, which
+determines the step. Extend the trace in the row as far as possible
+at the same step. Pay one per point of the row left outside this
+segment, all of which lie outside $J_{xy}$.
+
+If a point $v$ is paid by at least two rows, the intersection of each
+pair of them contains $x,y,v$ and is a progression. Its step is a
+multiple of both trace steps, so the latter divide $\gcd(g,|v-x|)$.
+Also two of these steps cannot be comparable under divisibility.
+Otherwise on $[x,y]$ the common trace has the larger step, and the
+intersection prolongs the segment of that row to $v$. Thus at $v$
+one pays at most
+\[
+       w(\gcd(g,|v-x|)), \qquad
+ w(m)=\max_s|\{d:d\mid m,\ \Omega(d)=s\}| ,
+\]
+where $\Omega$ counts prime factors with multiplicity. This is at
+least one even for a single payment. For completeness, the divisor
+poset is a product of chains of prime exponents. It splits into chains
+symmetric about the middle rank. Induct on the number of factors,
+multiplying each old chain by the new one. In each rectangle of two
+chains remove the bottom edge followed by the right edge as a chain
+and repeat on the smaller rectangle. The endpoints of every chain
+have ranks summing to the full rank. An antichain therefore meets at
+most as many chains as the size of the middle layer.
+
+To bound the sum of the weights, set
+$l=\min(x,p)-L+1$, $r=R-\max(y,p)+1$. Use the test when
+$l,r>0$ and $lr>Z$. A left strip of width $i$ and a right strip
+of width $j$ outside $J_{xy}$ in $[L,R]$ force
+\[
+              ir+(l-i)j\le Z,\qquad 0\le i<l,\quad 0\le j<r.
+\]
+Indeed each cell of the two strips in the $l$ by $r$ endpoint
+rectangle must be unmarked. If $x\ge p$ the right strip has width
+zero by the full right arm, and similarly $i=0$ if $y\le p$.
+For each allowed $i$ use the greatest allowed $j$ and sum the weights
+on the two outside portions $[0,L+i-1]$ and $[R-j+1,n-1]$.
+Take the largest such sum. The separate inequalities
+$i\le\floor{Z/r}$, $j\le\floor{Z/l}$ also give a subinterval of
+$J_{xy}$ for the set $O$ in Lemma~\ref{mid:charges}. If both anchors
+are in one arm, that arm can be used even without $lr>Z$.
+
+\subsection{An interval avoiding prescribed positions}
+Suppose a set $B$ of forbidden positions, including $x,y$, is given.
+The cells avoiding $B$ form a rectangle at the pivot as in the first
+interval test. If it contains more than $Q$ cells of length at most
+$w$, or more than $E$ such cells certified marked, then some measured
+interval of length at most $w$ avoids $B$. We may also search for
+an interval contained in a prescribed central segment by applying
+the same test with its two sides as cutoffs.
+
+For $v\in[L,R]\setminus\{x,y\}$ let $q(v)$ bound the pair charge
+conditional on $v$ being spanned. Use the last test of
+Lemma~\ref{mid:charges} with the progression hull of $x,y,v$.
+For an integer $q$ forbid $x,y$ and all $v$ with $q(v)>q$. Suppose
+the rectangle test gives an interval of length at most $w$.
+Every row meets it. If there is a spanned hit, the class costs at
+most $q$. Otherwise the hits are all private, so the class has at
+most $w$ rows. This gives the bound $\max(q,2w)$.
+For the following subtraction compute each $q(v)$ using just
+the spanned hull with $x,y$ removed as $O$ in \eqref{mid:more}.
+On an actual spanned hit the hull lies in a row, so it avoids
+all $i$ prior exclusions. Deducting them before adding fictitious
+marks gives $q(v)-i\le q-i$. If $q\ge 2w+12$ and $i\le12$, then
+$2w\le q-i$ as well, so $q-i$ applies in both alternatives.
+
+\subsection{Averaging the order of the hits}\label{mid:average}
+Let $c_{xy}(i)$ be any of the resulting upper bounds on the charge
+through $x,y$ with $i$ earlier positions excluded. One may take the
+minimum of all applicable bounds, including \eqref{eq:anchored} with
+$B=K-2$ under its stated hypotheses. Use $i$ distinct initial
+exclusions outside all the lists and any fixed position. If a
+required list is empty there are no rows to charge.
+For a fixed position $x$ and a list of $w\ge1$ distinct partners
+other than $x$, suppose each row contains $x$ and hits the list.
+Assign each row to its first partner hit. The total cost is at most
+\[
+ \floor{\frac1w\sum_{y\text{ in the list}}\sum_{r=0}^{w-1}c_{xy}(i+r)} .
+\]
+This follows by averaging over all orders. Without knowing the list,
+take the $w$ largest inner sums. A shorter list can be enlarged with
+unused positions when there is room. If the list has to meet a
+central segment, one may first charge a designated partner there,
+and average the rest at $i+1$. When the partner in the segment is
+already excluded one uses at most $w-1$ partners starting at $i$.
+
+For disjoint lists of sizes $v,w\ge1$ both of which must be hit, put
+\[
+ f_{xy}=\sum_{r=0}^{v-1}\sum_{s=0}^{w-1}c_{xy}(i+r+s).
+\]
+Order each list independently and uniformly. The ranks of $x,y$
+then have all $vw$ combinations equally often, so the two-order
+average is the sum over all cross pairs divided by $vw$.
+If $v\ge2$, for each distinct $x,x'$ sum the $w$ largest
+values $f_{xy}+f_{x'y}$ over $y\notin\{x,x'\}$, and let $F$ be the
+maximum over the pair. Summing over pairs in the first list counts
+each row sum $v-1$ times. The desired bound is therefore
+$\floor{F/(2w)}$. These arguments use distinct previous exclusions
+only. Positions removed from a partner list because they were already
+excluded do not incur a second deduction.

@@ -1,0 +1,3 @@
+PASS 58 58 4 6 6 1 12944 1169.887 {'boxes': 12944, 'descent': 1779, 'split': 5582, 'field': 15, 'fern': 3223, 'dice': 611, 'scarlet': 19, 'loss': 2, 'cloud56': 51, 'railing113': 947, 'cloud': 14, 'lilac': 2, 'mason': 438, 'cloud45': 21, 'parity': 20, 'tier': 205, 'clip': 1, 'peeled': 14}
+PASS 58 58 4 7 7 1 4381 1292.653 {'boxes': 4381, 'descent': 1182, 'split': 1599, 'dice': 162, 'fern': 1191, 'field': 12, 'lilac': 64, 'cloud45': 17, 'cloud': 10, 'scarlet': 1, 'parity': 20, 'railing113': 87, 'mason': 3, 'cloud56': 26, 'peeled': 7}
+Sweep 58 58 4 10 2 2 0 1292.653

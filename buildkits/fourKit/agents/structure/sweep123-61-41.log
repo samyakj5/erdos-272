@@ -1,0 +1,29 @@
+running 61 500 Geo(D=1212, lo=0, hi=1, lz=182, hz=224, le=0, he=40, la=0, ha=16) 61.42
+running 61 1000 Geo(D=1168, lo=4, hi=4, lz=114, hz=136, le=17, he=32, la=0, ha=10) 88.49
+running 61 1500 Geo(D=1100, lo=6, hi=6, lz=0, hz=11, le=67, he=88, la=0, ha=11) 148.97
+running 61 2000 Geo(D=1104, lo=2, hi=2, lz=91, hz=98, le=110, he=117, la=5, ha=7) 216.59
+running 61 2500 Geo(D=1124, lo=1, hi=1, lz=149, hz=154, le=89, he=95, la=5, ha=7) 462.62
+leaf 61 1 145 100 3 1 1113 (517, 0, 'arcade')
+leaf 61 1 144 101 3 1 1113 (517, 0, 'arcade')
+leaf 61 1 147 98 3 1 1113 (517, 0, 'arcade')
+leaf 61 1 146 99 3 1 1113 (517, 0, 'arcade')
+leaf 61 1 123 122 1 1 1105 (515, 0, 'arcade')
+leaf 61 1 122 123 1 1 1105 (515, 0, 'arcade')
+leaf 61 1 122 122 1 1 1105 (515, 0, 'arcade')
+running 61 3000 Geo(D=1096, lo=1, hi=1, lz=114, hz=116, le=122, he=125, la=0, ha=5) 648.92
+leaf 61 1 124 121 1 1 1105 (515, 0, 'arcade')
+leaf 61 1 123 121 1 1 1105 (515, 0, 'arcade')
+running 61 3500 Geo(D=1200, lo=2, hi=2, lz=91, hz=113, le=0, he=27, la=22, ha=24) 823.16
+running 61 4000 Geo(D=1116, lo=2, hi=2, lz=120, hz=125, le=78, he=88, la=6, ha=8) 920.4
+running 61 4500 Geo(D=1116, lo=1, hi=1, lz=126, hz=136, le=78, he=88, la=11, ha=12) 1094.66
+running 61 5000 Geo(D=1096, lo=3, hi=3, lz=77, hz=77, le=106, he=106, la=0, ha=1) 1295.62
+leaf 61 2 38 166 0 1 1061 (504, 0, 'arcade')
+running 61 5500 Geo(D=1196, lo=0, hi=1, lz=46, hz=68, le=133, he=176, la=13, ha=17) 1412.25
+leaf 61 1 79 155 1 1 1065 (505, 0, 'arcade')
+leaf 61 1 78 156 1 1 1065 (505, 0, 'arcade')
+leaf 61 1 78 155 1 1 1065 (505, 0, 'arcade')
+leaf 61 1 77 155 3 1 1065 (505, 0, 'arcade')
+leaf 61 1 81 153 1 1 1069 (506, 0, 'arcade')
+running 61 6000 Geo(D=1124, lo=2, hi=2, lz=69, hz=90, le=23, he=44, la=18, ha=21) 1449.64
+running 61 6500 Geo(D=863, lo=2, hi=3, lz=0, hz=45, le=0, he=44, la=0, ha=12) 1466.84
+FAIL 61 4 4 1 6655 ('leaves', 15) 1467.575 {'boxes': 6655, 'descent': 2328, 'split': 2165, 'field': 85, 'cloud56': 269, 'balcony122': 1497, 'loss': 47, 'scarlet': 42, 'parity': 124, 'cloud45': 16, 'cloud': 18, 'private': 15, 'peeled': 34, 'unresolved': 15}

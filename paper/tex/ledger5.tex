@@ -1,0 +1,100 @@
+\subsection{Combining the calculations for \texorpdfstring{\(k=5\)}{k=5}}
+\label{mid:ledger5}
+We spell out the ranges, since the same input parameter can denote
+an upper endpoint in one calculation and a lower threshold in another.
+For \(25\le n\le49\) this paragraph accounts for \(h=5\), and for
+\(31\le n\le59\) it accounts for every \(h\ge5\).
+
+First suppose a member has size below five, or an intersection
+of size two or three of two five-members has a proper split.
+At \(25\le n\le49,\ h=5\), use Section~\ref{mid:willow5}.
+In zero-based coordinates take each pair \((n,p)\) with
+\(0\le2p<n\) once. There are \(469\) such pivots.
+The selection in \texttt{fivestack.json} uses
+\texttt{five/verify.py} for \(452\) and
+\texttt{willow5/verify.py} for the remaining \(12+4+1=17\).
+In both programs the middle input in \((n,13,p)\) selects all
+five cases of Section~\ref{mid:willow5}. Keep assertions enabled
+throughout, since in \texttt{info} the call computing the
+charges is itself part of an assertion. The recorded count
+is \(476\,027\) rectangle trials, taking just the selected
+calculation at each pivot.
+
+For example, at \(n=25\) and \(p=11,12\) the two-list
+calculation gives the following initial values in index order
+\(1,2,3,4,11\).
+\[
+\begin{aligned}
+  (b_i)&=(233,306,334,306,339),\\
+  \chi&\le276,\qquad
+  (R_i(276))=(254,291,305,291,307).
+\end{aligned}
+\]
+Here \(B(25)=307\), so the bound at the last index gives
+exactly the starting requirement \(A\ge1\). The recorded trial
+counts at these pivots are \(8\,094\) and \(10\,395\), respectively.
+
+At \(31\le n\le49,\ h>5\), use
+Proposition~\ref{prop:lower5} through the indicated upper
+endpoints and Proposition~\ref{prop:portico5} above them.
+
+Otherwise the minimum size is five. At \(25\le n\le35\) the
+compressed incidence bound and Section~\ref{mid:rank} apply.
+Use \texttt{sweep429.py} on the \(168\) pivots. At price
+\(15\) include all crooked six-sets of positive weight, even
+when a single deletion gives a progression.
+For \(36\le n\le49\), an unsplit intersection of size two or
+three forces \(h=5\), as shown in Section~\ref{mid:twin}.
+The corresponding two-list calculation \texttt{soft437.py}
+has \(301\) pivots and \(37\,696\) recorded rectangle trials.
+In the other case every five-member intersection has size one
+or four. At \(n=36\) use \texttt{sweep411.py} of
+Section~\ref{mid:rank} at all \(18\) pivots.
+For the remaining sizes the ranges are
+\[
+\begin{array}{c|c|c}
+ n & \text{Section~\ref{mid:twin}}&
+        \text{Proposition~\ref{prop:penthouse5}}\\ \hline
+ 37\text{--}39&5\le h\le6& h\ge7\\
+ 40\text{--}49&5\le h\le7& h\ge8 .
+\end{array}
+\]
+The calculation in the middle column takes the maximum
+for all \(5\le h\le H\) with the indicated upper endpoint
+\(H\). In particular, for \(n=40,42\) use the \(41\) inputs
+\((n,7,p)\) with \(0\le p<\lceil n/2\rceil\) in zero-based
+coordinates. The default task list of \texttt{fiveb/soft427.py}
+uses \(H=6\) on these two boards, so supply these inputs explicitly.
+The original \(283\) pivots and the supplementary \(41\)
+have \(48\,516\) and \(9\,344\) recorded trials respectively.
+At \(n=40,42\) the supplementary comparison includes \(h=5,6\)
+as well as \(h=7\).
+
+For \(50\le n\le59\), Proposition~\ref{prop:upper5}
+includes both cases and every \(h\). For the smaller minimum
+or proper split use Calculation B for \(5\le h\le8\) on
+\(50\le n\le52\) and \(5\le h\le9\) on \(53\le n\le59\),
+counting each pivot once if the direct variant is used.
+For minimum five without a proper split use Calculation A
+through \(h=8\). At \(h=9\)
+on \(53\le n\le59\) the latter case has only intersections
+of size one or four and uses Proposition~\ref{prop:penthouse5}.
+Use the unrestricted row of Proposition~\ref{prop:portico5}
+for \(h\ge9\) through \(n=52\) and for \(h\ge10\) throughout
+\(50\le n\le59\).
+
+For counting inputs, each of the twelve boards from \(25\)
+through \(36\) uses one sweep over its pivots. Thus the first
+group contains
+\[
+       469+12+301+283+41=1\,106
+\]
+inputs. Calculations A, B with its replacement, and L have
+\(275+275+385=935\) inputs. The counts include the extra
+upper endpoints on boards \(40,42\).
+The arithmetic in \texttt{ledger5.py} uses all selected
+input keys, the initial estimates, the recorded periodic
+trials and the final counters. The finite verification also
+requires the full pivot calculations, the complete
+exceptional-set enumerations, and the price and threshold
+calculations used in these sections.

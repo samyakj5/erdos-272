@@ -1,0 +1,2616 @@
+% This section requires amsmath and amssymb and uses the paper's theorem environments.
+\section{Avoiding members of size two and three}\label{sec:pairs}
+
+For a position \(x\), write \(m(x)\) for the least cardinality of a member
+of \(\mathcal F\) missing \(x\).  We work after the common-point case has
+been removed, so all these numbers are finite.  Write \(c,d\) for two
+different positions attaining the two largest values, in order, and put
+\(h=m(c)\), \(k=m(d)\).  The order among ties is immaterial.  In this
+section a \emph{regular} member is a progression with at least three terms.
+A \emph{crooked} member is a set which is not a progression.  In
+particular, a pair counts in neither class.  The target is
+\[
+ B(n)=\binom n2+\left\lceil n/4\right\rceil
+     =\binom N2+n+\delta_N,\qquad
+ N=n-1,\quad \delta_N=\left\lfloor N/4\right\rfloor .
+\]
+We use \([n]=\{1,\ldots,n\}\).  In computations using bit sets the label
+\(i\) is represented by bit \(i-1\), and all endpoints and the pivot are
+translated by the same \(-1\).  The pivot \(p\) is a common integer point
+of the convex hulls of the members.  It exists since the largest left
+endpoint does not exceed the smallest right endpoint.
+
+The point of using the second largest minimum is that, if \(h>k\), every
+member of size at most \(k\) contains \(c\), yet for each \(x\ne c\)
+some such member misses \(x\).  For \(k=3\) these two conditions give a
+small graph.  Its vertex covers control the members missing \(c\), and
+its edges also control the count through \(c\).  We first give the
+counting lemmas which make both uses possible.
+
+\subsection{Counting through a progression}
+
+\begin{lemma}\label{lem:pairs-fixed}
+Let \(\mathcal C\) be a finite family of distinct finite crooked sets of
+integers with pairwise progression intersections.  If each contains a fixed progression
+\(P\) of at least two terms, then
+\[
+             |\mathcal C|\leq
+        \left|\left(\bigcup\mathcal C\right)\setminus P\right|.
+\]
+\end{lemma}
+
+\begin{proof}
+Let \(x<y\) be the endpoints of \(P\), let \(r=|P|-1\), and write
+\(m=(y-x)/r\).  For \(u\mid m\) let \(P_u\) be the progression from
+\(x\) to \(y\) of step \(m/u\).  A progression containing \(P\) restricts
+to some \(P_u\) on \([x,y]\), and \(P_u\cap P_v=P_{\gcd(u,v)}\).
+
+A position is private if exactly one member contains it.  The result
+for a singleton family is immediate.  Otherwise charge each member
+having a private position to one such position and set it aside.  In
+each remaining member \(X\), every point belongs to a progression in
+\(X\) containing \(P\), by intersection with a second member of the
+original family.  Its trace on \([x,y]\) is therefore a union of the
+\(P_u\).  Let \(D\) be the set of \(u>1\) occurring in these unions,
+including all their divisors greater than one.  Within \([x,y]\) the
+remaining members use at least
+\(\sum_{u\in D}\varphi(ru)\geq\sum_{u\in D}\varphi(u)\) positions off
+\(P\).  Indeed the reduced denominators \(ru\) of
+\((z-x)/(y-x)\) specify disjoint sets of such positions.
+
+Suppose first that \(X\cap[x,y]\) is not a single \(P_u\).  Choose
+two incomparable maximal indices present in \(X\), and a minimal missing
+divisor \(t\) of their least common multiple.  Each prime power
+dividing this least common multiple divides one of the two indices,
+so \(t\) has at least two distinct prime factors.  By minimality,
+\(X\) contains \(P_v\) for every proper divisor \(v\mid t\).  These
+proper divisors have least common multiple \(t\).  Hence any
+progression containing all the corresponding \(P_v\) contains
+\(P_t\).  Two members choosing the same \(t\) would have such an
+intersection, a contradiction.  Charge \(X\) to \(u=t/q\), where \(q\) is the
+least prime divisor of \(t\).  If \(\ell\) is the least prime divisor of
+\(u\), at most
+\[
+       a(u)=\pi(\ell)-{\bf1}_{\{u\text{ is a prime power}\}}
+\]
+members are charged to \(u\).
+
+Now let \(X\cap[x,y]=P_u\).  The maximal consecutive segment in \(X\)
+of step \(m/u\) through \(P\) omits some \(z\in X\) since \(X\) is
+crooked.  This point is exterior to \([x,y]\).  Choose \(b\mid u\)
+maximal under divisibility among indices for which \(P_b\) extends
+at its own step to \(z\) inside \(X\).  Such an extension exists by
+the covering property above, and \(b<u\).  Group the members by \(b\)
+and the side of \(z\).  For two members in the same group, of indices
+\(u,v\), the farther extension contains the nearer chosen point.
+Their intersection has index \(\gcd(u,v)\) and reaches that nearer
+point.  Maximality for the nearer member gives \(\gcd(u,v)=b\).
+Thus the quotients \(u/b\) in this group are pairwise coprime and
+exceed one.  There are at most
+\(\nu(b)=|\{q\text{ prime}:bq\in D\}|\) of them.
+
+For each nonempty group, the first exterior term of the extension
+pays for one member.  These terms are distinct across groups.  Writing
+\(H=\{b:\nu(b)>0\}\), the remaining cost of these groups is at most
+\[
+  2\sum_{b\in H}(\nu(b)-1)
+    =2\sum_{u\in D}\omega(u)-2|H|,
+\]
+where \(\omega\) counts distinct prime divisors.  It remains to check
+\[
+ \sum_{u\in D}\bigl(a(u)+2\omega(u)-\varphi(u)\bigr)\leq 2|H|.
+\]
+The positive summands occur at \(2,3,6,10,12\) and have values
+\(1,1,3,1,1\), respectively.  To see this, for prime powers use
+\(\pi(\ell)\leq\ell-2\) for \(\ell\geq5\), checking powers of two
+and three separately.  For \(j=\omega(u)\geq2\) and \(\ell\geq3\),
+\(\varphi(u)\geq(\ell-1)(\ell+1)2^{j-2}\geq\ell+2j\).
+For \(\ell=2,j\geq3\) the lower bound \(8\cdot2^{j-3}\) suffices.
+For \(\ell=j=2\) the totient is at least six except at \(6,10,12\).
+The terms at two and three use the allowance for \(b=1\), the term
+at six uses those for \(b=2,3\), and the terms at ten and twelve use
+\(b=5,6\), respectively.  Each allowance is present when used.
+All positions used in this last count belong to the remaining members,
+so none was used for the initial private payments.
+\end{proof}
+
+\begin{corollary}\label{cor:pairs-first}
+If all crooked members through \(c\) meet a set \(D\) of \(s\) positions
+off \(c\), their number is at most
+\begin{equation}\label{eq:pairs-star}
+       L(n,s)=s(n-2)-\binom s2
+             =\binom N2-\binom{N-s}2 .
+\end{equation}
+\end{corollary}
+\begin{proof}
+Partition by the first hit in any ordering of \(D\).  The \(i\)-th
+class contains two prescribed positions and avoids \(i-1\) others,
+so Lemma~\ref{lem:pairs-fixed} gives at most \(n-i-1\) members.
+\end{proof}
+
+For \(j\geq3\) let \(f(j,v)\) be the maximum number of pairwise
+intersecting intervals of length at least \(j\) in \(v\) consecutive
+positions.  Through a middle position the count is largest for every
+length, whence
+\[
+ f(j,v)=
+ \begin{cases}
+ 0 & v<j,\\
+ \binom{v-j+2}{2} &j\leq v\leq 2j-3,\\
+ \lfloor(v+1)^2/4\rfloor-\binom j2 &v\geq 2j-2 .
+ \end{cases}
+\]
+At a fixed step all regular members have the same residue and are
+intersecting intervals on that residue.  Thus their total number is at
+most
+\begin{equation}\label{eq:pairs-regular}
+   A(n)=\sum_{b=1}^{\lfloor N/2\rfloor}
+       f(3,1+\lfloor N/b\rfloor).
+\end{equation}
+
+\subsection{Two pairs and large avoidance minima}
+
+We need the following preliminary reduction also in later cases.  The
+parameter \(m\) in its proof is an avoidance minimum at a chosen centre,
+which may differ from the second largest minimum \(k\).
+
+\begin{proposition}\label{prop:pairs-pre}
+Suppose \(22\le n\le299\) and \(|\mathcal F|>B(n)\).  There is at most
+one pair in \(\mathcal F\), and \(h\le 1+\lfloor n/2\rfloor\).  In
+particular \(k\ge3\).
+\end{proposition}
+
+We give the details of the reduction.  All grid counts below use at most
+\(298\) nonzero positions.  They require only coprimality sums and
+endpoint rectangles.  The second assertion in the proposition is
+important here, since a large member cannot be used as if it were a
+small witness.
+
+Fix a centre \(c\), and call rows containing it rooted.  Coordinates in
+this argument are offsets from \(c\), on \([-L,R]\), where \(L+R=N\).
+For a rooted row \(X\) a pair of different nonzero offsets in \(X\)
+is \emph{spanned} if a progression contained in \(X\) contains the pair
+and zero.  An unspanned pair belongs to no other rooted row.  Every
+rooted crooked row has such a pair.  Indeed, a nonzero point nearest
+to zero fixes the step of any progression through it and zero.  If it
+spans with every other point, the row is a segment of that grid.
+
+On dividing offsets by a step \(b\), call a pair of nonzero indices
+primitive if their absolute values are coprime.  Every pair is primitive
+for exactly one step.  Write \(P(S)\) for the number of primitive pairs
+in a set of grid indices \(S\), and \(P(l,r)=P([-l,r])\).  We use
+\begin{align}
+ P(l,r)&\geq \lfloor(l+r+1)^2/4\rfloor-1,\label{eq:pairs-p}\\
+ P(l,r)&\geq (l+1)(r+1)-1-{\bf1}_{l>0}-{\bf1}_{r>0}
+                      -{\bf1}_{\min(l,r)\ge2}.\label{eq:pairs-pr}
+\end{align}
+For clarity, a direct finite check of both inequalities is as follows.
+With zero boundary values set
+\[
+ C(i,j)=C(i-1,j)+C(i,j-1)-C(i-1,j-1)+{\bf1}_{\gcd(i,j)=1}
+ \quad(1\le i,j\le298).
+\]
+For \(0\le l\le298\) and \(0\le r\le298-l\) substitute
+\(
+ C(l,r)+(C(l,l)+C(r,r)-{\bf1}_{l>0}-{\bf1}_{r>0})/2
+\)
+for \(P(l,r)\) in the two tests.  Neither test fails.
+
+A primitive pair is protected if some rooted regular member on its grid
+contains it.  Let \(l,r\) be the maximum extents of such members at this
+step.  Any unprotected primitive pair in \([-l,r]\) has opposite signs
+and its endpoints specify a missing regular interval.  Subtracting these
+missing intervals from the endpoint count in \eqref{eq:pairs-pr} leaves
+at most the number of protected pairs plus one, the extra unit being
+needed only if \(l,r\ge2\).  At most \(\delta_N\) steps have this property.
+Thus if \(s\) rooted pairs are present and there is no singleton, the
+number of rooted rows is at most \(s+\binom N2+\delta_N\).
+
+\begin{lemma}\label{lem:pairs-ordinary}
+Suppose that \(22\le n\le299\), the rows missing \(c\) have a common
+point and any two of them meet in an interval of consecutive integers.
+Then \(|\mathcal F|\le B(n)\).  Here an ordinary interval may have
+only one or two terms.
+\end{lemma}
+\begin{proof}
+A single row missing \(c\) is covered by the preceding rooted count,
+since \(s\le N\).  Otherwise reflect, if necessary, to place a common
+point \(p_0\) of the avoiding rows on the right of \(c\).  In the
+original coordinates let \([a_X+1,n-b_X]\) be the maximal interval in
+an avoiding row \(X\) through \(p_0\).  Denote the minima and maxima
+of these parameters by \(a_0,a_1,b_0,b_1\), respectively.  An extra
+point of \(X\) outside its interval belongs to no other avoiding row,
+by the hypothesis on intersections.  The intervals cover
+\([a_0+1,n-b_0]\), so there are at most \(a_0-1+b_0\) rows with an
+extra point.  The common part of all the avoiding rows has cardinality
+\(n-a_1-b_1\), which bounds \(s\).
+
+For every actual ordinary avoiding interval \((x,y)\), with open
+integer endpoints \(c<x<y\le n\), set aside the pair \(\{x,y\}\).
+Let \(Q\) be this set of pairs.  The remaining ordinary avoiding
+intervals have \(x=c\) or \(y=n+1\).  They occupy at most
+\(a_1-a_0+b_1-b_0+1\) endpoint cells.  It follows that the total
+number of avoiding rows plus \(s\) is at most \(n+|Q|\).  It suffices
+to deduct \(|Q|\) from the rooted bound.  We may assume \(Q\ne\varnothing\).
+Write \(a\) for the largest left open endpoint of an actual ordinary
+avoiding interval, including intervals with an endpoint on the board
+boundary.  Then \(x\le a<a+1<y\) for every pair in \(Q\).
+
+Assign each rooted crooked row an unspanned pair outside \(Q\) if it
+has one.  In any remaining row choose the least upper endpoint \(y\)
+of an unspanned pair.  The part strictly below \(y\) is a progression,
+since all its pairs off \(c\) are spanned even upon restriction to this
+part.  Let its step be \(b\) and its last term \(c+vb\).  This term
+and \(y\) must be spanned, for otherwise their open interval would be
+an avoiding row disjoint from the chosen row.  Consecutiveness forces
+the spanning step to equal their difference.  Its first positive
+multiple lies in the prefix.  Hence
+\[
+ y=c+mb,\qquad m=v+t,\quad t\mid v,\quad 2\le t\le v .
+\]
+The case \(t=1\) would extend the prefix and contradict the choice of
+\(y\).  Put \(q=\lfloor(a-c)/b\rfloor\).  For \(1\le i\le v\) with
+\(\gcd(i,m)<t\), the pair of indices \(i,m\) is unspanned.  A spanning
+step would be a multiple of \(b\) at least \(tb\), since it must cross
+the last gap.  Therefore \(i\le q<m\).  Taking \(i=1\) shows that the
+indices \(m\) are distinct at a fixed step and all rooted regular
+members of that step end before \(m\).
+
+For odd \(m\) take \(i=(m+1)/2\), giving \(m\le2q-1\).
+For \(m=2u\) take \(i=u-1\) when \(u\) is even or \(t\ge3\).
+In the remaining case \(u\) is odd and \(t=2\).  Use \(i=u+2\) for
+\(u\ge5\), leaving the possibility \((m,v)=(6,4)\).  Thus \(q\ge1\).
+For \(q=1\) only \(4,6\) are possible, and for \(q\ge2\) we have
+\(m\le2q+2\) and \(m\ne2q+1\).
+
+At step \(b\) let \(J\) count rooted regular members and \(T\) these
+remaining crooked rows.  Let \(l,r_0\) be the maximum regular extents
+in indices, or zero when \(J=0\), and let \(r\) be the maximum of
+\(r_0\) and all prefix lengths \(v\) to the right.  Count as protected
+also the primitive pairs in such prefixes, and let \(K\) be the number
+of protected pairs outside \(Q\).  We claim
+\[
+                          J+T\le K+{\bf1}_{T>0}.
+\]
+If \(q\ge r\), then \(J=0\), and \(m\in(q,2r]\) gives \(T\le r\).
+The pairs \(1,j\) for \(2\le j\le r\) are protected and outside \(Q\).
+Otherwise every rooted regular interval ends at an index at least
+\(q+1\).  Unprotected primitive pairs in the rectangle
+\([-l,r]\) are mixed and have right index greater than \(q\).  They
+give distinct missing endpoint cells.  A further \(r-\max(q,r_0)\)
+missing cells have left endpoint zero.  If \(q>0\), at most
+\(q(r-q)-1\) protected pairs are lost to \(Q\), since \(q,q+1\)
+cannot be such a pair.  Indeed a protecting regular interval or prefix
+has no point in the corresponding open interval.  If \(q=0\), there
+are no such losses and the cell \(0,1\) is missing.  In either case,
+writing \(b_0'=\max(q,r_0)\), we have
+\[
+ J+r-b_0'+P(l,r)\le K+(l+q+1)(r-q)-1 .
+\]
+The product is at most \(\lfloor(l+r+1)^2/4\rfloor\), proving the
+claim for \(T\le1\) by \eqref{eq:pairs-p}.  At \(q=1,T=2\) the
+indices \(4,6\) force \(r_0\le3\) and \(r\ge4\).  For \(q\ge2,T\ge2\)
+we have \(b_0'\le2q\) and \(T\le 2q+1-b_0'\).  Now use
+\[
+ (l+q+1)(r-q)-1+2q-r
+    =(l+q)(r-q+1)-1-l\le P(l,r).
+\]
+This proves the claim.  Each step with \(T>0\) has \(4b\le n-c\).
+Protected pairs cannot be used by the previously assigned crooked
+rows, and distinct steps use disjoint primitive pairs.  Summation
+therefore gives the required deduction of \(|Q|\).
+\end{proof}
+
+\paragraph{The cost of regular avoiders.}
+For the proof of Proposition~\ref{prop:pairs-pre} the only centres we
+use have all pair members through them.  Set \(m=m(c)\ge3\), let \(s\)
+count the pairs, and let \(U\) count crooked rows missing \(c\).
+Suppose \(s+U\le n-\sigma\).  Write \(C_0\) for the number of rooted
+crooked rows.  By \eqref{eq:pairs-star},
+\[
+ C_0\le\binom N2-\binom{N-m}2.
+\]
+We give a second bound, retaining only the rooted rows and regular
+avoiders.  If there are no regular avoiders the rooted bound suffices.
+
+A regular avoider is aligned if its residue contains \(c\).  Reflect so
+that all aligned avoiders, if present, are on the right.  For each prime
+\(q\) take the least positive power \(v\) of \(q\), if one exists, for
+which a regular avoider has step divisible by \(v\) but is disjoint
+from \(c+v\mathbb Z\).  List these powers in a fixed order as \(M\).
+A step divisible by some \(v\in M\) will be called blocked.  Since every
+row hits the corresponding witness, no rooted regular row has a blocked
+step.  The unaligned regular avoiders are exactly the regular rows at
+blocked steps.  Each such step is at most \(t=\lfloor N/(m-1)\rfloor\).
+
+Reserve all pairs of nonzero offsets having a common divisor in \(M\).
+Their number is
+\[
+ D=\sum_{\varnothing\ne J\subseteq M}(-1)^{|J|+1}
+        \binom{w(\prod_{v\in J}v)}2,\qquad
+ w(b)=\lfloor L/b\rfloor+\lfloor R/b\rfloor .
+\]
+At most
+\[
+                  H=\sum_{\substack{i<j<l\\i,j,l\in M}}
+                         w(il)w(jl)
+\]
+rooted crooked rows have all unspanned pairs reserved in this way.
+The order \(i<j<l\) in this sum refers to the chosen list order.
+Indeed, in such a row every two nonzero offsets, allowing equality,
+share a divisor from \(M\).  Otherwise spanning produces a nonzero
+offset divisible by none of \(M\), by taking the first step of the
+spanning progression.  For equal offsets this point is already present.
+A nearest nonzero point must then also have no divisor from \(M\), as
+it must span with this offset at its own step.  It therefore spans with
+all points, a contradiction.  Use the shortest initial segment of \(M\)
+on which the common-divisor property holds.  Some offsets share only
+its final entry \(l\).  Each must also carry an earlier divisor, since
+otherwise every offset would carry \(l\), making the row disjoint
+from the witness defining \(l\).  These earlier divisors are different.  The pair is unspanned, since the first step of a spanning
+progression would carry no earlier divisor.  Its privacy proves the
+bound \(H\).
+
+At an unblocked step \(b\) divide offsets by \(b\).  Write \(A_b\)
+for the rooted regular intervals and \(G_b\) for the aligned avoiding
+intervals at this step.  If \(G_b\ne\varnothing\), denote its extreme
+starts by \(\alpha,i\) and its extreme ends by \(j,\beta\), in increasing
+order.  We have
+\[
+  1\le\alpha\le i\le j\le\beta,\qquad
+  m\le\min(j-\alpha+1,\beta-i+1).
+\]
+Set \(X=[\alpha,i)\cup(j,\beta]\).  We may additionally reserve the
+primitive pairs in \(X\) which miss some interval of \(G_b\).
+This choice is optional at each step.  Let \(K_b\) consist of the
+protected and additionally reserved primitive pairs at step \(b\).
+
+A rooted crooked row with an unspanned pair outside the reservations
+uses one such pair.  Apart from the \(H\) exceptions, assign each
+remaining row to the largest unblocked gcd of the offsets of an unspanned
+pair.  In the grid of this step its trace \(T\), including zero,
+has a primitive unspanned pair and all such pairs are additionally
+reserved.  Spanning in the grid is equivalent to spanning in the row,
+by intersecting the witnessing progression with the grid.
+
+\begin{lemma}\label{lem:pairs-cells}
+The rows assigned to this step inject into missing cells of
+\([\alpha,i]\times[j,\beta]\) without using \([x+1,z-1]\) for any
+primitive pair \(x<i\le j<z\) in \(X\) which meets every interval of
+\(G_b\).
+\end{lemma}
+\begin{proof}
+Call a pair \(x<i\le j<z\) in \(X\) a crossing pair.  If such a pair
+in \(T\) is unspanned and meets every interval, it is nonprimitive.
+Use the missing cell \([x+1,z-1]\).  Otherwise, for an unspanned
+crossing pair missing some interval and with \(T\cap[x,z]\) crooked,
+use \([x,z]\).  This cell is absent since \(T\) meets each actual
+interval in a progression.  It contains an actual interval, whereas
+cells of the first type contain none.  Both assignments are injective
+by privacy.
+
+Put \(A=T\cap[\alpha,j]\) and \(B=T\cap[i,\beta]\).  They are
+progressions by restricting the intersections with the intervals
+starting at \(\alpha\) and ending at \(\beta\), respectively.  They are
+nonempty since \(T\) also hits the intervals ending at \(j\) and
+starting at \(i\).  In a progression containing a coprime pair every
+consecutive pair is coprime.  A positive coprime pair is spanned with
+zero exactly when the entire unit prefix up to its larger endpoint
+is present.
+
+If \(T\) meets \([i,j]\), an unspanned primitive pair cannot lie in
+\(A\).  Indeed the last consecutive pair of \(A\) would be primitive
+and would meet \([i,j]\), forcing it to be spanned.  For \(B\) use the
+first consecutive pair instead.  The prefix then forces step one
+throughout \(B\).  Thus there is a primitive unspanned crossing pair.
+Its trace between its endpoints must be crooked, since otherwise the
+same prefix argument at a central term forces step one up to the
+farther endpoint.  This gives the second assignment.
+
+If \(T\) misses \([i,j]\), let \(u=\max A\), \(v=\min B\).
+They meet every interval as a pair, since they are consecutive in \(T\).
+If spanned, then \(s'=v-u\ge2\), \(u=rs'\), \(v=(r+1)s'\), and the
+positive multiples of \(s'\) up to \(v\) are present.  Any unspanned
+crossing pair now has a crooked trace, for a progression trace would
+have step \(s'\) and would join this prefix.  Thus only the case
+where all crossing pairs are spanned remains.
+
+There is then no coprime crossing pair.  Also \(1\notin T\), since
+\(1,v\) would be unspanned and primitive, forcing both points into
+\(X\) and giving a crossing pair.  If \(B\) contained a coprime pair,
+the successor of \(v\) in \(B\) would be coprime to \(s'\), which is
+present.  Those two points would again give an unspanned primitive
+crossing pair.  Hence \(A\) has
+a coprime pair.  Its last two points \(w,u\) are coprime.  The spanning
+of \(w,v\) requires \(w\ge s'\), with equality impossible.  The pair
+\(s',w\) is coprime and unspanned, so \(s'\) lies in the left part of
+\(X\).  Hence \(r\ge2\), and the step of \(A\) both divides \(s'\)
+and is coprime to \(s'\).  Thus \(A\) contains \([s',rs']\).
+This interval contains a point coprime to \(v\), except when \(r=s'=2\).
+Use \((v-1)/2\) for odd \(v\), \(v/2-1\) for \(4\mid v\), and
+\(v/2-2\) otherwise, checking \(r=2,s'=3\) directly.  In the exception
+\(A\) contains \(2,3,4\) and \(v=6\).  The unspanned pair \(2,3\)
+makes this row unique.  Use \(2,6\) for the assignment according to
+whether it meets every interval.  Its trace is \(\{2,3,4,6\}\).
+No other assigned row can use this pair, since \(2,3\) already forces
+uniqueness of the exceptional row and any other use of \(2,6\)
+would have to be unspanned.
+\end{proof}
+
+Let \(T_b\) be the number of assigned rows and let \(V\) count regular
+rows at blocked steps.  Counting available private pairs now gives
+\[
+ C_0\leq \binom N2-D+H+\sum_{b\ {\rm unblocked}}(T_b-|K_b|).
+\]
+Combine \(100\) copies of this bound with \(u-100\) copies of
+\eqref{eq:pairs-star}, where \(u\ge100\).  Since the family size is
+integral, it suffices to have
+\begin{align}
+ E(u)&=100(H-D)+uV+
+        \sum_{b\ {\rm unblocked}}
+          \bigl(u(|A_b|+|G_b|)+100(T_b-|K_b|)\bigr)\notag\\
+ &<u(\delta_N+1+\sigma)+(u-100)\binom{N-m}2 .
+ \label{eq:pairs-budget}
+\end{align}
+
+\paragraph{Computing the single-step bound.}
+Let \(l=\lfloor L/b\rfloor,\ r=\lfloor R/b\rfloor\).
+For an unblocked step, omitting the optional reservation gives the
+following upper bound for the through contribution:
+\[
+ \max_{0\le x\le l,\ 0\le y\le r}
+ \bigl\{u((x+1)(y+1)-1-{\bf1}_{x>0}-{\bf1}_{y>0})
+          -100P(x,y)\bigr\}.
+\]
+This uses the mixed-pair injection of \eqref{eq:pairs-pr}.  If there
+is an aligned regular avoider on any grid, every rooted regular row
+must extend to a positive index.  More generally, if it must reach
+\(g\ge1\), use zero or the maximum over \(g\le y\le r\) of
+\[
+ Z_y=\max_{0\le x\le l}
+       \{u((x+1)(y-g+1)-{\bf1}_{g=1})-100P(x,y)\}.
+\]
+An unprotected mixed pair has right index greater than \(g\), so the
+same injection applies.  Without the optional reservation add at most
+\(u f(m,r)\) when \(G_b\) is allowed.
+
+If \(G_b\ne\varnothing\), take \(g=i\) or a justified stronger reach
+\(i\le g\le j\).  With the optional reservation an upper bound for the
+whole contribution of the step is
+\begin{equation}\label{eq:pairs-window}
+ u(i-\alpha+1)(\beta-j+1)-100P(X)
+ +\max\left(0,\max_{g\le y\le\beta}
+       \{Z_y+100P(X\cap[1,y])\}\right).
+\end{equation}
+Indeed, a primitive pair in \(X\) meeting every interval has to cross
+the two parts of \(X\).  Its missing inner cell is available by
+Lemma~\ref{lem:pairs-cells}.  All other primitive pairs in \(X\)
+are reserved.  Subtract the union of the two primitive-pair counts,
+adding their overlap back once.  The outer zero permits no through
+intervals.  If the maximum through extent exceeds \(\beta\), enlarge
+\(\beta\) to that extent.  All additional active positions are already
+covered by through intervals.  The subtracted union is unchanged and
+the rectangle only grows.
+
+The maxima in \eqref{eq:pairs-window} require four endpoint loops.
+For fixed \(i,g\), maintain the prefix maximum of \(Z_y\) through
+\(j\).  For each \(\alpha\) initialize the running maximum to the
+larger of zero and this prefix maximum plus \(100P([\alpha,i))\).
+Increase \(\beta\) from \(j\) to \(r\), inserting
+\(Z_\beta+100P(X)\) at each step.  The table \(C\) evaluates each
+coprimality count in constant time.
+
+There is a further saving when a real pivot for the regular rows is
+specified.  Let \(P_0\) be the largest start of any regular row,
+in offset coordinates.  In the aligned case
+\(1\le P_0\le R-m+1\), since the maximum is attained by an avoider.
+At step \(b\), set \(g=\lceil P_0/b\rceil\) and require
+\(i\le\lfloor P_0/b\rfloor,\ j\ge g\).  In addition to \(j\ge m\)
+and \(r-i+1\ge m\), subtract for every cell \([a,z]\) satisfying
+\[
+ j-m+2\le a\le i,\qquad j\le z\le a+m-2
+\]
+the amount
+\[
+ u-100\,{\bf1}_{\{t'=1\ \text{or}\ bt'\ \text{blocked}\
+                   \text{or}\ (a,z)=(3,5)\}},\qquad
+ t'=\gcd(a-1,z+1).
+\]
+Indeed these cells are too short to occur.  The size restrictions on
+the extreme intervals put them inside the rectangle independently of
+\(\alpha,\beta\).  They cannot contain an actual interval either, so
+they can only be used as inner cells.  For a primitive transversal
+pair this requires \(t'=1\).  For an unspanned nonprimitive pair it
+requires \(bt'\) blocked by the maximality of the chosen unblocked
+gcd.  The extra cell covers the exceptional trace in
+Lemma~\ref{lem:pairs-cells}.
+
+\paragraph{The number of discarded rows.}
+We record two ways to bound \(U\).  First, for rows through a specified
+pair of gap \(v\), at most
+\begin{equation}\label{eq:pairs-exc}
+ e_{\rm pair}(v)=\sum_{\substack{t\mid v\\t>1}}\bigl(2\omega(t)
+                                   +{\bf1}_{\omega(t)\ge2}\bigr)
+\end{equation}
+crooked rows are unions of progressions through the pair.  Apply the
+proof of Lemma~\ref{lem:pairs-fixed} to these covered rows, skipping
+the removal of private positions.  A trace with several maximal indices
+uses a distinct missing divisor with at least two distinct prime
+factors.  For single indices sum the bounds \(\nu(b)\) on both sides, without any deduction
+for exterior terms.  Every other row has a private point outside the
+union of all specified regular rows through this pair.
+
+Second, suppose \(2m\ge n+3\).  Then
+\begin{equation}\label{eq:pairs-large}
+ U\le a(n,m)=\min\left(N,\max\left(
+ \left\lfloor\frac{2(N-1)}{2m-n-1}\right\rfloor,
+ \left\lfloor\frac{(N-1)(N-m+1)}{m-2}\right\rfloor\right)\right).
+\end{equation}
+For each pair of adjacent positions in a crooked avoider \(X\), let
+\(r\) denote the length of the maximal run containing the pair.  The
+terms outside this run are private among avoiders through the pair.
+They avoid the union of their runs, since any intersection containing
+adjacent positions is an interval.  The sum, for a given pair, of
+\((|X|-r)/(N-r)\) is at most one, by taking the largest run length.
+There are at most \(N-1\) adjacent pairs available.  For an avoider
+of size \(s'\) there are at least \(e'=2s'-n-1\) adjacencies.  If its
+longest run has length at most \(e'+1\), every adjacency contributes
+at least \(1/2\).  Otherwise the longest run alone contributes at least
+\[
+ \min_{e'+1\le r\le s'-1}\frac{(r-1)(s'-r)}{N-r}
+ \ \ge\ \min\left(\frac{e'}2,\frac{s'-2}{N-s'+1}\right).
+\]
+The function minimized here is concave.  Both lower bounds increase
+with \(s'\) and are at least one.  This proves \eqref{eq:pairs-large}.
+For smaller \(m\) put \(a(n,m)=N\) when \(U\le N\) is already known.
+
+\begin{proof}[Proof of Proposition~\ref{prop:pairs-pre}]
+Two intersecting pairs force every further pair either through their
+common vertex or on the other two vertices.  In the latter case the
+pairs form a triangle.  Every row contains two vertices of the
+triangle.  Thus its three pairs and all crooked rows together number
+at most \(3N\) by Lemma~\ref{lem:pairs-fixed}.  For \(52\le n\le299\)
+direct substitution in \eqref{eq:pairs-regular} gives
+\(A(n)+3N\le B(n)\).
+
+For the smaller boards, loop over the three vertices \(x<y<z\).
+At each step \(b\) discard the step if no difference is divisible by
+\(b\).  Otherwise bound the count by the smaller of its summand in
+\(A(n)\) and the number of regular progressions containing two vertices.
+For one compatible pair \(i<j\) this latter count is
+\[
+ J(i,j)=(1+\lfloor(i-1)/b\rfloor)(1+\lfloor(n-j)/b\rfloor)
+              -{\bf1}_{j-i=b}.
+\]
+When all three are compatible use \(J(x,y)+J(y,z)-J(x,z)\).
+If the sum plus \(3N\) exceeds \(B(n)\) by \(b_0>0\), take a closest
+vertex pair of gap \(v\).  Check that at least \(b_0\) ordinary
+intervals of length at least \(n-3\) contain this pair and that
+\(n-2-3-e_{\rm pair}(v)\ge b_0\).  These two tests pass for every remaining
+triple.  If all those intervals are absent, their number can be
+deducted from both ordinary bounds.  For the bound by \(f(3,n)\)
+this follows length by length, since every interval of length at least
+\(n-3\) contains the middle position and the maximum at that length
+counts all intervals.  Otherwise an interval present in the family
+bounds the crooked count through the chosen pair by \(3+e_{\rm pair}(v)\)
+by \eqref{eq:pairs-exc}.  Both alternatives remove the excess.
+
+For at least two pairs outside a triangle choose their common centre
+as \(c\).  For the second claim, if there is at most one pair, choose
+\(c\) with \(m=h>1+\lfloor n/2\rfloor\).  Every pair again contains
+\(c\).  All avoiders contain every leaf of the resulting star, so
+\(s\le m\).  Adjacent leaves are excluded by
+Lemma~\ref{lem:pairs-ordinary}.  Also \(4m\ge3n\) gives, for distinct
+avoiders, intersection size at least \(2m-N>\lceil n/2\rceil\).
+These intersections are ordinary intervals through the same middle
+position.  The same lemma applies, including the single-avoider case.
+We may assume \(3\le m<3n/4\).
+
+For \(s\ge2\) and \(U\ge2\) the intersection of the crooked avoiders
+is a progression through all leaves, being the intersection of their
+pairwise intersections.  Lemma~\ref{lem:pairs-fixed} on the board with
+\(c\) deleted gives \(U\le N-s\).  When \(U\le1\), the absence of
+adjacent leaves again gives \(U+s\le N\).  For \(s\le1\), use
+\eqref{eq:pairs-large}.  In both cases \(\sigma=0\) is available.
+This already proves the result when no regular avoider occurs.
+
+Here is the finite calculation with a regular avoider.  We detail the
+ranges, including the lower bound on \(U\) needed later.  For
+\(52\le n\le299\) we also allow \(s\le1,\ U\le N\) at \emph{any}
+minimum \(m\ge3\).  Use \(\sigma=0\) if \(2m<n+3\), and otherwise use
+\[
+ \sigma=\max\bigl(0,\min(N-\lfloor N/4\rfloor-a(n,m),
+                                  m-\lceil n/2\rceil-2)\bigr).
+\]
+For \(s\le1+\lfloor N/4\rfloor\) this follows from
+\eqref{eq:pairs-large}.  For larger \(s\) two leaves have gap two
+or three, with \(e_{\rm pair}(v)=2\), and \(s\le\lceil n/2\rceil\).
+Every regular avoider through those leaves uses at least \(m\) of
+the \(N\) positions.  Thus \(U\le N-m+2\) by \eqref{eq:pairs-exc},
+which suffices.
+
+For \(22\le n\le51\) use \(\sigma=N-a(n,m)\) if \(s\le1\).
+For \(s\ge2\) one can always use \(\sigma=1\).  When the extreme
+leaves \(x<y\) are specified, put \(v=y-x\).  For each
+\(2\le s\le\min(m,1+\lfloor v/2\rfloor)\) we may improve this using
+\[
+ U\le\min\Bigl(a(n,m),N-m+
+  \min\bigl(e_{\rm pair}(v),\max_{2\le j\le\lfloor v/(s-1)\rfloor} e_{\rm pair}(j)\bigr)\Bigr).
+\]
+This uses the two extreme leaves and a closest pair.  At
+\(n=23,m=13,R=22\) use also \(U\le16\).  Indeed the avoider board is
+an interval of length 22.  A run of length at least 12 uses both
+middle positions, so at most ten crooked avoiders have such a run,
+by privacy outside the union of the runs.  Each contributes at least
+\(11/10\) to the adjacency count.  Every other crooked avoider contributes
+at least \(3/2\), since there are at least three adjacencies on this
+board and the concavity test on \(4\le r\le11\) gives endpoint values
+\(3/2,20/11\) at size 13.  Thus
+\(3U/2-10(3/2-11/10)\le21\).
+
+The following loops verify the count.  A test passes when it proves
+\eqref{eq:pairs-budget}, or when
+\(A(n)\le\delta_N+\binom{N-m}2+\sigma\), the latter being sufficient
+by \eqref{eq:pairs-star}.  The choice of \(u\) can be made separately
+at every test.
+\begin{enumerate}
+\item Loop over \(n,m\) in the ranges just given.  Try both values of
+the flag indicating the presence of an aligned avoider.  When
+\(m>1+\lfloor n/2\rfloor\), only the positive flag is needed.
+Indeed a regular avoider exists in this calculation, and any step
+greater than one permits at most \(\lceil n/2\rceil\) terms.  Loop over
+the subsets \(M\) formed by choosing at most one power per prime, all
+powers in \([2,t]\).  Require \(M\ne\varnothing\) for the negative
+flag.  For specified \(s\ge2\) require \(\prod M\le N\), since all
+leaves must be congruent modulo each such power.
+\item For a first bound use
+\(\max(0,\lfloor n/b\rfloor-1)\le w(b)\le\lfloor N/b\rfloor\)
+with the appropriate sign in \(H-D\).  Bound \(V\) by the sum of
+\(f(m,1+\lfloor N/b\rfloor)\) over blocked \(b\le t\).  For each
+unblocked step set \(w=\lfloor N/b\rfloor\).  Evaluate the through
+bound for \(x+y\le w\), with reach one if the flag is positive.
+For the positive flag allow a nonempty \(G_b\) when \(w\ge m\),
+taking the smaller of the through bound plus \(u f(m,w)\) and
+the maximum of \eqref{eq:pairs-window} with \(g=i,\ \beta\le w\).
+Take the larger of this result and the through bound, since \(G_b\)
+may be empty.
+\item For \(n\ge52\) use \(u=105\) and also \(110,115,120\) when
+\(N\le78,56,52\), respectively.  For \(u=105\), write \(E\) for the
+expression in \eqref{eq:pairs-window} with \(g=i\).  In the four
+endpoint loops take \(\beta\le298,\ x+y\le298\), omitting the lower
+bounds on the interval lengths.  There are
+\(\binom{301}{4}=335\,246\,275\) endpoint tuples.  For \(\pi\) the
+prime counting function the maxima in this enlarged domain are
+\[
+\begin{array}{ccl}
+\text{quantity}&\text{maximum}&(\alpha,i,j,\beta)\text{ attaining it}\\
+\hline
+ E-100\pi(\lfloor\beta/2\rfloor)&1520&(6,17,19,30)\\
+ E-100\pi(\lfloor\max(100,\beta)/2\rfloor)&1140&(54,67,89,100).
+\end{array}
+\]
+Indeed the same running maximum of the through contribution gives
+both entries.  At the two displayed tuples its value is zero and
+\(P(X)\) equals \(130\) and \(150\), respectively.
+Since \(w>99\) implies \(w\ge\max(100,\beta)\) whenever
+\(\beta\le w\), the second row gives
+\(E\le1140+100\pi(\lfloor w/2\rfloor)\) in the large-width test.
+The first row gives the uniform bound
+\(E\le1520+100\pi(\lfloor w/2\rfloor)\) whenever \(\beta\le w\).
+For smaller widths one may
+allow \(x\) up to the tabulation limit \(99,78,56,52\), respectively.
+For the first through bound at \(u=105\), one may also use \(330\)
+without reach and \(25\) with reach one, by the two loops \(x+y\le298\).
+All cases with \(n\ge52\) pass at this stage.
+\item For \(n\le51\) use \(u=100,105,\ldots,140\).  For cases still
+present, loop over \(R\) from \(\lceil N/2\rceil\) to \(N\) with the
+negative flag, by reflection, and from \(m\) to \(N\) with the positive
+flag.  In the latter case loop also over \(1\le P_0\le R-m+1\).
+For \(s\ge2\) allow all extreme leaves in \([-L,R]\setminus\{0\}\)
+of gap at least two divisible by \(\prod M\).  With the positive flag
+require \(P_0\le x<y\le R\).  For \(s\le1\) ignore all leaf conditions.
+\item At a blocked step \(b\le t\), enumerate the residues modulo \(b\).
+For \(q\) prime and \(q^a\Vert b\), the residue must be zero modulo
+\(q^a\) if \(M\) contains no power of \(q\) dividing \(b\).  If
+\(q^j\in M,\ j\le a\), require valuation \(j-1\).  These restrictions
+follow by intersection with the witness defining \(q^j\) and the
+minimality of the first differing power.  For each admissible residue
+count intervals of length at least \(m\) on its grid, requiring the
+specified leaves and the real pivot in the hull when given.  In the
+absence of a real pivot one may take \(x\) as pivot when a leaf is
+specified, and otherwise use \(f\).  Use the maximum over residues.
+If a power in \(M\) has no possible interval on its own grid, discard
+the case, since its witness can be filled in on that grid.
+\item Use the exact \(w(b)\) in \(H-D\).  On each unblocked grid use
+the actual extents and, with a positive flag, the pivot refinement
+and short-cell deduction above.  If leaves are specified, a nonempty
+\(G_b\) requires \(b\mid x,y\) and \(j\ge y/b\).  Take the maximum
+over all permitted choices of the extreme cells and the option
+\(G_b=\varnothing\).  All remaining cases pass.
+\end{enumerate}
+This proves both claims of the proposition.  With at most one pair,
+at least two positions have all their avoiders of size at least three,
+as a singleton would be a common point.
+\end{proof}
+
+\begin{corollary}\label{cor:pairs-few}
+In a counterexample on \(22\le n\le299\), suppose that all pairs pass
+through \(c\), at most one pair occurs, and \(4\le m=m(c)\).
+Then the number \(U\) of crooked avoiders satisfies
+\(U\ge n-\epsilon(n,m)\).  The nonzero values of \(\epsilon\) are
+given below, with each entry \((m,\epsilon)\) in the indicated row.
+\[
+\begin{array}{c|l}
+ n & (m,\epsilon)\\\hline
+ 22&(4,10),(5,8),(6,4),(7,4),(8,1),(9,2),(12,1)\\
+ 23&(4,10),(5,8),(6,4),(7,4),(8,3),(9,2),(10,1),(11,1),(12,2)\\
+ 24&(4,5),(5,3),(13,1)\\
+ 25&(4,11),(5,9),(6,3),(7,3),(11,1),(13,1)\\
+ 26&(4,7),(5,5)\\
+ 27&(4,5),(5,3)\\
+ 29&(4,1),(13,1)\\
+ 31&(4,5),(5,3)
+\end{array}
+\]
+\end{corollary}
+\begin{proof}
+For \(n\ge52\) the proof above excludes \(U\le N\).  For \(22\le n\le51\)
+repeat the last calculation for \(4\le m\le1+\lfloor n/2\rfloor\),
+with \(\sigma=\epsilon(n,m)\) and no leaf restrictions or restriction
+on \(\prod M\).  Every case passes, excluding \(U\le N-\epsilon(n,m)\).
+\end{proof}
+
+\subsection{Three-point witnesses with empty common intersection}
+
+A useful refinement of Lemma~\ref{lem:pairs-fixed} charges a pair
+class for the ordinary intervals which contain its pair.  For \(g\ge1\)
+write
+\[
+ \lambda(g)=\max_{j\ge0}\#\{a:a\mid g,\ \Omega(a)=j\},
+ \qquad w(u,v,z)=\lambda(\gcd(|u-v|,|u-z|)),
+\]
+where \(\Omega\) counts prime factors with multiplicity.  In particular
+\(\lambda(1)=1\).
+
+\begin{lemma}\label{lem:pairs-width}
+Let \(u,v\in[n]\) be distinct and let \(D\subseteq[n]\setminus\{u,v\}\).
+Write \(I\) for the union of the ordinary regular members of
+\(\mathcal F\) containing \(u,v\).  Any class of crooked rows containing
+\(u,v\) and avoiding \(D\) has size at most
+\[
+ \min\left(n-2-|D|,\
+      \sum_{z\in[n]\setminus(D\cup I\cup\{u,v\})}w(u,v,z)\right).
+\]
+\end{lemma}
+\begin{proof}
+The first bound is Lemma~\ref{lem:pairs-fixed}.  It implies the second
+if \(I\) is empty.  Otherwise \(I\) is an interval.  For a row \(X\)
+in the class, its intersections with the two ordinary members attaining
+the extremes of \(I\) are progressions with a common restriction between
+\(u\) and \(v\) containing both.  Thus they have the same step, and
+\(X\cap I\) is a progression.  Extend it in \(X\) as far as possible
+at that step.  Select a position \(z\) of \(X\) outside the extension.
+
+If two rows select the same \(z\), their intersection contains \(u,v,z\).
+On the segment between \(u\) and \(v\) its step is the least common
+multiple of their trace steps.  Each trace step therefore divides
+\(\gcd(|u-v|,|u-z|)\).  If one trace step divided the other, their
+intersection would extend the trace of the larger step consecutively
+to \(z\), a contradiction.
+
+The divisors of an integer, ordered by divisibility, form a product of
+chains indexed by prime exponents.  This product is a union of disjoint
+saturated chains with endpoint ranks summing to the full rank.  Indeed,
+for two chains take the bottom row and then the rightmost column of
+the rectangle.  The remaining smaller rectangle is shifted up one
+rank, so the construction iterates.  Taking the product of each chain
+in a decomposition with the next factor proves the claim by induction.
+Each resulting chain meets the middle rank, and meets an antichain
+at most once.  Thus \(z\) is selected at most \(w(u,v,z)\) times,
+as claimed.
+\end{proof}
+
+\begin{proposition}\label{prop:pairs-equal}
+If \(22\le n\le299\) and \(k=h=3\), then \(|\mathcal F|\le B(n)\).
+\end{proposition}
+\begin{proof}
+Assume the contrary.  The pairs and triples have empty total intersection.
+We describe four configurations of witnesses.  Letters \(a,b,c,x,y,z\)
+in this proof are local labels, with no distinguished centre.
+Juxtaposition denotes a set.
+\begin{enumerate}[leftmargin=2.6em]
+\item[(I)] If \(bc\) is a pair, choose triples missing \(b,c\),
+respectively.  They meet at a point \(a\) outside the pair.  Thus
+the witnesses are \(bc,acy,abz\), where \(y=z\) is permitted.
+\item[(II)] Without a pair take a minimal collection of triples
+with empty total intersection.  For each triple there is a point
+present in all the others and absent from this one.  These points
+are distinct, so the collection has three or four members.  Four
+members give all triples on \(a,b,c,x\).
+\item[(III)] Three members give \(bcx,acy,abz\), with the extra
+points outside \(a,b,c\).  If two extras agree we may take
+\(x=y\ne z\).  They cannot all agree.
+\item[(IV)] The same three triples have distinct extras.
+\end{enumerate}
+All unmentioned labels in each configuration are distinct.
+Partition the crooked rows by the first applicable line of the
+following table.
+\[
+\begin{array}{c|c|c}
+ &\text{required points}&\text{excluded points}\\ \hline
+1&ab&\varnothing\\
+2&ac&b\\
+3&bc&a\\
+4&ax&bc\\
+5&by&ac\\
+6&cz&ab\\
+7&\text{all distinct extras}&abc
+\end{array}
+\]
+Omit lines 4 and 7 in (I).  In (II) set \(y=z=x\) and omit line 7.
+These rules follow by hitting each witness.  For example, a row
+meeting \(abc\) just at \(a\) must hit \(bcx\) in \(x\).
+The same lines classify all regular rows.
+
+For a pair \(u,v\) with excluded set \(D\) the initial count is
+\(n-2-|D|\).  For three required points let \(H\) be the progression
+from the least to the greatest with step the gcd of the differences.
+If two rows contain the points then both contain \(H\).  Hence the
+count is at most one if \(H\) hits \(D\) or contains a crooked witness.
+In the latter case no two different rows can contain that witness.
+Otherwise use \(\max(1,n-|D\cup H|)\) by
+Lemma~\ref{lem:pairs-fixed}.  In particular, the initial bounds for
+all crooked rows, in the order (I)--(IV), are
+\[
+               5n-16,\quad 6n-20,\quad 7n-25,\quad 7n-26 .
+\]
+In (I) allow one further row for the pair.  Direct summation gives
+\(A(n)+7n-25\le B(n)\) for \(94\le n\le299\).
+
+We detail the integer calculation on \(22\le n\le93\).  It enumerates
+placements of the witnesses and endpoint cells.  A regular candidate
+must meet each witness and must contain no crooked witness.  For each
+step count the largest number of eligible candidates through any
+one grid point.  The sum bounds all regular rows.  One can first test
+single witnesses separately, or skip any step not dividing the gap of
+a required pair in the table.  In line 7 the step must divide all gaps.
+Also the sum of \(J(u,v)\) over compatible required pairs bounds the
+step count, choosing any required pair for line 7.
+
+Let \(C\) be the sum of the initial class bounds including the possible
+pair.  In the following test use \(n-5\) in line~7 of (III) and \(n-6\)
+in line~7 of (IV), with required pairs \(xz\) and \(xy\), respectively.
+Denote the ordinary count by \(A_1\) and the remaining regular
+count by \(A_*\), both upper bounds as just computed.  For every eligible
+ordinary interval \(J\) define a reduction \(r(J)\) as follows.
+For each class whose required pair \(u,v\) lies in \(J\), replace the
+class bound by the smaller of itself and
+\(\sum_{z\notin J}w(u,v,z)\).  Add the decreases.  This is valid in
+any family containing \(J\), by Lemma~\ref{lem:pairs-width}.
+For each integer \(t\) from zero to the maximum reduction, put
+\(b_t=\#\{J:r(J)\le t\}\).  A further upper bound on the whole family
+is
+\begin{equation}\label{eq:pairs-fee}
+             C+A_*+\max_t\bigl(\min(A_1,b_t)-t\bigr).
+\end{equation}
+Indeed take the largest reduction of an actual interval, or zero
+if there is none.  For \(52\le n\le93\) this test suffices everywhere.
+
+For \(22\le n\le51\), where necessary fix the pivot \(p\) in the
+intersection of the hulls of the witnesses.  Retain only candidates
+whose hulls contain \(p\).  One may improve \(A_*\) by forming groups
+of pairwise disjoint candidates of step greater than one.  At most one
+member from each group can occur.  Scan in order of step, residue
+of the initial point minus one, initial point, and last point,
+inserting in the first compatible group or starting a new one.
+Use the smaller number of groups in this order and its reverse.
+Use also the sum over steps of the largest number on one residue.
+
+To combine the ordinary and crooked counts, consider all cells
+\([i,j]\) with \(i\le p\le j\), including short intervals.
+Mark a cell when it is contained in any actual ordinary regular row.
+The marked cells are closed under taking subintervals through \(p\).
+Give each eligible ordinary cell value one and every other cell value
+zero.  For each crooked class choose one of two rules.
+\begin{itemize}
+\item Add its fixed upper bound to a constant term.
+\item Add \(w(u,v,z)\) to the constant term for each
+\(z\notin D\cup\{u,v\}\), and subtract the same weight from the cell
+\[
+      [\min(u,v,z,p),\max(u,v,z,p)].
+\]
+\end{itemize}
+The second rule is precisely Lemma~\ref{lem:pairs-width}, since that
+cell is marked if and only if an actual ordinary member contains
+\(u,v,z\).  All actual ordinary rows earn their unit value.  Thus
+the constant plus the maximum marked value bounds the two counts
+together.  For each \(i\) let \(S_i(j)\) be the prefix sum of its
+cell values through \(j\), with \(S_i(p-1)=0\).  Start with
+\(V_0(j)=0\) and compute
+\[
+ V_i(j)=S_i(j)+\max_{p-1\le t\le j}V_{i-1}(t),
+ \qquad 1\le i\le p,\quad p-1\le j\le n .
+\]
+The answer is \(\max_j V_p(j)\), since the last marked endpoints
+are nondecreasing as the left endpoint increases.  Minimize the
+result over the choices of class rules tested.  For the fixed rule
+in line~7 use the bound from the progression \(H\) on the extras.
+In (II)--(IV) try all three cyclic permutations of \(a,b,c\)
+with their extras in each marked-cell test.  When line~7 applies,
+its required pair consists of the first two distinct extras in
+the new order.
+
+Finally, a candidate \(Q\) may be removed if the preceding bound,
+conditioned on its presence, is at most \(B(n)\).  Delete candidates
+disjoint from \(Q\) for this test.  If \(Q\) is ordinary, give its
+cell an additional value \(10^4\) and subtract \(10^4\) from the
+constant.  The cell is marked in every family containing \(Q\), so
+the value on each such family is unchanged.  For each class whose
+required pair is disjoint from \(Q\), order the possible hits on
+\(Q\) increasingly.
+For each hit \(z\) add the three-point bound for \(u,v,z\), including
+all earlier hits in the excluded set.  This sum supplies a further
+fixed bound for the class.  A deleted ordinary cell loses its unit
+value but may still be marked.  These deletions preserve every
+candidate of a putative counterexample, by induction.
+
+For reproducibility, the complete loop can be given as follows.
+\begin{enumerate}
+\item Enumerate the four configurations, identifying reflection.
+In (I) impose \(b<c,\ b+c\le n+1\).  In (II) order the four points
+with the sum of the extremes at most \(n+1\).  In (III) impose
+\(a<b,\ a+b\le n+1,\ c<x\), using the interchangeability of \(c,x\).
+In (IV) use \(a<b<c,\ a+c\le n+1\).
+\item Test \(C+A_1+A_*\), then \eqref{eq:pairs-fee}.  Skip the
+placement if either bound is at most \(B(n)\).  For each permitted
+\(p\) retest \eqref{eq:pairs-fee}, counting in \(b_t\) only intervals
+through \(p\) and retaining the previous \(A_*\).
+\item Compute the marked-cell bound plus the nonordinary allowance
+and the possible pair.  For the allowance try the sum of the
+per-step residue maxima, then the disjoint-group bound if smaller.
+Stop at this pivot once an upper bound is at most \(B(n)\).
+\item For each remaining pivot make at most twelve deletion passes
+as described below.  Report a failure if the pivot is still unresolved
+when a pass deletes nothing or the pass limit is reached.
+\end{enumerate}
+Number the classes consecutively in table order after omissions,
+ignoring references to indices beyond the list.  In the preliminary
+marked-cell tests use the fixed rule first on \(\{7\}\), then on
+\(\varnothing\).  Let \(S\) consist of the classes for which no
+interval containing the pivot and required pair meets all witnesses
+while containing no crooked witness.  Allow length two for this
+definition.  Test also the fixed rule on \(S\), on \(S\cup\{7\}\),
+and on \(S\cup\{7,i\}\) for each \(1\le i\le6\).
+
+At each pass recompute the disjoint-group bound on the surviving
+nonordinary candidates and repeat the preliminary marked-cell tests.
+Next omit one class \(l\) at a time.  Try the fixed rule on
+\(\varnothing,\{7\}\) and \(\{7,i\}\) for \(1\le i\le6\), always
+omitting \(l\).  Take the least bound on all other contributions,
+including the possible pair.  Write \(D_l\) for the excluded set of \(l\).
+If adding \(n-2-|D_l|\) suffices, the pivot is settled.  Otherwise,
+when the subtotal before this addition is below \(B(n)\), try each
+candidate \(Q\) disjoint from the required pair of \(l\) and add
+instead the first-hit bound for \(l\) on \(Q\).  This is valid
+since the bound on the other contributions holds independently of
+\(Q\).  Delete \(Q\) if the total is at most \(B(n)\).
+
+Only if these tests delete nothing, apply the full conditional test
+above to each surviving \(Q\).  Recompute both nonordinary bounds
+among candidates meeting \(Q\).  Use the fixed rule on all classes
+whose fixed bound is improved by first hits on \(Q\), trying both
+rules independently on the others.  In either deletion test apply
+all deletions together at the end of the pass.  These choices give
+\(220,138,37,39,11\) pivots reaching the deletion stage on
+\(n=22,\ldots,26\), respectively.  No larger board needs deletion.
+The final failure count is zero throughout.
+\end{proof}
+
+\subsection{A minimum size in a pair class}
+
+We need a version of Lemma~\ref{lem:pairs-fixed} in which rows have
+a prescribed minimum size.  We give the argument also for a sum in
+which a row can cost two units.  The latter version distinguishes a
+progression with one extra point from rows with several extra points.
+
+Let \(m_0\) available positions lie on an integer interval of length
+\(n_0\).  Suppose a nonempty collection of crooked rows on these
+positions, with pairwise progression intersections, all contain
+\(x<y\) and have size at least \(K\ge3\).  Put \(g=y-x\).
+Write \(f_X\) for the number of points of \(X\) outside a longest
+progression in \(X\) through \(x,y\).  For \(t=1,2\) put
+\(b=K-t\) and \(s=b+1\).
+
+\begin{lemma}\label{lem:pairs-clipped}
+The sum of \(\min(t,f_X)\) over these rows is at most
+\[
+         m_0-K+t+\eta_t(n_0,g,K),
+\]
+where the nonnegative integer \(\eta_t\) is computed by the divisor
+calculation below.  For \(n_0=299\) one has
+\(\eta_1(n_0,g,K)\le {\bf1}_{4\le K\le28}\) for \(1\le g<n_0\).
+\end{lemma}
+
+\begin{proof}
+Successively remove any row with at least \(\min(t,f_X)\) private
+positions, using that many such positions for its contribution.
+These payments are disjoint.  If all rows are removed, the last uses
+at most \(t\) of at least \(K\) available positions.  Otherwise at
+least two rows remain.  Deduct the private positions of each remaining
+row from its contribution, leaving \(1\le b_X\le t\), and denote
+its nonprivate part by \(A_X\).  Then
+\[
+ |A_X|\ge b+b_X,\qquad
+ |A_X\setminus Q|\ge b_X
+\]
+for every progression \(Q\subseteq A_X\) through the anchors.
+Indeed the removed positions decrease the possible shortage by at
+most their number.  The \(A_X\) are crooked and retain all pairwise
+intersections.  They are distinct since equality would give a
+crooked intersection.  Write \(V=|\bigcup_X A_X|\).
+The excess to be bounded is at most
+\[
+                           b-V+\sum_X b_X .
+\]
+
+Each \(A_X\) is a union of its intersections with the other \(A_Y\).
+At least two of these have different steps, since otherwise this
+union is a progression.  For \(|A_X|=r\), both have at least
+\(z=r+s-V\) terms.  If \(z>0\), at least \(\lfloor z/2\rfloor\)
+terms of the finer progression lie outside the coarser one.  Thus
+\(r\ge z+\lfloor z/2\rfloor\), giving \(3(V-s)\ge r-1\).
+This last inequality holds also if \(z\le0\), whence
+\begin{equation}\label{eq:pairs-volume}
+                  V\ge s+\lfloor(s+1)/3\rfloor .
+\end{equation}
+
+For \(u\mid g\) let \(P_u\) be the progression from \(x\) to \(y\)
+of step \(g/u\).  List, in increasing order, the divisors \(u>1\)
+of \(g\) for which \(P_u\) is contained in some \(A_X\), and call
+this list \(D\).  It is closed under taking divisors greater than
+one.  The occupied positions in \([x,y]\) number exactly
+\(I=2+\sum_{u\in D}\varphi(u)\), by reduced denominators.
+Let \(\partial D\) consist of divisors \(a\mid g\) with at least two
+distinct prime factors, outside \(D\), whose proper divisors greater
+than one are all in \(D\).  A row whose trace on \([x,y]\) is not
+a single \(P_u\) uses a distinct element of \(\partial D\) by the
+minimal missing divisor argument of Lemma~\ref{lem:pairs-fixed}.
+In fact no other row can contain the full missing progression.
+Allow \(J=t|\partial D|\) for all such rows.
+
+For a trace equal to \(P_u\), call \(u\) its order.  The entire row
+\(A_X\) lies on the grid of step \(g/u\), by the union description.
+Select \(b_X\) terms outside its maximal consecutive segment on this
+grid through the anchors.  Each selected term lies beyond an endpoint
+and belongs to a defining intersection of order \(a\) properly
+dividing \(u\).  Choose \(a\) maximal under divisibility for that
+term.  Thus \(u>1\).  If \(D\) has fewer than two primes there is
+no residual family.  Indeed, the orders then form a chain, and the
+least order must occur in full in every intersection with that row,
+contrary to the choice of a selected term.
+
+As in Lemma~\ref{lem:pairs-fixed}, for fixed \(a\) and side, rows
+selecting terms in this group have pairwise coprime quotients \(u/a\).
+Also a selected term for order \(u\) is absent from every other row
+whose trace contains \(P_u\).  For a set \(P\subseteq D\) of possible
+orders define
+\[
+ \begin{split}
+ w_a(P)&=\max\{|Z|:Z\subseteq\{u/a:u\in P,\ a\mid u,\ a<u\},
+                      \ Z\text{ pairwise coprime}\},\\
+ r_a&=\min(2t,\lfloor(n_0-1-g)/(g/a)\rfloor),\\
+ d_a&=\begin{cases}r_a&a\text{ odd},\\
+                   \lceil r_a/2\rceil&a\text{ even}.\end{cases}
+ \end{split}
+\]
+In sums over \(a\in D\cup\{1\}\) omit terms with \(w_a(P)=0\).
+For \(v\in D\) put
+\[
+ \begin{split}
+ E_*(P)&=\sum_a r_a w_a(P),\\
+ E_0(P)&=E_*(P)-\sum_a d_a,\qquad
+ E_v(P)=E_*(P)-\sum_{a\nmid v}d_a .
+ \end{split}
+\]
+On a side where the farthest selected term in group \(a\) is \(j\)
+steps from the endpoint there are at most
+\(w_a(P)\min(j,t)\) selections.  All the first \(j\) terms are
+occupied.  The first has reduced denominator \(a\), and so does the
+second if \(a\) is odd.  These occupied positions of exact denominator
+\(a\) are disjoint across groups.  Summing on both sides, the total
+of the two truncated lengths is at most \(r_a\).  The bound after
+deducting the occupied positions remains nondecreasing in this total,
+with the even case using at least half rounded up.  This proves that
+the excess is bounded above by both
+\[
+                  J+b-V+E_*(P),\qquad J+b-I+E_0(P).
+\]
+
+Suppose order \(v\in P\) does occur and let \(C\) be a divisibility
+chain ending at \(v\).  Reserve one row of order \(v\) and also the
+\[
+                     I_v=\sum_{u\in D,\ u\nmid v}\varphi(u)
+\]
+interior terms outside its grid.  The row has at least \(b+b_X\)
+positions.  All other selected payments from \(C\) are distinct
+positions on this grid outside that row.  Groups with \(a\nmid v\)
+still give their deductions, since their occupied terms of exact
+denominator \(a\) lie outside this grid.  This gives the further bound
+\[
+                         J+E_v(P\setminus C)-I_v .
+\]
+
+Here is the resulting calculation of \(\eta_t(n_0,g,K)\), initially
+zero.  Enumerate the divisor lists by admitting an order only after
+all proper divisors greater than one have been admitted.  Omit lists
+with fewer than two primes.  For each list and each
+\(\max(I,s+\lfloor(s+1)/3\rfloor)\le V\le n_0\), start with
+\[
+ P=\{u\in D:1+\lfloor(n_0-1)/(g/u)\rfloor\ge s,\quad s+I_u\le V\}.
+\]
+These conditions are necessary by the size of a row of order \(u\).
+While \(P\ne\varnothing\), choose \(v\in P\) and a chain \(C\) ending
+at \(v\) minimizing \(E_v(P\setminus C)-I_v\), breaking ties by
+the least \(v\).  Raise \(\eta_t\) to the larger of its current value
+and
+\begin{equation}\label{eq:pairs-coarse}
+ J+\min\{b-V+E_*(P),\ b-I+E_0(P),\ E_v(P\setminus C)-I_v\}.
+\end{equation}
+Delete \(v\) from \(P\) and repeat.  When \(P\) is empty use \(J+b-V\)
+as well.  This is exhaustive by splitting on the presence of order
+\(v\) at each iteration.  One may check only the least \(V\) and the
+values \(s+I_u\) in range, since between successive changes of the
+initial \(P\) the bounds are nonincreasing.  For \(n_0=299\),
+\(1\le g\le298\), this gives \(4463\) divisor lists before the
+two-prime restriction.  Looping over \(3\le K\le299\) at \(t=1\)
+gives maximum excess one for \(4\le K\le28\) and zero otherwise.
+\end{proof}
+
+\begin{lemma}\label{lem:pairs-size}
+If \(n_0\le60\), the number of rows in the pair class is at most
+\(m_0-K+1\), except that one additional row is allowed under either
+of the following conditions.
+\begin{enumerate}
+\item \(K=4\) or \(5\), \(g\in\{6,12,18\}\), and the union of the
+rows contains \(x+(g/6)i\) for
+\(i\in\{-6,0,2,3,4,6,12\}\).
+\item \(K=6,\ g=12\), and the union contains \(x+i\) for
+\[
+ i\in\{-12,-6,0,2,3,4,6,8,9,10,12,18,24\}
+\]
+and at least one of \(x-4,y+4\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Use \(n_0=60,t=1\).  The preceding calculation has 356 divisor
+lists, with positive excess only for the following pairs \((g,D)\),
+always at most one:
+\[
+ (6,\{2,3\}),\ (12,\{2,3\}),\ (18,\{2,3\}),\
+ (12,\{2,3,4\}),\ (12,\{2,3,4,6\}).
+\]
+For \(D=\{2,3\}\) divide all offsets from \(x\) by \(g/6\), since
+the entire shared union lies on that grid.  We may use \(g=6\)
+and the same upper bound of 60 on the ambient length.  We describe
+a short further calculation for these three distinct lists.
+
+For each side enumerate the sets of occupied exterior distances.
+They are unions of initial segments of the grids of steps \(g/a\)
+for \(a\in D\cup\{1\}\), since they arise from defining intersections.
+Allow a segment of length zero.  Enumerate pairs of these sets whose
+two maximum distances sum to at most \(59-g\), using maximum zero
+for the empty set.  Add the known interior positions to obtain the
+occupied set of size \(V\).  Discard a choice violating
+\eqref{eq:pairs-volume}.
+
+For a group \(a\) let \(R_a\) be the number of sides with the first
+term on its grid occupied.  In \(w_a(P)\) retain an order \(u\) only
+if \(\gcd(u,v)=a\) for some \(v\in D\).  Indeed the defining
+intersection has trace \(P_a\).  For \(a>1\), the point \(x+g/a\)
+belongs to a defining progression of some order \(v\) in the second
+row, so \(a\mid v\).  Conversely \(P_{\gcd(u,v)}\) lies in the common
+trace \(P_a\).  Thus \(\gcd(u,v)=a\).  For \(a=1\) the same containment
+suffices with any nontrivial order in the second row.
+Denote the resulting bound \(\sum_a R_a w_a(P)\) by \(F(P)\).
+
+For each order \(u\) let \(G\) count the occupied points of its grid
+and \(A\) the length of the maximal occupied segment through the
+anchors on that grid.  A selected exterior term must have distance
+\(j g/u\) from an endpoint with \(\gcd(j,u)>1\).  Let \(E\) count
+the occupied exterior terms of this kind and \(E'\) those among
+them in the segment of length \(A\).  Set \(a'=G-b\) and
+\(e'=\max(0,b-A)\).  The number \(r\) of rows of this order, when
+positive, satisfies
+\[
+ \begin{split}
+ r&\le \min(F(\{u\}),a'),\\
+ r(1+e')&\le E,\qquad r+(r-1)e'\le a',\\
+ r&\le a'-1\quad\text{if }a'>E-E'.
+ \end{split}
+\]
+In fact each such row has at least \(b+1\) points and is crooked,
+so at least \(1+e'\) terms lie outside its own segment.  Each could
+be selected and is therefore unavailable to the other rows of this
+order.  Counting all these terms gives the bound involving \(E\).
+Reserving one full row gives \(b+1+(r-1)(1+e')\le G\).
+In the equality case \(r=a'\), each row contains all occupied
+points on the grid except for the selected terms of the other rows.
+No selected point can then lie in the occupied segment.  The nearest
+such point on its side would have every preceding term present in
+its own row, contradicting selection.  This proves the last line.
+
+Let \(q_u\) be the resulting nonnegative upper bound, using zero
+if no positive \(r\) is allowed.  For every subset \(P\) of orders
+with \(q_u>0\), assume exactly these orders occur.  Bound their
+total by \(\min(F(P),\sum_{u\in P}q_u)\) and, for every \(v\in P\)
+and chain \(C\) ending at \(v\), also by
+\[
+ \min\left(G_v-b,\sum_{u\in P\cap C}q_u\right)
+      +\min\left(F(P\setminus C),\sum_{u\in P\setminus C}q_u\right).
+\]
+Here \(G_v\) denotes the corresponding \(G\).  The chain bound follows
+by reserving one row as before.  Add \(J+b-V\) to the smallest of
+these bounds.
+
+One can handle the subsets together, starting with the set \(P\)
+of all orders with positive \(q_u\).  For a fixed chain ending at
+\(v\), both summands in the display are nondecreasing under enlargement
+of \(P\), since all \(q_u\) are nonnegative and each \(w_a(P)\) is
+nondecreasing.  Thus the displayed bound at \(P\) applies to all
+subsets containing \(v\).  If the minimum over all chains
+improves the first bound \(\min(F(P),\sum_{u\in P}q_u)\), choose
+a minimizing chain with last order \(v\).  Apply its bound to the
+subsets containing \(v\) and continue with \(v\) deleted.  Otherwise
+the first bound suffices for every remaining subset by the same
+monotonicity.
+
+For \(g=6\) the positive results have \(K=4,5\) and
+exterior distance sets \(\{6\},\{6\}\).  For \(g=12,\ D=\{2,3,4\}\)
+there are none.  For \(g=12,\ D=\{2,3,4,6\}\) the positive results have
+\(K=6\).  One distance set is \(\{4,6,12\}\), and the other is
+\(\{6,12\}\) or \(\{4,6,12\}\).  Converting the interior positions and
+undoing the rescaling gives the stated conditions.
+\end{proof}
+
+\subsection{The graph of triples at a common centre}
+
+Now let \(k=3<h\), and choose a row \(B\) of size \(h\) missing
+\(c\).  Write \(R_0,U\) for the numbers of crooked rows containing
+and missing \(c\), respectively.  On the \(N=n-1\) vertices other
+than \(c\), put an edge \(xy\) for each triple \(cxy\).  If a pair
+\(cx\) occurs, add the whole star at \(x\).  Every avoider is a
+vertex cover.  No vertex is common to all edges, by the defining
+property of \(k\).  Let \(T\) be the number of crooked triples,
+so \(T\) is bounded by the number of edges.
+
+By Lemmas~\ref{lem:pairs-clipped} and~\ref{lem:pairs-size} a fixed
+pair \(x,y\) lies in at most \(M_0\) crooked avoiders, where
+\begin{equation}\label{eq:pairs-M}
+ M_0=n-h+\begin{cases}
+ {\bf1}_{h\le6},&n\le60,\\
+ {\bf1}_{h\le28},&n>60.
+ \end{cases}
+\end{equation}
+If a class through the pair excludes \(j\) further vertices, use
+\(M_0-j\) as long as this is nonnegative.  Otherwise the class is
+empty.  The hypothesis \(h\le1+\lfloor n/2\rfloor\) makes the bound
+positive whenever \(j\le2\).
+
+\begin{lemma}\label{lem:pairs-graph}
+In the situation above,
+\[
+ \begin{split}
+ U&\le 4M_0-4,\\
+ U>2M_0\quad&\Longrightarrow\quad
+ T\le \left\lfloor\frac{N+N\sqrt{4N-3}}4\right\rfloor,\\
+ U>3M_0\quad&\Longrightarrow\quad T\le h .
+ \end{split}
+\]
+\end{lemma}
+\begin{proof}
+If a pair \(cx\) occurs, all avoiders contain \(x\) and hit an edge
+missing \(x\).  First hits give at most \(2M_0-1\) crooked avoiders.
+Otherwise the graph contains two disjoint edges or a triangle, since
+pairwise intersecting edges without a common vertex form a triangle.
+First hits on each of two disjoint edges give four classes, excluding
+\(0,1,1,2\) additional vertices.  For a triangle assign all rows
+containing its three vertices to the same pair.  The other two
+classes exclude the third vertex, giving at most \(3M_0-2\).
+
+For a four-cycle every cover contains both endpoints of one of its
+diagonals.  Thus \(U>2M_0\) excludes a four-cycle.  If \(e\) is
+the number of edges and \(d_x\) the degrees, we then have
+\(\sum_x\binom{d_x}2\le\binom N2\).  By Cauchy's inequality
+\(4e^2/N-2e\le N(N-1)\), as required.  A vertex of degree at
+least two is missed by at most \(M_0\) crooked avoiders since they
+contain two fixed neighbours.  The avoiders through the vertex hit
+an edge missing it, so at most \(2M_0\) of them are crooked.
+Consequently \(U>3M_0\) forces a matching, of size at most the size
+\(h\) of its cover \(B\).
+\end{proof}
+
+There is a useful distinction between a crooked triple and a larger
+row when counting unspanned pairs.
+
+\begin{lemma}\label{lem:pairs-one}
+At most
+\[
+ E_1=\lfloor N/4\rfloor+\lfloor N/6\rfloor+2\lfloor N/4\rfloor
+\]
+rooted crooked rows of size at least four have just one unspanned
+pair off \(c\).  More precisely, after translating \(c\) to zero and
+dividing by a closest nonzero offset, their only possible forms are
+\[
+      \{0,1,2,-2\},\qquad \{0,1,2,4\},\qquad \{0,1,2,3,4,6\}.
+\]
+\end{lemma}
+\begin{proof}
+Take the maximal run of integers about zero containing one in these
+coordinates.  Each point off this run makes an unspanned pair with
+one, and also with \(-1\) if present, since a progression through
+zero and one must have step one.  Thus the row is \([0,v]\cap
+\mathbb Z\) with a single further point \(y\), where \(v\ge2\) and
+\(-1\) is absent.  The pair \(2,y\) must span with zero.  Its step
+is at least one and divides two in an integer number of gaps.
+Step one is impossible.  Step two gives either \(y=-2\), forcing
+\(v=2\) by testing \(3,y\), or \(y=v+2\) even.  If \(y\ge8\),
+the index \(j=y/2-1\) for \(4\mid y\), and \(j=y/2-2\) otherwise,
+lies in \([2,v]\) and is coprime to \(y\).  Thus \(j,y\) cannot
+span with zero.  This proves the list.  The first form fits at most
+\(2\lfloor\min(c-1,n-c)/2\rfloor\) dilations and orientations.  The
+others give at most \(\lfloor N/4\rfloor,\lfloor N/6\rfloor\) in total
+over the two orientations, respectively.
+\end{proof}
+
+\paragraph{Combining two counts.}
+We return to the regular allocation.  In particular \(M\) is the
+list of blocking prime powers, distinct from the number \(M_0\) in
+\eqref{eq:pairs-M}.  Use \(m=h\) and set \(L_0=L(n,h)\).  Let
+\(P_b^*\) be the set of primitive pairs protected by rooted regular
+rows at step \(b\).  Every unspanned pair of a rooted crooked row
+is unavailable to all other rooted rows.  Lemma~\ref{lem:pairs-one}
+therefore gives
+\[
+ 2R_0\le\binom N2-\sum_b |P_b^*|+T+E_1 .
+\]
+Let \(u\ge100\) and \(0\le z\le100\) be integers with \(u+z\ge200\).
+Add \(z\) copies of the reservation bound, \(100-z\) copies of
+the preceding inequality and \(u+z-200\) copies of \(R_0\le L_0\).
+The coefficient of \(R_0\) is \(u\).  In \eqref{eq:pairs-budget}
+replace the left side by
+\[
+ \begin{split}
+ E(u,z)={}&z(H-D)+uV\\
+ &+\sum_{b\ {\rm unblocked}}\bigl(
+ u(|A_b|+|G_b|)+z(T_b-|K_b|)-(100-z)|P_b^*|\bigr).
+ \end{split}
+\]
+If \(U\le U_0,\ T\le T_0\), a sufficient test is
+\begin{equation}\label{eq:pairs-two}
+ E(u,z)<u(n+\delta_N-U_0)+(u-100)\binom{N-h}2
+                           +(100-z)(L_0-T_0-E_1).
+\end{equation}
+Indeed the weighted bounds give
+\[
+ \begin{split}
+ u|\mathcal F|\le{}& E(u,z)+u(1+U_0)+100\binom N2\\
+ &+(u+z-200)L_0+(100-z)(T_0+E_1),
+ \end{split}
+\]
+using at most one pair.  Comparing with \(u(B(n)+1)\) and using
+\(\binom N2-L_0=\binom{N-h}2\) gives \eqref{eq:pairs-two}.
+If \(T_0+E_1\ge L_0\) one may restrict the trials to \(z=100\),
+reporting failure if none succeeds.
+
+The protected pairs occur in both deductions, with total coefficient
+\(z+(100-z)=100\).  Each missing mixed cell still pays at least
+this amount, so the through calculation for \(Z_y\) is unchanged.
+In \eqref{eq:pairs-window} replace the two coefficients 100
+multiplying the counts involving \(X\) by \(z\), since the additional
+reservation and its overlap with the protected pairs both have
+coefficient \(z\).  For a short cell deduct \(u\), allowing a refund
+of at most \(z\) under the same three conditions as before.
+
+\begin{proposition}\label{prop:pairs-long}
+The case \(k=3<h\) satisfies \(|\mathcal F|\le B(n)\) in both ranges
+\[
+ \begin{array}{ll}
+ 92\le n\le299,&4\le h\le1+\lfloor n/2\rfloor,\\
+ 52\le n\le91,&21\le h\le1+\lfloor n/2\rfloor .
+ \end{array}
+\]
+\end{proposition}
+\begin{proof}
+Here is the full parameter loop for \eqref{eq:pairs-two}.
+First test \(A(n)+1+4M_0-4+L_0\le B(n)\).  In remaining cases
+\(t=\lfloor N/(h-1)\rfloor\le34\).  For each value of the flag
+indicating the presence of an aligned regular avoider, take all
+increasing lists \(M\) of prime powers in \([2,t]\) with at most one
+power per prime.  Use the first bounds on \(H-D\) and \(V\) in the proof of
+Proposition~\ref{prop:pairs-pre}.  Include the empty list with
+either flag.  In that case no step is blocked, so the positive flag
+allows aligned regular avoiders and the negative flag allows no
+regular avoiders.
+
+At each unblocked step \(b\) set \(w=\lfloor N/b\rfloor\).  Compute
+the through bound with \(x+y\le w\), imposing reach one if the flag
+is positive.  Retain this bound for the case \(G_b=\varnothing\).
+For the positive flag and \(w\ge h\) allow also \(G_b\ne\varnothing\),
+taking the smaller of the through bound plus \(u f(h,w)\) and the
+window bound.  Take the larger of the bounds for the two cases.
+In the window use \(g=i,\ \beta\le w\) and maximize over the four
+endpoints satisfying their size constraints.
+
+For \(122\le n\le299\) use \(U_0=4M_0-4,\ z=100\), and try
+\(u=105,110,115\).  The term involving \(T_0\) vanishes.
+In computing \(Z_y\) in the window allow
+\(x+y\le298\).  The undiscounted rectangle suffices.
+For \(52\le n\le121\) use \(x+y\le122\) in that computation.
+For the window subtract \(u-z\) for every short cell.  When \(M\)
+is empty subtract a further \(z\) if \(t'>1\) and
+\((a,z')\ne(3,5)\), where \(z'\) is the right endpoint of the cell
+and \(t'=\gcd(a-1,z'+1)\).  These are precisely the earlier short-cell
+tests, with an upper bound on the possible refunds for nonempty \(M\).
+Split into the three successive ranges of \(U\) in
+Lemma~\ref{lem:pairs-graph}, using
+\[
+ (U_0,T_0)=(2M_0,L_0),\
+ \left(3M_0,\left\lfloor\frac{N+N\sqrt{4N-3}}4\right\rfloor\right),\
+ (4M_0-4,h).
+\]
+The first bound on \(T\) follows because all triples hit \(B\).
+Skip a range if \(A(n)+1+U_0+L_0\le B(n)\).
+For each remaining range try \(z=100\) and, if \(T_0+E_1<L_0\),
+\(z=\max(0,200-u)\) at
+\[
+ u\in\{105,110,115,118,120,122,125,130,135,220\}
+                    \cup\{10j:14\le j\le20\}.
+\]
+All comparisons can be made with integers, using the integer square
+root of \(N^2(4N-3)\).  For every flag, list and remaining range
+of \(U\), require at least one choice of \(u,z\) to pass.
+There are \(18\,334\) size pairs \((n,h)\) in the first calculation
+and \(2\,190\) in the second, before applying the initial test.
+No failed comparison remains.
+\end{proof}
+
+\subsection{Using the same pivot at every step}\label{sec:pairs-pivot}
+
+We next give two estimates that take account of the location of the
+pivot.  These complement one another.  When \(p\) is close to \(c\),
+most pairs of positions can be protected by ordinary intervals through
+\(c\).  When \(p\) is far from \(c\), many rooted rows have a gap at
+\(p\), and the gap itself forces the absence of ordinary intervals.
+
+We reflect the board so that \(c\le p\), and put
+\(L=c-1,\ R=n-c,\ v=p-c\).  In this subsection we use the following
+three alternatives for the graph in Lemma~\ref{lem:pairs-graph}.
+Here \(t_0\) bounds the number of \emph{all} triples, including the
+regular ones, and \(q_0\) bounds the number of pairs.
+\[
+\begin{array}{c|l|cc}
+ &\text{condition}&t_0&q_0\\ \hline
+ 0& U\le2M_0& L_0&1\\
+ 1& U>2M_0,\ \text{not a matching}
+       &\min(D_0,N-h+\binom h2+\lfloor h/2\rfloor)&0\\
+ 2& U>2M_0,\ \text{a matching}&h&0
+\end{array}
+\]
+Here \(D_0=\lfloor(N+N\sqrt{4N-3})/4\rfloor\).  In the second
+alternative \(U\le3M_0-2\).  Indeed, at a vertex of degree at least
+two, first hits on an edge not containing the vertex account for at
+most \(2M_0-1\) crooked avoiders containing it.  Those missing it
+contain two of its neighbours and number at most \(M_0-1\).
+
+For the other bound in the second line use the cover \(B\) of
+cardinality \(h\).  Write \(d_x'\) for the number of neighbours of
+\(x\) in \(B\).  Since there is no four-cycle,
+\(\sum_x\binom{d_x'}2\le\binom h2\).  A vertex off \(B\) contributes
+\(d_x'\le1+\binom{d_x'}2\) edges, while a vertex in \(B\) contributes
+\(d_x'/2\le1/2+\binom{d_x'}2\) to the count of internal edges.
+Summation proves the bound.
+
+\paragraph{A refinement of the allocation.}
+Use \eqref{eq:pairs-two} with a parameter \(100-z\le\gamma\le u\).
+Subtract \(\gamma\) from the price \(u\) of every regular triple on
+the left.  The sufficient comparison, with \(U\) left as a variable,
+is now that this modified left side be less than
+\begin{equation}\label{eq:pairs-graph-charge}
+ u(n+\delta_N+1-q_0-U)+(u-100)\binom{N-h}2
+                   +(100-z)(L_0-E_1)-\gamma t_0 .
+\end{equation}
+This follows since the lost charge on regular triples and the term
+\((100-z)T\) together are at most \(\gamma t_0\).
+All regular triples occur in the through calculation, since \(h>3\).
+
+At a step \(b\), use \(l=\lfloor L/b\rfloor,\ r=\lfloor R/b\rfloor\).
+Let \(e\) be the greatest step of an aligned regular avoider, or zero
+if there is none.  Such an avoider lies strictly to the right of \(c\),
+since its residue contains \(c\) and its hull contains \(p\ge c\).
+Its first term is at most \(p\) and its length is at least \(h\).
+Thus \(0\le e\le\min(v,\lfloor R/h\rfloor)\).
+At every unblocked step impose the reach
+\[
+ g=\max\left(\lceil v/b\rceil,\ e/\gcd(e,b)\right).
+\]
+The second term is zero for \(e=0\).  Indeed every rooted regular
+row and every aligned regular avoider must meet an actual aligned
+avoider of step \(e>0\), hence reach a positive common multiple of
+\(e,b\) in offsets.  For the witness itself this is automatic.
+A rooted interval at step \(b\) must reach at least \(g\).
+For aligned avoiders require \(b\le e,\ i\le\lfloor v/b\rfloor\)
+and \(j\ge g\) in the notation of \eqref{eq:pairs-window}.
+
+For extents \(x,y\) in the through calculation, deduct
+\[
+ \gamma\bigl({\bf1}_{g=0,\ x\ge2}+{\bf1}_{g\le2,\ y\ge2}\bigr)
+ +\min(u-100,\gamma){\bf1}_{g\le1,\ x\ge1,\ y\ge1}.
+\]
+These are exactly the three possible triples.  A missing one-sided
+cell leaves its entire amount available, since its pairs are protected
+by the extent.  A missing mixed cell can already have been used for
+one payment of \(100\).  This proves the claimed deductions, including
+when the rectangle is incomplete.
+
+In computations with specified \(p\), the count of eligible intervals
+of step \(b\) in any one residue is particularly simple.  On that
+residue list the positions in order, and for each start up to \(p\)
+count the ends at or beyond \(p\) satisfying the minimum length.
+Restrict to intervals containing \(c\) for the through calculation,
+to the positive indices for aligned avoiders, and to a single other
+residue for a blocked step.  Take the maximum over allowed residues
+in the last case, since equal-step members meet.  These counts also
+give upper bounds \(A_*,A_*^{(4)}\) for the numbers of regular members
+of step greater than one and size at least three, respectively four.
+At each step take the larger of the blocked count and the sum of
+the through and aligned counts, imposing \(g\) on the through count.
+Sum over \(b\ge2\) and maximize over \(e\).  In the aligned count it
+is safe to require just \(b\le e,\ g\le r\) and the pivot, in addition
+to the length condition.
+
+\paragraph{A bound from the ordinary extent.}
+Let \(P=p(n-p+1)\) count all intervals through \(p\), including the
+ones of length one and two.  Write \(\Delta\) for \(P\) minus the
+number of ordinary regular members of length at least three.
+A counterexample requires
+\begin{equation}\label{eq:pairs-goal}
+ R_0-\Delta+U>G,\qquad
+ G=B(n)-q_0-P-\min(A_*,A_*^{(4)}+t_0).
+\end{equation}
+The second alternative in the minimum just removes the nonordinary
+triples before adding the bound for all triples.
+
+\begin{lemma}\label{lem:pairs-extent}
+Let \(F_+\) be the number of intervals through \(p\) entirely to the
+right of \(c\) and shorter than \(h\).  Set
+\[
+ W(w)=\min\left(L_0,\left\lfloor
+ \frac{\binom N2-\binom w2+t_0+E_1}{2}\right\rfloor\right).
+\]
+Then
+\[
+ \begin{split}
+ R_0-\Delta\le{}&-(L+1)(R-v+1)-F_+\\
+   &+\max\left(W(0),\
+       \max_{\substack{0\le x\le L\\v\le y\le R}}
+                  \{W(x+y)+(x+1)(y-v+1)\}\right).
+ \end{split}
+\]
+\end{lemma}
+\begin{proof}
+If there is no ordinary member through \(c\), the first term inside
+the maximum applies.  Otherwise let \(x,y\) be the extreme extents
+of such members.  Write \(a\) for the number of missing cells in the
+rectangle of \((x+1)(y-v+1)\) intervals.  Of the \(\binom{x+y}2\)
+pairs off \(c\) in the extent, every one-sided pair is covered.
+An uncovered mixed pair lies strictly beyond \(p\) on the right,
+since the member of greatest left extent reaches \(p\).  Its two
+endpoints identify a missing cell.  These pairs therefore number at
+most \(a\).  All the covered pairs are unavailable as unspanned pairs,
+giving \(R_0\le W(x+y)+a\) by Lemma~\ref{lem:pairs-one} and
+\eqref{eq:pairs-star}.  The missing cells in the rectangle, the
+intervals through \(c,p\) outside it and the \(F_+\) short intervals
+are disjoint.  Subtracting their total proves the claim.
+\end{proof}
+
+
+\paragraph{A bound from the gap at the pivot.}
+Suppose now that \(c<p\) and \(u_-\le U\le u_+\).  Put
+\[
+                d_*=\min(P,L_0+u_+-G-1).
+\]
+By \eqref{eq:pairs-goal}, a counterexample has \(\Delta\le d_*\).
+We first identify some absent cells.  The cells are the intervals
+\([a,b]\) with \(a\le p\le b\), ordered by inclusion.  Write
+\(\downarrow I,\uparrow I\) for the sets of subcells and supercells
+of a cell \(I\), including itself.
+
+For \(s\ge1\), range over intervals \(I\subseteq[n]\) of at least
+\(s\) positions and pairs \(x<y\) in \(I\).  With \(w\) as in
+Lemma~\ref{lem:pairs-width} define
+\[
+ \tau(s)=\max\left(\{0\}\cup
+   \left\{\sum_{z\notin I}w(x,y,z)-1:I,x,y\text{ as above}\right\}\right).
+\]  A pair in an
+ordinary avoiding member of length \(s\) occurs in at most \(\tau(s)\)
+crooked avoiders, since one exterior position is \(c\).  In graph
+alternative 2, this gives
+\begin{equation}\label{eq:pairs-tau}
+ U\le3M_0-4+\tau(s).
+\end{equation}
+Indeed there are two disjoint edges, and their two hits in the
+interval can be chosen first.  In alternative 1 we have the stronger
+bound \(U\le2M_0-1+\tau(s)\).  To see it, take a vertex of degree at
+least two and an edge missing it.  If the interval contains the
+vertex, choose its hit on the edge first in counting the avoiders
+containing the vertex.  Otherwise the interval contains two fixed
+neighbours and the bound \(\tau(s)\) applies to the avoiders missing
+the vertex.  In either case the remaining classes cost at most
+\(2M_0-1\).
+
+Let \(F\) consist of the cells of size below three and, among the cells
+missing \(c\), those of size below \(h\) or violating the applicable
+upper bound on \(u_-\) from the preceding paragraph.  All cells in \(F\)
+are absent.  Write \(\mathcal O\) for the cells not contained in
+\emph{any} ordinary member.  Then \(\mathcal O\) is upward closed,
+and \(|\mathcal O\cup F|\le d_*\).
+
+The following construction gives integral cell weights \(\omega_I\)
+and a set \(D'\) of cells.  Start with all weights zero.
+\begin{enumerate}
+\item For every \(z\notin[c,p]\), add \(w(c,p,z)\) to the cell
+\([\min(c,z),\max(p,z)]\).  Add \(n-2\) less the sum of these weights
+to \([c,p]\).  The last addition is allowed to be negative.
+\item For every integer \(b'\ge2\) set
+\[
+        a=c+\lfloor (p-c)/b'\rfloor b',\qquad b=a+b'.
+\]
+Keep \(a<p<b\le n\) only if
+\(|F\cup\downarrow[a+1,b-1]|\le d_*\).
+For each \(z<a\) outside \(\{c-b',c,c+b',\ldots,a\}\) add one to
+\([z,b]\).  For each \(z>b\) other than \(b+b'\) add one to \([a,z]\).
+Here and below the positions \(z\) range over \([n]\).
+\item Put a cell \(I=[x,y]\) in \(D'\) when
+\[
+ \begin{gathered}
+ x>c+1,\quad y<n,\quad 2(x-1)\ne c+y+1,\\
+ |F\cup\downarrow I|\le d_*,\qquad c(n-y)\le d_* .
+ \end{gathered}
+\]
+\end{enumerate}
+
+\begin{lemma}\label{lem:pairs-contact}
+With these definitions,
+\[
+ R_0-\Delta\ \le\
+        \sum_{I\in\mathcal O}\omega_I
+                -|(\mathcal O\cup F)\setminus D'|.
+\]
+\end{lemma}
+\begin{proof}
+The first addition bounds the count of rooted crooked rows through
+\(p\).  If \([c,p]\notin\mathcal O\), this is exactly the second
+bound in Lemma~\ref{lem:pairs-width}.  Otherwise every cell used by
+the first addition is in \(\mathcal O\), and the total charge is \(n-2\).
+
+A remaining row \(X\) has consecutive terms \(a<p<b\), with
+\(c\le a\).  If \(a=c\) or the pair \(a,b\) is spanned, the
+progression through \(c,a,b\) has step \(b'=b-a\).  This forces
+\(a,b\) to be the terms in the second rule.  The subcells of
+\([a+1,b-1]\) are missed by \(X\), and hence all absent.
+Select a term \(z\) of \(X\) outside its maximal consecutive run of
+step \(b'\) through these three terms.  For a fixed \(b'\), two rows
+cannot select the same \(z\), since their intersection would extend
+that run to \(z\).  The same reasoning with an ordinary member shows
+that \([z,b]\) if \(z<a\), or \([a,z]\) if \(z>b\), lies in
+\(\mathcal O\).  The excluded terms either belong to the run or would
+extend it.
+
+In the last case \(a>c\) and \(a,b\) are unspanned.  Their privacy
+makes the label \([a+1,b-1]\) injective.  The label and all its
+subcells are absent.  Also \([c,b]\) is in \(\mathcal O\), or the
+intersection with an ordinary member would span the pair.  Its
+supercells number \(c(n-b+1)\).  Finally \(c,a,b\) cannot themselves
+be a progression.  These are exactly the necessary conditions for
+the label to lie in \(D'\).  In subtracting the absent cells,
+cancel each such row against its own label.  None of these labels
+belongs to \((\mathcal O\cup F)\setminus D'\), so all the cells
+in that difference remain available for deduction.  The labels
+themselves need not belong to \(\mathcal O\).
+\end{proof}
+
+Here is a short recurrence to use the lemma without enumerating upward
+closed sets.  For an integer \(j\ge0\), add the nonnegative term
+\(j(d_*-|\mathcal O\cup F|)\) to eight times its right side.  The
+constant part is \(j(d_*-|F|)-8|F\setminus D'|\).  The coefficient
+of a cell \(I\) selected in \(\mathcal O\) is
+\[
+          8\omega_I-{\bf1}_{I\notin F}
+                           (j+8{\bf1}_{I\notin D'}).
+\]
+For each left endpoint \(a\) choose a suffix \(b\ge b_a\), allowing
+\(b_a=n+1\) for the empty suffix.  The cutoffs \(b_a\) are
+nondecreasing in \(a\).  If \(s_a(t)\) is the sum of the coefficients
+in row \(a\) from \(t\) onwards, set
+\[
+       V_0(t)=0,\qquad V_a(t)=s_a(t)+\max_{p\le i\le t}V_{a-1}(i).
+\]
+Forbid nonempty suffixes with \(a(n-t+1)>d_*\), since already the
+supercells of \([a,t]\) then exceed the budget.  The maximum in the
+last row plus the constant part bounds \(8(R_0-\Delta)\).
+Thus an upper bound strictly below \(8(G-u_++1)\) suffices.
+
+\paragraph{Testing two disjoint edges.}
+One further test for alternative 2 uses two disjoint edges
+\(E=\{x_1,x_2\}\), \(E'=\{y_1,y_2\}\).  Enumerate both off \(c\),
+requiring \(\max E,\max E'\ge p\) when \(c<p\), since the corresponding triples
+have convex hulls containing \(p\).  Let \(A\) bound the number of
+regular rows of size at least four.  The following procedure uses
+only counts of intervals in one residue.  All candidate intervals
+have hulls containing \(p\).
+\begin{enumerate}
+\item Through \(c\), impose separately each of the two restrictions
+that a member cannot contain an entire crooked triple \(E\cup\{c\}\)
+or \(E'\cup\{c\}\).  Use the smaller of the two counts.  If one of
+the triples is regular its restriction is vacuous.
+\item An avoiding interval has length at least \(h\).  At step one
+count exactly those meeting both edges.  This can be done by
+inclusion-exclusion, since missing a specified set means lying in
+its complementary interval containing \(p\), or is impossible when the
+set contains \(p\).
+\item At a larger step, in a given residue sum the four counts of
+avoiding intervals containing \(x_i,y_j\), \(1\le i,j\le2\).  In the
+implementation, for each endpoint of \(E\) one sums over the endpoints
+of \(E'\) in the same residue.  Use the smaller of this sum and the
+unrestricted avoiding count there.  Add the through bound in the
+residue of \(c\) only.  Maximize over residues at each step, then sum
+over steps including step one to obtain \(A\).
+\end{enumerate}
+Start with \(u_+=4M_0-4\).  If
+\[
+                   b=A+h+L_0+u_+-B(n)-1
+\]
+is negative, reject the two edges.  Otherwise at most \(b\) of the
+eligible avoiding ordinary intervals counted above can be absent,
+since the family has no pairs and at most \(h\) triples.
+
+For a cross pair \(x<y\) from different edges put
+\(a=\min(x,p)-c,\ t=n-\max(y,p)+1,\ b'=b+\binom h2\).
+Use \(v_{xy}=M_0\) if \(at\le b'\).  Otherwise let
+\[
+ I=\left[c+1+\left\lfloor b'/t\right\rfloor,\
+                        n-\left\lfloor b'/a\right\rfloor\right],
+ \qquad
+ v_{xy}=\min\left(M_0,\sum_{z\notin I}w(x,y,z)-1\right).
+\]
+Indeed every interval in the \(a\)-by-\(t\) rectangle hits both
+edges.  At most \(\binom h2\) cells are too short.  Among the first
+\(1+\lfloor b'/t\rfloor\) starts some cell is present.  The last
+\(1+\lfloor b'/a\rfloor\) ends give the analogous assertion.
+Their union contains \(I\) and both intervals miss \(c\).  This proves
+the price by Lemma~\ref{lem:pairs-width}, omitting \(c\) in its sum.
+Replace \(u_+\) by
+\[
+       \min\left(u_+,\sum_{x,y}v_{xy},\
+                          3M_0-4+\min_{x,y}v_{xy}\right)
+\]
+over the four cross pairs.  The last bound puts the least expensive
+pair first.  Repeat until rejection or until there is no decrease.
+The test succeeds if every choice of \(E,E'\) is rejected.
+
+
+\begin{proposition}\label{prop:pairs-harbour}
+For \(52\le n\le91,\ 4\le h\le20,\ k=3\) one has
+\(\lvert\mathcal F\rvert\le B(n)\).
+\end{proposition}
+\begin{proof}
+We specify the parameter loops so that the calculation can be
+reproduced independently.
+\begin{enumerate}
+\item Loop over the stated \(n,h\), and \(1\le c\le p\le n\).
+For each of the three graph alternatives initialize the range of \(U\)
+to the corresponding integer interval, with endpoints from
+Lemma~\ref{lem:pairs-graph} and Section~\ref{sec:pairs-pivot}.
+\item Use the four choices
+\[
+       (u,z)=(120,100),(118,82),(135,65),(150,50),
+       \qquad \gamma\in\{100-z,u\}.
+\]
+For each choice maximize the modified allocation cost over \(e\)
+and all lists \(M\), including the empty list.  Take at most one
+positive power of each prime, with the power at most
+\(\lfloor N/(h-1)\rfloor\).  Order the list by the underlying
+primes and omit any list blocking \(e>0\).
+Use the sums for \(D,H\) at the given centre.  Equivalently
+\(D=\sum_{b\ {\rm blocked}}P(l,r)\), by grouping offset pairs by
+their exact gcd.  At blocked steps use the largest allowed residue
+count.
+\item At remaining steps use the through count at reach \(g\).
+When aligned avoiders are allowed, also consider the alternative
+that they occur.  In this alternative take the minimum of the
+through estimate plus \(u\) times the eligible aligned count and
+\eqref{eq:pairs-window} modified as in \eqref{eq:pairs-two} and
+\eqref{eq:pairs-graph-charge}.  In the latter calculation use
+\(x+y\le93\) in \(Z_y\) to share the table across board sizes, and
+require \(\beta\le r\).  Require both extreme length conditions
+\(j-\alpha+1\ge h,\ \beta-i+1\ge h\), and apply the short-cell
+deductions of Proposition~\ref{prop:pairs-long}, using the extra
+deduction only for empty \(M\).  Use the larger upper bound of the
+two alternatives, since the absence of aligned avoiders is also
+possible.
+
+For a preliminary bound on the nonempty lists, sum the unblocked
+estimates for all steps using the deductions for nonempty \(M\).
+Add the maximum over nonempty lists of \(z(H-D)\) plus \(u\) times
+the sum of the blocked counts, even allowing lists blocking \(e\).
+This overestimates the cost since each step made blocked would
+also lose its nonnegative unblocked estimate.  If this bound cannot
+raise the running maximum, skip those lists at this \(e\).
+\item Delete the \(U\) for which the strict comparison
+\eqref{eq:pairs-graph-charge} holds for any choice of the parameters.
+If the right side less the computed upper bound is \(a-uU\),
+retain \(U\ge\lceil a/u\rceil\) for this choice.  For the remaining
+range apply \eqref{eq:pairs-goal} with \eqref{eq:pairs-star} and
+then Lemma~\ref{lem:pairs-extent}.  In alternatives \(0,1\) use
+just \(A_*\) in place of the minimum in \eqref{eq:pairs-goal}.
+In \(W(w)\) for alternative \(1\) use
+\(N-h+\binom h2+\lfloor h/2\rfloor\) without taking the minimum
+with \(D_0\).  These relaxations can only decrease \(G\) or
+increase \(W(w)\).
+
+For fixed \(w=x+y\) with \(v\le w\le N\), maximize
+\((x+1)(w-v+1-x)\) by taking \(\lfloor(w-v)/2\rfloor\)
+clipped to the interval
+\([\max(0,w-R),\min(L,w-v)]\).  This follows by symmetry and
+concavity in \(x\).  When \(p>c\) use
+Lemma~\ref{lem:pairs-contact}, starting with the largest \(U\) still
+possible and testing two consecutive integers at a time, truncating
+at the lower endpoint.  Use
+\(j\in\{0,1,2,4,8,12,16,24,32,64\}\).
+Once the length restriction from \(\tau\) is vacuous, a successful
+test covers all smaller \(U\) in that alternative by monotonicity.
+\item If needed in alternative 2, test the two disjoint edges.
+\end{enumerate}
+There are \(1\,807\,780\) quadruples \((n,h,c,p)\) in the loop.
+The last test is used only at \((n,h)=(52,4),(52,5),(53,4),
+(53,5),(54,4),(55,4)\), for \(14,5,13,2,1,3\) choices of
+\((c,p)\), respectively.  No quadruple remains.  The coprimality
+counts, interval counts and comparisons above are integral.  In
+particular \(D_0\) can be computed using an integer square root.
+\end{proof}
+
+
+\subsection{Keeping the two deficits separate}\label{sec:pairs-small}
+
+We finish the range \(22\le n\le51\) with \(k=3<h\).  An interval
+with its two endpoints specified has two uses here.  Its presence
+restricts the crooked rows through every pair of its positions.
+Its absence costs one member.  We will test the first alternative
+on several pairs at once.  Keeping separate counts of absent
+intervals and absent progressions of larger step allows us to use the
+same argument for all the witness sizes in this range.
+
+Throughout this subsection \(c\le p\) by reflection, \(B\) is a
+member of size \(h\) avoiding \(c\), and \(R_0,U,T\) have their
+previous meanings.  Put
+\[
+ M_1=n-h+{\bf1}_{h\le5\ {\rm or}\ (h=6,\ n\ge37)}.
+\]
+This improves \(M_0\) in \eqref{eq:pairs-M} since the exceptional
+configuration for \(h=6\) has diameter at least \(36\).
+By Corollary~\ref{cor:pairs-few} and Lemma~\ref{lem:pairs-graph} we
+need only consider
+\begin{equation}\label{eq:pairs-U}
+            n-\epsilon(n,h)\le U\le 4M_1-4.
+\end{equation}
+In every use of the graph lemma here we may replace \(M_0\) by \(M_1\).
+
+\paragraph{A two-unit charge for a prescribed pair.}
+For two distinct positions \(a,b\) in a row \(X\), say that a point
+\(z\in X\setminus\{a,b\}\) is \emph{spanned} if some progression
+in \(X\) contains \(a,b,z\).  This is equivalent to the containment
+of the progression on their convex hull of step
+\(\gcd(|b-a|,|z-a|)\).  In a class of crooked rows through \(a,b\),
+an unspanned \(z\) belongs to no other row of the class.
+
+We give a bound which uses information about whole rows to decide
+which single positions can occur as unspanned points.  Suppose
+\(a<b\) and \(g=b-a\).  A divisor list \(D'\) is a subset of the
+divisors of \(g\) larger than one, closed under taking divisors larger
+than one.  Let \(j(D')\) count the divisors outside \(D'\) having at
+least two distinct prime factors and having all proper divisors larger
+than one in \(D'\).  Put
+\[
+ r_f=\#\{q\text{ prime}:fq\in D'\},\qquad
+ e_f={\bf1}_{a-1\ge g/f}+{\bf1}_{n-b\ge g/f}.
+\]
+With the empty list permitted, set
+\[
+ \rho(a,b)=\max_{D'}\left\{
+ 2j(D')-\sum_{u\in D'}\varphi(u)+
+ \sum_{\substack{f\in D'\cup\{1\}\\r_f>0}}
+ (2r_f-1)e_f
+ \right\}.
+\]
+Use the same value with the pair reversed.
+
+\begin{lemma}\label{lem:pairs-mark}
+Let \(s\) crooked rows through \(a,b\) have at most \(m\) available
+positions besides \(a,b\).  Form a set \(W\) containing every \(z\)
+for which a row of the class has the form \(P\cup\{z\}\), where \(P\)
+is a progression of at least three terms through \(a,b\), and \(z\)
+is unspanned.  Let \(C\) contain every third position of a triple in
+the class.  Then
+\[
+                         2s\le m+\rho(a,b)+|W\cup C|.
+\]
+One may replace the last term by \(|W|\) plus the actual number
+of triples in the class.
+\end{lemma}
+
+\begin{proof}
+In a row \(X\) let \(A_X\) be the union of all progressions in \(X\)
+through \(a,b\).  Use up to two points of \(X\setminus A_X\) for
+payment, once each.  If \(A_X\) is a progression, at least one point
+is available.  If it is the only one, the missing unit is accounted
+for by \(W\) or \(C\).  Every such point is private to its row.
+
+For rows with \(A_X\) crooked allow two units in full.  Take the
+list \(D'\) of all orders greater than one present on \([a,b]\)
+in these \(A_X\), using the orders of Lemma~\ref{lem:pairs-clipped}.
+The \(\sum_{u\in D'}\varphi(u)\) interior positions on these
+progressions cannot have been used in the private payments.  Indeed,
+a position used privately lies on no progression through the anchors
+in its own row and belongs to no other row.  The minimal absent
+divisor argument of Lemma~\ref{lem:pairs-fixed} bounds the number
+of traces that are not single progressions by \(j(D')\).
+
+For a trace of order \(u\) extend the progression of step \(g/u\)
+as far as possible in \(A_X\).  Choose a point of \(A_X\) outside
+the extension and a progression reaching it with order \(f\)
+maximal under divisibility.  We have \(f\mid u,\ f<u\).
+For fixed \(f\) and side the ratios \(u/f\) are pairwise coprime,
+by intersecting at the nearer selected point as in
+Lemma~\ref{lem:pairs-fixed}.  Thus at most \(r_f\) rows use that
+choice.  A nonempty group occupies the first exterior point at
+distance \(g/f\) from its endpoint, unavailable for private payment.
+These first points are distinct across the groups.  Their deductions,
+together with the interior deduction, give the asserted maximum.
+\end{proof}
+
+\paragraph{Two counts of the deficit.}
+The possible ordinary members are represented by endpoint cells
+\([a,b]\) with \(a\le p\le b\).  Require \(b-a+1\ge3\), and require
+\(b-a+1\ge h\) if \(a>c\).  Use the following choices of extents.
+Write \(J\) for the union of the ordinary members and \(I\) for the
+union of those containing \(c\).
+\begin{enumerate}
+\item If \(I\ne\varnothing\), then \(J=[l,r]\) and \(I=[l,t]\) with
+\[
+         1\le l\le c\le p\le t\le r\le n,\qquad t-l\ge2 .
+\]
+When \(r>t\) we must have \(p>c\) and \(r-c\ge h\).
+\item If \(I=\varnothing\), either \(J=\varnothing\) or \(J=[l,r]\)
+with \(c<l\le p\le r\le n,\ r-l+1\ge h\).
+\end{enumerate}
+Take only cells contained in \(J\) and, if they contain \(c\), also
+contained in \(I\).  Write \(\mathcal A\) for this list, \(A\) for
+its cardinality, and \(\Delta\) for the number of its absent cells.
+In particular the convention for \(\Delta\) has changed from
+\eqref{eq:pairs-goal}.
+
+For each step \(b\ge2\) with \(2b<n\), list the progressions on
+\([n]\) with this step and convex hull containing \(p\).  Impose the
+minimum sizes three through \(c\) and \(h\) off \(c\).  Separate the
+list by residue modulo \(b\), denoting the residue of \(c\) by zero.
+Let \(\Gamma_b\) be the largest list size for one residue.  Put
+\[
+          \Gamma=\sum_b\Gamma_b,\qquad
+          D=\Gamma-\#\{\text{nonordinary regular members}\}.
+\]
+Here \(D\ge0\), since two members of the same step have the same
+residue.  We also use a lower bound \(\Phi\) on \(D\), as follows.
+Use the choices of \(e\) and the unions of blocked steps from
+Section~\ref{sec:pairs-pivot}.  A blocking prime power is at most
+\(\lfloor N/(h-1)\rfloor\), and \(e\) is unblocked if \(e\ne0\).
+At a blocked step use the largest list size in a nonzero residue,
+or zero if there is none.  At any other step use the zero residue,
+counting through members only when they reach offset
+\(b e/\gcd(b,e)\) on the right of \(c\), and counting avoiding
+members only for \(b\le e\).  Subtract the maximum sum from
+\(\Gamma\) to obtain \(\Phi\).  The common multiple condition on a
+through member follows by meeting the aligned avoider of step \(e\)
+when \(e>0\).
+
+If \(q\) is an upper bound on the number of pairs, a violation
+requires
+\begin{equation}\label{eq:pairs-need}
+ R_0\ge a+\Delta+D,\qquad
+       a=B(n)+1-A-\Gamma-q-U,\qquad D\ge\Phi.
+\end{equation}
+Initially \(q={\bf1}_{U\le2M_1-1}\).
+
+\paragraph{Testing a proposed row.}
+Test a nonempty set \(X\) only if its convex hull contains \(p\).
+If \(J\ne\varnothing\), require \(X\cap J\ne\varnothing\) and
+progression traces, possibly empty, on \([l,p]\) and \([p,r]\).
+These intervals are contained in actual ordinary members attaining
+the two endpoints of \(J\).  If \(I\ne\varnothing\) require a hit
+on \(I\) and a progression trace on \([c,t]\).  If a member attaining
+\(r\) has to avoid \(c\), require a hit on \([c+1,r]\).
+
+For a list \(\mathcal X\) of proposed rows, count the cells of
+\(\mathcal A\) whose intersection with some row in \(\mathcal X\)
+is empty or is not a progression.  Denote the count by
+\(\delta_1(\mathcal X)\).  For the other steps delete such conflicting
+progressions from every list of residues and subtract the sum of
+the new maxima from \(\Gamma\), obtaining \(\delta_2(\mathcal X)\).
+Necessarily
+\[
+          \delta_1(\mathcal X)\le\Delta,\qquad
+          \delta_2(\mathcal X)\le D .
+\]
+In particular one can screen a single row given upper bounds on
+\(\Delta,D,\Delta+D\).  The first deletion has a short implementation.
+The missed cells are those lying in the open gap about \(p\), if
+\(p\notin X\).  The other deletions are the cells containing three
+consecutive terms of \(X\) with unequal gaps.  Both descriptions
+follow by restricting the ordered list of \(X\) to an interval.
+
+For the last refinement, specify \(B\) itself.  With this choice
+test \(X\) for a nonempty progression intersection with \(B\) unless
+\(X=B\), and use the deletion tests with \(\mathcal X=\{X,B\}\).
+The possible \(B\)'s can be listed by taking a progression or the
+empty set on each of \([l,p]\), \([p+1,r]\), adjoining enough points
+outside \(J\) to reach size \(h\), and applying the tests above.
+Exclude \(c\) throughout.  These lists are exhaustive because of
+the two intervals attained at the ends of \(J\).
+
+
+\paragraph{Upper bounds on pair classes.}
+Retain the pairs and triples through \(c\) passing the row tests.
+Use \(G\) for the graph of retained triples on the \(N\) positions
+off \(c\), and \(G'\) for its subgraph of crooked triples.  The
+actual triples are among the retained ones.  In particular we
+may put \(q=0\) if no pair is retained.
+
+For any two specified positions \(x,y\), list the rows
+\(X=P\cup\{z\}\) where \(P\) is a progression through \(x,y\) of at
+least three terms, \(z\notin P\), and \(X\) is crooked.  Keep only
+rows passing the tests.  For the class through \(c,x\), let \(W_x\)
+be the set of possible such \(z\) unspanned with these two anchors.
+For the class of crooked avoiders through \(x,y\), exclude \(c\)
+from \(X\) and require \(|P|\ge h-1\).  Write \(W_{xy}\) for the
+set of unspanned \(z\) and \(J_{xy}\) for the number of retained
+records \((P,z)\) with \(z\) spanned.
+
+Let \(V_Z(x,y)\) bound the number of crooked avoiders through
+\(x,y\) avoiding the additional positions in \(Z\), where \(Z\)
+is disjoint from \(\{c,x,y\}\) and \(j=|Z|\le2\).  Put
+\(w'=|W_{xy}\setminus Z|\).  We may take the minimum of the
+following three bounds, rounded down.
+\begin{equation}\label{eq:pairs-prices}
+\begin{split}
+ &n-h-j+\iota(x,y,Z),\\
+ &\tfrac12\bigl(n-3-j+\rho(x,y)+w'\bigr),\\
+ &\tfrac12\bigl(n-h+1-j+\eta_2(n,|x-y|,h)+w'+J_{xy}\bigr).
+\end{split}
+\end{equation}
+Here \(\iota\) is the possible extra unit in
+Lemma~\ref{lem:pairs-size}, using all positions outside
+\(Z\cup\{c\}\) to test the required support.  The second line is
+Lemma~\ref{lem:pairs-mark}.  For the third, apply
+Lemma~\ref{lem:pairs-clipped} with \(t=2\).  A row charged only once
+has one of the listed representations.  If the extra position
+is unspanned, it is private within this pair class.  Otherwise its
+record is counted in \(J_{xy}\).
+
+Whenever an ordinary cell containing \(x,y\) is known to be covered
+by an actual ordinary member, apply Lemma~\ref{lem:pairs-width} to
+decrease \(V_Z(x,y)\).  More explicitly, for any interval \(K\)
+known to lie in the union of the ordinary members containing
+\(x,y\), take also the bound
+\begin{equation}\label{eq:pairs-width-prices}
+                    \sum_{z\notin K\cup Z\cup\{c\}}w(x,y,z).
+\end{equation}
+We take \(K\) to include every one of
+\([l,p],[p,r],[c,t]\) containing both \(x,y\), whenever the
+corresponding extent is nonempty.  Adjoin every position \(z\)
+for which more than the budget for \(\Delta\) cells in
+\(\mathcal A\) contain \(x,y,z\).  All those positions belong
+to the union used in the lemma.  We use only nonempty \(K\)
+containing both anchors.  Write \(V_{xy}=V_{\varnothing}(x,y)\),
+and impose \(V_Z(x,y)\le V_{xy}\) as well.
+
+\begin{lemma}\label{lem:pairs-support}
+At least one of the following lists of retained rows occurs.
+\begin{enumerate}
+\item A pair \(cx\) and a triple \(cyz\) with \(x\notin\{y,z\}\).
+\item The three triples of a triangle in \(G\).
+\item The two triples of two disjoint edges in \(G\).
+\end{enumerate}
+For a specified list \(\mathcal X\), define \(b(\mathcal X)\)
+as follows.  In the first case take the lesser of
+\(V_{xy}+V_{\{y\}}(x,z)\) and its counterpart with \(y,z\)
+exchanged.  In the second, assign the three-hit rows to one of the
+three pairs and exclude the third position from the classes on the
+other two pairs.  Take the least sum over the three choices.
+In the third case take the least sum over the four orderings of
+the two edges, using the four first-hit classes, with \(Z\) given by
+the earlier positions on the two edges.  In each case the actual
+list satisfies \(U\le b(\mathcal X)\).
+\end{lemma}
+\begin{proof}
+This is the partition in Lemma~\ref{lem:pairs-graph} with the
+individual bounds in \eqref{eq:pairs-prices}.  Every partition
+works separately, so we may take the least upper bound.
+\end{proof}
+
+Here is a further application of the same lemma.  For every
+\(\mathcal X\) test its two deficits.  For each cell \(Q\in\mathcal A\)
+give it value zero if it conflicts with \(\mathcal X\).  Otherwise
+recompute \(b(\mathcal X)\) on the supposition \(Q\) occurs,
+adjoining \(Q\) to \(K\) in \eqref{eq:pairs-width-prices} for
+each pair in \(Q\).  Give \(Q\) this new upper bound.
+\emph{Every cell of value less than \(U\) must be absent.}
+Their number cannot exceed \(\Delta\).  Cells of value at least
+\(U\) must still realize the endpoints \(l,r\) and, among the cells
+through \(c\), the endpoint \(t\) whenever applicable.  This test
+does not require a choice of all the ordinary members.
+
+\paragraph{Bounding the number of triples.}
+We detail the graph calculation since it avoids enumeration of the
+possible triple systems.  All estimates can be applied to a subgraph
+of the actual triple graph while the covering condition and the
+absence of a common vertex are used in the full graph, including
+the star contributed by a pair.  Write
+\[
+ f_4(i)=\left\lfloor\frac{i+i\sqrt{\max(0,4i-3)}}4\right\rfloor .
+\]
+By Lemma~\ref{lem:pairs-graph} this bounds the edges on \(i\)
+vertices in the absence of four-cycles.
+
+For a vertex subset \(F\) of size \(f\) meeting every edge under
+consideration let \(b_x\) count the neighbours of \(x\) in \(F\).
+If \(C_F\) bounds the sum of codegrees of pairs in \(F\), then
+\(\sum_x b_x(b_x-1)\le2C_F\).  Consequently the edge count is at
+most \(L(n,f)\) and at most
+\begin{equation}\label{eq:pairs-code}
+ \left\lfloor
+ \frac{2C_F+(N-f)j(j+1)+f\lfloor(j+1)^2/4\rfloor}{2j}
+ \right\rfloor
+ \qquad (1\le j\le f).
+\end{equation}
+Indeed, count an edge internal to \(F\) with weight \(1/2\) at
+each end and any other edge at its end outside \(F\).
+Use \(2jb_x-b_x(b_x-1)\le j(j+1)\) outside \(F\), and
+\(jb_x-b_x(b_x-1)\le\lfloor(j+1)^2/4\rfloor\) inside it.
+For the whole vertex set the ordinary degree sum also gives
+\[
+             \left\lfloor\frac{2C_F+Nj(j+1)}{4j}\right\rfloor
+                    \qquad (1\le j\le N).
+\]
+
+Of the crooked avoiders at least \(v=U-V_{xy}\) omit \(x\) or
+\(y\).  These contain every common neighbour of \(x,y\).  If
+\(v\ge2\) and there are at least two common neighbours, their
+progression hull is contained in all these rows by the intersection
+condition.  Lemma~\ref{lem:pairs-fixed} therefore bounds the
+codegree by \(\max(1,N-v)\).  For the crooked triple graph take
+also the common-neighbour count in \(G'\).  Use
+\eqref{eq:pairs-code} with \(F=B\) and the uniform codegree bound
+\(\max(1,N+M_1-U)\), trivial when \(U-M_1<2\).
+With the individual bounds we take \(F\) to be the whole vertex set
+and also, if \(c<p\), the positions from \(p\) to \(n\), which meet
+every edge of \(G'\).  For \(U>2M_1\) all codegrees are at most
+one.
+
+We record the following additional inequalities for this calculation.
+In each case take the smaller of the bounds available.
+\begin{enumerate}
+\item Suppose \(U\ge3+\max_{x,y}V_{xy}\).  All but at most one vertex
+are missed by two or more crooked avoiders, for otherwise two
+vertices would occur together at least \(U-2\) times.  For every
+such vertex \(x\) its neighbourhood lies in a progression missing
+\(c,x\), by intersection.  For any list of potential neighbours,
+bound the degree by the largest intersection of that list with a
+progression missing \(c,x\).  It suffices to use the maximal runs
+at each step on the board with \(c,x\) removed.  In a sum of degrees
+allow the largest single increase to the full list size, and
+divide by two.  Call this the neighbourhood bound.  A uniform
+version uses
+\(d_*=\max(c-1,n-c,\lceil n/2\rceil)\) for each restricted
+degree.  Summing over the \(h\) cover vertices or over all vertices
+gives respectively \(n-2+(h-1)d_*\) and
+\(\lfloor(n-2)(d_*+1)/2\rfloor\).
+\item Suppose \(U\ge M_1+3\), and put
+\(v_*=\max(5,N+M_1-U)\).  Two vertices of degree greater than
+\(v_*\) have at most one common neighbour.  Indeed, a vertex of
+degree \(b\ge2\) missed by at least two crooked avoiders is missed
+by at most \(N-1-b\), by Lemma~\ref{lem:pairs-fixed} on the board
+without this vertex or \(c\).  For two vertices of degree at least
+\(b>v_*\), at least \(U-M_1\) avoiders miss one or the other.
+If at most one misses the first, at least \(U-M_1-1\ge2\) miss
+the second, contradicting the preceding bound.  Thus each is missed
+at least twice and every missing row has size at least \(b+1\),
+as it contains the progression hull of the neighbourhood and is
+crooked.  If two common neighbours exist, all these rows contain
+that pair.  Since \(b+1\ge7\), Lemma~\ref{lem:pairs-size} gives
+at most \(N-b<U-M_1\) rows.
+
+Let \(i\) positions of \(B\) have degree greater than \(v_*\).
+Edges at the other \(h-i\) positions of \(B\) number at most
+\(\min((h-i)v_*,L(n,h-i))\).  For the remaining edges use
+\(i(N-h)+f_4(i)\) and \eqref{eq:pairs-code} with \(f=i\),
+\(C_F=\binom i2\) and \(N-f\) replaced by \(N-h\), since the
+other \(h-i\) positions contribute nothing.  Test \(1\le j\le i+1\),
+add the bounds for the two parts and maximize over \(0\le i\le h\).
+\item Suppose \(U>2M_1\).  For any \(i\) vertices of degree at least
+two, each lies in at least \(U-M_1\) crooked avoiders.  Counting
+individual and paired occurrences gives
+\[
+  2ji(U-M_1)\le M_1i(i-1)+Uj(j+1),
+  \qquad j=\lfloor i(U-M_1)/U\rfloor .
+\]
+Indeed a row containing \(z\) of the vertices satisfies
+\(2jz\le z(z-1)+j(j+1)\).  Stop at the first failure for
+\(1\le i\le N\) and let \(i_*\) be the last successful index,
+using zero if none succeeds.  Take the maximum of
+\(\lfloor N/2\rfloor\) and \(N-i+f_4(i)\) for
+\(1\le i\le i_*\).  This counts the edges on vertices of degree
+at least two and allows at most one other edge per remaining vertex.
+
+If \(U\ge2M_1+2\), every vertex is missed by at least \(U-2M_1\)
+crooked avoiders by considering an edge omitting it.  Thus the bound
+on the number of missing rows at a vertex of degree at least two
+gives the further edge bound
+\[
+               h+\min(i_*,h)\max(0,N-2-U+2M_1).
+\]
+Finally \(U>3M_1-2\) forces a matching, giving at most \(h\) edges
+as in Section~\ref{sec:pairs-pivot}.
+\end{enumerate}
+
+
+\paragraph{Using the same missing cell only once.}
+For each step \(b\ge2\) match distinct pairs \(\{x,y\}\) off \(c\)
+with \(\gcd(|x-c|,|y-c|)=b\) to distinct progressions on its list
+through \(c\) containing both positions.  Use at most
+\[
+               \Gamma_b-\max_{r\ne0}|\text{list of residue }r|
+\]
+matches, with an empty maximum equal to zero.  Call the matched
+pairs registered.  For definiteness, process pairs \(x<y\) in
+decreasing order of \(\max(c-x,y-c)\), breaking ties by increasing
+\(x\), then \(y\).  Add a pair if the previously accepted pairs
+and this one admit a matching, stopping at the cap.  The existence
+test is the usual alternating path search starting at the new pair.
+Pairs at different steps are distinct.
+
+At most \(D\) registered pairs fail to have their assigned member
+in \(\mathcal F\).  Indeed, at a step using the zero residue, any
+missing assigned member is charged to a distinct omission.  At a
+step using another residue, the entire registration is paid by the
+difference of the two list sizes.  If an assigned member occurs,
+its pair cannot be unspanned in any rooted row.
+
+Call a pair interior if both points belong to \(I\), and exterior
+otherwise.  An unspanned interior pair \(x<y\) has \(x<c\) and
+\(y>p\), since \([l,p]\) and \([c,t]\) are covered.  Consequently
+\([x,y]\in\mathcal A\) and is absent.  Distinct such pairs require
+distinct omissions.  In particular, deleting all rooted rows with
+an unspanned interior pair deletes at most \(\Delta\) crooked rows.
+
+Set \(w_0=N-|I\setminus\{c\}|\), \(X_0=L(n,w_0)\), and let \(K_0\)
+count the registered exterior pairs.  Let \(T_o,T_e\) count the
+crooked triples with exterior pairs and with unregistered exterior
+pairs, respectively.  Bound these by restricting \(G'\) accordingly
+in the neighbourhood bound.  Use the unrestricted degrees when its
+hypothesis fails.  Of course both counts are at most \(T\).  Let
+\(E\) count the possible exceptional rows of
+Lemma~\ref{lem:pairs-one} whose convex hulls contain \(p\).  Use
+\(E_o\) for the same calculation requiring the unspanned pair to be
+exterior and the row to meet the extent and trace conditions on
+\(I,J\).  In each calculation, for any one signed dilation the last
+two forms count at most once since their intersection is crooked.
+
+\begin{lemma}\label{lem:pairs-debt}
+Put \(D'=\max(D,K_0)\).  Every counterexample satisfies
+\begin{align}
+ a+D&\le L(n,\min(h,w_0)),\label{eq:pairs-delete}\\
+ 2a+\Delta+D&\le X_0+E+T-D',\label{eq:pairs-total}\\
+ 2a+D&\le X_0+E_o+T_o-D',\label{eq:pairs-exterior}\\
+ 2a&\le X_0+E_o+T_e-K_0.\label{eq:pairs-erasure}
+\end{align}
+\end{lemma}
+\begin{proof}
+The surviving rows after the deletion meet both \(B\) and the
+\(w_0\) exterior positions, so Corollary~\ref{cor:pairs-first} and
+\eqref{eq:pairs-need} give \eqref{eq:pairs-delete}.
+All rooted crooked rows together have at most
+\(\Delta+X_0-\max(0,K_0-D)\) unspanned pairs, by privacy.  Each
+contributes at least two, except possibly the \(T+E\) rows already
+specified.  Applying \eqref{eq:pairs-need} gives
+\eqref{eq:pairs-total}.  For survivors omit the term \(\Delta\)
+in counting pairs and use \(T_o+E_o\) for the exceptions.  There
+are at least \(a+D\) survivors, giving
+\eqref{eq:pairs-exterior}.  Finally \(T_o\le T_e+D\), since a
+registered pair of a crooked triple forces the absence of its
+assigned progression.  This gives \eqref{eq:pairs-erasure}.
+\end{proof}
+
+A second use of registration is available for the first-hit
+partition on \(B\).  At index \(i=0,\ldots,h-1\) put \(m_i=n-2-i\).
+For a nonnegative array \(\lambda\) on the positions off \(c\)
+let \(\lambda_i^*\) be its \(h\) largest values in increasing
+order, or simply its values on \(B\) in increasing order if \(B\)
+has been specified.  Put
+\[
+       J(\lambda)=\sum_{i=0}^{h-1}
+             \bigl(m_i+\min(m_i,\lambda_i^*)\bigr).
+\]
+Write \(J_2\) for this sum with each summand rounded down to an even
+integer.  We use the two arrays
+\[
+ \lambda_x=\rho(c,x)+|W_x|,\qquad
+ \mu_x=\lambda_x+b_x,
+\]
+where \(b_x\) bounds the number of actual crooked triple neighbours
+of \(x\) outside \(W_x\).  Use the list from \(G'\), applying the
+neighbourhood bound when available.  Try each possible exceptional
+vertex, maximizing the expression containing \(\mu\).
+For \(\bar\lambda,\bar\mu\) repeat with all interior and registered
+pairs deleted from both the marks \(W_x\) and the lists of neighbours.
+Then
+\begin{align}
+ 2R_0&\le\min\{J(\lambda)+T,J_2(\mu)\},\label{eq:pairs-order}\\
+ 2R_0&\le\min\{J(\bar\lambda)+T,J(\bar\mu)\}+\Delta+D .
+                  \label{eq:pairs-order2}
+\end{align}
+To see the first inequality, order \(B\) by increasing score and
+apply Lemma~\ref{lem:pairs-mark} to each first-hit class, also
+using its individual bound \(m_i\).  Each order statistic can only
+increase on replacing \(B\) by the \(h\) largest scores.  With
+\(\lambda\) leave the actual triples to the end.  With \(\mu\)
+the bound for each class may be rounded before summation.  For the
+second inequality, every actual lost charge uses an unspanned
+pair and these pairs are distinct across the first-hit classes.
+At most \(\Delta+D\) such charges are lost.  Rounding before
+restoring those charges would be unjustified, so \(J\) is used
+in both terms.
+
+
+\paragraph{The gap test on the specified extent.}
+When \(c<p\) we use a refinement of Lemma~\ref{lem:pairs-contact}.
+Here are full details to specify the weights in the calculation.
+Fix upper bounds \(\Delta\le d_1\) and lower bounds \(D\ge d_2\).
+Take all cells of the panel
+\(\mathcal P=\{[i,j]:i\le p\le j\}\), including short cells.
+For a collection of cells write \(\nu\) for the number in
+\(\mathcal A\).  Let \(\mathcal O\) be the upward closed set of
+uncovered cells, as before.  We have \(\nu(\mathcal O)\le d_1\).
+Force a cell \(Q\) out of \(\mathcal O\) if
+\(\nu(\uparrow Q)>d_1\) or if \(Q\) is contained in one of the
+guaranteed covered intervals \([l,p],[p,r],[c,t]\).
+
+Run the following count twice, first retaining registered pairs and
+then discarding them.  We estimate twice the number of rooted
+crooked rows.  In the second count, discarding a registered unspanned
+pair may cost two units.  Each discarded pair is private to one row,
+and the total loss in this count will be at most \(2D\).
+
+\begin{enumerate}
+\item For rows containing \(p\), initialize a constant \(b_0\) at
+\[
+              \min\{2(n-2),n-2+\rho(c,p)+|Z_p|\},
+\]
+where \(Z_p\) is \(W_p\) together with the neighbours of \(p\)
+in \(G'\), excluding \(I\).  In the second count discard registered
+pairs from this list.  When \(I\ne\varnothing\) take also the bound
+\(2\sum_{z\notin I} w(c,p,z)\).  These are
+Lemmas~\ref{lem:pairs-mark} and~\ref{lem:pairs-width}, since every
+ordinary member through \(c\) contains \(p\).  In particular no
+unspanned position relative to \(c,p\) can be inside \(I\).
+Initialize cell weights \(\omega(Q)\) at zero.
+\item For a row missing \(p\) let \(x<p<y\) be its consecutive
+terms around \(p\).  Then \(x\ge c\).  In both of the remaining
+rules require
+\[
+   F=[x+1,y-1],\qquad
+   b_F=\nu(\downarrow F)\le d_1,
+\]
+and forbid \(J\ne\varnothing\) contained in \(F\).  Indeed the
+row misses all the subcells of \(F\).
+If \(x>c\) and \(x,y\) are unspanned with \(c\), require
+\[
+  2x\ne c+y,\qquad y\notin I,\qquad
+  b_F+\nu(\uparrow[c,y])\le d_1.
+\]
+The two counted sets are disjoint and absent.  In the second count
+discard a registered \(x,y\).  For every remaining possibility, if
+\(F\in\mathcal A\) put it in a list \(\mathcal D\).  Otherwise
+add two to \(b_0\).  As in the contact lemma, these labels are
+injective.
+\item In the other case the row has a run of step \(b=y-x\) through
+\(c,x,y\), allowing \(x=c\).  Generate \(x,y\) from
+\(x=c+b\lfloor(p-c)/b\rfloor,\ y=x+b\) for \(b\ge2\), keeping
+only \(x<p<y\le n\).  Every extra position \(z\) outside the maximal
+such run is of one of the following forms.
+\[
+\begin{array}{c|c|c}
+ \text{condition on }z&Q&v\\\hline
+ z<x,\ z\notin\{c-b,c,c+b,\ldots,x\}&[z,y]&y\\
+ z>y,\ z\ne y+b&[x,z]&x\text{ if }x>c,\ \ y\text{ if }x=c
+\end{array}
+\]
+Here \(Q\in\mathcal O\) by Lemma~\ref{lem:pairs-contact}.
+Require that \(Q\) is not forced out of \(\mathcal O\) and that
+\(b_F+\nu(\uparrow Q)\le d_1\).
+
+Give this extra position weight two, subject to the following
+adjustment.  If
+\[
+             x=c\quad\text{or}\quad \gcd(v-c,|z-c|)\le b,
+\]
+then \(v,z\) are unspanned with \(c\).  Indeed a progression through
+the three positions would have step at most \(b\), either by the
+gcd condition or by consecutiveness of \(c,y\).  A smaller step
+puts a term strictly between \(x,y\), and step \(b\) extends the
+run to \(z\).  In this case discard registered \(v,z\) in the
+second count.  Otherwise, still under the displayed condition, use
+weight one if \(z\notin W_v\) and either \(x>c\) or \(z\) is not a
+neighbour of \(v\) in \(G'\).  In fact a row with just one extra
+position would give a mark, or a triple when the run has length
+two.  Add the resulting weight to \(\omega(Q)\).
+\end{enumerate}
+
+For fixed \(b\), no extra position can be used by two rows, by the
+intersection argument of Lemma~\ref{lem:pairs-contact}.  Thus a
+row with two or more extra positions can be charged one unit at
+each of two of them, and a row with one extra position receives
+two units.  The registered pairs discarded in the three rules
+are distinct whenever used, by privacy in different rows and by
+the distinct extra positions in the third rule.  Each cell of
+\(\mathcal D\) actually used consumes one unit of \(\Delta\).
+Consequently, with \(\sigma=d_2\) in the first count and
+\(\sigma=0\) in the second, we have
+\begin{equation}\label{eq:pairs-gap2}
+ 2(R_0-\Delta-D)\le b_0-2\sigma+
+ \sum_{Q\in\mathcal O}
+ \left(\omega(Q)-2{\bf1}_{Q\in\mathcal A\setminus\mathcal D}\right).
+\end{equation}
+Multiply the inequality by four.  For each
+\(j\in\{0,1,2,4,6,8,12,16,24,32,64\}\), add
+\(j(d_1-\nu(\mathcal O))\) to the right side before maximizing.
+Use the nondecreasing suffix
+cutoffs of Lemma~\ref{lem:pairs-contact}, with an infeasible score
+for any suffix containing a cell forced out of \(\mathcal O\).
+Take the smallest resulting upper bound and compare with \(8a\).
+
+\begin{proposition}\label{prop:pairs-small}
+For \(22\le n\le51\), the case \(k=3<h\) gives
+\(|\mathcal F|\le B(n)\).
+\end{proposition}
+\begin{proof}
+We give the integer calculation explicitly.  The outer loops are
+\[
+ \begin{array}{ll}
+ 22\le n\le51,&4\le h\le1+\lfloor n/2\rfloor,\\
+ 1\le c\le p\le n,&(I,J)\ \text{as listed above}.
+ \end{array}
+\]
+The \(480\) pairs \((n,h)\) use the same calculation.  Within a
+choice of extents, the following procedure excludes a range of
+possible values of \(D\).  Start with \(\Phi\le D\le\Gamma\),
+with all the \(U\)'s in \eqref{eq:pairs-U}, and with a common
+upper bound \(d\) for \(\Delta+D\), initially \(A+\Gamma\).
+Use \(d_2\) for the current lower bound on \(D\).
+\begin{enumerate}
+\item Test pairs, triples and progression-plus-one-point rows using
+\(\Delta\le d-d_2\), the upper bound on \(D\), and \(\Delta+D\le d\).
+Recompute the marks, the prices \eqref{eq:pairs-prices}, and the
+bounds on \(T,T_o,T_e\) and the two first-hit sums.  Use \(q=0\)
+if the list of pairs is empty or \(U>2M_1-1\).
+\item For each \(U\), discard it on failure of
+\eqref{eq:pairs-delete}, \eqref{eq:pairs-exterior} or
+\eqref{eq:pairs-erasure}, substituting \(d_2\) for \(D\) in
+necessary conditions.  For survivors take \(d(U)\) to be the
+minimum of \(d\) and the following four integers.
+\[
+ \begin{split}
+ & L(n,h)-a,\qquad X_0+E+T-\max(d_2,K_0)-2a,\\
+ & \left\lfloor\tfrac12\min(J(\lambda)+T,J_2(\mu))\right\rfloor-a,
+       \qquad \min(J(\bar\lambda)+T,J(\bar\mu))-2a .
+ \end{split}
+\]
+These bounds for \(\Delta+D\) follow respectively from
+Corollary~\ref{cor:pairs-first}, \eqref{eq:pairs-total},
+\eqref{eq:pairs-order} and \eqref{eq:pairs-order2}.  Discard \(U\)
+if \(d(U)<d_2\).
+\item Require a list in Lemma~\ref{lem:pairs-support} with
+\(b(\mathcal X)\ge U\) and
+\[
+           \delta_1(\mathcal X)+\max(d_2,\delta_2(\mathcal X))
+                             \le d(U).
+\]
+For \(c<p\) use \eqref{eq:pairs-gap2} with \(d_1=d(U)-d_2\).
+When \(D\) is fixed use also the cell values following
+Lemma~\ref{lem:pairs-support}, requiring at most \(d(U)-D\)
+absent cells in that test.
+\item If the list of \(U\)'s is empty the case is complete.
+Otherwise replace its range by the interval between its smallest
+and largest remaining values and set \(d=\max_U d(U)\).
+Repeat from the first step whenever either bound improves.
+\item For remaining cases fix \(D\) successively at the integers
+from \(d_2\) to \(\min(d,\Gamma)\) and repeat.  If necessary,
+specify \(B\) by the two progression traces and the exterior
+positions described above and repeat for each possible \(B\).
+When \(J\) is empty one may simply list the \(h\)-subsets off
+\(c\).  With \(B\) specified, all actual edges meet \(B\) and
+the first-hit scores are taken on \(B\) itself.
+\end{enumerate}
+One may first apply any subset of the necessary conditions.
+In particular, keep \(I\) fixed and use all eligible ordinary cells
+through \(c\) in \(I\), together with every interval
+strictly to the right of \(c\) of length at least \(h\) containing
+\(p\).  This list contains all actual ordinary members for every
+possible \(J\).  Each additional cell increases both \(A\) and
+\(\Delta\) by one, leaving \(a+\Delta\) unchanged in
+\eqref{eq:pairs-need}.  If more than \(\Delta\) cells of the enlarged
+list contain given positions, some actual ordinary member contains
+those positions.
+
+Use only the extent conditions forced by \(I\) in this test,
+including in the calculation of \(E_o\).  If \(I=[l,t]\), require
+a hit on \(I\) and progression traces, possibly empty, on \([l,p]\)
+and \([c,t]\).  These two intervals lie in ordinary members through
+\(c\) attaining the endpoints of \(I\).  The trace on \([p,t]\)
+is then also a progression or empty.  If \(I=\varnothing\) impose
+no hit or trace condition from the ordinary extents.  In particular
+we do not require an ordinary member to reach \(n\) merely because
+the list extends that far.
+
+If necessary return to the separate choices of \(J\), imposing
+the full extent conditions and recomputing \(E_o\) for each choice.
+For \(I\ne\varnothing\) and \(p=c\) one may use \(J=I\) directly,
+since every ordinary member contains \(p\).  Similarly, before
+specifying \(B\), one can maximize the individual bounds on
+\(d(U)\) over the proposed covers.
+
+In using \eqref{eq:pairs-width-prices} one may retain a smaller
+known interval containing the anchors, and deduct only one unit
+per excluded position outside it, since every weight is at least
+one.  For nonempty \(Z\) one may also use the width estimate just
+through \(V_Z(x,y)\le V_{xy}\).  Beginning with \(d=4n^2\) and
+trying values of \(D\) up to \(d\) can add redundant tests.  Indeed,
+for step \(b\ge1\) the number of progressions of at least three
+terms in any one residue is at most
+\(\binom{\lfloor N/b\rfloor}{2}\), by the choice of endpoints.
+Thus \(A+\Gamma\le (N^2/2)\sum_{b\ge1}b^{-2}<N^2\), using
+\(b^{-2}<1/(b(b-1))\) for \(b>1\).
+
+The outer loops give
+\[
+       \sum_{n=22}^{51}\bigl(\lfloor n/2\rfloor-2\bigr)
+                           \binom{n+1}2=387920
+\]
+choices of \((n,h,c,p)\).  As checks on the implementation using
+the preliminary enlargement of the ordinary list, there are
+\(5318\) occasions with a nonempty through extent on which the
+test returns to the separate right endpoints of \(J\).  The
+calculation fixes \(B\) in \(6206\) calls.  No choice of
+\((n,h,c,p)\) is left over.
+\end{proof}
+
+
+\begin{corollary}\label{cor:pairs-finished}
+A family with no common position on \(22\le n\le299\) and
+\(|\mathcal F|>B(n)\) has \(4\le k\le h\le1+\lfloor n/2\rfloor\).
+\end{corollary}
+\begin{proof}
+Proposition~\ref{prop:pairs-pre} gives \(k\ge3\) and the upper
+bound on \(h\).  Proposition~\ref{prop:pairs-equal} excludes
+\(k=h=3\).  For \(k=3<h\), use Proposition~\ref{prop:pairs-small}
+up to \(n=51\), then Propositions~\ref{prop:pairs-harbour}
+and~\ref{prop:pairs-long}.
+\end{proof}

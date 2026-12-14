@@ -1,0 +1,23 @@
+running 58 250 Geo(D=1276, lo=3, hi=4, lz=205, hz=232, le=0, he=27, la=0, ha=10) 289.4
+running 58 500 Geo(D=1080, lo=0, hi=0, lz=172, hz=181, le=58, he=76, la=8, ha=11) 453.63
+running 58 750 Geo(D=1116, lo=0, hi=0, lz=58, hz=76, le=163, he=180, la=12, ha=15) 619.56
+running 58 1000 Geo(D=1212, lo=4, hi=4, lz=111, hz=128, le=61, he=78, la=0, ha=8) 642.74
+running 58 1250 Geo(D=1044, lo=4, hi=4, lz=22, hz=42, le=103, he=122, la=0, ha=9) 767.83
+running 58 1500 Geo(D=1040, lo=4, hi=4, lz=43, hz=53, le=62, he=81, la=9, ha=12) 927.2
+running 58 1750 Geo(D=1020, lo=5, hi=5, lz=0, hz=21, le=62, he=81, la=9, ha=12) 971.4
+running 58 2000 Geo(D=1056, lo=2, hi=2, lz=108, hz=113, le=93, he=98, la=0, ha=4) 1091.15
+running 58 2250 Geo(D=1128, lo=0, hi=0, lz=129, hz=139, le=103, he=112, la=12, ha=14) 2456.61
+running 58 2500 Geo(D=1060, lo=1, hi=1, lz=129, hz=133, le=82, he=90, la=8, ha=9) 3795.4
+running 58 2750 Geo(D=1188, lo=1, hi=1, lz=108, hz=118, le=82, he=102, la=12, ha=16) 4569.77
+running 58 3000 Geo(D=1032, lo=1, hi=1, lz=92, hz=96, le=113, he=120, la=8, ha=9) 5357.77
+running 58 3250 Geo(D=1068, lo=1, hi=1, lz=86, hz=94, le=62, he=70, la=18, ha=18) 5391.39
+running 58 3500 Geo(D=1100, lo=2, hi=3, lz=86, hz=107, le=41, he=81, la=13, ha=17) 5598.57
+running 58 3750 Geo(D=1132, lo=1, hi=1, lz=129, hz=139, le=62, he=81, la=13, ha=15) 5881.98
+running 58 4000 Geo(D=961, lo=0, hi=0, lz=86, hz=107, le=41, he=61, la=13, ha=17) 6061.53
+running 58 4250 Geo(D=1152, lo=0, hi=1, lz=0, hz=21, le=123, he=162, la=22, ha=25) 6076.93
+running 58 4500 Geo(D=1040, lo=3, hi=3, lz=76, hz=82, le=91, he=97, la=0, ha=5) 6361.81
+running 58 4750 Geo(D=1020, lo=3, hi=3, lz=22, hz=32, le=103, he=122, la=9, ha=12) 6583.49
+running 58 5000 Geo(D=1009, lo=0, hi=1, lz=65, hz=85, le=82, he=102, la=0, ha=12) 6775.48
+running 58 5250 Geo(D=1048, lo=0, hi=1, lz=43, hz=85, le=41, he=81, la=18, ha=21) 6782.9
+running 58 5500 Geo(D=1032, lo=3, hi=3, lz=54, hz=64, le=72, he=81, la=11, ha=12) 6811.55
+PASS 58 58 4 4 4 1 5727 6813.795 {'boxes': 5727, 'descent': 2444, 'split': 1641, 'field': 89, 'balcony144': 1017, 'cloud56': 186, 'parity': 129, 'loss': 38, 'cloud': 31, 'scarlet': 26, 'cloud45': 72, 'private': 22, 'hull': 1, 'peeled': 31}

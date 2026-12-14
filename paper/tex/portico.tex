@@ -1,0 +1,437 @@
+\subsection{A distinguished point on boards of size at most 59}\label{mid:portico5}
+Here we give a calculation for $k\ge5$ that uses only the two
+containment conditions at the beginning of Section~\ref{lg:large}.
+In particular the threshold $H$ below may be less than $h$.
+
+\begin{proposition}\label{prop:portico5}
+Suppose $22\le n\le59$, every member of size below $H$ contains $c$,
+and every member of size below five contains both $c$ and a fixed
+point distinct from $c$. Then $|\F|\le B(n)$ for $n$ at most
+the indicated endpoint.
+\[
+\begin{array}{l|rrrrr}
+H&6&7&8&9&10\\ \hline
+\text{No further condition}&24&33&42&52&59\\
+\text{Minimum size at least five}&27&35&44&54&59
+\end{array}
+\]
+\end{proposition}
+
+\paragraph{Small exceptional sets.}
+We first give a direct way to reproduce the lists used in this
+calculation. Use the notation $N(n),D_n(c),r_c,v$ of
+Section~\ref{lg:large}. For each crooked subset $X$ of the board with
+$|X|=m\in\{5,\ldots,13\}$, translate its minimum to zero and divide by
+the gcd of all differences. Call the result its primitive set.
+For size five retain $v<7$, and for $m\ge6$ retain
+$v<\binom{\min(m,10)-1}2$. All primitive sets have diameter at
+most $58$. For a longest progression of length $L$, Lemma~\ref{lg:denominator}
+permits us to discard $L$ if its lower bound already reaches the
+indicated threshold. For each other $L$ insert $0$ and any progression
+of length $L$ in $[0,58]$, adjoin arbitrary further points up to
+size $m$, test the gcd, discard progressions and evaluate $v$ by the
+least containing progressions. Deduplicate by the entire set.
+There is no need to check that the progression inserted was longest.
+This gives the following counts, keeping both orientations.
+\[
+\begin{array}{c|rrrrrrrrr}
+ m&5&6&7&8&9&10&11&12&13\\ \hline
+ \#&1039&10&14&16&19&22&4&2&0
+\end{array}
+\]
+At size five every retained set contains a four-term progression
+and has $v\ge4$. At size six $v\ge6$, and at size seven $v\ge11$.
+The latter bound holds for all larger crooked sets by the
+consecutive window argument following Lemma~\ref{lg:denominator}.
+The same argument at size thirteen gives $v\ge36$ from then on.
+For the direct enumeration use \texttt{portico/window.cpp}.
+Compare both the primitive sets and their individual deficits
+using \texttt{portico/verify.py}.
+
+Put $q=\binom{H-1}2$. On sizes at least $H$ the exceptional
+primitive sets needing a positive allowance $q-v$ number
+$10,16,18,21,28$ for $H=6,\ldots,10$, respectively.
+For a fixed gcd $g$, all actual occurrences have the same residue
+modulo $g$. Their grid has at most $w=1+\floor{(n-1)/g}$ positions.
+Place the leftmost start at zero. If the largest primitive diameter
+is $D$, all starts are now in $[0,D]$ by intersection, so at most
+$2D+1$ positions are needed. Form the graph on the translated sets
+fitting the grid, with adjacency for nonempty progression
+intersection. A maximum weight clique bounds the sum at this scale.
+One may split on the first vertex, deleting it in one branch and
+adding its weight and retaining only neighbours in the other. An
+upper bound at any stage is the sum of maximum weights over a
+partition into independent classes. Sum the bounds over $1\le g<n$
+and denote the result by $E$. Using the exact clique values gives
+$E=180,186,282,337,454$ at $n=59$ in the same order of $H$.
+For each threshold retain a table indexed by grid width, using
+the last entry for widths exceeding $2D+1$. The diameters $D$
+are $8,10,12,14,16$ respectively. Thus a table $e_H$
+contributes
+\[
+ E=\sum_{g=1}^{n-1}
+       e_H\bigl(\min\{1+\floor{(n-1)/g},2D+1\}\bigr).
+\]
+In using a coarser table check domination of the exact clique
+bound at every width, with the same convention of constant
+extension. The comparisons in \texttt{actual} of
+\texttt{portico5.py} use \texttt{pack} of \texttt{fabric2.py}
+for the exact calculation.
+
+\paragraph{Sets through the distinguished point.}
+We shall also need the primitive crooked sets rooted at zero with
+$r_0\le b\le m-3$. Here divide by the gcd after translating $c$ to
+zero. We give the enumeration in \texttt{axis6.py}.
+Temporarily reflect and scale so that $1$ is a nearest nonzero
+point. Let $[-a,u]$ be the maximal run of consecutive integers
+through zero, $u\ge1$, and let $f=m-a-u-1$ positions lie outside
+it. In these temporary coordinates the outsiders need not be
+integral. Each such $y$ gives an unspanned triple with $0,1$, and with
+$0,-1$ if $a>0$. Indeed, a progression in the set through zero
+of length at least two has step at least one. If it also contains
+$1$ or $-1$, it has unit step and lies in the run. Thus $1\le f\le b$
+and $2f\le b$ if $a>0$. For each $y$ some $x$ in the run other
+than $0,1,-1$ gives a spanned triple $0,x,y$. Otherwise $y$ supplies
+$m-f-1$ unspanned triples and the other outsiders supply at least
+$f-1$ more, giving $m-2>b$. Orient the spanning progression from
+$0$ towards $x$. Its step has magnitude at least one and it has
+length at most $m$, whence
+\[
+ y=xj/i,\qquad 1\le i\le |x|,\qquad -(m-1-i)\le j\le m-1 .
+\]
+Choose $f$ distinct eligible outsiders from this list, excluding
+points that enlarge the run or lie nearer to zero. For integral
+arithmetic first multiply all positions by the least common
+multiple of $1,\ldots,m-1$, which is divisible by every possible
+$i$. Divide by the gcd, test $r_0$ and restore both signs.
+
+In particular $r_c\ge1$ on every crooked member through $c$.
+For $m\ge7$ one has $r_c\ge2$. Indeed if $r_c=1$ then $a=0$,
+$f=1$, $u=m-2\ge5$. The pair $2,y$ must be spanned with zero,
+so its step is two and $y=-2$ or $y=u+2$ even. The first possibility
+fails at $3,y$. In the second, every integer from $2$ to $u$ would
+have to share a factor with $u+2$. This contradicts
+$\varphi(u+2)\ge4$, which follows from the totient product formula
+for every integer at least seven.
+
+\paragraph{The account in thirds.}
+Give each member price $3q$. Put $t=q-6$. Each nonprogression
+triple can pay three units, and each such triple through $c$ can
+pay another $t$. Refer to an off-$c$ pair completing the latter
+triple as a slot. Charge a crooked member $X$ for its unspanned
+triples only. For crooked members of size at least $H$ the
+remaining deficits total at most $3E$. For a crooked member of size
+five to $H-1$, the positive part of
+\[
+                 3(q-v(X))-t r_c(X)
+\]
+can be nonzero only on the rooted list with $b=2$ or on the
+five-sets with $v<6$ above. Indeed $18+3t=3q$. Include each rooting
+of these five-sets. At each gcd dilate around $c$, discarding sets
+that leave the board. The same clique calculation bounds the sum
+of positive deficits. Write $F$ for the resulting sum over gcds.
+
+For sizes below five let $y$ be the second point. The pair $c,y$
+has at most three extensions to a progression triple. Call all
+other positions outside the pair marks. No two short members can
+use the same mark since their intersection has size at most three.
+Allow $\delta_{\rm out}=3(q-1)-t$ per mark. In a crooked short
+member a mark and the fixed pair give an unspanned triple. A
+progression spanning it would need all four positions and make the
+member regular. Thus this allowance covers a crooked member using
+a mark, and $2\delta_{\rm out}\ge3q$ covers a four-term progression using
+two marks. At most four four-term progressions through the pair have
+just one mark. For index difference one only the two end placements
+qualify, for difference two both may qualify, and for difference
+three neither does. Add $3+t$ for each of these four possibilities.
+For the unmarked members include the pair, the three triples and
+the three possible four-sets. In coordinates $c=0,y=2$ the extensions
+are $-2,1,4$. Only the choice $-2,4$ gives a progression four-set.
+The other two each have $v=2$ and $r_c\ge1$. Including a missing
+extension can only increase the allowance since the extra triple
+pays at least $\delta_{\rm out}$. Thus a valid short allowance is
+\[
+          R=(n-5)\delta_{\rm out}+21q+4(3+t)-2(6+t).
+\]
+Take $R=0$ when there are no short members.
+
+\paragraph{Occupied triples.}
+Only progression members of length at least five are counted here.
+At each step $d$ they share a residue, and on that grid the endpoint
+cells $(l,r)$ covered by a member form a down-set under inclusion
+of intervals. A covered cell of distance $j=r-l>0$ covers exactly
+$G(j)=j-1-\mathbf1_{2\mid j}$ nonprogression triples with those
+endpoints. Let $B_d$ be the sum of $G$ on its covered cells. Let
+$\mathcal P$ be the primes at most $31$, $w_d=\ceil{n/d}$ and set
+\[
+ O=\sum_{u<v,\ u,v\in\mathcal P}N(w_{uv}),\qquad
+ \alpha=\sum_{u\in\mathcal P}
+ \max_{3\le j<w_u}\frac{G(j)}
+ {\sum_{i,s=0}^{u-1}G(uj-i-s)}
+\]
+with zero for an empty maximum. The number of distinct covered
+nonprogression triples is at least
+\[
+       (1-\alpha)B_1+\sum_{u\in\mathcal P}B_u-O .
+\]
+Indeed two prime grids share at most $w_{uv}$ positions. For an
+ordinary covered interval whose endpoints lie on the chosen
+$u$-grid at distance $uj$, the overlap at those endpoints is
+at most $G(j)$. Distances $j\le2$ give no overlap. Moving the two
+endpoints inwards independently by $0,\ldots,u-1$ yields the
+denominator in the displayed ratio in covered ordinary triples.
+For a fixed $u$ these blocks of endpoint cells are disjoint, by
+the prescribed residue of each endpoint. This proves the estimate
+by inclusion and exclusion.
+
+A slot $\{x,y\}$ charges its additional weight on just the grid of
+step $\gcd(|x-c|,|y-c|)$ and residue of $c$, when the endpoints
+of the triple form a covered cell on that grid. This never counts a
+slot twice. Equivalently in grid coordinates with $c$ at $c'$ and
+$j=r-l\ge3$ there are $\varphi(j)$ such slots if $c'$ is an endpoint,
+one if $l<c'<r$ and $\gcd(c'-l,r-c')=1$, and zero otherwise.
+Let $P_d$ be their total weight on the grid. Write $M_d$ for the
+number of measured progression members at this step. Maximize
+\[
+      3qM_d-3\beta_d B_d-P_d,\qquad
+      \beta_1=1-\alpha,\quad \beta_u=1\ (u\in\mathcal P),
+\]
+using $\beta_d=0$ for all other steps. A member can be counted only
+on a covered cell of length at least five whose board hull contains
+$p$, and which has length at least $H$ or contains $c$ on that grid.
+Give each such cell the full revenue $3q$. For residue $j$
+modulo $d$, with $0\le j<d$, the grid has length
+$1+\floor{(n-1-j)/d}$. The hull condition on the grid indices is
+\[
+        l\le\floor{(p-j)/d},\qquad r\ge\ceil{(p-j)/d}.
+\]
+In row $l$ the last covered endpoint $y_l$ is at least $l$,
+with equality denoting the empty row,
+and $y_l\le y_{l+1}$. Conversely these conditions give down-sets.
+For each possible $y_l$ add the sum of cell weights through $y_l$ to
+the best suffix value with $y_{l+1}\ge\max(l+1,y_l)$. Start at the
+last row with value zero and proceed backwards. Maximize over residues
+and add the answers to obtain $T$. The rational ordinary bound may
+be floored since the total number of triples in the union is integral
+and all other terms are integral. Inactive grids contribute zero.
+
+An unspanned triple of one member occurs in no other member,
+since their progression intersection would span it. Thus
+unspanned triples incur no repeated charge and are disjoint
+from covered triples. The same holds for their additional
+slot payments. A counterexample therefore requires
+\begin{equation}\label{eq:portico}
+   3\bigl(q(B(n)+1)-N(n)-O-E\bigr)
+       \le F+R+T+\sum_{\text{slots}} \mathrm{wt}(x,y).
+\end{equation}
+Initially the last sum is $tD_n(c)$. By reflecting the board
+and the pivot together we may use $2c\le n-1$, retaining all
+$n$ choices of $p$ for each such $c$.
+
+\paragraph{The residue refinement.}
+All active progression residues agree modulo the gcd of any two
+steps by intersection. They are residues of one integer, by taking
+a highest required power at each prime and using the Chinese
+remainder theorem. With residues modulo two and three fixed, remove
+from the ordinary covered triples all those on either prescribed
+grid. For ordinary endpoints at distance $j$ subtract $G(j/u)$ if
+both endpoints have the prescribed residue modulo $u=2$ or $3$,
+restoring $G(j/6)$ if both conditions hold. Omit $2,3$ from
+$\alpha$ and still apply the remaining ratio to all of $B_1$.
+Retain $O$ unchanged. At steps
+$2,3,6$ the residue is fixed. Maximize jointly for steps $4,8,12$
+over lifts modulo $24$, and for $9$ over lifts modulo $9$. Use
+lifts modulo $2u$ for $u,2u$ with $u=5,7$ and arbitrary residues
+for $11,13$. Steps above $\floor{(n-1)/4}$ contribute nothing.
+Finally maximize over the six initial choices.
+
+\paragraph{Changing slot weights.}
+Put $s=\floor{3t/4}$. Let $U$ be the union of four-term progressions
+through $c$, and $V$ the union of those among them whose hull spans
+$p$. Write $Z=[p,n-1]$ if $c\le p$ and $Z=[0,p]$ otherwise.
+Keep weight $t$ if a slot meets $V$ or has one end in $U$ and the
+other in $Z$, in either order. Give all remaining slots weight $s$.
+Use these weights in both the total and the covered-slot deductions.
+For the new $F$, restrict rooted sets to those spanning $p$ and
+use actual slot weights. The following list suffices.
+\begin{enumerate}[label=(\roman*)]
+\item At sizes $6,\ldots,H-1$ include the rooted list with $b=3$.
+Also include every rooting of every exceptional six-set with
+$v<10$, even when $H=6$. Each remaining crooked member between
+sizes six and $H-1$ has $v\ge7$ and $r_c\ge4$, so
+$3v+s r_c\ge21+4s\ge3q$.
+\item At size five include $v<6$. With a four-term progression
+$P$ and $v=6$ all six triples on the label and two core terms are
+unspanned. If $c$ is the label, $6s\ge3(q-6)$ suffices. Otherwise
+the three slots at $c$ have weight $t$, since either $P$ spans the
+pivot or the label lies across it. Without $P$ we have $v\ge7$.
+If $r_c\ge4$ then $21+4s\ge3q$ suffices. Otherwise at least three
+of the six pairs off $c$ give progression triples with $c$. On the four
+offsets such edges connect opposite numbers or numbers of ratio
+two. This graph is bipartite by the parity of the exponent of two
+plus the sign bit. Three edges therefore force connectivity. Up
+to scaling, all four offsets belong to $\{\pm1,\pm2,\pm4,\pm8\}$.
+Test these choices directly.
+\end{enumerate}
+For $H=6,7$ the final test may restrict $E$ to sets missing $c$.
+When $H=6$, each crooked six-member through $c$ with $v<10$
+is included in the calculation of $F$ by (i), and $3v\ge3q$
+suffices for the others. At size at least seven a crooked member
+through $c$ has $v\ge11$ and $r_c\ge2$, giving
+$3v+s r_c\ge3q$ for both thresholds.
+In this refinement of $E$, maximize separately
+over the residues at each scale. Retain only placements on the
+board spanning $p$ and missing $c$. In grid coordinates the left
+endpoint is at most $\floor{(p-j)/g}$ and the right endpoint at
+least $\ceil{(p-j)/g}$ for residue $j$.
+
+For $R$ use the earlier formula with $s$ in place of $t$, or fix
+$y$ and count the unmarked members by their actual deficits.
+For each mark take the largest nonnegative deficit among the
+possible one-mark members and the following shares of two-mark
+members. Allow $3q/2$ for a progression and
+$(3(q-2)-2s)/2$ otherwise. Indeed each marked point with $c,y$
+gives an unspanned triple in a crooked four-set with two marks.
+In pricing individual sets keep only those spanning $p$. Add these
+amounts and maximize over $y$, flooring the sum at the end.
+
+\paragraph{Verification of Proposition~\ref{prop:portico5}.}
+For each indicated pair $(n,H)$ test every $c$ with
+$0\le2c<n$ and every $0\le p<n$. The left side of
+\eqref{eq:portico} must strictly exceed the right side.
+Use the following ranges, writing \emph{all} for the first
+row of the proposition and \emph{minimum five} for its
+additional hypothesis. A dash denotes an empty range.
+\[
+\begin{array}{c|cc|cc}
+ &\multicolumn{2}{c|}{\texttt{fullcastle.py}}
+ &\multicolumn{2}{c}{\texttt{portico5.py}}\\
+ H&\text{all}&\text{minimum five}&\text{all}&\text{minimum five}\\ \hline
+ 6&18\text{--}24&25\text{--}26&\text{--}&27\\
+ 7&25\text{--}31&32\text{--}34&32\text{--}33&35\\
+ 8&32\text{--}39&40\text{--}42&40\text{--}42&43\text{--}44\\
+ 9&40\text{--}48&49\text{--}52&49\text{--}52&53\text{--}54\\
+10&49\text{--}58&59&59&\text{--}
+\end{array}
+\]
+The first calculation uses the coarser exceptional table.
+When it gives margins both with and without the short allowance
+$R$, require positivity with $R$ on the \emph{all} ranges and
+with $R=0$ on the \emph{minimum five} ranges. In the second
+calculation first use the exact exceptional table. If the
+difference is nonpositive at a placement, use the simultaneous
+residues and changed slot weights there. If needed, sharpen $R$
+by fixing the second point and, for $H=6,7$, restrict $E$ as
+above. The comparison counts are $54$ and $16$ respectively,
+with recorded minimum margins $2$ and $1$ in thirds.
+The containment required at a larger threshold implies that
+at every smaller threshold. Hence for each board it suffices
+to verify the first applicable threshold under the stated
+hypothesis. \hfill$\square$
+
+\subsection{A reserve for five-sets}\label{mid:penthouse5}
+
+\begin{proposition}\label{prop:penthouse5}
+Assume that the minimum size is at least five, that distinct
+five-members meet in one or four points, and that every member
+of size below $H$ contains $c$. Then $|\F|\le B(n)$ on the
+following ranges.
+\[
+\begin{array}{c|rrrrr}
+ H&5&6&7&8&9\\ \hline
+ 22\le n\le&29&30&39&49&59
+\end{array}
+\]
+\end{proposition}
+
+\begin{proof}
+Put $h_0=\max(H,6)$, $q=\binom{h_0-1}2$ and $t=q-10$.
+Use \eqref{eq:portico} in quarters, replacing the factor three
+by four throughout and the measured minimum five by six. Use the
+uniform slot weight $t$ and the exceptional table at $h_0$.
+For crooked members of sizes six through $h_0-1$ use the rooted
+list with $b=3$, also including every exceptional six-set with
+$v<10$ in this range. The range is empty if $h_0=6$. Each remaining
+crooked member in the range has $v\ge10$ and $r_c\ge4$, so
+$4v+t r_c\ge40+4t=4q$. What remains in $R$ is the sum of the
+positive parts of $4(q-v)-t r_c$ over five-members, including
+the regular ones.
+
+Say two five-members are equivalent if equal or meeting in four
+points. This is transitive since two successive overlaps force
+at least three common terms in the first and last sets. The Gram
+matrix of their incidence vectors is $J+3\sum_C J_C+I$, where
+$J_C$ is one on the square of a class and zero elsewhere. It is
+positive definite, so there are at most $n$ five-members.
+On any step the starts of two regular five-members differ by
+one or four grid units, precluding three starts. Thus at $H=5$
+we may use
+\[
+          R=(4q-16)n+32\floor{(n-1)/4}
+\]
+since $v\ge4$ for a crooked five-member.
+
+If $H\ge6$, different classes are disjoint outside $c$. A class
+of size $r\ge2$ has a common four-term progression $P$. Otherwise,
+taking two members with intersection $P$ and a third missing
+a point of $P$ yields three distinct four-term progressions
+sharing three points. The gcd of the differences of those three
+points determines the step, so the three starts would be pairwise
+one grid unit apart. Hence the class has the form $P$ plus $r$
+different labels. It uses $r+3$ positions off $c$.
+
+In coordinates $P=\{0,2,4,6\}$ every label outside the set
+\[
+                 \{-6,-4,-2,1,3,5,8,10,12\}
+\]
+has all six triples with two core points unspanned. Indeed, in
+any spanning progression involving that label, choose three
+consecutive terms containing it. The other two terms are in $P$.
+Thus the label is $2a-b$ for some ordered pair of distinct core
+terms, or their midpoint. Removing $P$ leaves exactly the nine
+displayed possibilities. Outside the list we have $v=6$ and
+$r_c=3$ for each $c\in P$. For each listed label $x$ test the
+ten triples in $P\cup\{x\}$ by their least progressions,
+counting the unspanned triples and those through $c$. The
+routine \texttt{prices} in \texttt{turrets.py} uses these counts.
+Thus use $4(q-6)-3t=q+6$ per label
+and add the $r$ largest positive increases on the displayed
+list, padding with zeros, with a common choice of $c\in P$.
+Maximize over this choice. Call this bound $U_r$.
+
+Call a class rich if the original step is even and both regular
+extensions $-2,8$ occur. For a class that is not rich take the
+larger of two versions of $U_r$, one deleting the odd labels and
+one deleting $-2$. The regular extensions have equal price, so
+this covers either omitted extension. Call the result $V_r$.
+For a singleton take $U_1=V_1=4q$. Each rich class has step $2i$
+with $1\le i\le\floor{(n-1)/10}$. Its union contains both
+$c\pm 2i$ and at least one of $c\pm4i$. The indices are thus
+distinct and cannot include $i,2i$ together. Bound the number
+of rich classes by the largest cardinality $j$ of such a subset,
+testing all subsets. With $u$ free positions off $c$, either
+leave one unused or take one class, so the reserve is bounded by
+$D(n-1,j)$ where
+\[
+ \begin{split}
+ D(u,j)=\max\bigl\{&D(u-1,j),\
+          \max_{r+3\le u}(V_r+D(u-r-3,j)),\\
+          &\max_{r+3\le u}(U_r+D(u-r-3,j-1))\bigr\}.
+ \end{split}
+\]
+Here $r\ge1$, $D(0,j)=0$, and the last term is omitted if $j=0$.
+
+Use \texttt{penthouse5.py} with the full reserve above,
+taking the first applicable column for each $18\le n\le59$.
+In order of increasing $H$ the ranges are
+$18$--$29$, $30$, $31$--$39$, $40$--$49$ and $50$--$59$,
+giving $42$ comparisons. At $t=0$ the measured minimum is
+$h_0=6$, the rooted list is empty and the bound is independent
+of $c$, so it suffices to reflect the pivot. Otherwise use
+$0\le2c<n$ and every pivot. First maximize independently over
+residues. Wherever this does not give a strictly positive
+margin use the simultaneous residues, giving zero to steps
+above $\floor{(n-1)/5}$. The recorded minimum margins in
+quarters at the five right endpoints are $26,14,1,2,2751$,
+respectively.
+\end{proof}

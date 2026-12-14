@@ -1,0 +1,139 @@
+\subsection{Clipped costs at central points for minimum size six}
+\label{lg:rooted-six}
+
+Here $L\ge6$. As in Section~\ref{lg:low-first}, $B_2$ counts
+crooked members with weight $\min(2,f(X))$, where $f(X)$ is
+the number of terms outside a longest progression in $X$.
+In particular the progression need not pass through the
+assigned point.  When converting this bound on $B_2$ to a
+count of members use the unrestricted one-label allowance
+$W_1(L)$.
+For any member $X$ containing $c'$ write $r_{c'}(X)$ for the number
+of pairs from $X\setminus\{c'\}$ which, together with $c'$, lie in
+no progression contained in $X$.  These pairs are private among
+members through $c'$.
+
+\begin{lemma}\label{lg:clipped-six}
+If $X$ is crooked, $c'\in X$ and $|X|\ge6$, then
+\[
+             2\min(2,f(X))\le r_{c'}(X)
+\]
+apart from a possible deficit of one.  In that event some
+$\{c'+d,c'+6d\}$ with signed integer $d\ne0$ is private in this
+sense.  At a given root $c'$ at most $\lfloor(n-1)/6\rfloor$
+members may incur the deficit.
+\end{lemma}
+
+\begin{proof}
+Translate $c'$ to zero and use a closest nonzero point as unit.
+Since $X$ is crooked, a term lies outside the maximal integer run
+through $0,1$ and forms an unspanned pair with $1$.
+For $f(X)=1$ the result follows from the one-pair classification
+in Lemma~\ref{lem:pairs-one}, since only $\{0,1,2,3,4,6\}$
+has size at least six.  Suppose $f(X)\ge2$ and $r_{c'}(X)\le3$.
+There are $t\ge2$ terms outside the maximal integer run through
+$0,1$.  Each forms an unspanned pair with $1$, and also with $-1$
+if present, since any progression through $0,1$ has step one in
+these units.  Hence $-1$ is absent, the run is $[0,m]\cap\mathbb Z$,
+and $t=2$ or $3$.
+
+For any outside term $y$ to span with $0,2$, the step must be
+two.  Consequently $y$ is an even integer and all intervening
+even integers are present.  If it spans also with $0,3$, the
+latter step must be $3$ or $3/2$, so $6\mid y$.
+
+If $t=3$, then $m\ge2$ and all three outside terms must span
+with $0,2$.  For $m=2$ this puts all terms except $1$ on one
+progression, a contradiction.  For $m\ge3$ all three terms must
+also span with $0,3$.  No negative multiple of six can occur
+since it would require the outside term $-2$.  Two positive
+multiples of six outside the run would require an intervening
+even term outside the run not divisible by six.  This too is
+impossible.
+
+Thus $t=2$ and $m\ge3$.  At least one outside term $y$ spans
+with $0,i$ for every $2\le i\le m$, since only one further
+unspanned pair is available.  As above $6\mid y$.  A negative
+value would require all of $-2,-4,-6$ outside the run.  Hence
+$m+2\le y\le m+4$, the upper bound following from the
+intervening even terms.  For $y\ge8$ the integer $y/2-1$
+if $4\mid y$, or $y/2-2$ otherwise, lies in $[2,m]$ and is
+coprime to $y$.  A progression through this point and $0,y$ would have step
+at most one by coprimality, hence exactly one by the choice
+of unit.  This contradicts the maximality of the run.
+Therefore $y=6$.  The second outside term
+cannot have the same property, so $r_{c'}(X)=3$.  This proves
+the stated deficit bound and identifies the private pair.
+Finally, with $c'$ again in the original coordinates
+$1,\ldots,n$, the number of possible signed scales $d$ is at most
+$\lfloor(c'-1)/6\rfloor+\lfloor(n-c')/6\rfloor$.
+\end{proof}
+
+Use case (ii) of Section~\ref{lg:low-field} with arm lower
+bounds $A,T$, $a_1=\min(A,T)$ and the same $Q,r,s$.
+Here $o,z,e$ may be upper bounds.  Use the largest admissible
+$Q$ in case (ii), requiring $Q\ge2$ and
+$\lfloor e/Q\rfloor<Q-1$.  Assign members to the first point
+they hit in the list beginning at $p$ and continuing through
+the $r$ left and $s$ right positions in order of increasing
+distance from $p$, left first in a tie.  For the left point at
+distance $i$ use
+\[
+        u=A-i,\qquad l=i+\min(s,i-1).
+\]
+Here $u$ is a lower bound on its depth from the left and $l$
+counts earlier points.  For the right point at distance $j$ use
+$u=T-j$, $l=j+\min(r,j)$.  All list points are covered together
+in pairs by the product test of Section~\ref{lg:low-field},
+since $rs\le e$.
+
+Let $w$ count the positions outside the union of ordinary
+members through the given point.  Besides the positions outside
+$J_0$ these consist of a terminal segment on the opposite arm.
+Each of the latter positions accounts for at least $u$
+uncovered pairs.  Every private pair internal to this union is
+uncovered.  Indeed if the two terms are on the same side of
+the point, an ordinary member through the farther term and
+the point would span the triple.  Otherwise any ordinary member
+covering both terms would span it.  The earlier $l$ points
+are internal and excluded. The number of pairs using an
+exterior point is at most
+$\binom{n-1-l}2-\binom{n-1-l-w}2$.  At least $(w-o)_+$
+positions outside the through union are in $J_0$, so the
+total number of available pairs is at most
+\[
+      W(w)= w(n-2-l)-\binom w2+z-u(w-o)_+,
+      \qquad 0\le w\le w_*=
+             \min(n-1-l,o+\lfloor z/u\rfloor).
+\]
+For $p$ use $u=l=0$ and $w_*=\min(n-1,o)$.
+The maximum occurs at $\min(w_*,\max(o,n-1-l-u))$ by successive
+differences.  By Lemma~\ref{lg:clipped-six} the contribution to
+$B_2$ is at most
+\[
+        \left\lfloor\frac{\max W(w)+\lfloor(n-1)/6\rfloor}2
+        \right\rfloor .
+\]
+
+For the other members put $H=e-(r+s)Q+rs$, $b=Q-1-\max(r,s)$
+and $w_0=a_1-Q$.  Their contribution to $B_2$ is at most
+\[
+ Ho+\left\lfloor\frac H b
+     \left(z+\max(0,z-2w_0\lfloor\sqrt z\rfloor)\right)
+     \right\rfloor .
+\]
+Indeed the downset of nearest pairs in Section~\ref{lg:low-field}
+has size at most $H$.  The multiplicities on its rows are
+nonincreasing and the degrees $R_i$ are nondecreasing, so their
+scalar product is at most $H/b$ times the sum of degrees on
+$r<i<Q$.  The same applies on columns $s<j<Q$.  If $P>0$
+uncovered cells occur in both degree sums, using $a',b'$
+rows and columns, monotonicity forces
+\[
+   z\ge P+w_0(a'+b')+w_0^2\ge(\sqrt P+w_0)^2.
+\]
+The forced corner of size at least $w_0^2$ is omitted from both
+sums, so their sum is at most $z+P-w_0^2$.  This gives the
+displayed estimate, also valid if $P=0$.  Add the contributions
+and maximize over $r,s\ge0$ with $r,s\le\lfloor e/Q\rfloor$
+and $H\ge0$.  This is the additional bound in \texttt{field6.py}.

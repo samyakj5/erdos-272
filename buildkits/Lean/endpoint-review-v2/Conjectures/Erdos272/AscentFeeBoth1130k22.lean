@@ -1,0 +1,25 @@
+module
+
+public import Conjectures.Erdos272.AscentTableBoth1130k22
+public import Conjectures.Erdos272.AscentApply
+
+@[expose] public section
+namespace Conjectures.Erdos272
+open Finset
+noncomputable section
+open scoped BigOperators
+
+open scoped Classical
+variable {n d e k b h t s m : ℕ} {S T U B C : Block} {F G A : Family} {x y z w : ℤ} {p : Pair}
+
+open WorstPoint ShortBound ShortBound.Ascent
+
+set_option maxRecDepth 36000
+set_option maxHeartbeats 36000000
+
+theorem priceBoth1130k22 : ascentToll policyBoth1130k22 22 := by
+  unfold ascentToll
+  decide +kernel
+
+end
+end Conjectures.Erdos272

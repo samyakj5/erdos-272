@@ -1,0 +1,10 @@
+Joint(N=260, M=261, K=11, U=11, H=11, V=11, through=False, branch=1) 8652 None 16.64
+Joint(N=260, M=261, K=11, U=11, H=12, V=13, through=False, branch=1) 10454 None 35.64
+Joint(N=260, M=261, K=11, U=11, H=14, V=15, through=False, branch=1) 5429 None 53.92
+Joint(N=260, M=261, K=11, U=11, H=11, V=15, through=False, branch=2) 19689 None 67.02
+Joint(N=260, M=261, K=12, U=12, H=12, V=12, through=False, branch=1) 19685 None 80.96
+Joint(N=260, M=261, K=12, U=12, H=13, V=14, through=False, branch=1) 26219 None 101.06
+Joint(N=260, M=261, K=12, U=12, H=15, V=15, through=False, branch=1) 770 None 101.77
+Joint(N=260, M=261, K=12, U=12, H=12, V=15, through=False, branch=2) 88813 None 127.91
+Trial 260 261 179711 0 failures 127.91
+Checked narrow 260 261 11 12 15 179711

@@ -1,0 +1,16 @@
+Slender(N=152, M=152, K=7, U=7, H=7, V=7, through=False, branch=1, pair=False) 216 (Geo(D=3949, lo=0, hi=0, lz=663, hz=663, le=294, he=294, la=11, ha=11), 3953, (3145, 2, 'center')) 0.72
+Slender(N=152, M=152, K=7, U=7, H=8, V=8, through=False, branch=1, pair=False) 943 None 1.47
+Slender(N=152, M=152, K=7, U=7, H=9, V=9, through=False, branch=1, pair=False) 740 None 2.12
+Slender(N=152, M=152, K=7, U=7, H=10, V=10, through=False, branch=1, pair=False) 484 None 2.62
+Slender(N=152, M=152, K=7, U=7, H=11, V=11, through=False, branch=1, pair=False) 303 None 2.92
+Slender(N=152, M=152, K=7, U=7, H=7, V=7, through=False, branch=2, pair=False) 427 None 3.15
+Slender(N=152, M=152, K=7, U=7, H=8, V=8, through=False, branch=2, pair=False) 940 None 3.71
+Slender(N=152, M=152, K=7, U=7, H=9, V=9, through=False, branch=2, pair=False) 1295 None 4.75
+Slender(N=152, M=152, K=7, U=7, H=10, V=10, through=False, branch=2, pair=False) 604 None 5.28
+Slender(N=152, M=152, K=7, U=7, H=11, V=11, through=False, branch=2, pair=False) 290 None 5.5
+Slender(N=152, M=152, K=7, U=7, H=7, V=7, through=False, branch=2, pair=True) 352 None 5.6
+Slender(N=152, M=152, K=7, U=7, H=8, V=8, through=False, branch=2, pair=True) 160 None 5.69
+Slender(N=152, M=152, K=7, U=7, H=9, V=9, through=False, branch=2, pair=True) 222 None 5.86
+Slender(N=152, M=152, K=7, U=7, H=10, V=10, through=False, branch=2, pair=True) 195 None 6.01
+Slender(N=152, M=152, K=7, U=7, H=11, V=11, through=False, branch=2, pair=True) 115 None 6.08
+Trial 152 152 7 7 11 7286 1 6.08

@@ -1,0 +1,230 @@
+\paragraph{Twenty units at threshold seven.}
+For \(K=7\) the variant \texttt{keel6} retains the preceding
+two-list estimates but uses a larger charge for each member in
+the triple calculation. Use eight units per colour instead of
+six. Thus each measured regular member other than an ordinary
+interval has four units left to pay, just as before. For a measured
+crooked member put \(\rho(X)=12\) if \(b(X)=1\), and
+\(\rho(X)=20\) otherwise. Set
+\[
+ D_{20}=\sum_{\substack{X\text{ crooked}\\|X|\ge7}}
+                    (\rho(X)-v(X))_+,\qquad
+ T_{20}=\sum_{|X|=6}(20-v(X)).
+\]
+The proof of \eqref{eq:triple6} now gives
+\[
+ 20(|\mathcal F|-A)\le
+   8\chi+4R+\sum_{X\in\mathcal F}v(X)+D_{20}+T_{20},
+\]
+where \(R\) counts only the nonordinary regular members of
+size at least seven. Use the function \(P\) with progression
+lengths starting at seven to bound \(4R+\sum_{X\in\F}v(X)\).
+The endpoint deductions are unchanged for these lengths.
+
+Run the prefix search on positions \(0,\ldots,58\) with
+least term zero, stopping at \(v\ge20\) or length ten.
+On adjoining a new largest term, test just the triples
+ending there. Later terms cannot fill any hole in their
+arithmetic hulls. Count prefixes with \(v<20\), testing
+single deletions for the value of \(\rho\) and using
+greatest common divisor one for the primitive column.
+The counts are
+\[
+\begin{array}{c|r|r|r}
+ |X|&v<20&v<\rho\text{ and crooked}&
+                   \text{primitive among these}\\ \hline
+ 7&961&95&17\\
+ 8&60&0&0\\
+ 9&19&0&0\\
+ 10&6&0&0
+\end{array}
+\]
+For a separate check of the first row, a seven-set with
+\(v<20\) has at least sixteen spanned triples. By
+Lemma~\ref{lg:denominator}, at most \(A(7,2)=9\) are
+three-term progressions. In the absence of a five-term
+progression the others arise from four-term progressions,
+two per progression. In this case there are at least four
+distinct four-term progressions, any two of which meet.
+Enumerate on
+\(0,\ldots,58\) every five-term progression and every union
+of two distinct intersecting four-term progressions. Adjoin
+zero, discard sets of more than seven terms, and complete
+to seven terms. Remove repetitions and count by least
+progressions as in Section~\ref{mid:triple6}.
+The maximum deficit is six.
+
+The absence of deficits from size eight onwards also follows
+directly. For a crooked \(X\) put \(m=|X|\) and let \(L\) be
+the length of a longest progression in \(X\). At \(m=8,9,10\)
+with \(L\le m-3\), Lemma~\ref{lg:denominator} gives at least
+\(22,22,32\) unspanned triples, respectively.
+For \(L=m-2\) use \(v(X)\ge 2S(L)\) from
+Lemma~\ref{lg:shift}, where
+\[
+ S(6)=10,\qquad S(7)=11,\qquad S(8)=17,\qquad S(9)=21 .
+\]
+Thus \(v(X)\ge20\) in these cases. For \(L=m-1\) we have
+\(\rho(X)=12\), and \(v(X)\ge S(L)\) suffices at sizes
+nine and ten, giving even \(v(X)\ge20\) at size ten.
+
+At size eight with \(L=7\), normalize the seven core terms
+to \(1,\ldots,7\). Count core pairs that form a spanned
+triple with the extra term. A nonintegral extra term must
+be the midpoint of such a pair, giving at most three pairs.
+Indeed, two adjacent integer terms in a progression force
+the entire progression to be integral, so the single
+noninteger must separate the only two integer terms.
+If the extra term is integral, write it as \(-a\) after
+reflection if necessary. Here \(a\ge1\), since zero would
+extend the core. For each counted pair the offsets from
+\(-a\) have a common divisor \(d>a\), the step of a
+spanning progression whose first step reaches the core.
+It divides the offset difference, so \(d\le6\). Hence
+the number of such pairs is at most
+\[
+ \sum_{d=a+1}^6\binom{\lfloor(a+7)/d\rfloor}{2}.
+\]
+This gives \(8,4,2,1,1\) at \(a=1,\ldots,5\) and zero
+thereafter. In either case \(v(X)\ge21-8=13\).
+Every crooked set of size above ten has a consecutive
+crooked ten-term window around a change of gap. Its unspanned
+triples remain unspanned since no outside point lies between
+their endpoints.
+
+Translate and dilate the seventeen primitive shapes and use
+the same weighted colouring through the pivot, without any
+interval test. Denote its bound by \(D_{20}^*\).
+
+Each crooked six-member costs at most fourteen since \(v(X)\ge6\).
+A regular one costs twenty, giving \(T_{20}\le14U+6R_6\).
+In the two cases other than the last use
+\(14n+12f_6\) at \(h=6\), and \(14(n-9)+12f_6\) otherwise,
+for \(T_{20}\). Indeed at \(h=6\) each step with three regular
+rows saves at least \(3\cdot14\) units by compression and adds
+only six through \(R_6\). At \(h>6\) the first case is impossible
+and the second has at least two components disjoint off \(c\).
+Thus \(U\le n-9\), and no step has three regular rows.
+On positive arms the alternatives proved by counting
+extension labels become
+\[
+ \begin{cases}
+  \max\{20\cdot26,\
+    14(\lambda+\lfloor(n-1)/6\rfloor+27)+12f_6+
+          6\lfloor(n-1)/7\rfloor\},& h=6,\\
+  14\lambda_x+40h,& h>6 .
+ \end{cases}
+\]
+In the second line, at most \(\lambda_x\) crooked extensions
+cost fourteen units each, and the regular extensions and
+singleton components together contribute at most \(2h\)
+members at twenty units each. For the last case at each degree
+\(D\) take
+\(\min(20m_D,14m_D+12f_6)\). With a unique outside member
+use \(D=2\), hence \(m_D=7\). Here \(12f_6\ge6m_D\),
+so this minimum is the full allowance \(20m_D\).
+Use \(8\chi+P+D_{20}^*+T_{20}\), divided by twenty and
+rounded down, in place of the corresponding triple bound
+at each comparison. In particular take the lesser of the
+two-list and triple bounds at fixed \(D\) before maximizing
+over the degree.
+
+\paragraph{Using a range of arm lengths.}
+In the initial triple test one may also use lower bounds
+\(a,t\) on the arms rather than requiring both lengths to be
+exact. Indeed, compute \(P\) using only the lower rectangle,
+paying the full outside allowance before the usual deductions
+on progressions. Any cell inside the smaller rectangle marked
+by an interval extending beyond it is still marked. In the
+iteration put \(\nu=\bar a\bar t-A\), where \(\bar a,\bar t\)
+are the upper bounds. The lower rectangle has at most \(\nu\)
+absent cells, since the larger actual rectangle has at most
+that many. If \(\nu<f\), where \(f\) counts the certified
+marked short cells in the lower rectangle, the range is
+empty. Otherwise at most
+\[
+        \min\{Z,\nu-f,(a-1)(t-1)\}
+\]
+of them are unmarked. Both axes are marked.
+Consequently, with \(V\) denoting the bound on
+\(|\mathcal F|-A\) from the same comparisons, a counterexample
+must satisfy
+\[
+      \nu\le \bar a\bar t-B(n)-1+V .
+\]
+This proves the same iteration from \(Q\), now using the
+upper product for each update and the lower rectangle for
+the supply of triples.
+
+\paragraph{The calculation on \(55\) positions at zero-based pivot \(24\).}
+\label{mid:keel55}
+For the input \((55,6,9,24,7)\) use
+Proposition~\ref{prop:penthouse5} at \(h=9\).
+In this complementary case the minimum size is six,
+so the condition on pairs of five-members is vacuous.
+At \(h=9\) all members shorter than nine contain \(c\).
+Thus it remains to take
+indices \(0,71,72\) at \(h=6\) and \(71,72\)
+at \(h=7,8\). Here \(B(55)=1\,499\) and \(f_6=10\).
+
+On positive arms the bounds for \(T_{20}\)
+in the cases other than \(72\) specialize to
+\[
+ S_6=\min(890,14\lambda+666),\qquad
+ S_h=\min(764,14\lambda_x+40h)\quad(h=7,8).
+\]
+Indeed \(14\cdot36+120+6\cdot7=666>20\cdot26\).
+For \(72\) write \(S_{h,D}=\min(20m_D,14m_D+120)\).
+At \(h=6\) and \(D=2,3,4,5,6\) these are
+\(140,260,380,470,554\), respectively.
+At the other two heights \(S_{h,D}=20D\).
+
+For a fixed \(h,x\), let \(C\) bound \(\chi\) and put
+\(N'=8C+P(j)+D_{20}^*\), using the current bound \(j\)
+on unmarked cells in the lower rectangle.
+Let \(L\) be the larger applicable two-list payment
+apart from the colours at the indices other than \(72\),
+including the doubled reserve. Write \(F'_x\) for the
+first-star price after any saving. In \texttt{jointarea}
+the two comparisons for \(|\F|-A\) are
+\[
+\begin{aligned}
+ &\min\left\{\left\lfloor\frac{C+L}{2}\right\rfloor,\,
+             \left\lfloor\frac{N'+S_h}{20}\right\rfloor\right\},\\
+ &\max_D\min\left\{
+       \left\lfloor\frac{C+F'_x+J_D+2m_D}{2}\right\rfloor,\,
+       \left\lfloor\frac{N'+S_{h,D}}{20}\right\rfloor\right\}.
+\end{aligned}
+\]
+Take their maximum, minimized with the full two-list bound
+at the same \(h,x\), before maximizing over \(h,x\).
+In the second line the same degree bounds both charges.
+
+Initially the doubled bounds at \(h=6,7,8\) are
+\(2\,586,2\,621,2\,639\), respectively. At the maximum
+the two-list payment is \(1\,539\) and the colour bound
+is \(1\,100\). Thus \(|\F|-A\le1\,319\) and a
+counterexample needs \(A\ge181\). The upper arm lengths
+are \(25,31\). Starting with lower lengths \(1,1\), the
+product must be at least \(182\), hence the lower lengths
+are at least \(6,8\). All \(21\) short cells now fit.
+The product is therefore at least \(202\), giving lower
+lengths \(7,9\).
+
+With \(G=\bar a\bar t\) and \(V\) the final outside
+bound at a trial under the assumption of a counterexample,
+require \(A\ge1\,500-V\). The trial
+excludes the range if \(1\,500-V>G-21\). Otherwise
+a strict increase of the lower bound \(s\) retains the
+range with this new requirement. The calculation gives
+\(545\) trials, \(396\) such increases and \(93\)
+exclusions. Of the \(92\) bisections, \(56\) follow
+a trial with no increase. In particular each of the
+four additional fixed-list tests in \texttt{narrow}
+has \(V+s>1\,499\), hence \(1\,500-V\le s\).
+In each the arms are exact and both halves of the range
+of the unmarked count are retained with the same \(s\).
+Thus no exclusion or increase uses a saving from those
+four tests. The \(93\) exclusions account for all leaves,
+since each bisection adds one leaf and an increase leaves
+the number unchanged.

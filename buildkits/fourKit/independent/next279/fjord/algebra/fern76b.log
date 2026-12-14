@@ -1,0 +1,4 @@
+PASS 61 61 4 6 6 1 12009 700.209 {'boxes': 12009, 'descent': 2057, 'split': 4976, 'dice': 901, 'fern': 2862, 'field': 23, 'scarlet': 36, 'railing113': 848, 'cloud56': 61, 'cloud': 13, 'lilac': 2, 'loss': 6, 'cloud45': 32, 'tier': 164, 'parity': 17, 'peeled': 11}
+PASS 61 61 4 9 9 2 9112 874.724 {'boxes': 9112, 'descent': 2541, 'split': 3285, 'dice': 601, 'mix1': 5, 'lilac': 266, 'fern': 1674, 'field': 49, 'loss': 3, 'tether': 4, 'parity': 38, 'cloud': 14, 'cloud45': 302, 'railing103': 283, 'cloud56': 24, 'radius': 6, 'peeled': 3, 'away': 14}
+PASS 61 61 4 10 10 2 9387 1107.592 {'boxes': 9387, 'descent': 2091, 'split': 3648, 'fern': 2311, 'field': 29, 'lilac': 227, 'tether': 4, 'dice': 714, 'railing103': 203, 'mix1': 4, 'parity': 55, 'cloud': 4, 'cloud45': 12, 'radius': 4, 'loss': 1, 'cloud56': 74, 'away': 6}
+Sweep 61 61 4 10 3 3 0 1107.597

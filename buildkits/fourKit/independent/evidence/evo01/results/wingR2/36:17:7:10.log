@@ -1,0 +1,5 @@
+PASS 36 17 7 {'checks': 1, 'calls': 4, 'witness': 1} None 0.003
+PASS 36 17 8 {'checks': 1, 'calls': 8, 'witness': 1} None 0.054
+PASS 36 17 9 {'checks': 1, 'calls': 8, 'witness': 1} None 0.096
+PASS 36 17 10 {'checks': 1, 'calls': 4, 'witness': 1} None 0.051
+total 36 17 7 10 0 0.205

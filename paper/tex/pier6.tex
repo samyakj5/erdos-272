@@ -1,0 +1,906 @@
+\subsection{Six-point avoiders with a larger first list}
+\label{mid:pier6}
+
+We describe a variant of the two-list calculation in
+Section~\ref{mid:witness6}. It uses the same list sizes on the
+two tails but allows the first avoiding set to be larger.
+Throughout this section \(k=6\) and \(6\le h\le9\).
+The letter \(K\) denotes the threshold for measured members.
+At \(K=6\) we consider families with a member of size below
+six or with two six-members whose intersection has size two
+through four and is met in a proper nonempty subset by a
+third six-member. At \(K=7\) we treat the complementary families,
+reserving the six-members. A split of a five-term intersection
+alone does not put a family in the first case.
+
+\paragraph{The two-position constants.}
+On \(n\le59\) use Lemma~\ref{lem:anchoredprice} with \(B=4\),
+replacing the entry at gap \(18\) by
+\[
+           [\,(a\ge9\text{ and }d\ge18)\text{ or }d\ge36\,].
+\]
+Here \(a,d\) denote the smaller and larger available lengths
+outside the pair, measured on the original board. In coordinates
+\(0,\ldots,n-1\), for anchors \(x<y\) the two lengths are \(x\)
+and \(n-1-y\). To verify this change, use precisely the enumeration
+in the lemma with diameter bound \(58\), also replacing the upper
+limit on the gap by \(58\). The numbers after the first reductions,
+after neighbour removal, and after retaining minimal supports
+are \(49\,908\), \(9\,336\), and \(30\). Testing every translation
+of each support, the only supports requiring an increase are
+\[
+ (-36,-18,0,6,9,12,18),\qquad (0,6,9,12,18,36,54),
+\]
+both of price one at gap \(18\). This is exactly the extra
+possibility \(d\ge36\). The calculation of
+Lemma~\ref{lem:crossprojection} with the same diameter bound
+gives the unchanged list constants
+\(c(1),\ldots,c(6)=0,0,2,3,6,8\).
+
+\paragraph{The split calculation.}
+First work at threshold \(K=6\). For a fixed first position \(x\)
+use the ordered star bound of Section~\ref{mid:upper5} with a
+partner list of length at most \(h\) and all three hit conditions.
+Call it \(F_x\). If \(h>6\) we always choose \(x=c\).
+Afterwards every measured member being charged misses \(c\),
+hence has size at least \(h\). Also a shortest avoider of a
+later position has size at most six and contains \(c\), so after
+deletions supplies at most five partners. For \(h=6\) there is
+no need to prescribe the first position. Write
+\[
+ w=\begin{cases}6&h=6,\\5&h>6.\end{cases}
+\]
+Use \(H(i,w)\) for the maximum of the ordered bounds on later
+stars with \(i\) positions already excluded. Use \(J(i,u,v)\)
+for two lists of prescribed lengths as in Section~\ref{mid:witness6},
+taking the three edge scores there, both successive-star bounds,
+and the sums obtained by maximizing rows individually in both
+directions. For the latter also use half the sum of the \(u+v\)
+largest pointwise maxima of the two row bounds, since the lists
+are disjoint. A singleton shared part \(\{x\}\) in \(D\) allows
+one to impose on both tails the three hits still missing at \(x\).
+In the middle term of \(D'\) one may always omit the hit conditions.
+
+Use \eqref{eq:upper5raw}, the interval refinements of the same
+section and the additional linear bound
+\(n-4-i+\gamma(x,y)\) from the preceding paragraph.
+In payments after the first star when \(h>K\), use the smaller
+of the matrices for minimum sizes \(K,h\). In the calculation
+without interval information we may omit the interval
+refinements. These pair bounds apply also when a list of partners
+has more than six entries. The first star has at most eight
+earlier exclusions. The later star tables use at most five
+initial exclusions and at most five earlier partners. Thus
+the allowance of twelve exclusions in the interval calculation
+suffices. Only the first star needs the extension of the
+cross-projection argument to longer lists given below.
+
+Use the size-six table of Section~\ref{mid:split6-table}. In \(D\)
+and \(D'\), replace each nonempty initial sum \(C_j\) by
+\[
+                   F_x+\sum_{i=1}^{j-1}H(i,w).
+\]
+To check the extension to \(h>6\), all members of size at most
+six contain \(c\), and all short members contain both \(c,d\).
+Thus the common part always contains \(c\), including the part
+hit by a splitting witness. For indices \(20,30\) take the
+six-member missing \(d\). For indices \(41,43,51\) one can
+also avoid a point other than \(c\) while ensuring that the
+intersection omits at least two positions. Indeed at most two
+deletions from any four- or five-set can leave progressions.
+For a five-set this follows from the common consecutive pair
+argument. For a four-set \(u<v<w<z\), the possible equalities
+are
+\[
+ v-u=w-v,\quad w-v=z-w,\quad
+ w-u=z-w,\quad v-u=z-v .
+\]
+No three can hold together, as is seen by writing them in the
+three positive gaps. A deletion other than \(c\) which leaves
+a crooked set therefore exists. Its avoider has six terms
+since all short members contain the original four- or five-set.
+For \(54\) choose a point of the common four-set different from
+\(c\). Its avoider contains \(c\), giving the required split.
+The other entries follow without change. Where
+Section~\ref{mid:portico5} has already handled minimum size at
+least five, only indices below \(50\) need be retained.
+
+
+Two refinements are useful in the first term. First, with exactly
+\(s\) partners, take the lesser of the ordered estimate and the
+two cross-projection estimates for lengths \(1,s\), with the
+three required hits. Then maximize over \(s\le h\).
+Lemma~\ref{lem:crossprojection} still applies for these lengths
+with \(s=7,8,9\), using \(c(7)=14\), \(c(8)=21\), \(c(9)=29\). Indeed, when a
+term is added to a list, assign all new progressions to that
+term. This increases the assignment cost by at most the old list
+length. The remaining argument of the lemma is independent of
+the list length here. Every measured member charged at \(x\)
+meets the avoiding list in a progression because it is distinct
+from the avoider.
+
+Second, at index \(43\) replace \(F_x+2(n-3)\), if beneficial, by
+\[
+ n-4+\max_{y\ne x}\gamma(x,y)+H_x(1,h-1)+n .
+\]
+Here \(H_x\) uses the ordered calculation at \(x\) with the
+original minimum size \(K\) and without hit requirements.
+To see this, the common four-set \(P\) is itself a member and
+\(x\in P\). An avoiding set of \(x\) of size at most \(h\)
+contains some \(y\in P\), which we put first in its list.
+Every short member now meets the list first at \(y\).
+Include these members in the price \(p_4\) at the pair \(x,y\).
+All crooked short members have size five and pay one.
+At most three short members are progressions, as \(P\) has
+at most two extensions to a five-term progression. Thus the
+unpaid short contribution is at most \((n-3)+3=n\).
+Subsequent pairs in this list have \(y\) excluded and the
+indicated \(H_x\) pays for them.
+
+\paragraph{The complementary calculation.}
+Assume now minimum size six with no proper split of an
+intersection of size two, three or four by a six-member.
+Use threshold \(K=7\), so the \(U\) six-members are counted
+separately. Lemma~\ref{lem:compressed} gives \(U\le n\).
+Here are the bounds on \(\beta\), including the contribution
+\(2U\) of the reserved six-members.
+\begin{enumerate}
+\item If two six-members meet in \(P\) of size \(2\le r\le4\),
+then \(h=6\). Indeed for \(h>6\) all six-members contain \(c\)
+but some six-member avoids any specified point of
+\(P\setminus\{c\}\). For \(h=6\) a six-member avoiding any one
+point of \(P\) misses \(P\) altogether. As \(P\) lies in one
+incidence class, the compressed bound gives \(U\le n-r+1\).
+Separating the members that meet \(P\) from those that miss it
+gives
+\[
+              J(0,r,6)+J(r,6-r,6-r)+2(n-r+1).
+\]
+In the first charge the trace on \(P\) is the intersection of
+the two traces on the six-members defining \(P\).
+\item Otherwise intersections of distinct six-members have
+sizes one or five. As in Section~\ref{mid:twin}, a component
+joined by five-term intersections has a common five-set.
+In detail, two different five-term intersections in the
+same row would require their other defining rows to meet in
+at least four terms, thus in five. The three different
+five-term progressions would share a four-set and have the
+same step. This is impossible since their starts would be
+pairwise one step apart.
+
+If an outside member \(V\) meets a common five-set \(P\)
+of a component of size at least two, it does so in one point
+\(x\), necessarily \(c\) when \(h>6\). It misses all labels
+extending \(P\). First charge the star at \(x\), then the
+members hitting \(P\) but not \(x\), then those missing \(P\).
+The last group contains every extension label and in particular
+two of them. The resulting bound is
+\[
+ F_x+J(1,4,5)+J(5,1,1)
+       +2\begin{cases}n&h=6,\\ n-5&h>6.\end{cases}
+\]
+For the last reserve, when \(h>6\) the components are disjoint
+off \(c\). A component of size \(s\) uses \(s+4\) positions
+there, even for \(s=1\), yielding the stated estimate.
+\item If all intersections are singletons, choose a position
+\(x\) of maximum degree \(D\ge2\) among six-members. Indeed
+there is a six-member, and there is a six-member avoiding one
+of its points other than \(c\). The \(D\) tails off \(x\)
+are disjoint, so \(D\le h\) by avoidance. For \(h=6\) count
+intersections with a fixed six-member to obtain
+\(U\le 1+6(D-1)\le31\). For \(h>6\), \(x=c\) and \(U=D\).
+Thus we can use
+\[
+ F_x+J(1,5,5)
+ +2\begin{cases}
+ 31& h=6,\\
+ \min\{h,\lfloor(n-1)/5\rfloor\}&h>6 .
+ \end{cases}
+\]
+Require the hits missed by \(x\) on each five-term list.
+
+The only remaining possibility is that there is a repeated
+five-set \(P\) and every outside member misses the common
+five-set of each component of size at least two. Then \(h=6\),
+and there is a six-member missing \(P\). Indeed a shortest
+avoider of a point of \(P\) different from \(c\) has size six.
+It lies outside this component, so misses \(P\) by hypothesis.
+If \(h>6\), then \(c\) lies in every six-member and in \(P\),
+a contradiction. Every six-member missing \(P\) contains
+all its extension labels. Two such members would meet
+in five positions, including those labels, and their common
+five-set would meet an extension of \(P\) from another
+component, contrary to assumption. Thus there is exactly one
+outside member and at most six labels. Use the preceding
+formula with \(h=6\) on an extension of \(P\) and this outside
+member, which meet at the label.
+\end{enumerate}
+
+
+\paragraph{Retaining the first positions.}
+Here are three inexpensive ways to impose distinctness constraints
+in the preceding estimates. All scores refer to the table in
+Section~\ref{mid:witness6}, with the corresponding number of
+earlier exclusions.
+\begin{enumerate}
+\item At index \(43\) and \(j=1\), enumerate every possible
+four-term progression \(P\) and each \(x\in P\). Require that
+\(P\) meet all three required sets and pass the interval tests in
+Section~\ref{mid:forced}. These conditions apply even though
+\(P\) itself is short. The first list is \(P\setminus\{x\}\).
+For each \(y\notin P\) sum the three incident edge scores, and
+take the best five such sums subject to the hits missed by \(x\).
+Use the least of the bounds for each candidate and maximize
+over \(P\) at the given \(x\).
+\item At index \(62\) write the common pair as \(x,y\), the
+splitting witness containing \(x\) but not \(y\). Try both
+orientations. In the middle term take the single row at \(y\)
+and the five best partners outside the pair, requiring all
+hits missed by \(x\). In the last term both tails have four
+positions, avoid \(x,y\), and meet every required set missed by
+both \(x,y\).
+\item In the last formula of the complementary calculation
+there are two tails of size five avoiding \(x\).
+\end{enumerate}
+For either calculation with equal tails of size \(d\), take each
+position outside the excluded positions in turn. Sum its \(d\)
+largest scores at distinct other positions outside the exclusions,
+using the hit rule of Section~\ref{mid:witness6}. In the correction
+for a missed hit one may take the maximum even over excluded
+partners. Half the sum of the \(2d\) largest resulting numbers
+bounds the edge sum by symmetry. In case \(62\) maximize the sum
+of the two terms over \(y\) at fixed \(x\). Keep the initial bounds
+on each term as well. Each calculation may stop as soon as its
+upper bound does not exceed a previously retained maximum.
+
+\paragraph{Interval and colour bounds.}
+Use the subdivision in Section~\ref{mid:upper5} at the current
+threshold \(K\), including \(K=7\) in the complementary
+calculation. Use \eqref{eq:upper5keep} at the same first position
+\(x\) as the star. For \(h\le K\) this simply retains all
+classes. At \(h>K\) one can also discard \(x\) if too many cells
+\((i,j)\), \(0\le i<a,\ 0\le j<t,\ i+j+1<h\), must be absent.
+Count such a cell if \(i+j+1<K\) or \(x\notin[p-i,p+j]\).
+The total must not exceed \(Q\), and those certified marked
+must number at most \(E\). Indeed here \(x=c\), so all members
+of size below \(h\) contain \(x\). For a prescribed \(x\), an
+alternative to counting retained classes is to omit the vertices
+of size below \(h\) missing \(x\) before colouring.
+
+The initial test uses the parity split. If the resulting upper
+bound on \(|\F|-A\) is at least \(B(n)-27\), one may also use the
+split modulo three jointly with parity. Try the alternative for a prescribed \(x\) when
+the current doubled upper bound exceeds \(2(B(n)-25)+1\).
+Keep the resulting bounds on \(\chi\) for use throughout the
+subdivision, since these initial tests use no interval information.
+For a range with \(A\ge s\), colour first without a congruence
+split when \(at<500\), otherwise with the parity split. When both
+arms are exact and there has been no advance, try parity if necessary,
+then both moduli if \(Z-z_0\le8\). At \(Z=z_0\) one may repeat the
+initial alternative for the first positions whose doubled bound
+still exceeds \(2(B(n)-s)+1\).
+
+Here is an equivalent implementation of the first-fit colouring
+for the one-extra-term vertices. After placing both copies of
+every eligible nonordinary progression, group consecutive vertices
+with a common progression \(P\) and extras \(z\notin P\) in
+increasing order. Within such a group each class can take at
+most one vertex, since two of them meet in \(P\). Visit classes
+in order, placing in each the first still available extra that is
+compatible with every class member. Finally create fresh classes
+for the remaining extras in order. This gives the usual first-fit
+result, by induction on classes.
+
+For completeness these compatibility checks can be done on a whole
+set of extras. For a class member \(Y\) write \(D=Y\cap P\).
+If \(D\) is empty, reject extras in \(Y\). If it is a singleton,
+reject every extra. For an arithmetic \(D\) of at least two points
+keep only extras in \(Y\), then remove the two continuations and,
+for a pair, its midpoint if integral. If \(D\) is crooked there is
+no restriction. Indeed, if \(D\cup\{z\}\) were a progression then \(z\)
+would be an interior point, and deleting it would leave a
+consecutive pair of that progression in \(P\). Its step would
+be a multiple of the step of \(P\), forcing \(z\in P\).
+
+\paragraph{Direct bound and verification schedule.}
+With exact arms put \(o=n+1-a-t\). In the direct alternative of
+Section~\ref{mid:upper5} use minimum size \(K\) in the list
+of traces and reserve \(n+7\) short members for \(K=6\) or
+\(n\) for \(K=7\). This gives an upper bound \(J\) on the
+measured count outside the intervals, to which one adds the
+reserve. Try this first when \(o\le4\) and
+\(Q\le\max(45,255-52o)\).
+If neither the interval charges nor the colouring gives an
+advance, and \(Z=z_0\), it suffices to try the direct test again
+when \(o\le7\). In this last test one can decrease the reserve.
+Let \(M_I\) be the current upper bound on \(|\F|-A\) at an
+index \(I\), including its short payment. Use only indices
+with \(M_I>B(n)-s\) to select the reserve. At \(K=6\) take
+zero if none of them is below \(60\), six if the only such
+indices below \(60\) are among \(41,51,53\), and \(n+7\)
+otherwise. The new bound is the larger of \(J\) plus this
+reserve and the bounds \(M_I\) for any indices not covered by
+the decreased reserve. The same stopping rule as in
+Section~\ref{mid:upper5} applies, with the corresponding
+reserve in the test of the target.
+
+\paragraph{An additional saving for longer measured members.}
+Here and below one may use the following refinements in
+\texttt{shore6}. For a given projection let \(m\) be the least
+permitted size of an original measured member in the group.
+Thus we take \(m=K\) at the first position and
+\(m=\max(K,h)\) in the remaining terms. In the score \(L_{xy}\)
+one may replace \(\gamma(x,y)\) by
+\[
+ \min\{\gamma(x,y),\ \eta_2(60,|y-x|,m)+6-m\}.
+\]
+The point here is that some copies in the proof of
+Lemma~\ref{lem:crossprojection} have lost a term.
+
+Indeed, for a crooked copy \(X\) let \(f_X\) be the number
+of points outside a longest progression through the anchors
+and give \(X\) price
+\[
+       d_X=\max\{0,\min\{2,f_X,|X|-m+2\}\}.
+\]
+The proof of Lemma~\ref{lem:pairs-clipped} gives
+\(\sum_X d_X\le |V|-m+2+\eta_2(60,|y-x|,m)\) for copies
+on \(V\), provided \(|V|\ge m-2\). Discard zero-price
+copies. In the deletion step, remove a row with at least
+\(d_X\) private positions, using \(d_X\) of them.
+If all rows are removed, the last still leaves at least
+\(|X|-d_X\ge m-2\) positions unpaid. Otherwise, removing
+the private positions of each remaining row and deducting
+their number from \(d_X\) leaves a positive price \(b_X\)
+on its nonprivate part \(A_X\). Now
+\[
+  |A_X|\ge m-2+b_X,\qquad
+  |A_X\setminus Q|\ge b_X
+\]
+for every progression \(Q\subseteq A_X\) through the anchors.
+These are exactly the hypotheses used in the rest of the
+divisor calculation. An unshortened copy pays at least \(b(X)\)
+in the notation of \eqref{eq:midbill}, and one shortened by a
+point pays at least one if still crooked. Thus either of the
+two prices is available for a projected edge, which proves
+the replacement.
+
+\paragraph{Testing actual witness lists.}
+When the arms are exact one may enumerate all possible members
+of specified sizes in \(6,\ldots,h\). Form the two arm traces
+and adjoining exterior subsets as in the direct calculation.
+Test the hull and use the interval conditions on the traces,
+retaining ordinary intervals too. For the first star at \(x\),
+take every candidate of size \(h\) missing \(x\) and charge its
+list by the smallest of the three bounds already given for a
+star, computing sums on that list itself. For \(h>6\) the
+avoider at \(x=c\) has size exactly \(h\). At \(h=6\) with
+short members also allow the ordered and projected bound for
+length at most five. Keep the alternative at index \(43\)
+unchanged, as well as any charge independent of the first star.
+
+For \(62\) the first avoiding set has exactly \(h\) terms
+even at \(h=6\), since there are no short members. At fixed
+\(x,y\), the second star can use any six-member \(T\) containing
+\(x\) and avoiding \(y\). Maximize its charge on the actual
+five partners \(T\setminus\{x\}\). For the last term choose
+any six-member candidate \(Y\) containing \(x,y\). At each position
+outside \(Y\), sum the four scores against
+\(Y\setminus\{x,y\}\). Take the best four sums subject to
+the hits missed by \(x,y\). This bounds the cost of any actual
+second tail, necessarily disjoint from \(Y\).
+Take the least of the bounds for that \(Y\), then the greatest
+over \(Y\), add the bound on the second star and maximize over
+the choice of \(y\). All these bounds may be compared to the
+original ones. A test for a single position need only be applied
+if its present contribution exceeds the target. If a list would
+exceed \(120\,000\) candidates, the calculation can revert to
+the bounds without witness enumeration.
+
+\paragraph{An independent triple estimate.}
+In \texttt{inlet6} one may additionally use
+\eqref{eq:triple6}, whose counting proof does not require
+\(h=6\). At threshold \(K\), let \(S\) include all members of
+size less than \(K\), and take \(R,W,\chi\) for the measured
+members only. Use \(T\le16S\) and allow every measured
+crooked deficit in the calculation of \(D\) there. At \(K=7\)
+the six-members are thus counted entirely in \(S\).
+The function \(P\) still bounds
+\(4R+\sum_{X\in\F}v(X)\) with candidate progression lengths
+starting at six. At \(K=7\) the four unused units for each
+such six-term progression cover its possible deduction,
+whether or not the progression occurs.
+
+For each \(n,p,K\) compute a single bound \(D_*\) by the
+shape calculation in Section~\ref{mid:triple6}. Extend the
+prefix search to positions \(0,\ldots,58\), retaining forms
+of size at least \(K\). Apply all dilations and translations
+whose hull contains the pivot, without any interval test, then
+use the weighted colouring of that section.
+The counts, with the same columns as the earlier shape
+search, are
+\[
+\begin{array}{c|r|r|r}
+ |X|&v<16&v<\rho\text{ and crooked}&\text{primitive among these}\\ \hline
+ 6&10\,564&9\,503&6\,929\\
+ 7&903&21&3\\
+ 8&22&0&0\\
+ 9&7&0&0
+\end{array}
+\]
+No crooked nine-term prefix has \(v<16\).
+The largest deficit of a primitive shape is five.
+Let \(C\) be the current upper bound on \(\chi\) maximized
+over the possible \(h\) and first positions. At exact arms
+let \(f\) count short cells certified marked at \(Z\).
+For a bound \(\nu\) on the number of absent cells, put
+\[
+        V_0(\nu)=
+   \left\lfloor\frac{6C+P(\min(Z,\nu-f))+D_*}{16}\right\rfloor.
+\]
+At threshold \(K=7\) use \(V=V_0+n\). At threshold six let
+\(M\) be the previous bound on \(|\F|-A\) maximized only over
+indices below \(60\), and use
+\[
+ V(\nu)=\max\{V_0(\nu),\ \min(M,V_0(\nu)+n+7)\}.
+\]
+Indeed only the indices below \(60\) may have short members.
+Beginning at \(\nu=Q\), iterate
+\[
+              \nu\gets\min\{\nu, at-B(n)-1+V(\nu)\}.
+\]
+A counterexample must satisfy this new bound at each step.
+Stop at equality or when the bound drops below \(f\). In the
+latter case the range is empty. Otherwise we can increase
+the required interval count to \(at-\nu\).
+
+\paragraph{Schedule for the refinements.}
+Use the same subdivisions and stopping tests as in
+\texttt{beach6}. With \(o=n+1-a-t\) the preliminary direct
+test can instead use \(o\le4\) and
+\(Q\le\max(36,130-40o)\). For exact arms try the triple
+estimate immediately after parity. If still needed, test
+actual first stars for \(o\le7\) and \(Z-z_0\le80\).
+For \(Z-z_0\le8\) try both moduli and repeat the triple
+estimate if necessary. At \(Z=z_0\) and \(o\le8\) one can
+use also the two further actual-list tests in \(62\).
+Besides the direct tests for singleton \(z\)-ranges, the
+direct test with reduced reserve can be used for
+\(Z-z_0\le22,\ o\le3,\ Q\le170\) or
+\(Z-z_0\le12,\ o\le4,\ Q\le115\). It suffices to repeat
+the range or discard it as soon as any test gives an advance.
+
+\paragraph{Deficits at a common position.}
+Here is a stronger form of the triple calculation for \(K=6\),
+\(h>6\). We denote the position common to all six-members by
+\(x=c\). Use the shape bound just given for the contribution
+from size seven and above. For the six-members let
+\(\mathcal D\) consist of the translated and dilated six-term
+shapes with positive deficit whose hull contains \(p\).
+For \(Y\in\mathcal D\) put
+\(w(Y)=\rho(Y)-v(Y)\) and let \(r_x(Y)\) count the unspanned
+triples of \(Y\) containing \(x\). In zero-based coordinates put
+\[
+ A_x=\binom{n-1}{2}
+   -\floor{x/2}-\floor{(n-1-x)/2}-\min(x,n-1-x).
+\]
+This counts the nonarithmetic triples on the board containing
+\(x\), by excluding those with \(x\) as last, first or middle
+term. Since each unspanned triple is private, the sum of
+\(r_x(Y)\) over the actual six-members with a deficit is at most
+\(A_x\). Their total deficit is at most
+\begin{equation}\label{eq:pier6rooted}
+ \min_{0\le i\le24}
+ \left\lfloor
+ \frac{i A_x+\displaystyle\sum_{\substack{Y\in\mathcal D\\x\in Y}}
+         \max(0,12w(Y)-i r_x(Y))}{12}\right\rfloor ,
+\end{equation}
+where \(i\) is integral. Indeed, for fixed \(i\) the first
+term pays for the subtracted amounts on the actual members
+and the remaining terms are nonnegative.
+
+One version (\texttt{tide6}) uses the largest of these charges
+over \(x\) at \(h>6\), keeping the earlier two-list estimate
+alone at \(K=h=6\). Another (\texttt{sail6}) retains \(x\)
+and \(h\) throughout. In the latter, write \(D_{hx}\) for the
+size-seven-and-above bound plus \eqref{eq:pier6rooted} at
+\(K=6<h\), and the ordinary shape bound for the current
+threshold in all other cases. Use \(C_{hx}\) for the estimate
+of \(\chi\) at \(h,x\). Now calculate \(V_0(\nu)\) separately
+at \(h,x\) with \(C_{hx},D_{hx}\) in place of \(C,D_*\).
+At \(K=6\) let \(M_1,M_2\) be the bounds on \(|\F|-A\)
+from the two-list calculation for the indices below \(60\)
+and for those below \(60\) other than \(41,51,53\), respectively,
+all at \(h,x\). One can use
+\[
+ \max\{V_0,\ \min(M_1,V_0+6),\ \min(M_2,V_0+n+7)\}.
+\]
+Indeed the three omitted indices have at most six short members.
+At \(K=7\) use \(V_0+n\) as before. At each \(h,x\) take the
+smaller of this bound and the current two-list estimate over all
+indices. Take the maximum over \(h,x\) in the iteration for \(\nu\).
+When an actual-list test saves an amount in the first star, the
+same saving can be used in \(M_1,M_2\), keeping the original
+alternative at \(43\).
+
+For these versions the preliminary direct test need only be
+made at \(o\le3,\ Q\le35\). At \(Z=z_0\) in \texttt{sail6} one
+can repeat the triple calculation after the last actual-list
+test. If there is still no advance, repeat the greedy colouring
+for \(\chi\) up to three times, visiting classes in reverse order
+of creation and vertices within each class in reverse order
+of insertion. Keep the smallest colour count. In a case where
+an even step occurs and the residue modulo two has been specified,
+one may additionally split according as no step divisible by
+four occurs, or such a step occurs in one of the two residues
+modulo four with the specified parity. In the first case remove
+progressions of step divisible by four from the list, and in each
+of the other cases require every member to hit the indicated
+residue. Maximize over the three results. This extra colouring
+can be stopped with no improvement if a single residue case is
+still too expensive.
+
+\paragraph{Conditioning the deficit calculation on the arms.}
+In \texttt{skiff6} make the final actual-list test also at
+\(9\le o\le12\), keeping \(Z=z_0\) and the previous limit
+on list lengths. In \texttt{surf6} retain this change and use
+the following further estimate when \(K=6\) and the arms are
+exact. It suffices to try it if the first triple calculation
+has given no advance.
+
+Discard from the deficit lists every shape occurrence which
+fails the tests of Section~\ref{mid:forced}, using \(K=6\) as
+the length threshold for measured intervals. At \(h=6\)
+apply the weighted colouring to the remaining occurrences of
+sizes six and seven together. At \(h>6\) use
+\eqref{eq:pier6rooted} with the reduced six-member list and
+with \(i=0,\ldots,60\). Replace \(A_x\) there by \(A_x\)
+minus the number of nonprogression triples \(u<v<w\)
+containing \(x\) for which
+\[
+                    L\le u<w\le R,\qquad D(u,w).
+\]
+In fact \eqref{mid:covered} places every such triple inside
+some measured interval member. It is therefore not an
+unspanned triple of any member. Count it only once even
+when several intervals contain it. For the contribution
+of size seven in this case retain the original unconditional
+colour bound. The two estimates just proved can each be
+used in place of the previous \(D_{hx}\) if smaller, both
+in the initial iteration for \(\nu\) and when repeating it
+with sharper list estimates.
+
+\paragraph{Omissions at the upper threshold.}
+We can remove all cases of minimum size at least five
+when \(h=9\) and \(53\le n\le59\).
+For minimum size six the hypothesis on five-members in
+Proposition~\ref{prop:penthouse5} holds vacuously.
+For minimum size five all the five-members contain \(c,d\).
+There are at most \(n-2\) of them by the short-member
+calculation. At most ten of them are progressions. Indeed,
+for a prescribed index difference \(j=1,\ldots,4\) there
+are at most \(5-j\) placements, and the difference
+determines the step. In the quarter-unit calculation of
+Proposition~\ref{prop:penthouse5}, \(q=28\), \(t=18\).
+Each crooked five-member needs at most
+\(4(28-4)-18=78\), since \(v\ge4\) and \(r_c\ge1\).
+The regular ones need \(112\). Thus replace the entire
+five-member reserve by \(78(n-2)+340\).
+Here are the resulting margins. The first row is the original
+reserve in the calculation and the second is its original
+slack, the minimum over all tested positions and pivots.
+\[
+\begin{array}{c|rrrrrrr}
+ n&53&54&55&56&57&58&59\\ \hline
+ R&2592&2648&2704&2760&2816&2854&2892\\
+ \text{Slack}&10783&10160&8395&7612&5749&4021&2751\\
+ \text{New slack}&9057&8412&6625&5820&3935&2167&857
+\end{array}
+\]
+We use here that the incidence condition on the five-members
+enters that calculation only in the derivation of \(R\).
+
+\paragraph{Order of the tests.}
+In \texttt{foam6} one can defer the parity split until after
+the first triple test, applying it only on exact arms when no
+advance has been obtained. One can also try the triple test
+even if an advance has already been obtained, retaining the
+larger advance. If the initial star estimate with the
+unconditional colour bound is already sufficient, continue
+to use that same colour bound until the next rectangle.
+For the conditional deficit test at threshold six it suffices
+to take a margin less than twelve after the unconditional
+triple calculation. The version \texttt{ebb6} uses this order
+and the preceding omissions at \(h=9\). An input upper
+endpoint of nine then means that at \(K=7\) the largest
+remaining value of \(h\) is eight, and at \(K=6,\ h=9\)
+only the indices \(20,30,41,42,43\) remain.
+
+\paragraph{Charging the six-members at threshold seven.}
+In \texttt{rope6} we further refine the complementary
+calculation at \(K=7\). Use only step progressions of length
+at least seven in the calculation of \(P(j)\), since the
+six-members are charged separately. Let \(f_6=\floor{(n-1)/5}\)
+and let \(T_6\) denote \(\sum_{|X|=6}(16-v(X))\).
+For \(h=6\), Lemma~\ref{lem:compressed} gives
+\[
+ T_6\le 10U+6R_6\le10n+12f_6 ,
+\]
+where \(R_6\) counts progression six-members. Indeed every
+crooked six-member has \(v\ge6\) by the enumeration of
+Section~\ref{mid:portico5}. Each step with three progression
+members saves \(30\) in the first term and costs only \(6\)
+in the second.
+
+For \(h>6\) in the repeated five-set case with an outside
+six-member hitting that five-set, there are at least two
+components, disjoint off \(c\). Each uses four more positions
+off \(c\) than it has members. Thus use \(U\le n-9\) also in
+the two-list calculation. No step has three regular six-members
+in this case. It follows that \(T_6\le10(n-9)+12f_6\).
+For the last case of the complementary calculation, including
+the possibility of a unique outside member, use instead
+\[
+ m=\begin{cases}31&h=6,\\ \min(h,f_6)&h>6,\end{cases}
+ \qquad T_6\le\min\{16m,\ 10m+12f_6\}.
+\]
+Here too there are at most two regular six-members per step,
+since allowed start differences are one and five grid units.
+
+Use these estimates in \eqref{eq:triple6}, now with the
+six-members in the short term. More explicitly, in the
+numerator for \(V_0(\nu)\) add the first applicable bound on
+\(T_6\) to obtain \(V_1\), and add the bound involving \(m\)
+instead to obtain \(V_2\). If \(M\) is the current bound on
+\(|\F|-A\) from the two cases other than the last, use
+\(\max\{V_2,\min(M,V_1)\}\) before taking the minimum with
+the two-list estimate at \(h,x\). Likewise the direct test
+may use reserve \(31\) when \(M\le B(n)-s\) throughout,
+retaining \(M\) in the maximum.
+
+\paragraph{A refinement when a five-term intersection is present.}
+The following alternative at threshold seven underlies
+\texttt{fleet6}. In the first case of the complementary calculation,
+\(h=6\). Suppose first that no two six-members meet in five positions.
+After compression of identical incidence columns, each pair of
+six-members meets in a single position. Each compressed position
+has degree at most six. Indeed a six-member avoiding that position
+meets the members through it in distinct compressed positions.
+A six-member containing an overlap of size \(r\in\{2,3,4\}\)
+has at most \(7-r\) compressed positions. Counting all the other
+members by their intersection with it gives
+\[
+                        U\le 1+5(7-r).
+\]
+Use this in place of \(n-r+1\) in the first case.
+
+Now suppose \(P\) is the five-term intersection of two six-members
+\(P\cup\{u\}\) and \(P\cup\{v\}\). Consider a six-member \(Y\)
+not containing \(P\) and put \(C=P\cap Y\). For \(1\le r=|C|\le4\)
+at least one of \(u,v\) is absent from \(Y\).
+For \(r\le3\) even one present label would give an intersection
+of size \(r+1\) properly split by the other defining member.
+For \(r=4\), both labels present would give three distinct
+five-term progressions through a common four-set, which is
+impossible as above. In particular \(C\) is an intersection of
+two six-members.
+
+For \(r=1\) use the repeated five-set case with an outside
+six-member hitting it. In this use at \(h=6\) we require no further
+condition on intersections, and use \(U\le n\). For \(2\le r\le4\),
+\(C\) is unsplit. In particular \(h=6\), since otherwise a
+six-member avoiding a point of \(C\setminus\{c\}\) would
+contain \(c\in C\) and split \(C\). A six-member avoiding any
+point of \(C\) misses
+all of \(C\). Charge measured crooked members meeting \(C\) by
+\(C\) and this avoider. For members missing \(C\) but meeting
+\(P\), use \(P\setminus C\) and \(Y\setminus C\). Members
+missing \(P\) contain \(u,v\). This gives the upper bound
+\[
+       J(0,r,6)+J(r,5-r,6-r)+J(5,1,1)+2(n-r+1).
+\]
+The reserve follows from compression of \(C\).
+
+If every outside six-member misses \(P\), at least one exists
+by avoidance. Each contains all the labels of extensions of
+\(P\). If there are two, they meet in five points, since an
+extension of \(P\) properly splits their intersection and the
+intersection contains at least two labels. Their common
+five-set is disjoint from \(P\) and is met in one point by
+each extension of \(P\), giving the preceding case \(r=1\)
+with that common set in place of \(P\). With just one outside
+six-member use the last case of the complementary calculation,
+as \(U\le7\).
+
+\paragraph{Fixing one list in a projection.}
+In the two estimates with \(2\le r\le4\), we may fix the
+progression of length \(r\) used in \(J(0,r,6)\), enumerating
+all its possible occurrences. For each of the three edge scores
+take the six largest column sums on positions outside the fixed
+list. Require the three hits on these columns, since they form
+an actual six-member. In the case without a five-term overlap,
+retain the same excluded positions in the symmetric calculation
+for \(J(r,6-r,6-r)\). Both equal lists there must supply any hits
+missed by these positions. Maximize the sum of the two bounds
+only after fixing this progression. No pivot condition is imposed
+on an intersection alone.
+
+In the repeated five-set case enumerate the progression \(P\)
+with \(x\in P\). There must be at least two positions \(u\)
+outside \(P\) for which \(P\cup\{u\}\) satisfies the pivot and
+interval tests of Section~\ref{mid:forced}. Use the largest price
+of a pair of distinct such labels after five exclusions for
+\(J(5,1,1)\). For \(J(1,4,5)\) fix \(P\setminus\{x\}\),
+take the five best column sums outside \(P\), and require all
+hits missed by \(x\). Finally in the singleton case, including
+the unique outside member alternative, we may fix one of the
+two six-members through \(x\) and impose the same hit rule for
+the other five positions. Enumerate the possible six-members
+by the actual witness calculation. In every fixed-list test use
+the least of the applicable edge bounds and keep the earlier
+bounds as well. These refinements can be restricted to exact
+arms with \(Z-z_0\le80\). For fixing an entire six-member
+it suffices to try \(o\le10\), \(Z-z_0\le8\) when the witness
+lists fit within the stated limit.
+
+The following refinements concern only the complementary
+calculation at $K=7$. In particular each assumes that there
+are no members of size below six and no split intersection
+of size two through four among the six-members. They supply
+optional upper bounds at a pivot. The range of pivots to
+be checked is unchanged.
+
+\input{labels}
+\input{paired}
+\input{degree}
+\input{wake}
+\input{keel}
+
+\paragraph{Range of the verification.}
+Each task in \texttt{beach6} or its refinements takes the tuple
+\((n,h_0,h_1,p-1,K)\), where \(1\le p\le\lceil n/2\rceil\)
+in one-based notation. The table lists the nominal intervals.
+For each task maximize over the cases retained at all heights
+\(h_0\le h\le h_1\) after the separately justified omissions.
+\[
+\begin{array}{c|cc|c}
+n&h_0&h_1&K\\ \hline
+34\text{--}42&7&7&6\\
+43\text{--}52&7&8&6\\
+53&7&9&6\\
+54\text{--}59&6&9&6,7
+\end{array}
+\]
+For \(h=7,\ n\le35\), \(h=8,\ n\le44\) and \(h=9,\ n\le54\)
+we omit minimum sizes at least five in the first calculation
+by Proposition~\ref{prop:portico5}.
+There are $611$ pivot choices for $K=6$ and $171$ for $K=7$.
+These counts are for the nominal inputs. A replacement calculation
+must cover every case in the interval assigned to the pivot, apart
+from the separate exclusions in Section~\ref{mid:ledger6}.
+
+\paragraph{Reduced schedules.}
+For \texttt{cut6} retain $K=6$ and all reflected pivots at each
+required board size. The program keeps the nominal input interval
+but uses the following smaller sets of indices. Put
+\[
+ \begin{aligned}
+ I_4&=\{20,30,41,42,43\},\\
+ I_5&=I_4\cup\{51,52,53,54\},\\
+ I_6&=I_5\cup\{62,63,64\}.
+ \end{aligned}
+\]
+The entries below give the ranges used in the earlier index
+of $729$ inputs. A dash means that this test omits that choice.
+\[
+\begin{array}{c|ccc}
+ h&I_4&I_5&I_6\\ \hline
+ 6&\text{---}&\text{---}&54\text{--}59\\
+ 7&37&38\text{--}39&40\text{--}59\\
+ 8&48&49&50\text{--}59\\
+ 9&59&\text{---}&\text{---}
+\end{array}
+\]
+The omissions follow from the reserve comparisons and the two
+intersection cases of Section~\ref{mid:ledger6}. For
+\texttt{wake6} and \texttt{keel6} retain $K=7$ at $54\le n\le59$.
+Use $0,71,72$
+at $h=6$ and $71,72$ at $h=7,8$. The reserve already covers
+$h=9$ at this threshold. In both reduced schedules check the
+initial bound at each height against the cases retained by that
+program. Require a positive initial bound at every height used
+and zero in each omitted height column. The record gives a scalar maximum for
+each height and one index for the overall initial maximum.
+Check that this index is allowed at its reported height.
+The individual cases included at other heights are determined
+by the branches of the calculation.
+
+The three further comparisons of Section~\ref{mid:ledger6}
+make the entries in column $I_4$ alone redundant. This removes
+all $19$ pivots on board $37$. On boards $48$ and $59$ only
+the largest height drops out. The smaller heights at each pivot
+remain in the calculation. Section~\ref{mid:ledger6} accounts for
+all $539$ inputs at threshold six and $171$ at threshold seven.
+
+Three short certificates can be read directly from the initial
+height bounds.  Write $p_0$ for the zero-based pivot and $M_h$ for
+the initial upper bound at height $h$ in doubled units, before
+counting measured intervals.  Let
+\[
+ C_K=\#\{(i,j): 0\le i\le p_0\le j<n,\ j-i+1\ge K\}.
+\]
+Since the number outside the measured intervals is an integer,
+the initial estimate gives
+\[
+ |\F|\le C_K+\left\lfloor\frac{\max_{6\le h\le 8}M_h}{2}\right\rfloor
+\]
+on boards 55 and 56 in the remaining range of heights.
+Indeed $h\ge9$ was already treated by the common-pair comparison.
+For $p_0=7$ the initial estimates in \texttt{shore6} give
+\[
+\begin{array}{cc|rrr|r|r|r}
+ n & K & M_6&M_7&M_8&C_K&\text{Bound}&B(n)\\ \hline
+ 55&7&2231&2228&2257&363&1491&1499\\
+ 56&6&2304&2329&2339&377&1546&1554\\
+ 56&7&2344&2342&2367&371&1554&1554
+\end{array}
+\]
+Thus the preliminary direct calculation is unnecessary at these
+three inputs.
+
+\paragraph{Larger boards.}
+The two-position calculation itself extends to \(n\le69\).
+With diameter bound \(68\), the same three counts for \(B=4\)
+are \(87\,465,\ 18\,682,\ 42\). The constants \(c(1),\ldots,c(6)\)
+are unchanged. To the bounds through \(59\) add the following
+entries and zero at all other gaps.
+\[
+\begin{array}{c|ccccc}
+g&12&15&18&24&30\\ \hline
+\text{Addition}
+ &[a\ge24]&[a\ge15,\ d\ge30]&[a\ge9,\ d\ge36]
+ &[a\ge12,\ d\ge24]&[d\ge30]
+\end{array}
+\]
+To check the table, for each retained support \(D\) of gap
+\(g\) and excess \(e\) run over
+\[
+ \max D-\min D+1\le n\le69,\qquad
+ -\min D\le x\le n-1-\max D.
+\]
+Put \(a=\min(x,n-1-x-g)\) and \(d=\max(x,n-1-x-g)\).
+Check that the bound through \(59\), evaluated at \(a,d\)
+and increased by the displayed entry, is at least \(e\).
+There are \(20\,465\) such comparisons. This translation
+test is separate from the enumeration of supports. The
+extension concerns only the price at \(B=4\) and the
+cross-projection constants. A use of \eqref{eq:upper5raw}
+on larger boards must also use the appropriate larger board
+length in the divisor calculation.
+
+For the translation check one may use just the extremal placements.
+For a retained support put
+\[
+ (a_0,d_0)=\operatorname{sort}(-\min D,\max D-g).
+\]
+The displayed price is nondecreasing in both arguments and
+every placement has \(a\ge a_0,\ d\ge d_0\).
+For each gap the following table gives the minimal pairs
+\((a_0,d_0)\) under coordinatewise comparison for supports
+of excess at least \(i\).
+\[
+\begin{array}{c|r|ccc}
+ g&\text{Supports}&i=1&i=2&i=3\\ \hline
+ 6&12&(0,12),(3,6)&(3,12)&(12,12)\\
+10&2 &(20,20)&&\\
+12&15&(0,24),(6,12)&(6,24)&(24,24)\\
+15&2 &(15,30)&&\\
+18&7 &(0,36),(9,18)&(9,36)&\\
+24&2 &(12,24)&&\\
+30&2 &(0,30)&&
+\end{array}
+\]
+At every listed pair the price is at least the column index.
+The placement count is also
+\(\sum_D\binom{70-g-a_0-d_0}{2}=20\,465\), since the unused
+length can be distributed on the two sides.

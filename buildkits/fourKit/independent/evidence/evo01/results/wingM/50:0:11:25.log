@@ -1,0 +1,24 @@
+PASS 50 0 11 {'checks': 11, 'nominal': 3, 'raw': 3} None 0.004
+PASS 50 0 12 {'checks': 17, 'nominal': 3, 'raw': 6} None 0.006
+PASS 50 0 13 {'checks': 39, 'nominal': 7, 'raw': 13} None 0.017
+PASS 50 0 14 {'checks': 39, 'nominal': 7, 'raw': 13} None 0.018
+PASS 50 0 15 {'checks': 41, 'nominal': 6, 'raw': 15} None 0.021
+PASS 50 0 16 {'checks': 63, 'nominal': 8, 'raw': 24} None 0.036
+PASS 50 0 17 {'checks': 61, 'nominal': 3, 'angle': 1, 'raw': 27} None 0.056
+part 50 0 18 100 (0, 18, 38, 74) {'checks': 100, 'nominal': 7, 'angle': 2, 'raw': 40} 0.1
+PASS 50 0 18 {'checks': 101, 'nominal': 7, 'angle': 2, 'raw': 42} None 0.101
+part 50 0 19 100 (40, 78, 0, 39) {'checks': 100, 'nominal': 3, 'angle': 6, 'raw': 38, 'calls': 2, 'witness': 2} 0.22
+PASS 50 0 19 {'checks': 115, 'nominal': 3, 'angle': 6, 'raw': 47, 'calls': 2, 'witness': 2} None 0.231
+part 50 0 20 100 (21, 40, 204, 243) {'checks': 100, 'nominal': 4, 'angle': 6, 'calls': 5, 'witness': 5, 'raw': 33} 0.41
+PASS 50 0 20 {'checks': 127, 'nominal': 4, 'angle': 6, 'calls': 5, 'witness': 5, 'raw': 49} None 0.427
+part 50 0 21 100 (0, 20, 294, 334) {'checks': 100, 'calls': 14, 'witness': 14, 'angle': 5, 'raw': 29} 0.89
+PASS 50 0 21 {'checks': 119, 'calls': 14, 'witness': 14, 'angle': 5, 'raw': 41} None 0.906
+part 50 0 22 100 (43, 85, 236, 299) {'checks': 100, 'calls': 18, 'witness': 18, 'angle': 6, 'raw': 24} 1.65
+PASS 50 0 22 {'checks': 129, 'calls': 18, 'witness': 18, 'angle': 6, 'raw': 41} None 1.668
+part 50 0 23 100 (0, 87, 175, 348) {'checks': 100, 'calls': 18, 'witness': 18, 'angle': 8, 'raw': 23} 1.77
+PASS 50 0 23 {'checks': 143, 'calls': 18, 'witness': 18, 'angle': 8, 'raw': 46} None 1.797
+part 50 0 24 100 (0, 44, 177, 264) {'checks': 100, 'calls': 14, 'witness': 14, 'angle': 8, 'raw': 27} 1.8
+PASS 50 0 24 {'checks': 129, 'calls': 14, 'witness': 14, 'angle': 8, 'raw': 43} None 1.815
+part 50 0 25 100 (45, 66, 244, 309) {'checks': 100, 'calls': 18, 'witness': 18, 'angle': 9, 'raw': 21} 2.72
+PASS 50 0 25 {'checks': 139, 'calls': 18, 'witness': 18, 'angle': 9, 'raw': 43} None 2.747
+total 50 0 11 25 0 9.852

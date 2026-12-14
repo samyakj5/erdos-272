@@ -1,0 +1,16 @@
+Slender(N=150, M=150, K=7, U=7, H=7, V=7, through=False, branch=1, pair=False) 886 None 0.46
+Slender(N=150, M=150, K=7, U=7, H=8, V=8, through=False, branch=1, pair=False) 739 None 0.96
+Slender(N=150, M=150, K=7, U=7, H=9, V=9, through=False, branch=1, pair=False) 657 None 1.47
+Slender(N=150, M=150, K=7, U=7, H=10, V=10, through=False, branch=1, pair=False) 452 None 1.86
+Slender(N=150, M=150, K=7, U=7, H=11, V=11, through=False, branch=1, pair=False) 300 None 2.14
+Slender(N=150, M=150, K=7, U=7, H=7, V=7, through=False, branch=2, pair=False) 414 None 2.34
+Slender(N=150, M=150, K=7, U=7, H=8, V=8, through=False, branch=2, pair=False) 825 None 2.94
+Slender(N=150, M=150, K=7, U=7, H=9, V=9, through=False, branch=2, pair=False) 1203 None 3.98
+Slender(N=150, M=150, K=7, U=7, H=10, V=10, through=False, branch=2, pair=False) 590 None 4.44
+Slender(N=150, M=150, K=7, U=7, H=11, V=11, through=False, branch=2, pair=False) 300 None 4.82
+Slender(N=150, M=150, K=7, U=7, H=7, V=7, through=False, branch=2, pair=True) 349 None 4.96
+Slender(N=150, M=150, K=7, U=7, H=8, V=8, through=False, branch=2, pair=True) 163 None 5.08
+Slender(N=150, M=150, K=7, U=7, H=9, V=9, through=False, branch=2, pair=True) 210 None 5.24
+Slender(N=150, M=150, K=7, U=7, H=10, V=10, through=False, branch=2, pair=True) 189 None 5.7
+Slender(N=150, M=150, K=7, U=7, H=11, V=11, through=False, branch=2, pair=True) 111 None 5.82
+Trial 150 150 7 7 11 7388 0 5.82

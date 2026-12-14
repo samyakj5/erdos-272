@@ -1,0 +1,50 @@
+module
+
+public import Conjectures.Erdos272.LagoonBluff
+
+public import Conjectures.Erdos272.LagoonChain
+
+/-! Refined column bounds for boards 300 to 368, witness sizes 22 to 25. -/
+
+@[expose] public section
+namespace Conjectures.Erdos272.ShortBound.LagoonCheck
+
+
+set_option maxRecDepth 60000
+set_option maxHeartbeats 110000000
+
+def policyS21d0n300k22h25 : Mid.Policy := ⟨300, 368, 46, 0, 26939, 118252, false⟩
+
+private theorem gainS21d0n300k22h25 : WorstPoint.Gram.checkGain true 22 52525 300 69 = true := by
+  decide +kernel
+
+private theorem tollS21d0n300k22h25 : WorstPoint.crestToll policyS21d0n300k22h25 26 := by
+  unfold WorstPoint.crestToll
+  decide +kernel
+
+private theorem partS21d0n300k22h25_0 : entry true policyS21d0n300k22h25 22 25 254000 213212 4 1000 0 1000000 = true := by
+  exact LagoonBluff.certify 0x2000000002000000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000011200000112000001110000077100000fff00000fff 0x0 (by decide +kernel)
+
+private theorem partS21d0n300k22h25_1 : entry true policyS21d0n300k22h25 22 25 213212 175647 4 4964009929858628 0 1000000 = true := by
+  exact LagoonBluff.certify 0x2000000002000000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000011200000112000001110000074400000ccc00000fcc 0x0 (by decide +kernel)
+
+private theorem partS21d0n300k22h25_2 : entry true policyS21d0n300k22h25 22 25 175647 137347 4 5874166003843208 0 1000000 = true := by
+  exact LagoonBluff.certify 0x2000000002000000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000011200000112000001120000044400000ccc00000ccc 0x0 (by decide +kernel)
+
+private theorem partS21d0n300k22h25_3 : entry true policyS21d0n300k22h25 22 25 137347 94727 4 5336289993773740 0 1000000 = true := by
+  exact LagoonBluff.certify 0x2000000002000000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000010200000112000001120000044400000ccc00000ccc 0x0 (by decide +kernel)
+
+private theorem partS21d0n300k22h25_4 : entry true policyS21d0n300k22h25 22 25 94727 34115 4 2852005705240632 0 1000000 = true := by
+  exact LagoonBluff.certify 0x200000000200000000200000002000000020000000200000002000000020000000200000002000000020000000200000002000001020000000200000102000004120000044400000ccc 0x0 (by decide +kernel)
+
+private theorem partS21d0n300k22h25_5 : entry true policyS21d0n300k22h25 22 25 34115 0 2 745478 0 1000000 = true := by
+  exact LagoonBluff.certify 0x20000000200000002000000020000000200000002000000020000000200000002000000020000000200000002000000020000000200000002000000010000000c 0x0 (by decide +kernel)
+
+private theorem coverS21d0n300k22h25 : Covers true policyS21d0n300k22h25 22 25 :=
+  ChainAt.cons partS21d0n300k22h25_0 (ChainAt.cons partS21d0n300k22h25_1 (ChainAt.cons partS21d0n300k22h25_2 (ChainAt.cons partS21d0n300k22h25_3 (ChainAt.cons partS21d0n300k22h25_4 (ChainAt.endAt partS21d0n300k22h25_5)))))
+
+theorem rangeS21d0n300k22h25 : Section true 21 0 300 368 22 25 :=
+  section_of (R:=21) (δ:=0) (N:=300) (M:=368) (k:=22) (H:=25) (p:=26939) (u:=118252) (P:=52525) coverS21d0n300k22h25 tollS21d0n300k22h25 gainS21d0n300k22h25
+    (by decide +kernel) (by decide +kernel)
+
+end Conjectures.Erdos272.ShortBound.LagoonCheck

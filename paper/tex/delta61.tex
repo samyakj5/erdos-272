@@ -1,0 +1,82 @@
+\paragraph{Charging only the exceptional pairs twice.}
+Here we count only measured crooked members through $c$, of
+size at least $k$, with $t=k-2\in\{3,4\}$.  As before, the
+ordinary union through $c$ is nonempty.
+Use the arms in the proof of Lemma~\ref{lg:double-marks}
+and put $D/d=m/v$ in lowest terms, so $m>v$.
+A spanning progression as in that proof must have step a
+multiple of both $d$ and $D$, using its two neighbours of zero.
+Consequently at least
+\[
+ U=ab-\lfloor a/m\rfloor\lfloor b/v\rfloor
+\]
+of the opposite-arm pairs are private and uncovered.
+Writing $e_X$ for the number of exterior incidences, the
+remaining charge satisfies
+\[
+ (t-e_X)_+\le \min(t,a+b-1)
+\]
+since $|X|=a+b+1+e_X\ge t+2$.  If $\min(t,a+b-1)>U$ then
+\[
+             v=1,\quad 2\le m\le t .
+\]
+Indeed if $v>1$, the product of the two floors is at most
+$(a-1)(b-1)$.  For $v=1$, put $g(a)=a-\lfloor a/m\rfloor$.
+Then $U=bg(a)$ and $g(a)\ge1$ is nondecreasing.  Therefore
+\[
+ \min(t,a+b-1)-U
+ \le \min(t,a)-g(a)
+ \le \left\lfloor\frac{\min(t,a)}{m}\right\rfloor .
+\]
+This proves the restriction on $m$ and gives at most one
+extra unit, except when $t=4,m=2,a\ge4$, when it gives
+at most two.
+
+For this charge let $z'$ bound the uncovered pairs in $I$.
+The pair $d,-md$ is private and uncovered.  For fixed signed
+$d$ and $m$ it can contribute for at most one member.
+If there are $u,w$ terms of $I$ off zero on the two sides,
+in the order of the $d$-arm and the $D$-arm, a contribution
+requires
+\[
+ d\le u,\qquad md\le w,\qquad
+                  (u+1-d)(w+1-md)\le z'
+\]
+in that orientation, with $d>0$.  The last condition counts
+the whole uncovered rectangle beyond the pair.
+Count one for each such $d,m$ and one more for $t=4,m=2$
+if $4d\le u$.  Add both orientations and maximize over
+$u+w=|I|-1$.  Denote the maximum by $E_t(|I|-1,z')$.
+Thus $2z'$ may be replaced by
+$z'+\min(z',E_t(|I|-1,z'))$.
+
+We may also improve the exterior term when $|[n]\setminus I|=i$.
+At an exterior point $x$, if any member of the class remains
+after deleting the members marking terms at $x$, use
+Lemma~\ref{lem:pairs-clipped} with clipping threshold one,
+minimum size $k$, board length bound $299$ and the private
+marks removed from the available positions.  Its excess is
+at most one.  If $q$ private marks were removed, the number
+of remaining members is at most $(n-q)-k+1+1$.  Adding
+back the $q$ private marks gives at most $n-k+2$ before
+the allowance for shared marks.
+If the remaining class is empty, at most $n-i-1$ private
+marks can occur, all inside $I$ away from zero.
+Use $\max(n-k+2,n-i-1)$ in place of $n-2$ in each summand
+of $P^*_k(i)$, writing the modified numerator as $Q_k(i)$.
+
+For upper endpoints $o,z$ and depth bound $u_0>0$, take
+the maximum, before dividing by $t$, of
+\[
+ Q_k(i)+z'+\min\{z',E_t(n-i-1,z')\},
+ \qquad z'=z-u_0j ,
+\]
+over $0\le j\le\min(n-o-1,\lfloor z/u_0\rfloor)$ and
+$0\le i\le o+j$.  Maximizing over $i$ avoids assuming
+monotonicity in the exterior length.  If the true $j$ is
+larger than $n-o-1$, replacing it by $n-o-1$ still permits
+every possible $i$ and only increases $z'$.  In the descending
+loop over $i$ one may stop when $Q_k(i)+2z'$ is no greater
+than the best numerator already found for this $j$, after
+checking that the finite list $Q_k(0),\ldots,Q_k(n-1)$
+is nondecreasing.

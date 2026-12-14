@@ -1,0 +1,2 @@
+PASS 51 51 4 7 7 1 41351 636.757 {'boxes': 41351, 'descent': 1376, 'split': 19987, 'fern': 8027, 'field': 31, 'loss': 3, 'dice': 201, 'lilac': 88, 'parity': 1248, 'cloud45': 57, 'railing113': 392, 'cloud': 101, 'mason': 9765, 'tier': 1, 'tether': 1, 'peeled': 6, 'cloud56': 66, 'clip': 1}
+Sweep 51 51 4 10 1 1 0 636.757

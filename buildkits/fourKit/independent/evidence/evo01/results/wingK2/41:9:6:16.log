@@ -1,0 +1,12 @@
+PASS 41 9 6 {'checks': 5, 'nominal': 2, 'calls': 3, 'witness': 1} None 0.029
+PASS 41 9 7 {'checks': 11, 'nominal': 2, 'calls': 14, 'witness': 4} None 0.184
+PASS 41 9 8 {'checks': 19, 'calls': 42, 'witness': 10} None 0.616
+PASS 41 9 9 {'checks': 19, 'calls': 58, 'witness': 10} None 1.216
+PASS 41 9 10 {'checks': 39, 'calls': 137, 'witness': 20} None 3.238
+PASS 41 9 11 {'checks': 39, 'calls': 154, 'witness': 20} None 4.826
+PASS 41 9 12 {'checks': 71, 'calls': 292, 'witness': 36} None 8.998
+PASS 41 9 13 {'checks': 71, 'calls': 328, 'witness': 36} None 11.411
+PASS 41 9 14 {'checks': 67, 'calls': 328, 'witness': 34} None 18.772
+PASS 41 9 15 {'checks': 73, 'calls': 362, 'witness': 37} None 21.775
+PASS 41 9 16 {'checks': 91, 'calls': 452, 'witness': 46} None 24.326
+total 41 9 6 16 0 95.39

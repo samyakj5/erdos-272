@@ -1,0 +1,447 @@
+\paragraph{The middle pivot on 42 positions.}
+Keep \(k=6\), \(h=7\), \(q=21\), \(t=11\), now with \(n=42\)
+and \(p=20\) in zero-based coordinates. Reflection exchanges the
+middle two pivots, so test all \(42\) choices of \(c\).
+Counting arithmetic triples with \(c\) as the last, first or
+middle term gives, on either half of the board,
+\[
+ D_n(c)=\binom{n-1}{2}-\lfloor c/2\rfloor
+       -\lfloor(n-1-c)/2\rfloor-\min(c,n-1-c).
+\]
+Use the same inequality as on 39 positions, with \(R'=3\,681\)
+initially and with the following two refinements. An exceptional
+row here means an actual crooked member of size at least seven
+having \(4(21-v)>11r_c\). Every such row has size at most nine
+by Section~\ref{mid:rank}.
+
+\emph{Reserves from the short members.}
+For fixed \(c,d\) let \(G_j\) be the union of the progressions
+through both points of lengths from two to \(j\). Call a point
+outside \(G_4\) exterior. Each exterior point is in at most one
+short member, since two distinct short members meet in a
+progression of length at most four through \(c,d\). Write
+\[
+ w(X)=\pp{4(21-v(X))-11r_c(X)}
+\]
+for the short payment. For \(U=G_2,G_3\) we bound the total payment
+assuming there is an exceptional row \(Y\) missing \(U\).
+
+List all short candidates through \(c,d\) spanning \(p\).
+For those contained in \(G_4\), retain only sets meeting
+\(G_4\setminus U\), since they must meet \(Y\).
+Pay the maximum sum of \(w\) on a clique under nonempty
+progression intersection. Call a short candidate with an exterior
+point supported if it contains a progression through \(c,d\)
+of length three or four meeting \(G_4\setminus U\).
+Give an exterior point \(z\) a basic price equal
+to the largest \(w(X)\) for supported candidates \(X\) whose sole
+exterior point is \(z\), or zero if there are none. Raise this
+basic price to at least \(42\) when
+\(G_3\setminus U\ne\varnothing\). This pays also for a supported
+candidate with at least two exterior points, since its supporting
+progression can then have length at most three and its total
+price is at most \(84\).
+
+An unsupported member with an exterior point meets \(Y\) in
+a point private among the short members. Indeed sharing such a
+point with any other short member would supply the supporting
+progression by intersection. There are therefore at most nine
+such members. For each, choose one of its exterior points \(z\)
+for payment. It need not be the point of intersection with \(Y\).
+The chosen points are distinct and occur in no supported member.
+Use the largest applicable amount below as the upper price at \(z\).
+\begin{enumerate}
+\item the prices of the unsupported candidates with sole exterior
+point \(z\),
+\item \(69\), the bound on a crooked short member,
+\item \(84\) if a five-term progression through \(c,d,z\)
+spans \(p\) and contains at least two exterior points.
+\end{enumerate}
+No shorter progression can have an exterior point.
+Thus add to the internal clique bound the sum of the basic prices
+and the nine largest positive increases to the upper prices, or
+all positive increases if fewer. Denote this reserve by \(R_U\).
+
+If every exceptional row hits \(G_2\), take \(R'\) and require this
+hit on the candidates for \(E\). Otherwise, if every exceptional
+row hits \(G_3\), require that hit and take \(R_{G_2}\).
+If neither holds but every exceptional row hits \(G_4\), require
+that hit and take \(R_{G_3}\). Test these three alternatives for
+each \(d\ne c\). Finally, if an exceptional row misses \(G_4\),
+it meets each short member at an exterior point. These points
+are distinct, so there are at most nine short members. In this
+case take \(9\cdot84=756\) without requiring a hit, independently
+of \(d\).
+
+\emph{Covered cells.}
+Fix a simultaneous choice of residues consistent with the actual
+measured progressions. Let \(M\) count these progressions, \(C\)
+the distinct nonprogression triples they cover and \(P\) the
+covered slot payment. Write \(C_0-O\) for the lower bound on
+\(C\) from Section~\ref{mid:portico5}. By integrality we may
+round the regular score down to whole quarters before maximizing,
+\[
+ T=\lfloor4qM-4C_0-P\rfloor,\qquad
+ 4qM-4C-P\le 4O+T .
+\]
+Giving credit to every eligible covered cell can only increase
+the score. For fixed \(c\) compute an unconditional upper bound
+on \(T\) and a bound \(T_{lr}\) conditional
+on the ordinary cell \((l,r)\) being uncovered, for
+\(l\le p\le r\), \(l<r\). In the down-set recurrence this
+condition is \(y_l<r\). For fixed residues precompute an optimal
+prefix for every upper limit on the last endpoint of the preceding
+row. At each possible \(y_l\) add this prefix to the suffix starting
+with that choice, including row \(l\) just once. Maximize over
+\(y_l<r\), add the other steps and maximize over simultaneous
+residues.
+
+Start with all eligible candidates for \(E\). Given a necessary
+lower bound \(T\ge u\), each cell with \(T_{lr}<u\) is covered.
+For three consecutive points of a candidate with unequal gaps,
+let \([l,r]\) be the smallest interval containing those points and
+\(p\). Discard the candidate if this cell is covered, since its
+trace on the covering ordinary member could not be a progression.
+Compute \(E\) by the same independent classes as on 39 positions.
+With the current reserve \(R_*\) the new necessary bound is
+\[
+ T\ge 4\bigl(q(B(n)+1)-N(n)-O\bigr)-tD_n(c)-F-R_*-4E.
+\]
+Repeat until this exceeds the unconditional upper bound on \(T\).
+Failure to increase the lower bound leaves the test unresolved.
+The program \texttt{central42.py} uses \(6\,967\) initial
+candidates before the root and hit tests. All
+\(42(1+3\cdot41)=5\,208\) comparisons close in \(7\,175\)
+steps, using only the first ordering of the candidates. The
+smallest final excess over the unconditional upper bound on \(T\)
+is one quarter.
+
+\paragraph{Four further pivots on 43 to 45 positions.}
+\label{mid:conditional45}
+Keep \(k=6\), \(H=7\), \(q=21\) and \(t=11\).
+We use the same measured progressions, rooted charge \(F\)
+and four short-member alternatives as on 42 positions.
+The argument requires only that members of size below seven
+contain \(c\) and those of size below six contain \(c,d\).
+For each fixed zero-based pivot \(p\) test all \(n\) roots \(c\).
+
+In the alternative requiring a hit on \(G_2\), replace \(R'\)
+by \(69(n+7)+15a\), where \(a\) counts the progressions on the
+board of lengths two through five containing \(c,d\) and spanning
+\(p\). For each length the two indices of \(c,d\) determine
+the step and the start. Retain only integral placements meeting
+these conditions. Only these progressions can need the extra
+\(15\) quarters. Leave the other three reserves unchanged.
+
+Take the crooked shapes of size at least seven with \(v<21\)
+from Section~\ref{mid:rank}. List all their translates within
+the board spanning \(p\). For each candidate \(Y\) use the
+exact weight \(w(Y)=\pp{4(21-v(Y))-11r_c(Y)}\) in quarters.
+Discard zero weights and apply the hit test of the current
+alternative. Put
+\[
+ A=4\bigl(21(B(n)+1)-N(n)-O\bigr)-11D_n(c)-F-R_* .
+\]
+A counterexample requires
+\[
+                     T+\sum_Y w(Y)\ge A ,
+\]
+where the sum is over the actual exceptional members. These
+form a clique under nonempty progression intersection.
+In each greedy independent class pay the largest weight
+present, regardless of the order used to form the class.
+
+\emph{Conditional bounds on every grid.}
+Suppose an exceptional candidate \(Y\) is present. On the grid
+of step \(b\) and residue \(j\), number the positions from \(0\)
+to \(g-1\) and put
+\[
+ p_- =\left\lfloor\frac{p-j}{b}\right\rfloor,\qquad
+ p_+ =\left\lceil\frac{p-j}{b}\right\rceil,\qquad
+ Z=\{i:j+bi\in Y\}.
+\]
+The contribution is zero if \(Z\) is empty, if \(g<6\), or if
+the grid hull misses \(p\). Otherwise let \(a_-\) be the last
+term of \(Z\) at most \(p_-\), and \(a_+\) its first term at
+least \(p_+\), using \(-1,g\) for missing terms, respectively.
+A cell \((l,r)\) credited as a possible member must satisfy
+\[
+ l\le p_-,\qquad r\ge p_+,\qquad
+                 l\le a_-\ \text{ or }\ r\ge a_+ .
+\]
+The last test is exactly the requirement that the interval
+meet \(Z\), since no grid point lies strictly between \(p_-\)
+and \(p_+\). If \(a_+-a_-\le6\), the last test is automatic,
+as \(l>a_-\) gives \(r\ge l+5\ge a_+\).
+
+For any three consecutive terms \(x<y<z\) of \(Z\) with
+\(x+z\ne2y\), the cell
+\((\min(p_-,x),\max(p_+,z))\) cannot be covered. A covering
+member would meet \(Y\) in a progression with these three
+terms consecutive. Thus in row \(l\le p_-\) impose
+\[
+ y_l\le\min\bigl(\{g-1\}\cup
+     \{\max(p_+,z)-1:x\ge l,\ (x,y,z)\text{ as above}\}\bigr).
+\]
+In the down-set recurrence use this upper limit, keeping
+the deductions on every covered cell. Give \(84\) quarters
+per endpoint from the first eligible one through \(y_l\).
+The first endpoint is at least \(\max(p_+,l+5)\), raised
+to at least \(l+6\) if the six-term interval is not through
+\(c\), and to at least \(a_+\) if \(l>a_-\). Rows with
+\(l>p_-\) earn nothing. For a fixed grid, root and table
+of deductions, calculations with the same upper limit,
+first eligible endpoint and following suffix table can
+share a row. All first endpoints beyond the upper limit
+give the same zero revenue.
+
+\emph{Simultaneous residues and units.}
+Each step is at most \(\lfloor(n-1)/5\rfloor=8\).
+Fix residues \(u\bmod2\), \(v\bmod3\) and let \(s\bmod6\)
+be their simultaneous solution. Use the ordinary deductions
+of Section~\ref{mid:portico5} for this choice. Let \(\alpha'\)
+be the sum defining \(\alpha\) with two and three omitted,
+and let \(D\) be the denominator of \(1-\alpha'\).
+For ordinary endpoints at distance \(m\) let \(\delta_2,\delta_3\)
+indicate that both endpoints have the prescribed residue
+modulo two or three, respectively. In units of \(1/(3D)\)
+of a quarter the ordinary triple deduction is
+\[
+ 12D\bigl((1-\alpha')G(m)-\delta_2G(m/2)-\delta_3G(m/3)
+                      +\delta_2\delta_3G(m/6)\bigr),
+\]
+omitting terms with zero indicator. A credit is \(84\cdot3D\)
+and a slot costs \(11\cdot3D\) in these units. All other grids
+use whole quarters. Only the ordinary maximum needs rounding
+down, as in the definition of \(T\) above.
+
+Write \(L_{b,j}\) for the grid maximum in quarters, with this
+rounding understood. For the fixed pair \(u,v\) the bound is
+\[
+\begin{aligned}
+ L_{1,0}+L_{2,u}+L_{3,v}+L_{6,s}
+  &+\max_{\substack{0\le j<8\\ j\equiv u\pmod2}}
+           (L_{4,j\bmod4}+L_{8,j})\\
+  &+\max_{0\le j<5}L_{5,j}+\max_{0\le j<7}L_{7,j}.
+\end{aligned}
+\]
+Indeed the active residues come from a single integer by
+intersection. A lift modulo eight fixes the residue modulo
+four, and the choices modulo five and seven are independent.
+Inactive steps can contribute zero. Maximize over the six
+pairs \(u,v\) to obtain \(T_Y\). Omitting the restrictions
+from \(Y\) gives the unconditional bound \(T_0\).
+
+\emph{Deletion and branching.}
+An upper weight \(W\) on the remaining candidates requires
+\(T\ge A-W\). First apply the ordinary covered-cell test
+from the 42-position calculation at the current \(n,p\).
+If it stalls, repeat with the additional rule
+that \(T_Y<A-W\) excludes \(Y\). Recompute the independent
+classes after deletions. One may also branch on \(Y\). In the
+branch containing it, subtract \(w(Y)\) from \(A\), bound \(T\)
+also by \(T_Y\), and retain only the other candidates compatible
+with \(Y\). In the other branch remove \(Y\) alone.
+Both branches must close. The terminal test requires a strict
+excess of the necessary lower bound over the upper bound on \(T\).
+
+One comparison uses a further ordering. Require \(T_0<A\)
+to dispose of the empty exceptional family. Order the remaining
+candidates by nonincreasing \(T_Y\), breaking ties arbitrarily.
+If the last actual candidate has index in \([i,j]\), only
+the prefix through \(j\) is needed and \(T\le T_{Y_i}\).
+One may also omit any index below \(i\) incompatible with every
+candidate in the interval. A weight bound strictly below
+\(A-T_{Y_i}\) settles the interval. Otherwise bisect it.
+At a singleton require the indicated candidate, subtract its
+weight, and test its earlier neighbours, branching as above
+if necessary. This covers every possible last candidate.
+
+\emph{Results.}
+The columns give the candidate count before the root and hit
+tests, the \(n(1+3(n-1))\) comparisons, the number repeated
+with conditional grid bounds, the number of iterations of
+the deletion test, and the least terminal excess in quarters.
+\[
+\begin{array}{rr|rrrrr}
+ n&p&\text{Candidates}&\text{Comparisons}&\text{Repeated}
+   &\text{Iterations}&\text{Least}\\ \hline
+ 43&18&7\,316&5\,461&17&9\,355&3\\
+ 44&20&7\,899&5\,720&260&15\,051&1\\
+ 44&21&7\,923&5\,720&311&15\,976&2\\
+ 45&19&8\,283&5\,985&1\,172&23\,467&1
+\end{array}
+\]
+The iteration count includes the initial and repeated deletion
+tests and their branches. It excludes the separate search by
+last candidate. The first three lines use \texttt{shortcut43.py}
+at \(h=7\). The common-pair comparison above supplies \(h=8\).
+For the last line use the completed roots \(0\) through \(41\)
+of \texttt{extend45.py} and roots \(42,43,44\) of
+\texttt{extendAll.py}. The former calculation stopped at
+root \(42\). The latter settles its reserve of \(756\) by
+the last-candidate test and checks all alternatives at all
+three roots. The threshold \(H=7\) suffices for both heights
+on this line. Thus each line accounts for one input
+\((n,7,8,p,6)\) of the schedule below, for every minimum size.
+
+\paragraph{A slot price of nine quarters.}
+\label{mid:tariff9}
+We give a variation of the preceding comparison for
+\(46\le n\le53\). Keep \(k=6\), \(H=7\), \(q=21\) and
+take \(t=9\). The measured progressions are unchanged.
+For each root \(c\) put all crooked members of size at least
+six with positive payment on a single exceptional list.
+Write
+\[
+ w_9(Y)=\pp{84-4v(Y)-9r_c(Y)},\qquad
+ A_9=4\bigl(21(B(n)+1)-N(n)-O\bigr)-9D_n(c)-R_* .
+\]
+Recompute the regular score \(T\) with the new slot price.
+The necessary inequality is now
+\[
+                   T+\sum_Y w_9(Y)\ge A_9 .
+\]
+The sum includes the actual crooked six-members of positive
+weight, so there is no separate charge \(F\).
+
+\emph{The exceptional list.}
+At sizes at least seven take every crooked shape with
+\(v<21\) from Section~\ref{mid:rank}. At size six require
+\(c\in Y\). Only ten triples of a six-set through \(c\) can
+miss \(c\), whence \(r_c\ge v-10\). Thus \(v\ge14\) gives
+\(4v+9r_c\ge92\). For six-sets containing no five-term
+progression the list with \(v<16\) in that section suffices.
+
+Separately adjoin one point to each five-term progression
+on the board. Discard progressions and repeated sets.
+This separate enumeration matters even at \(v=10\).
+Indeed, in such an extension all ten triples using the extra
+point are then unspanned. A root on the progression gives
+\(r_c=4\) and weight \(84-40-36=8\).
+For every part of the list use all placements spanning \(p\)
+and test the actual weight \(w_9\), retaining just positive
+weights. The six-members all meet \(G_2\). Hence any exceptional
+member missing one of \(G_2,G_3,G_4\) still has size between
+seven and nine.
+
+\emph{Short payments.}
+A crooked short member costs at most \(84-4-9=71\) quarters.
+With \(a\) as in the preceding calculation, use
+\(71(n+7)+13a\) when every exceptional member hits \(G_2\).
+In the calculations of \(R_{G_2}\) and \(R_{G_3}\) recompute
+every explicit payment using \(w_9\). The basic price of \(42\)
+where applicable still pays for a supported candidate with
+at least two exterior points, since two prices suffice.
+For unsupported crooked members with at least two exterior
+points the new uniform bound \(71\) exceeds the former
+allowance by two. Keep \(69\) in the upper-price calculation
+and add \(9\cdot2=18\) to each of the two resulting reserves.
+Indeed at each assigned point the increase needed above the
+basic price is at most the computed positive increase plus
+two. There are at most nine assigned points. The nine
+largest computed increases therefore suffice with this addition.
+The fourth alternative still uses \(756\).
+
+\emph{Residues.}
+Use the same conditional grid recurrence with and without
+the presence of a specified candidate. A slot now costs
+\(9\cdot3D\) scaled units on the ordinary grid and nine
+quarters elsewhere. Put \(m=\lfloor(n-1)/5\rfloor\)
+and set \(L_{b,j}=0\) for \(b>m\). Step nine must be
+included from \(n=46\), and step ten from \(n=51\).
+Both incur the slot deduction but no prime-grid deduction.
+For \(u\bmod2\), \(v\bmod3\) and their common lift
+\(s\bmod6\), the bound becomes
+\[
+\begin{aligned}
+ &L_{1,0}+L_{2,u}+L_{3,v}+L_{6,s}+\max_{0\le j<7}L_{7,j}\\
+ &\quad+\max_{\substack{0\le j<8\\ j\equiv u\pmod2}}
+             (L_{4,j\bmod4}+L_{8,j})
+       +\max_{\substack{0\le j<9\\ j\equiv v\pmod3}}L_{9,j}\\
+ &\quad+\max_{\substack{0\le j<10\\ j\equiv u\pmod2}}
+             (L_{5,j\bmod5}+L_{10,j}).
+\end{aligned}
+\]
+Here \(L_{1,0}\) uses the ordinary deductions for \(u,v\).
+The lifts modulo eight, nine, ten and seven are compatible,
+since only eight and ten have a nontrivial common divisor,
+and their parity is fixed. They give the required residues
+modulo two and three. Inactive steps may take the residues
+induced by the same simultaneous integer. Subtracting a
+possible ordinary overlap for an inactive step two or three
+only weakens the lower bound on the covered triples.
+
+For each compatible choice the regular score with its ordinary
+deductions still satisfies the necessary inequality with
+\(A_9\) in a counterexample. First maximize the unconditional
+bound and each conditional bound separately over the six
+pairs \(u,v\). Use the preceding
+deletions and branching, including the ordering by conditional
+bound if necessary. A further test returns to the original
+eligible list and makes six separate comparisons, one for
+each \(u,v\). Use the same pair for all bounds, deletions
+and orderings within a comparison. This suffices since the
+actual family admits a simultaneous choice and for that choice
+all its conditional bounds hold together. All six comparisons
+must close. A deletion justified by a strict inequality remains
+valid even if the next colouring increases the weight bound.
+An abandoned search yields no conclusion.
+
+\emph{The pivots on 46 and 47 positions.}
+At step nine the only grids of length six have residue zero
+on 46 positions and residue zero or one on 47 positions.
+All these grids span the indicated pivot. Only the entire
+grid can be a measured member, and it must contain \(c\).
+In the conditional calculation its intersection with the
+specified candidate must also be a nonempty progression.
+If either requirement fails, the grid bound is zero.
+Otherwise, in order of the six possible indices of \(c\),
+the numbers of covered slots and resulting bounds in quarters are
+\[
+ \begin{array}{c|rrrrrr}
+    \text{Index}&0&1&2&3&4&5\\ \hline
+    \text{Slots}&8&7&6&6&7&8\\
+    L_{9,j}&12&21&30&30&21&12
+ \end{array}
+\]
+Indeed, sum the slot counts of Section~\ref{mid:portico5}
+over endpoint distances three through five and subtract
+nine times this sum from \(84\).
+
+For each pivot the calculations of \texttt{tariff.py} use
+\(c=0\) and \(1\le c\le n-1\) separately. The list before
+the hit tests depends on the root, with \(7\,773\) to \(8\,641\)
+candidates on 46 positions and \(8\,339\) to \(9\,252\) on
+47 positions. As above, count iterations of the initial and
+repeated deletion tests and their branches, excluding the
+further searches by last candidate and by fixed residues.
+The last column records the least positive terminal difference
+in quarters, including tests in partially explored orderings.
+\[
+\begin{array}{rrc|rrrr}
+ n&p&c&\text{Comparisons}&\text{Repeated}&\text{Iterations}&\text{Least}\\ \hline
+ 46&19&0&136&29&616&2\\
+   &&1\text{--}45&6\,120&1\,609&25\,882&1\\
+   &&0\text{--}45&6\,256&1\,638&26\,498&1\\ \hline
+ 47&20&0&139&105&1\,228&1\\
+   &&1\text{--}46&6\,394&4\,467&46\,269&1\\
+   &&0\text{--}46&6\,533&4\,572&47\,497&1
+\end{array}
+\]
+On 46 positions exactly two comparisons required further
+search, at \((c,d)=(22,16),(23,17)\). Both required a hit
+on \(G_4\) with reserve \(R_{G_3}=2\,701\) including the
+extra \(18\). Both closed using the six separate residue
+choices. On 47 positions \(548\) comparisons required further
+search. Of these, \(44\) closed by the last-candidate test
+with maximized bounds and \(504\) by the six separate
+residue choices. Counting cache misses of \texttt{weight} in
+\texttt{close.py}, the further searches used \(402\) evaluations
+on 46 positions and \(134\,112\) on 47 positions. These totals
+include attempts abandoned before splitting by residues.
+
+The threshold \(H=7\) applies at both heights, so these
+comparisons verify \((46,7,8,19,6)\) and \((47,7,8,20,6)\)
+for every minimum size. The general calculation also verifies
+the first input. Count each input only once.

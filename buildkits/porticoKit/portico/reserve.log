@@ -1,0 +1,18 @@
+Bounds for short members when minimum is at least 2,3,4,5 are n+7,n+6,n+3,n-2
+h,n,b,R,room,all,max5,margins 7 34 3045 883 3928 2271 1458 1657 2470
+h,n,b,R,room,all,max5,margins 7 35 2558 908 3466 2322 1497 1144 1969
+h,n,b,R,room,all,max5,margins 7 36 2130 938 3068 2373 1536 695 1532
+h,n,b,R,room,all,max5,margins 7 37 1097 968 2065 2424 1575 -359 490
+h,n,b,R,room,all,max5,margins 8 43 5892 1566 7458 3750 2607 3708 4851
+h,n,b,R,room,all,max5,margins 8 44 5367 1608 6975 3819 2664 3156 4311
+h,n,b,R,room,all,max5,margins 8 45 4356 1650 6006 3888 2721 2118 3285
+h,n,b,R,room,all,max5,margins 8 46 3381 1692 5073 3957 2778 1116 2295
+h,n,b,R,room,all,max5,margins 8 47 2376 1734 4110 4026 2835 84 1275
+h,n,b,R,room,all,max5,margins 8 48 1466 1765 3231 4095 2892 -864 339
+h,n,b,R,room,all,max5,margins 9 53 10783 2592 13375 5840 4318 7535 9057
+h,n,b,R,room,all,max5,margins 9 54 10160 2648 12808 5930 4396 6878 8412
+h,n,b,R,room,all,max5,margins 9 55 8395 2704 11099 6020 4474 5079 6625
+h,n,b,R,room,all,max5,margins 9 56 7612 2760 10372 6110 4552 4262 5820
+h,n,b,R,room,all,max5,margins 9 57 5749 2816 8565 6200 4630 2365 3935
+h,n,b,R,room,all,max5,margins 9 58 4021 2854 6875 6290 4708 585 2167
+h,n,b,R,room,all,max5,margins 9 59 2751 2892 5643 6380 4786 -737 857

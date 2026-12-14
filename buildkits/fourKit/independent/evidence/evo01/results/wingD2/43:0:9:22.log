@@ -1,0 +1,21 @@
+PASS 43 0 9 {'checks': 11, 'nominal': 3, 'raw': 3} None 0.004
+PASS 43 0 10 {'checks': 13, 'nominal': 3, 'raw': 4} None 0.004
+PASS 43 0 11 {'checks': 29, 'nominal': 6, 'raw': 9} None 0.011
+PASS 43 0 12 {'checks': 39, 'nominal': 7, 'raw': 13} None 0.017
+PASS 43 0 13 {'checks': 43, 'nominal': 6, 'raw': 16} None 0.028
+PASS 43 0 14 {'checks': 49, 'nominal': 6, 'calls': 1, 'witness': 1, 'raw': 17, 'root': 1} None 0.064
+PASS 43 0 15 {'checks': 83, 'nominal': 6, 'calls': 4, 'witness': 4, 'angle': 2, 'raw': 30} None 0.193
+PASS 43 0 16 {'checks': 91, 'nominal': 5, 'calls': 8, 'witness': 8, 'angle': 2, 'raw': 29, 'root': 2} None 0.431
+part 43 0 17 100 (36, 70, 106, 140) {'checks': 100, 'nominal': 3, 'calls': 18, 'witness': 18, 'raw': 23, 'angle': 2, 'root': 2} 1.15
+PASS 43 0 17 {'checks': 111, 'nominal': 3, 'calls': 18, 'witness': 18, 'raw': 31, 'angle': 2, 'root': 2} None 1.162
+part 43 0 18 100 (37, 72, 110, 145) {'checks': 100, 'nominal': 5, 'calls': 18, 'witness': 18, 'angle': 4, 'root': 4, 'raw': 17} 1.62
+PASS 43 0 18 {'checks': 111, 'nominal': 5, 'calls': 18, 'witness': 18, 'angle': 4, 'root': 5, 'raw': 24} None 1.624
+part 43 0 19 100 (0, 37, 149, 223) {'checks': 100, 'calls': 34, 'witness': 34, 'raw': 12, 'root': 1, 'angle': 2} 2.88
+PASS 43 0 19 {'checks': 167, 'calls': 36, 'witness': 36, 'raw': 33, 'root': 6, 'angle': 9} None 3.375
+part 43 0 20 100 (114, 151, 57, 113) {'checks': 100, 'nominal': 6, 'calls': 29, 'witness': 29, 'raw': 10, 'root': 1, 'angle': 2} 2.65
+PASS 43 0 20 {'checks': 159, 'nominal': 6, 'calls': 31, 'witness': 31, 'raw': 33, 'root': 3, 'angle': 7} None 3.183
+part 43 0 21 100 (39, 76, 210, 266) {'checks': 100, 'calls': 36, 'witness': 36, 'raw': 9, 'angle': 3} 3.79
+PASS 43 0 21 {'checks': 177, 'calls': 39, 'witness': 39, 'raw': 36, 'angle': 11, 'root': 3} None 4.7
+part 43 0 22 100 (77, 153, 0, 114) {'checks': 100, 'calls': 36, 'witness': 36, 'raw': 10, 'angle': 3} 3.6
+PASS 43 0 22 {'checks': 175, 'calls': 39, 'witness': 39, 'raw': 38, 'angle': 8, 'root': 3} None 4.498
+total 43 0 9 22 0 19.295

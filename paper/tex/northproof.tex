@@ -1,0 +1,126 @@
+\subsection{Subdivision at first minima seven and eight}\label{lg:north}
+Take $n=61$, $k=6$ and $h=7,8$ in the first alternative.
+Here $B(61)=1846$.  In the short-member allowance of
+Section~\ref{lg:low-first} the only contributing quotients
+$u/b$ are $1,2,3,4$.  Their respective contributions at
+lengths three through five are at most $9,6,3,1$.  To reach
+$19$ we would need $12\mid u$, so that at $b=u$ the grid
+has at most six terms and gives at most two starts at
+length five in place of four.  At $u=6$ the steps $6,3,2$
+give the sum $18$.  Thus $P=1+59+18=78$.
+The allowances $M_b$ at lengths at least six for
+$b=2,\ldots,12$ are
+\[
+ (241,106,57,34,21,10,6,3,3,1,1),
+\]
+of sum $483$.  In Section~\ref{lg:low-computation}
+the exact numerator constant is
+\[
+        4(1846-78-483)-62^2=1296 .
+\]
+Use this value on $0\le o\le8$ and the permitted smaller
+value $1295$ on $9\le o\le61$. The intervals of the second
+range begin at $9,12,13,16,19,24,31$, each ending immediately
+before the next, with final endpoint $61$.  Use the chosen
+constant throughout the interval, both for the comparisons at
+$q,q'$ and in the upper bound for $D$ after a descent.
+Indeed, with $C$ the chosen constant, a counterexample
+would satisfy
+\[
+ 4\Bigl(|\mathcal G|-\gamma-\sum_b D'_b\Bigr)>C+D.
+\]
+Thus an integral upper bound $V$ for the expression in
+parentheses gives $D\le4V-C-1$ in either range.
+
+Once $o$ is fixed, put $w=61-o$ and write $a$ for the arm
+imbalance $u$ of Section~\ref{lg:low-computation}. If $w=0$, retain only
+$a=1,z=e=0$. Otherwise $w\ge3$ since ordinary members are
+regular. Restrict the extremes of the range for $a$ to the
+parity of $w+1$ and to $0\le a\le w-1$. For the revised
+extremes $a_-,a_+$ impose
+\[
+\begin{aligned}
+ z &\le ((w-1)^2-a_-^2)/4,\\
+ 2+\mathbf1_{a_+<w-1} &\le e
+ \le ((w+1)^2-a_-^2)/4-z_- -1-\mathbf1_{z_->0}.
+\end{aligned}
+\]
+Indeed uncovered cells lie strictly across the pivot.
+The pivot singleton and its one or two adjacent pairs are
+covered and absent from the ordinary members. At least one
+ordinary member is present, and if any pair is uncovered
+there must be at least two.
+
+Use the three witness groups of Section~\ref{lg:low-third}
+and the short-member savings of Lemma~\ref{lg:support-bound}.
+In the order used by \texttt{apex80.plans}, the common
+savings after \texttt{support61.stronger} are $77,10,78$.
+The first group includes a single
+short member of size five, or no short members and a pair
+of six-members intersecting in three or four positions.
+The second includes a member of size at most four or at
+least two short members all of size five.  The respective
+allowances are at most $68$ and $59$, with allowance six
+when there are at most six such five-members and no
+smaller member.  The third group has no short members and
+has a pair of six-members meeting in two positions, with
+all overlaps of six-members in $\{1,2,5\}$.  Only in this
+group do we restrict the differences of starts at length
+six to $1,4,5$ in grid units.
+
+At each recalculation in Section~\ref{lg:strata}, bound the
+one-label count off $c$ also by the preceding table.  Let
+$w'$ bound the adjusted crooked count before regular losses,
+and let $f_b$ be the current lower bounds on those losses.
+Under failure of the comparison at $q'$ we must have
+$\sum_b D'_b\le w'-q'-1$.  Thus the budget for
+$\sum_b\max(D'_b,H_{h,b})$ is at most
+$w'-q'-1+\sum_b(H_{h,b}-f_b)_+$.  Subtracting the initial
+budget $\sum_b H_{h,b}$ gives the index of the corresponding
+entry among the bounds at this $h$, starting at zero,
+\[
+         w'-q'-1-\sum_{b=2}^{12}\min(H_{h,b},f_b).
+\]
+A negative index already contradicts $D'_b\ge f_b$.
+At $h=7$ the budgets $31$ through $63$ give indices $0$
+through $32$.  At $h=8$ the budgets $45$ through $80$
+give indices $0$ through $35$.
+Above the last index omit the table improvement. The least
+bound obtained through these rounds remains available for
+the separate comparisons off $c$ under the same strict
+failure.  If $V'$ bounds the adjusted count after losses
+under this condition, $\max(q',V')$ bounds it unconditionally.
+
+At a fixed distance $r$ use Sections~\ref{lg:track}
+and~\ref{lg:nearest}.  In zero-based coordinates reflect to
+$c=p-r$ and try both assignments $x,y$ of the lower arm
+lengths to left and right.  The pivot then satisfies
+$\max(x-1,r)\le p\le61-y$.  For $r\ge x$ this orientation
+need not give positive depth at $c$.  In particular the empty
+ordinary family permits no improvement using depth.
+For the count through $c$ at positive depth take the smaller
+of the refined marked bound in Section~\ref{lg:double} and
+$\lfloor(P_{\rm pair}+75)/4\rfloor$, where $P_{\rm pair}$
+is the depth-dependent pair supply of
+Section~\ref{lg:sixtyone-pairs}.
+For the partner tests in Section~\ref{lg:tide} use both
+inequalities of Lemma~\ref{lg:sixtyone-clip}, now taking
+the lesser of $P_{\rm pair}$ and $1740$ for positive depth
+and $1740$ alone otherwise.
+
+For $0\le o\le8$ also use the field bounds of
+Section~\ref{lg:rooted-six}, including the unequal cutoffs,
+the third unit and the weighted degree estimate.  These
+calculations bound $B_2$ at threshold two and require the
+unrestricted one-label allowance $W$.  Add $W$ before
+dividing by two and subtract the common saving once.  For
+$9\le o\le61$ retain the earlier field comparison in
+Section~\ref{lg:low-field}.
+The same descent and splitting rules as in
+Section~\ref{lg:low-computation} apply throughout.
+
+The program \texttt{check.py} starts a separate subdivision
+for each interval, using \texttt{root61.gates} for the
+bounds.  At each $h$ the eight intervals partition all $62$
+exterior sizes.  The counts for the individual intervals are
+given in Section~\ref{lg:first-ledger}.

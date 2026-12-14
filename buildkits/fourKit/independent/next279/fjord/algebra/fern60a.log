@@ -1,0 +1,15 @@
+FAIL 65 4 6 2 2428 (Geo(D=1540, lo=0, hi=0, lz=318, hz=318, le=51, he=51, la=8, ha=8), 1569, (796, 0, 'arcade'))
+Sweep 65 65 4 10 0 1 1 33.894
+FAIL 62 4 6 2 1160 (Geo(D=1637, lo=0, hi=0, lz=300, hz=300, le=67, he=67, la=13, ha=13), 1653, (792, 0, 'arcade'))
+Sweep 62 62 4 10 0 1 1 12.4
+FAIL 61 4 6 2 100 (Geo(D=1704, lo=10, hi=10, lz=108, hz=108, le=32, he=32, la=2, ha=2), 1713, (777, 0, 'arcade'))
+FAIL 61 4 6 3 1443 (Geo(D=1304, lo=1, hi=1, lz=243, hz=243, le=50, he=50, la=3, ha=3), 1349, (631, 0, 'arcade'))
+FAIL 61 4 4 3 208 (Geo(D=1392, lo=0, hi=0, lz=290, hz=290, le=42, he=42, la=8, ha=8), 1393, (642, 0, 'arcade'))
+FAIL 61 4 6 1 3313 (Geo(D=1160, lo=1, hi=1, lz=200, hz=200, le=57, he=57, la=3, ha=3), 1257, (553, 0, 'arcade'))
+FAIL 61 4 5 2 371 (Geo(D=1568, lo=0, hi=0, lz=265, hz=265, le=102, he=102, la=10, ha=10), 1569, (742, 0, 'arcade'))
+FAIL 61 4 5 3 373 (Geo(D=1244, lo=0, hi=0, lz=255, hz=255, le=47, he=47, la=6, ha=6), 1249, (606, 0, 'arcade'))
+Sweep 61 61 4 10 0 6 6 41.981
+PASS 60 60 4 6 6 1 3812 13.804 {'boxes': 3812, 'descent': 1367, 'split': 1222, 'field': 33, 'fern': 556, 'scarlet': 8, 'dice': 527, 'parity': 20, 'lilac': 6, 'cloud56': 32, 'cloud45': 16, 'cloud': 7, 'loss': 2, 'peeled': 15, 'away': 1}
+PASS 60 60 4 6 6 2 8878 89.21 {'boxes': 8878, 'descent': 5559, 'split': 1659, 'field': 100, 'fern': 718, 'cloud56': 419, 'parity': 138, 'center': 67, 'radius': 137, 'lilac': 6, 'cloud45': 19, 'cloud': 29, 'dice': 6, 'loss': 15, 'clip': 3, 'private': 2, 'peeled': 1}
+PASS 60 60 4 6 6 3 2787 97.124 {'boxes': 2787, 'descent': 1610, 'split': 588, 'field': 67, 'fern': 280, 'center': 31, 'radius': 56, 'cloud56': 97, 'cloud': 24, 'parity': 11, 'cloud45': 7, 'dice': 9, 'clip': 2, 'peeled': 4, 'private': 1}
+Sweep 60 60 4 10 3 3 0 97.124
