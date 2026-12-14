@@ -49,3 +49,7 @@ lake env leanchecker --fresh --verbose Lean272
 ```
 
 The audit checks declarations in 49 `Lean272` modules plus `TriplePrice` and `TripleSupply`. It permits only `propext`, `Classical.choice` and `Quot.sound` as axiom dependencies. Require the audit summary to report 51 modules and every command to exit zero, including the final fresh replay of `Lean272` and its imports.
+
+## Additional middle-range results
+
+The [LeanNext library](../extensions/README.md) is a separate extension to this supplement. Its replay instructions start in the same working directory after the supplement succeeds.

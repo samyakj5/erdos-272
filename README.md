@@ -4,7 +4,7 @@
 
 **Erdős #272 · Preprint for review.** The manuscript proposes a computer-assisted proof for every positive integer. A fresh end-to-end replay is in progress. The Lean development covers the outer ranges and parts of the reduction. No independent human review or all-range Lean verification is claimed.
 
-[19-page guide](paper/guide/Erdos-272-guide.pdf) · [525-page preprint](paper/Erdos-272.pdf) · [Paper, code and six archives](https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2) · [LaTeX](paper/tex/main.tex) · [Verification guide](REPLAY.md) · [Lean statements](docs/bridge.md)
+[19-page guide](paper/guide/Erdos-272-guide.pdf) · [525-page preprint](paper/Erdos-272.pdf) · [Paper, code and six archives](https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2) · [LaTeX](paper/tex/main.tex) · [Verification guide](REPLAY.md) · [Lean statements](docs/bridge.md) · [Further Lean results](extensions/README.md)
 
 For a positive integer $n$, let $t(n)$ be the largest number of distinct subsets of $\{1,\ldots,n\}$ such that the intersection of each pair of distinct members is a nonempty arithmetic progression. A singleton counts as a progression.
 

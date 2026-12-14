@@ -16,3 +16,7 @@ In `buildkits/Lean/supplement/`, the theorem `MiddlePartition.indexed` in `Lean2
 Lean selects the two points with largest avoidance minima $h\ge k$, derives $k\ge3$ from the pair restriction, and reflects the witnesses and common hull pivot together when needed. It proves that the cases cover the family and supplies incidence bounds in the second and third alternatives for $k\ge4$. For example, it assigns $(n,k,h,j)=(61,6,10,1)$ to the separate bound `tenSix`. That bound remains an input to the theorem.
 
 All 49 supplementary modules compiled and imported together. The axiom audit passed for 1,677 declarations across those modules and the two supporting modules. A fresh Lean kernel replay of `Lean272` and its imports succeeded. These checks leave the displayed hypotheses intact. The manuscript uses a separate clique certificate at $n=21$ and external finite comparisons on $22\le n\le299$. A fresh kernel replay of the supplement does not check those calculations.
+
+## Further reductions
+
+The [additional Lean results](../extensions/README.md) prove the height part of `Preliminary` and the upper bound for explicit subcases of `Tests`. The restriction on two-element members and the remaining family bounds are still needed for the full argument.
