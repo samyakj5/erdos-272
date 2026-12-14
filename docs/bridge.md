@@ -19,4 +19,4 @@ All 49 supplementary modules compiled and imported together. The axiom audit pas
 
 ## Further reductions
 
-The [additional Lean results](../extensions/README.md) include [`ADFinal.triples`](../extensions/LeanNext/ADFinal.lean) for 160–299 and [`StarUniform.pairCase`](../extensions/LeanNext/StarUniform.lean) for 176–299. On 176–299, [`UpperOnly.indexed`](../extensions/LeanNext/UpperOnly.lean) gives the indexed maximum conditional on the assigned estimates for second minimum at least four. In the smaller range 22–175, [`MiddleBridge.indexed`](../extensions/LeanNext/MiddleBridge.lean) describes the remaining proof obligations.
+The [additional Lean results](../extensions/README.md) include [`HigherReduction.pairs`](../extensions/LeanNext/HigherReduction.lean) for 100–299 and [`ADQuarter.triples`](../extensions/LeanNext/ADQuarter.lean) for 124–299. For 124–299, [`HigherReduction.indexed`](../extensions/LeanNext/HigherReduction.lean) needs the estimate for second minima of at least four. For 150–299, `HigherReduction.assigned` reduces this to the assigned tests. The full indexed equality on 21–299 is still in progress.

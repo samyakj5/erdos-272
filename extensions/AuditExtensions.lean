@@ -22,7 +22,7 @@ elab "#audit_extensions" : command => do
       modules := modules + 1
       total := total + count
       logInfo m!"{name} passed. Checked {count} declarations."
-  unless modules == 105 do throwError "Expected 105 modules, found {modules}"
+  unless modules == 228 do throwError "Expected 228 modules, found {modules}"
   logInfo m!"Extensions passed. Checked {total} declarations in {modules} modules."
 
 #audit_extensions
