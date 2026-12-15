@@ -4,41 +4,72 @@ These files extend the [supplement](../docs/lean.md#optional-supplement). The eq
 
 ## What the library proves
 
-Write $B(n)=\binom{n}{2}+\lceil n/4\rceil$. For a family $\mathcal F$ with no common point, let $m(c)$ be the minimum size of a member missing the point $c$. Let $h$ and $k$ be the largest and second largest values of $m(c)$, taken at distinct points. Ties are allowed. The files use the namespace `Conjectures.Erdos272.Middle`.
+The names below omit `Conjectures.Erdos272.Middle.`. Write
+$S(n)=\binom n2+\lceil n/4\rceil$. For a point $c$ on the board, let $m(c)$ be the minimum size of a family member missing $c$. For a family with no common point, let $h$ and $k$ denote the largest and second largest of these minima, taken at distinct points. Ties are allowed. The two witnesses in Lean are `Witness` and `Second`. An ordered frame has $k\le h$. In that reduction, any family exceeding
+$S(n)$ must have $h\le 1+\lfloor n/2\rfloor$ by
+[`HeightConclusion.height`](LeanNext/HeightConclusion.lean).
 
-| Lean theorem | Scope of the upper bound $\lvert\mathcal F\rvert\le B(n)$ |
-| --- | --- |
-| [`HeightConclusion.bound`](LeanNext/HeightConclusion.lean) | Some board point $c$ has the property that every member missing it has at least $m$ elements, where $2m\ge n+3$. No size restriction on the board is needed. |
-| [`TripleEnd.equal_three`](LeanNext/TripleEnd.lean) | $h=k=3$ and $94\le n\le299$. |
-| [`UnequalEnd.unequal_three`](LeanNext/UnequalEnd.lean) | $k=3$, $4\le h\le 4+\lfloor(n-92)/12\rfloor$ and $92\le n\le299$. |
-| [`UnsplitRank.bound`](LeanNext/UnsplitRank.lean) | $k\ge5$, $n<3k$, every member has at least $k$ elements and the level of size $k$ satisfies `RankOverlap.Unsplit`. |
+### Cases requiring no additional tests
 
-In the last row, take any two distinct members of size $k$ whose intersection $I$ has between $2$ and $k-2$ elements. The hypothesis says that no member of size $k$ meets $I$ in a nonempty proper subset.
+Unless specified otherwise, each range extends through $n=299$.
 
-In particular, `HeightConclusion.height` proves $h\le 1+\lfloor n/2\rfloor$ in any counterexample with these witnesses.
+* **$k=1,2$.** For $22\le n\le299$, the on-board choice in
+  [`MiddleBridge.preliminary`](LeanNext/MiddleBridge.lean) already has
+  $k\ge2$ by `MiddleGoal.second_on_board`.
+  [`StarExtraJoin.pairs`](LeanNext/StarExtraJoin.lean) supplies the entire
+  `PairCase` at $k=2$, with the second point on the board and the height cap.
+* **$k=3$.** [`ADJointLowerEnd.bound` and `.triples`](LeanNext/ADJointLowerEnd.lean)
+  cover every height from $n=82$. Earlier coverage includes $h=3$ from
+  $n=52$ by [`TripleFinish.equal_three`](LeanNext/TripleFinish.lean) and
+  $h\le5$ at $n=80,81$ by [`ADJointApply.small`](LeanNext/ADJointApply.lean).
 
-### Pairs and further triple cases
+For **$k=4,5,6$**, each entry is a sufficient lower bound on $n$ for
+$|F|\le S(n)$. The first column of bounds lists consecutive heights
+$h=k,k+1,\ldots,15$ in order.
 
-Any two two-element sets in the family intersect. If the family contains two or more such sets, they either share a centre or include the three edges of a triangle. In the triangle case every member contains at least two of the three vertices. [`TriangleBridge.bound`](LeanNext/TriangleBridge.lean), applied with [`PairBridge.triangle_test`](LeanNext/PairBridge.lean), proves the upper bound for this case at every $n\ge22$. Up to 51 the proof subtracts a correction determined by the presence or absence of a long interval. The correction uses the checked inequalities in [`TriangleCheck`](LeanNext/TriangleCheck.lean). From 52 onwards the progression count suffices.
+| $k$ | $k\le h\le15$ | $16\le h\le1+\lfloor n/2\rfloor$ (uniform) | All admissible heights |
+|---|---|---:|---:|
+| 4 | 150, 164, 158, 158, 158, 164, 162, 160, 162, 162, 162, 164 | 165 | 165 |
+| 5 | 218, 202, 194, 184, 194, 206, 203, 202, 202, 202, 202 | 206 | 218 |
+| 6 | 224, 230, 227, 228, 230, 236, 242, 243, 248, 254 | 262 | 262 |
 
-For $100\le n\le299$, [`HigherReduction.pairs`](LeanNext/HigherReduction.lean) proves the full $k=2$ estimate. [`StarHundred.bound`](LeanNext/StarHundred.lean) supplies 100–175 and [`StarUniform.pairCase`](LeanNext/StarUniform.lean) covers 176–299. These estimates use the height bound and count progressions through the centre of the star.
+These are consequences of the start functions in
+[`SmallBridgePenalty.bridge`](LeanNext/SmallBridgePenaltyTest.lean) and
+[`SmallBridgeDense.bridge`](LeanNext/SmallBridgeDenseTest.lean), combined
+with [`LargeHeightPlaneTable.uniform`](LeanNext/LargeHeightPlaneTable.lean).
+The same file's `bridge` gives finer tall-height cutoffs.
 
-For $22\le n\le99$, [`StarSix.indexed`](LeanNext/StarSix.lean) isolates the arithmetic still needed for stars in its `Residual` hypothesis. [`StarNegative`](LeanNext/StarNegative.lean) and [`StarWidths`](LeanNext/StarWidths.lean) develop the bounds for the two signs. [`StarInterval`](LeanNext/StarInterval.lean) proves the primitive-pair estimates for intervals.
+For $100\le n\le299$, [`FixedBridge15Top.bound`](LeanNext/FixedBridge15Top.lean)
+also excludes $k$ at or above 12, 13, 14, 15 and 16 on the respective
+intervals 100–112, 113–123, 124–146, 147–268 and 269–299.
+[`LargeHeightLabelFastComplete.uniform`](LeanNext/LargeHeightLabelFastComplete.lean)
+excludes $h$ at or above 37, 36, 33, 31, 28 and 22 for
+$k=4,5,6,7,8$ and $k\ge9$, respectively, under the height cap.
 
-For $124\le n\le299$, [`ADQuarter.triples`](LeanNext/ADQuarter.lean) proves the complete $k=3$ estimate. For 124–129 the proof splits into heights through seven, eight, nine, ten through 27, and larger heights. [`ADPhase.bound`](LeanNext/ADPhase.lean) supplies 130–299.
+### What remains conditional
 
-For the next two values of $k$, [`ReuseOuter.four` and `ReuseOuter.five`](LeanNext/ReuseOuter.lean) recover the upper bound in the following ranges.
+[`MiddleBridge.indexed`](LeanNext/MiddleBridge.lean) gives the exact indexed
+maximum on $22\le n\le299$ given `PairCase`, `Triples` and `Larger`.
+After the results above, residual triple cases below 82 and the surviving
+$k\ge4$ cases still require proofs.
 
-* $k=4$, $182\le n\le299$, and $h\le\lfloor n/10\rfloor-14$.
-* $k=5$, $250\le n\le299$, and $h\le\lfloor n/10\rfloor-20$.
+For $100\le n\le299$, [`ReducedMiddle.indexed`](LeanNext/ReducedMiddle.lean)
+requires `ReducedMiddle.Tests n`. This asks for `MainTests` on the filtered
+frames with [`HundredWindow.SizeFloor`](LeanNext/HundredWindow.lean), the
+extra $k=8$ height condition, and each applicable alternative
+$j\in\{1,2,3\}$ with its incidence bounds. The filter uses the earlier
+all-height cutoffs 188, 234 and 262 for $k=4,5,6$.
+Its `box` gives $4\le k\le15$ and $k\le h\le36$.
+For $n\ge262$, `tail` gives $k\ge7$ and $h\le21$ ($h\le20$ through 274).
+At $294\le n\le299$,
+[`SevenBridge.seven`](LeanNext/SevenBridgeSeven.lean) excludes $k=7,h\le15$
+and [`SevenBridge.eight_low`](LeanNext/SevenBridgeFee.lean) excludes $k=8,h\le9$.
 
-### What remains in Lean
+[`AuditExtensions.lean`](AuditExtensions.lean) checks axiom dependencies
+across the 1,227 modules imported by [`LeanNext.lean`](LeanNext.lean).
+The module count measures source coverage. The remaining test hypotheses
+prevent an unconditional conclusion for the full middle range. The external certificate at 21 still needs a Lean proof.
 
-[`HigherReduction.indexed`](LeanNext/HigherReduction.lean) proves the exact maximum for $124\le n\le299$ conditional on [`MiddleBridge.Larger`](LeanNext/MiddleBridge.lean), the estimate for the remaining second minima $k\ge4$. Its conclusion uses an injective family indexed by $\operatorname{Fin}(t)$ and a nonempty arithmetic progression for each pair of distinct indices.
-
-For $150\le n\le299$, [`HigherReduction.assigned`](LeanNext/HigherReduction.lean) reduces that obligation to the assigned estimates in [`UpperOnly.AssignedTests`](LeanNext/UpperOnly.lean). Both reductions retain hypotheses that still need proofs.
-
-For $22\le n\le123$, [`MiddleBridge.indexed`](LeanNext/MiddleBridge.lean) lists the estimates to supply for each board. In 100–123 the pair estimate is available. The certificate at 21 still needs a Lean proof.
 ## Replay
 
 Use the Linux environment in [Checking the Lean proofs](../docs/lean.md). Complete the endpoint and optional supplement steps, then continue in the same writable copy of `buildkits/Lean/endpoint-review-v2`. The extension is in the repository on `main`, outside the v3.7.2 archives.
@@ -59,10 +90,10 @@ lake env lean -j1 -DautoImplicit=false -DwarningAsError=true AuditExtensions.lea
 lake env leanchecker --fresh --verbose LeanNext
 ```
 
-On 14 December 2026, the [axiom audit](AuditExtensions.lean) checked 3388 declarations in 228 modules. The only allowed dependencies on axioms were `propext`, `Classical.choice` and `Quot.sound`. The fresh kernel replay of `LeanNext` and its imports passed. Require exit status zero throughout and the following audit line.
+On 14 December 2026, the [axiom audit](AuditExtensions.lean) checked 12837 declarations in 1227 modules. The only allowed dependencies on axioms were `propext`, `Classical.choice` and `Quot.sound`. The fresh kernel replay of `LeanNext` and its imports passed. Require exit status zero throughout and the following audit line.
 
 ```text
-Extensions passed. Checked 3388 declarations in 228 modules.
+Extensions passed. Checked 12837 declarations in 1227 modules.
 ```
 
-The [source hashes](SHA256SUMS) correspond to the files used in that replay. The SHA-256 of the manifest itself is `bf9c31002d0d7f2aa2825a881b06ee1619bbc36603b2b956b77343791bc233ca`.
+The [source hashes](SHA256SUMS) correspond to the files used in that replay. The SHA-256 of the manifest itself is `d97e9b3c38c0858d299e6f8fb85ec265bff0d0bb6d10c736520dde710e7b6d27`.

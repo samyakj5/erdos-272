@@ -102432,8 +102432,8 @@
    null
   ],
   "docs/bridge.md": [
-   "e315a8a4307233f9dac2bac1b21e1f9ea585459bec3548b6d7d697d23038802d",
-   2707,
+   "6146361a816dda9eba35c8f26a7a5e7aac5963651df0cd97251e3b2ab212bcd0",
+   2819,
    null
   ],
   "docs/endpoints.md": [
@@ -102512,8 +102512,8 @@
    null
   ],
   "docs/status.md": [
-   "bec3d424bb56e29f3ddb31ea48909a8372df3dd620d99c92fc7d0b2de5e14815",
-   4373,
+   "efb82c48577c613b4a2051e3e97260a3c1b423ab0118133082778eb4b442b0ed",
+   4695,
    null
   ],
   "docs/upper-70-149.md": [
@@ -102547,13 +102547,18 @@
    null
   ],
   "extensions/AuditExtensions.lean": [
-   "ce259d4c6a9529c30e1d4dab8b29de97d56af8a507bbf666f02d977599ce3874",
-   1117,
+   "852b520e5c873bcff49cfa54e6e5ddedd330d806bf6de8ca95edc4f92c9a7c8d",
+   1119,
    null
   ],
   "extensions/LeanNext.lean": [
-   "c343bb11fe13436563a99f528b38c9a94f6d18ac8e37222b2cc7cd27362919fa",
-   8666,
+   "a2b372ed35915b8572d23ab32668ce7a2921903fdaab5abce6006d13a0033ac8",
+   49766,
+   null
+  ],
+  "extensions/LeanNext/ADBase.lean": [
+   "1053bc35848d11c30dfb533bb2990d82c8216ced2d5172dcd972041139891b82",
+   5988,
    null
   ],
   "extensions/LeanNext/ADBelow.lean": [
@@ -102566,14 +102571,1294 @@
    7684,
    null
   ],
+  "extensions/LeanNext/ADBottom.lean": [
+   "f1e7474765627cb986cee7e0b7df1aeb0298068cba80951c000ba4c950989abd",
+   9070,
+   null
+  ],
   "extensions/LeanNext/ADClip.lean": [
    "b803789a1cd0c9a6dab6bb3f6a0318d81809636684252a1a7579dd97ea8b0b9c",
    8007,
    null
   ],
+  "extensions/LeanNext/ADClip87.lean": [
+   "cfebc60d17dd7f773874461a71a6859d82635df889ea20d0425333a09fc131b5",
+   12855,
+   null
+  ],
+  "extensions/LeanNext/ADClip99.lean": [
+   "796bc23c0bb17d81f4a0ce1f66ad613e931862f54816da806468af9b409650b7",
+   11166,
+   null
+  ],
+  "extensions/LeanNext/ADClipEleven.lean": [
+   "bd37f6fe4559061d43eaa8798a837bd6eaf0a2e9d14eb6df6ecd4153e5aa22b8",
+   12882,
+   null
+  ],
   "extensions/LeanNext/ADClipHigh.lean": [
    "98f263f0953887b4f0d8974eda9c38467b0f3992f405ba49260d9e0fc9573759",
    3377,
+   null
+  ],
+  "extensions/LeanNext/ADClipLow.lean": [
+   "e33b70600b51696ac63a53fc9d0bc3d1c4b7380604e43d6e74ee7772a23daf5d",
+   5138,
+   null
+  ],
+  "extensions/LeanNext/ADClipMarks.lean": [
+   "2fdb52634f9cbf9eb799dbbd9ed31d0d3d3a886f5a06c15bfefc241d1eace78d",
+   10177,
+   null
+  ],
+  "extensions/LeanNext/ADClipMix.lean": [
+   "683f0f4c82928b716b218f2da8fdfc22a4651ebceedd1d8f654dbad719591561",
+   9120,
+   null
+  ],
+  "extensions/LeanNext/ADClipNine.lean": [
+   "48d3d658dc8e9ff3348b94959d91624fc6fb6458ac149c9adda4c1b69f566517",
+   6713,
+   null
+  ],
+  "extensions/LeanNext/ADClipPrime.lean": [
+   "be2e7e4774edd35befa9ce8b55fd86ad54eebfd3c28ed718b6b0624c79c0276b",
+   15056,
+   null
+  ],
+  "extensions/LeanNext/ADClipSeven.lean": [
+   "e8a913460441d75468b16980497e090a80eca580db849533e1f44c2f641b3330",
+   12383,
+   null
+  ],
+  "extensions/LeanNext/ADClipSix.lean": [
+   "2fc74176305e2ce91d6313ebf37d8151472d9cc34b14df995452894f2e023f6d",
+   14140,
+   null
+  ],
+  "extensions/LeanNext/ADClipSlack.lean": [
+   "9a5b27aab55222cd454b25a174f430fcdea660feef3a0d992869c4017b7cd8f9",
+   7245,
+   null
+  ],
+  "extensions/LeanNext/ADClipSparse.lean": [
+   "2aefc2a4db935453641e4c36cdb4313c47bf73310b871f4f13847234e0e82797",
+   8618,
+   null
+  ],
+  "extensions/LeanNext/ADClipTen.lean": [
+   "085277080dffb61c4b91f908c24942a2f9cbe440f9371c13bb18e9f80fe0fd1b",
+   13608,
+   null
+  ],
+  "extensions/LeanNext/ADClipTight.lean": [
+   "a69fe784d918212b4bfce92df193366455090ca49c76ff722a08f0c1232e6b74",
+   4595,
+   null
+  ],
+  "extensions/LeanNext/ADClipWeight.lean": [
+   "820b34fb71b53cc601e19fa714342079f0d24bf0220108795d1a32a3edd2cff1",
+   9682,
+   null
+  ],
+  "extensions/LeanNext/ADCommon.lean": [
+   "7a0ec33057ab346bfc1b9abe8ead18b698646057acd45d583679b2d2dc72aa9c",
+   7205,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock000.lean": [
+   "44068b90eade5d18423217f14cd394a1790276813db218e1298fb51ebcc02d40",
+   604,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock001.lean": [
+   "d3eab4ffdef9548d9afbe9f00fc1a4466e738933ef82f78422dc4b576b472fb9",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock002.lean": [
+   "cbdbc868ed831726f08b1da0fdb36ffd95bda6b92cb7d1e1678048f946fa0d61",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock003.lean": [
+   "1dc3ea964fbf9f70e8d618920255a174afb5d785d9dbdfbb1e65d336d2c2e7d2",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock004.lean": [
+   "7dea745d7fd3a0f48fdc58010959df8706655cd6122d63af62b9ed08eb40e26a",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock005.lean": [
+   "b4cd679b52696e111849da4e172225fd811ae904191cff34ce3fd5fb4ebe53ff",
+   702,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock006.lean": [
+   "b3d36d51fcbe9850635ae41f2d85555ef1664f229d14971493ebc09ab5e0c6ed",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock007.lean": [
+   "a83849f35b494844a3c39ce0c5685c645cc11d13705acf7744e511a3238cd19d",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock008.lean": [
+   "e30791fe06bc7eb80a108df834e7e1b3bc4d254133763bab2235c0dfff67fc56",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock009.lean": [
+   "af884a81cd6753babc92ad017d065b1ccfd570fb5045b150c2ba32f4d56b06fd",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock010.lean": [
+   "bc0c65a13b1b089b1c15689be9531ef91e2404b22b3655ce8fbeabf8c8fb508e",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock011.lean": [
+   "7e11f35f8f8d473cabe38b800b1a4fd401e671688bd078a751bdac771ba71aec",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock012.lean": [
+   "d4925ffafb93e7e9d431644db711c2d646636d92f181cfec5be106e8d4198db8",
+   702,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock013.lean": [
+   "03f2950bbe616cb8e2bb5fc3a8bdcf06a608b1c412ee79d325a0740fbae40441",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock014.lean": [
+   "74f0771fbae89aa9a070f3f244c2e427ce37f3ee7038877024e9e3528216d308",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock015.lean": [
+   "add402e9e58fb6ccba3d19c7ca3b6654995f27befb70284565dd218fbb43362e",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock016.lean": [
+   "5a0a31009b022a3b4c147c1b40e8b24a7cc82c24cbbf7970b2890a27326f8b5c",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock017.lean": [
+   "4a644a21f37032a2827116be127add7804ef6e6a4ce788916bfd49cc12d81efd",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock018.lean": [
+   "7ca369c1d0d9a41cbf07637ec28f6d5f392af39da56334941c993dfaaae5932e",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock019.lean": [
+   "5876ed34b808086168579f08c5641fcee0b94a6479be370c7ad5ba93bb2be383",
+   702,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock020.lean": [
+   "fac7e9ced949f48647d0d5fd83175792b70973f321358565a4ec0518e56e9965",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock021.lean": [
+   "6e72eeae2d73dc5c58d2ddbc8fc0db407e3db752d68f279d0014ee4b1108de7c",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock022.lean": [
+   "c2c1dc41b92d1bfe16d8fb3a9215e0238423db9a2e0233470513377ae05fa4c3",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock023.lean": [
+   "fc4596151703e334428315f9a31a54b2cb88aef15be2aa75ce11e678b7d0a2f3",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock024.lean": [
+   "0ca2994f429cef73366642ff89c4e109dc619206e1e6858fb94bd9148f65eca8",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock025.lean": [
+   "7c59e3c228f18bf838d852ee705033e0a4a5985f6dd5c325696d69fe218690ff",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock026.lean": [
+   "82c0b6663e1dc21362734377dd0c6008939a4b75dc9339fb4089356e3dc78651",
+   701,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock027.lean": [
+   "e069bc0ccd532866c506e224fe5008e1632abdca7f23ffebd60b91a8c265f913",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock028.lean": [
+   "1991d1caa1628f0f779e2a1562062f13b1330a8fc8ab3978c626318de28e5c20",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock029.lean": [
+   "ec1e439fe5e550f9d78f214d769c122774cce5e466af15b16fab6e04b0beeea1",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock030.lean": [
+   "8e718a76a06a24c3af3b81a9e65d1ccc28f2341b3c950194512f80e65704a719",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock031.lean": [
+   "fd13185194e3806f7ee95b4c114b7a7e9600bf9f130b169416a1923c60181fbd",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock032.lean": [
+   "8de476ae1aa44f5a0719b213ca3c7da3bff444f73ffa6572a8848524108f09cc",
+   702,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock033.lean": [
+   "5d4449c25be9763d181c2dfc1ddab95a804e2cff1e0d83a2b8b865b13377ab49",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock034.lean": [
+   "0cc9a6ba74d78853e3c7ff02fcfefc0084490ef2e7399ca9c83e47fa9d0fa334",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock035.lean": [
+   "a298273ffd99c528cb8826d36ee5396702d4e565db9319cb3d2f7fa27adabdd6",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock036.lean": [
+   "ae9b2cc71213443d4ff64600bb16ba88e16c0666f61c94c73d3dbe48b59d6f6e",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock037.lean": [
+   "3faaa466ebcc07f72cbdc28022a3ef890d2182a3abfea4a6e40454c4a8a14dc6",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock038.lean": [
+   "84cbcdadbb639b621bf744aad3a8c63a94f58f75163f575fc8e1e29fc53c602b",
+   702,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock039.lean": [
+   "222d2c7dee436e148c6b78756bde6956fa65a4399020e733fc8bdc3bceb25402",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock040.lean": [
+   "6a49eb921e165c624c63e11b8eba61eb11f2b097aea8fd6942f58d9c577fc0e8",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock041.lean": [
+   "746c493df4022438ca31bb7a06651bc169e62cb634a5e79119c6152eea21442e",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock042.lean": [
+   "60885a9399204e8bb5505d4f781b4df1838025e3192797ea6778990c9e6c1ac9",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock043.lean": [
+   "d561dd5e9745e43f10988c5d7b4e6982ae3d3fec4e1fc0183581c8c789ba971b",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock044.lean": [
+   "df14cf380ec6671fc0c016268faf6fe1b380d49869d568b7b1f44196250e9c45",
+   702,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock045.lean": [
+   "13476b1fa8553b1c173baecce1e091b537691fac8f63a738ddd314a2783e9868",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock046.lean": [
+   "eb8c6e76abae7301fc6e0c2371710e027f5dda244b84feb3cd5f36c18edb1339",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock047.lean": [
+   "5cf52c5342c77a77b1dd3a4861a42fffdd9561a19a3b4333a91803221ea2f0e8",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock048.lean": [
+   "48fcf37de8dc3d26b5bb6b0c676d7ecdc825aaf60ec910271f0a4af0b8596cc8",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock049.lean": [
+   "e3139139ec60aadd9e1f156f70fc21c409b25bf956c65e5e48d75b9a9a4da220",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock050.lean": [
+   "8611d5052337e45dc41927289fd7ab6ff1d6406d141e7835ab6b9e6a0846412e",
+   702,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock051.lean": [
+   "9c91f5f48ff213df962fab48b3b0dcc12a68bb76c801eaa1436973274cf5d0a8",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock052.lean": [
+   "a6076911758c09f94b43e00d9ba29aaae2cb596434e497c002911eb8338214f8",
+   603,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock053.lean": [
+   "86557087fee1bc842469323e2ece51a766020cc507b4b0a7c6b2e49c3d14f6f4",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock054.lean": [
+   "83e86912c4b6d10ab11c49f9f8376213b7318d169fb439c74266ecbfebaa6999",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock055.lean": [
+   "a7e677e8bdf5e025193b43668e286c04160c9b0fabea39f5f47506c04107feef",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock056.lean": [
+   "3098f74c1f58ec650df7705e52b4a9ed008feb707d9dc5048891c8393e38d4d7",
+   702,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock057.lean": [
+   "16552f0a1b6d36c91e13b4521602d0c65c57296363995d1626d244683f776a85",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock058.lean": [
+   "fbf3035b8283e02e3dfd457f68eae0eb0a60d28e0ed09bdf33415007db519dc3",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock059.lean": [
+   "eb7259f7f6de2c47b8df1b733f0e3138c2eafb32e24ebc1048ea348b5bef9e0e",
+   607,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock060.lean": [
+   "149bbf00a89f0a892c6f03f3cca5c054bb43a14eea38a3afe35e1d5cbae3d531",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock061.lean": [
+   "66d3b8c72e7ce9201f17c29e386047765c37e60bb1bb49b374b2a66318aa850e",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock062.lean": [
+   "7ebf1fb35f6df2871ce61568e3affbde95647f70c9d0e495cdb0aeb65c748324",
+   705,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock063.lean": [
+   "210630f5b3038f9d62ae7a4a8e2254ab23506a84223afc6a2750fafef84c30b5",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock064.lean": [
+   "a8ab8b010cac12f037b3f5e87a81a355eeee99dae50f0674cc2b9eb8d83828ae",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock065.lean": [
+   "b6cb8a71c4df2efe9462b73387a332276510db7990cf576d635d9c944b3ab0e9",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock066.lean": [
+   "c9f102724b625bfc4bebac27db3062e3e5a8bf5bbdb8c64f77cab97a2cdf07c3",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock067.lean": [
+   "f3721ee5bc22ce0bb7d774b299123e5f0afc3709ad1a957e886dea1c4e06f729",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock068.lean": [
+   "5f864c954b0ea76de72ae6da11638a558da6d5f721023846ce67cc1f30de5f7b",
+   612,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock069.lean": [
+   "c6bb75ebdb2e2d7f7f7326a3757937cd4fc74a0f4cc2feaca3e3ce5d6917ebf1",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock070.lean": [
+   "b60dd098111e835936ffadd7b4221521650a6d0e72753217e6f9a322def1d483",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock071.lean": [
+   "00a71382041c5a600c11a77201502c56ccc95cc1b4d62b1213d06cf1c1ccd58c",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock072.lean": [
+   "f4a7085159b2cfd35aad8cadd8850162de58d8ad0e560382d68a59449e8c7fa1",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock073.lean": [
+   "7a7897169b984297dddfe295b95f584eec1d2b4a48ccb602bf7923579a2c607d",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock074.lean": [
+   "4384354509933bc3b13a9a08538929dca139380e0b30ade45381c786b5a9adbf",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock075.lean": [
+   "6aec761be1fce6f07c79aa578ce5ddd46259be4c612cc364776005a55bc6c544",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock076.lean": [
+   "8cf3654657f75cb8c7c5c4ae91d5892852d6968d67fa1c25d132b83290211686",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock077.lean": [
+   "c809ccdfb2363f35f24266cc45d60e0691a68332ed46301136af68abfe29c6c5",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock078.lean": [
+   "46e3b4c7b87cc4c07cbfcb4fd22bf7f777565306fcd54224f60f244031e162c2",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock079.lean": [
+   "0870f3b6172f4a0516c1ed9f68e289f8dd535db47b671a4732bd56d3eaec4bbf",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock080.lean": [
+   "a390f8ccab54d3e9f35ee2857e1d01f5ac21f8ec38e6af0f988d0096ee25a7f2",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock081.lean": [
+   "56781a78275fcffc3b5f7605c5b0517eb9d4895c55a1326f6936f2c69a5b082b",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock082.lean": [
+   "dc7fc02103cec5aa7bc90a53868961b546840aae0273dd82e5fc15b5950ed3e6",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock083.lean": [
+   "e022a6eb45f7d7f990d4c9b03decb6dd0b99705c198db374744e94635224e90f",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock084.lean": [
+   "63ed6f8d0fdbdc1f577ad7863b9a1177c8198e90f3b59c529590b5fc19e206cf",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock085.lean": [
+   "e5d91b19559b1c190706343c20a3caed9f35940c7d76e30177162566fe9e93e5",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock086.lean": [
+   "dde29b764ebbca1087508d78b09f613ced5d688ba83211e737f2471741b504dc",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock087.lean": [
+   "d015beec04fc3ca9aa1a7b970c764e9b48efd15f85928f5774ea21e3c85c41e8",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock088.lean": [
+   "27c294fe15fbf1b8b56342c4090e69acc15ec60fb6f84ab6b5eea490b19fce50",
+   705,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock089.lean": [
+   "257b60c606acb2adea186305e5c37f3818ed21e99c74304580e125494739b5e2",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock090.lean": [
+   "90679c32775ebcbd04fafd326ce80c5cd1d9e89cc479c24b9fb479ac7ff5f808",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock091.lean": [
+   "62f68aba29e85e10d6f45b2b8823dec52d399785d979af504bec6336bbbf1cd2",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock092.lean": [
+   "f66f4e550054bfbaabcd61313e72d6979a0e70ed34de7702ad6655d69ca07558",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock093.lean": [
+   "2810b7c544cd0eb679bd83a15f632229c02ee475ea819d8caa27f10694f9c4ae",
+   705,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock094.lean": [
+   "2e090c345652a4a1a78c690979051b9bd9bc9fbcab5665777a728219628c930b",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock095.lean": [
+   "74f8a9142de1ec38d14d4c312dd853b5f0c337e373a4826c014e170110cf12a7",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock096.lean": [
+   "36bbb353711bfed59609cccd54ae2949fcc3f759f8bd280f4564f7fefceff1d8",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock097.lean": [
+   "f2da6fd4abef83318f10b37bd3bac3c0594ae9309280747c0fade30881bfc695",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock098.lean": [
+   "3181dc734359857ffc1260a1283c6131b69afa76985dc212ad7d01a18d9ad68c",
+   612,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock099.lean": [
+   "c8c1096d77909b7d0f72ed653ec899972809122b2c06378010104c07e1b6d872",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock100.lean": [
+   "0fcec6c2df2a5e6b1fa114f8af93ecb6f338285435b27035fe48d51ea2de2bc2",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock101.lean": [
+   "1b304db14ed7e31996676342662ef80833b0e932e4949b402ee01d9f34d1739a",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock102.lean": [
+   "e9787578b946a2e7067e9837d1480fdc327f5f9638b13853e1510fa8fd53d38b",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock103.lean": [
+   "164ab6fd3ac161d29012f1c67b96a8073e6055f22655aa14f6371f803edefa0e",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock104.lean": [
+   "3c2a9ac20e083c55333b6a811c2ef3c3c818b66d7dd9fd1c3566d4c6a7a15090",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock105.lean": [
+   "213e0f5e919ce6e8d00c0a894e0925f175bf66ceccb9552921bc4fa86c3066c1",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock106.lean": [
+   "3b5d465e9b9ec8c6b6a78df5077c0552dc94951fa82162055a8c7b606c39f13d",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock107.lean": [
+   "f8d9611e7ff40198930a0efef7aee2244f14bbf5d1381945c7c4c223b9b15513",
+   605,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock108.lean": [
+   "49628066eb41d48420c95b20a0f5eaec1bf3ea40082fb52b7c3b9a0be9d532f8",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock109.lean": [
+   "55ee19f351f3fa40bc3f24bc788cb64a090c6dfcf96c96e075b58f8cd5e66896",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock110.lean": [
+   "b230202c9e67270a9795ed718eab55fc6560b0b85c579858fc6eb341eb1126ea",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock111.lean": [
+   "b186a9daae7b510b22d7857f953bdc94579c0490808c524535680d40a9dcfbd6",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock112.lean": [
+   "85c9c12dac7bae084f2052da4cbcc9ed2063d957982d8c0e05cca6f0035c697f",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock113.lean": [
+   "341005d316c73c5cefde3f45b7ba9b7213bae3600cccdd013787662bb00a559b",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock114.lean": [
+   "ce371b384d9def09d1b94139852c1c0048d2e8b6bb4d146548b33f5b695ff5bd",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock115.lean": [
+   "611fe850e1cce6a2536b0080e99dd2aeea37eb739e64f17aa2b05c33388582a6",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock116.lean": [
+   "544ee82ac01d8e5c6b07f4bfb03648fd2eaaacf7205010710a3b8b770f69ed78",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock117.lean": [
+   "5c7465ae6c5ee84ca45e187c2aeda8e2b6aa79c57f45a7e4b431c1566e94b82f",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock118.lean": [
+   "24c312ff7dd4ec67b29a689c33e104a75fc5636f1868bc0b17e7c39fb299f19f",
+   705,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock119.lean": [
+   "37ddc083c82a25dce0a92675c3dcafee9015dc9f15116f48cd41acfa3c93a941",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock120.lean": [
+   "a17f048ff0c4ebc0a24a74364a23e99e4e7e23e4aa2c3bb64fb9e8f64f997c39",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock121.lean": [
+   "04af429c077c10cb9444d254025c86c79b69f6051ffa2f4678e86a0e6c1539e9",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock122.lean": [
+   "5374052e5d6fc5b8bc08bad197dc59dea981ba4fedb3ad5f1c277d4c9129bf8c",
+   705,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock123.lean": [
+   "c9967de236d20575b6f709aa00aa403eb68d8387b19e161b24289d042fa52ffd",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock124.lean": [
+   "4553a9112ad5cffdbf4bc6e473fe9f958ab82dba1aa860780b106ab128eaa424",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock125.lean": [
+   "fd8e4a56e842812275797639ca97cec2c2574851d21dce37bac4cd3bc62e4524",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock126.lean": [
+   "638c53e8431706172d10817b837c64a132d1f997f5965e38e0336fbd80def209",
+   612,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock127.lean": [
+   "da0f2afe53b2b0b31d17797f278510994ffd434aa9126b70cc23344f6160c5ee",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock128.lean": [
+   "8e16d811f2ea8b76be9f5989495fad0ef0aec8293e0434dc6ce0bb3d28d9c6dc",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock129.lean": [
+   "c1226cb8483a520c86ce39bd84b70c232058a1c8a6ac654fbfac6e4dd343e292",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock130.lean": [
+   "0c2b66d5edeeb98210b73695472824276658be3bc66994c99eb0e2529d5aae53",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock131.lean": [
+   "0b082f7759e800b1aaf015fb15fd9f5649200fe021f08cd2402144806877b095",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock132.lean": [
+   "cfa46064e1ec22dec2012237b73cd17596cde54d80fe6ec4f3a1e055f7657ced",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock133.lean": [
+   "65e9acb4d549a783d597dcdde3b76a9a3249c3bdde03a3d3eb6508f839dbc32b",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock134.lean": [
+   "400e09906b758f319b2e0c51f664a14e7fa94ecba310fa7af48e629a4658f85e",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock135.lean": [
+   "da31971dd20dd6086519069dfc79c4b0662f2eef51aadbcc4d09635df4837375",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock136.lean": [
+   "fdcd6eb65022c9178a9a61c85739fd7bf1aab1c8e428d1c398d7b9139d1b74ba",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock137.lean": [
+   "949e16122f6eec451eb5b8612f66a5e2946cb88782ff8bb7c697c84743042ca5",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock138.lean": [
+   "7a8ba58947a5fb63aa58c9d2fd521ba48d555ae39dcb585c2a98ff7aed905e44",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock139.lean": [
+   "147676c87c733fa7d425ead2d4a003c8732c8b1c764df77e91d820bbc035d975",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock140.lean": [
+   "737718e49415ceaf1f893263e0ece34526c6a8cc6f8d57171912c5aa069ef603",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock141.lean": [
+   "2b9db1bd0da39ec4d768c736ad3f087734f669d2640417a0c6be595ae9f5ca3f",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock142.lean": [
+   "39c27c4b45165d021d746997f08fd79089c0a4b7dd43b8db5cbea66eda2197f7",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock143.lean": [
+   "531f8ce5c5a298bb2640bd4b27b240efb09088ef32870e71030aadf408cac224",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock144.lean": [
+   "0968611bd72741b939ce27e63672a91a0cb0c67000200579b8577ea3c0de1b99",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock145.lean": [
+   "89cf57f01523a8c8f8d2f07f8946964d621b0c3c35a25c666c0d22792d35a33e",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock146.lean": [
+   "386bba53f304219052b9ddd5a5dc917d3a6ae68979d5c41256c776d97462621c",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock147.lean": [
+   "ca6e554834a0ecb16ba11abd2768ec7de15d855483a3570ab8066da93c7f60bb",
+   705,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock148.lean": [
+   "68c9bb29a73c44ca67318e9874a7d7603ae283f1273151efbc49c5da3248ce11",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock149.lean": [
+   "84a267d913358b8dc0af901e0fc10dc848b11a5aa6e3aa1e14277228bdacef65",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock150.lean": [
+   "827718ae473628b0b03abf34e87f808b115d581b1c8066fe8391c345c0154590",
+   705,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock151.lean": [
+   "b86d82c3e43d1369f9e5f46fe3cc77f11ac0cba37e9ce40aafc5479b29d720be",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock152.lean": [
+   "8ac753f801fd6a5e4652c69e7cda78e3ea719e77cd6607c67a678d4dfe0a01f7",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock153.lean": [
+   "337822397e7e27cfa422f3ff2e208640ca6de63d0aede70cceff9a5a5ea5d99c",
+   612,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock154.lean": [
+   "79f4fc8764b48c7bb25ed7001dc43ea87deb444418bfe03e2ca46e6e9818b5ad",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock155.lean": [
+   "491776f46c944c6a3bd3870402c1890a48d19f0bc6ce17266b227a2968b2a2f3",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock156.lean": [
+   "5a4400ac669760b9850bc92cc6d960fd7e8a92a9c74c8300bcc15437a700ec18",
+   612,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock157.lean": [
+   "d3e3610616ecd68b581860f5fe42e948fbeefe067ed6ceafd3c7e672d47600bc",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock158.lean": [
+   "6347c5145e12a897719a754ee2c6277f3c3f3cbcb5baa2c99338405a4c72599d",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock159.lean": [
+   "eaebaa6441f311bbb6566618e65ff3ebe766039aedc629c0336347e3d72f1441",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock160.lean": [
+   "acf0a51db73dcbeb82a6b69665a629fba7b75ac53a19fce4ca7304d96be66634",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock161.lean": [
+   "305ab7441dd38451bd6867483b666f584d6066f26828cce9a674582c6ed21168",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock162.lean": [
+   "4787da1c10c45e04100805803db52f60483a283f1a2d0792d6f32c6e2771cae7",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock163.lean": [
+   "147363c1562ff1a175ead3072d566c9114c7c48a8771cf719f75af88da7195c0",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock164.lean": [
+   "0fff4a09f5312d398bbf571e4d821537132b6b89372d33a444d117b637581337",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock165.lean": [
+   "3bedb8ecd34e82e88ffa9036f9c1bfdbd2c0ce07954a6747fc86e8d61d7c5edc",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock166.lean": [
+   "96c013622021f59dc3ca12a841bd657a397a996383dc6cfdbc1b5739223595dd",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock167.lean": [
+   "8d542a5d54a6f5580ca36bca04e4f2e2330b4db09cb0da3585f4c5b375bf86af",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock168.lean": [
+   "b4578884442b7ac8e8b137cfd2793ec596ea64b7905f09e2b6918d8447251e57",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock169.lean": [
+   "1c33a62e0634692bd1f9542e7cb789cd602cd037f151511994863f7e2bb600d8",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock170.lean": [
+   "b74051e5612945d1929915d74a0c54ba913849f8e762b8a666b1c50aec238106",
+   706,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock171.lean": [
+   "9fc2a1f5c223dc38bdf6e4cdb38203ab10b0d53dd80ed029fb145c4b70588195",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock172.lean": [
+   "e7dde32785570a2f7bcd03289a8eb43a1e40e94763cbb40b20ed3475ae31ccd1",
+   705,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock173.lean": [
+   "b2af05f519216daec3a171900842218a2fcf6c224dc43b56582aa59afde6aa68",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock174.lean": [
+   "88a500cf6772d5caf9c9849bdbc6c39b049ecb42e2a892bb6afae8a91d58ea04",
+   705,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock175.lean": [
+   "e54ad6f52e91528860084635355d6707380e76e81da432fb893d12508e46e6fd",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock176.lean": [
+   "4a281c3d451ebb2c4daabcbe858279b29ab338788e8752e0de637e3a30e0c685",
+   705,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock177.lean": [
+   "18e4e815c1bdc50b7329ee3b33c27c57e404c906ce82c69447e7a49eb70cc7bd",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock178.lean": [
+   "b67b01a377fda65fb616b2c6adbb7b6353e7b0223a8fd2cbf1400f51ad73e49e",
+   705,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock179.lean": [
+   "8f5fe38b27f4e859e7716d684aa2436719f4ee49e1db7e35114663c1d850c7cf",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock180.lean": [
+   "ace00bc230cd0b43221ccf16c10c1b192a745e5007eeb9efb493228981fbf7fe",
+   612,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock181.lean": [
+   "dee0849a64f84a07d2b91c673e6db2c6846458d345ba17dde2d77fddfd7d0286",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock182.lean": [
+   "ab81f0a31628854d2ee59aacf00d231fef4eb5372a65fd11449283855f6beebf",
+   704,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock183.lean": [
+   "6e7e9c084819d05fae953530fd95bd0afdf19e514763d5673e12d1148355ef73",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock184.lean": [
+   "37b7fccec841d4657512e2e255dc3fbef4322a2a5f6afb7a0acfb370d89e2e3d",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock185.lean": [
+   "0e9eee2dd4508ccd581fe9632d56e41504036e8b4bc33912a6d6da47a911f4ea",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock186.lean": [
+   "5bde1d2a29215ed5c66caac75769ea53226fd814a9a41556554d68963f935f6f",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock187.lean": [
+   "b756894530cbb11c9b2bb20478a17b8d4dcef1d5ce0db091d3ac0f3b7b7e68b1",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock188.lean": [
+   "3c4932d2f9ae80dbac650bf1d4f682ae5b73d5194d4f23b89c0b8dd617320bfd",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock189.lean": [
+   "28621684a7df757c849a91f5bba90be2a6feab446246340094f2388378e02432",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock190.lean": [
+   "d71d82e7b4e7c81d99c84d791b3ab54df6945ba2f3986c392c93f489afdc688d",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock191.lean": [
+   "78bc19aafe4ec95c9e94d17d91961ecb7e64321c28b54f5f8f299e7ff6cf4984",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock192.lean": [
+   "0a2d5c9a90ab9eb431c4b9063907b0260b42ecb6ddaf61834111aaf682248e29",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock193.lean": [
+   "902a7b21e471baa8fee693d28ce6e1e2636c8c73bd24bab14eba9be739ac1129",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock194.lean": [
+   "4ffaf0a89acdce613e9a2c16594a458c4075efb22766d7802b4584db35779db5",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock195.lean": [
+   "15e3b57d2c03ffa492c73d6aecea7a8c9b74188ad00c09148851b99b3c8bd18d",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock196.lean": [
+   "340ae5c99db026e1db68b52ef3fcae62e1e5d13ab8dd0f1a4d1626322a754170",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock197.lean": [
+   "8410f0104029a2af0e9b7f80d121177eac39959e1c7575f9b3f20f6b1cbeb242",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock198.lean": [
+   "b0c3746e56b37eb344c89d328dfc819a40ed3962311e2ffee62f3b176459834a",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock199.lean": [
+   "8fca2e344ed2fd3074479f9101763155f6d8fce780a0014c649a0e5a59a5fc1c",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock200.lean": [
+   "2a13ff5dc9a8a9f06b91a91546dc0e3d54bdd76fdb7f286ff1ff13a9c499085e",
+   614,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock201.lean": [
+   "44e4060b15af69f80b3eaff11a10e3be613b9cd6b5f54254b716fcef30446853",
+   614,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock202.lean": [
+   "e35b86d2efa820a7bc9468a7170ccdb6b8f21f75209c8841621f2faf2bb939f1",
+   616,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock203.lean": [
+   "1bb947ab80fe40c1572d77f8b8a183471ca990bcf08c2a5f48c19ca95f38c743",
+   616,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock204.lean": [
+   "b24b906f0618777bddd674e18cf3a7dc97044c8dc4527da6d9429722b8825a02",
+   616,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock205.lean": [
+   "667b329834f7f40979000a900fdbaba6ea786955bbf056c3c112e89fbbd03857",
+   617,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock206.lean": [
+   "dddf51e1c4cf05e5dff78b87602bfa416c5fc9cb2a71b38f4fc244b026a01398",
+   617,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock207.lean": [
+   "ba356a64de613e3e2a06f209235735d9cf3a26f31f43327a856f494648ab939b",
+   700,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock208.lean": [
+   "b87924851dbc9151691a5973c965c3a8672cec83674a2128c926fd1703f6f1ce",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock209.lean": [
+   "f1ed5716696fb4867640e806a2bae9b0067dc981ff09d080c03b09305ab4a5a4",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock210.lean": [
+   "6a10b985badfb90974ed409ed530a40f4d2f3dcfd4ef467fec6325c18175349c",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock211.lean": [
+   "e2e036b6e60088364e950af47f702283893518fd595e617e614dae9df06e2dae",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock212.lean": [
+   "1192298cdd873bc679a7c855e907c733c18c493664f92de53526c268fd5e68c2",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock213.lean": [
+   "3d7428d78123579c0505c79f9cacbd820ac890a4a3aec167329a8ee1bba0bbf3",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock214.lean": [
+   "2001f1ba0464b56f93d45261c8277ebc687b577a2503ca70baffcc4ee7f0e6bc",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock215.lean": [
+   "946cbc347d349b1e99323b4c3c10f972a8f38ffb4727ab5cbb17d098f5207021",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock216.lean": [
+   "a608ed123e07e0aff6cbca31a0fb404ace3adf96a0c84f80612506a7c48012e3",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock217.lean": [
+   "f6fd156d98550567f3330203c93c782dc37212b442610b9d10382c74476609a2",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock218.lean": [
+   "370d1b19a22157febaf271efe5b02ad094d439617e3d78f0a3cdc5e9d6df31fa",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock219.lean": [
+   "b1598d3ae59e6d78bba5e27322462b831f206f2944b3d12af378fa82574c79f1",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock220.lean": [
+   "88778bccc9f48c5c58c4a10ae31714253e0442661806332b6ee73f9d6f864bed",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock221.lean": [
+   "ea3e52537bb1c44ae0ccac5223a4bc17c88dd1b438ecf29896234e310668f7d5",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock222.lean": [
+   "0f6f554819aa82671699bc3dd20d4c6cf3c67d165f2cd9e8e0d1b97886c881f4",
+   608,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock223.lean": [
+   "bdf32e447cf69492f46483254d80624349f6e38b066a7b1f1fbba93c5fad80c5",
+   615,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock224.lean": [
+   "2217eddbbd39814433a7528b741181a05e8434e182dd47abdab25fde840144cd",
+   598,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock225.lean": [
+   "8979e241fbecac4651f65cf9752fd39d893908c0c8dc4e8b0220453a683e7909",
+   598,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock226.lean": [
+   "4868b8cc032528460eab0c1bd93e97c0c463cef61df575ff802a76d3710ada89",
+   617,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock227.lean": [
+   "ff81e3f5662f9b8cffdbcd525c4b912c7aeb7fd47ba8d979806dbf676b8692cf",
+   618,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock228.lean": [
+   "4dc67324865f8e1d57c40f7ba3744c5390cdbab30ad5bb47f139845d89b4f9b9",
+   617,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock229.lean": [
+   "5ba5bee80e31d073b61020500542c8fa9b71370c05854aada47bb4ea2c3fd928",
+   618,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock230.lean": [
+   "073f9d0e22c855f7380e2c0062f17f6ab2110df677abdb5a89652706c43b5901",
+   606,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock231.lean": [
+   "c333b6aca3d385a77edb6662355bb33fd1dd55062a8da5f7edb726e54fb84499",
+   607,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock232.lean": [
+   "96a2f0adaf4caee5d07c99c486a671a925d4bb748d4145c7975a7454516b9d87",
+   1869,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock233.lean": [
+   "d740c3159b50030bd5a1cda299e748d314fe8ba8f8736ce84b4e9dc9219aad0f",
+   1013,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock234.lean": [
+   "2a27eb2c87a0e0d0455976fd034a2c2a830123fce57e203dd454cca88e16316f",
+   764,
+   null
+  ],
+  "extensions/LeanNext/ADCommonBlock235.lean": [
+   "cce2868df25c7e48101f6e799a038a0bd94b585d9f2d15002ab792b9ddd3ed78",
+   597,
+   null
+  ],
+  "extensions/LeanNext/ADCommonData.lean": [
+   "c3550b9a8e74d55ee26ac529beb34af84eb6aa9b098123c1db7319c340c5fd48",
+   36684,
+   null
+  ],
+  "extensions/LeanNext/ADCommonEntries.lean": [
+   "95fa345e181401aabb5f31873b410e7c341d58a8bce166c00d474dc414e542b0",
+   132941,
+   null
+  ],
+  "extensions/LeanNext/ADCommonPrice.lean": [
+   "222390ecd45f9b644ba51b111885e6d02f7230c87237818bbf062cd5af4827e0",
+   7844,
    null
   ],
   "extensions/LeanNext/ADConclusion.lean": [
@@ -102606,6 +103891,36 @@
    9836,
    null
   ],
+  "extensions/LeanNext/ADDepth.lean": [
+   "ea69bd49f9c708d0620a169d05dddf3f5de462f70f6c6aec3c7b87667385202f",
+   6232,
+   null
+  ],
+  "extensions/LeanNext/ADDepthCharge.lean": [
+   "7942b77827f6a5875a77255b44a122d9e3fcb0200b4e9655b5ef8328b09c9499",
+   7521,
+   null
+  ],
+  "extensions/LeanNext/ADDepthCount.lean": [
+   "920665c983014cee065801568f83708e14e39b81a3169fbdb521673c07a61afb",
+   3970,
+   null
+  ],
+  "extensions/LeanNext/ADDoubleFive.lean": [
+   "eedeee55a4439ff0ba4c6507dd8db99c8738f41c24720ae0b6d1e66da80fee58",
+   20880,
+   null
+  ],
+  "extensions/LeanNext/ADEndBand.lean": [
+   "474dd297e744c7c057cc44e089bfbb825b4b112f137c200d1b42628548732c01",
+   3245,
+   null
+  ],
+  "extensions/LeanNext/ADExtended.lean": [
+   "3ae90d270525cf92ed0df97bbdbefd224cc3f52b19b13948a4ccee60cb9d4301",
+   9611,
+   null
+  ],
   "extensions/LeanNext/ADFifth.lean": [
    "af26bd4f16f8b94f1bdd65f2d3ca2d093e75e864cd3022895d9e0be17f089ba4",
    6741,
@@ -102616,9 +103931,389 @@
    5890,
    null
   ],
+  "extensions/LeanNext/ADFront.lean": [
+   "d042b30704f890d819bfd1bc6507ea5fa000c8ef15c25e9098893d10f5beb3e7",
+   8172,
+   null
+  ],
+  "extensions/LeanNext/ADGenericCount.lean": [
+   "48cb406a123a61cf38d18043ff21da04c9af4c0b83aa47f21c9266b2d2457cd4",
+   2667,
+   null
+  ],
+  "extensions/LeanNext/ADGenericFive.lean": [
+   "0bf91580e61f76fda0b5560d083f1c68d19c39cdcc9d24d2671c112e0d5a86c6",
+   2411,
+   null
+  ],
   "extensions/LeanNext/ADHeight.lean": [
    "581082c711dfb8accaa1dc5c87f8c73b440f769208e84a89e0fa69d02c893e63",
    10757,
+   null
+  ],
+  "extensions/LeanNext/ADHundred.lean": [
+   "9b7063e499b09916a9ef2201a37c822e48794816837d70db3b201a68be17b87a",
+   2379,
+   null
+  ],
+  "extensions/LeanNext/ADJoint.lean": [
+   "bf51c37456cd7943bda64a0da929b7cef979925c220d5bd196bf7928a4b184ec",
+   13942,
+   null
+  ],
+  "extensions/LeanNext/ADJointAdvance.lean": [
+   "9e1f87051100ce6f73684b6f11bedc4e3ff99f7e224bebaeea2df05dd43cf0c0",
+   2843,
+   null
+  ],
+  "extensions/LeanNext/ADJointApply.lean": [
+   "3fc5353b718cb1e77e622db03de7a4fb0a9a715360e32d993067b736c9556f92",
+   2334,
+   null
+  ],
+  "extensions/LeanNext/ADJointAxis.lean": [
+   "6b340dc1329dd9c1ca41dc5367a121f17df4bd6d33724042e007a87854c7f626",
+   8250,
+   null
+  ],
+  "extensions/LeanNext/ADJointAxisGraph.lean": [
+   "24af925bd3dc6126f19cc4a334d51981c6dace5fd7c47586448ce16c3918a5a5",
+   2670,
+   null
+  ],
+  "extensions/LeanNext/ADJointBeyond.lean": [
+   "f7e298ba7b7883042bedf08b2b0c16894f06ff11501b85f074d39dbfa80e0ff1",
+   4515,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard82.lean": [
+   "ee52d92ea52790402b778a10f505c357600aa55f1ddd55618cb1b59c9afb0e67",
+   2945,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard83.lean": [
+   "e467015da59a47829c1ddd7f66c5e36ef1081c36dc80242cb04654e9c371f5ef",
+   2682,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard84.lean": [
+   "3100742a3f5d7c5e5693a4b0a81cdd36b5eb1ababe1ae997b6e38c18d4a4cf96",
+   2168,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard85.lean": [
+   "d628af65ace113de964c00185bf17006767d505f1367323b0fe41cd4a3a837b1",
+   2168,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard86.lean": [
+   "c7251927eff3cba313fe2086b32692ddac8db7a7ea70d38e7d9f0fa69cf166ff",
+   2172,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard87.lean": [
+   "39b212d1e3e6bf9d702d605165affe67b50df778eef058cb85655ac4017c7154",
+   2172,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard88.lean": [
+   "2488efdd649e4abc8049e3d3bd5320ff789ef039299226a81934f694120ec428",
+   2166,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard89.lean": [
+   "20cace6c0d74975f4d4f9164c3b844013ebd9e3cb24ac670cd46e264b2ab62bc",
+   2166,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard90.lean": [
+   "2c43f50dc2a193cc34167c092a48f934b8e1bee44157b2b6cc4683f08dc642c7",
+   2384,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard91.lean": [
+   "8446cca743f443323c20f306180be6d751c252f0de5d87fff76af433e11e73d8",
+   2384,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard92.lean": [
+   "d58c740b5fcf3313102fd593cab87c7167c53a4b4f8fab64411ea3ab28ed4593",
+   2384,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoard93.lean": [
+   "f4447e51709b15c55183cdadcff1f5528ab8de699cc3dce79c31c98381caff22",
+   2384,
+   null
+  ],
+  "extensions/LeanNext/ADJointBonus.lean": [
+   "bca88e46763bab742237d0c7fa71eb0adce61bd7d37ea9c3f9bc5d56ec6b3baa",
+   8342,
+   null
+  ],
+  "extensions/LeanNext/ADJointBonusLow.lean": [
+   "5e22095f6d30a2f0d94bfd091f089aa096f7914b335590331b9d84ad0b9afb88",
+   9635,
+   null
+  ],
+  "extensions/LeanNext/ADJointBoth.lean": [
+   "78eb3cfefcf43e68fe014b73d7646f7f511494e4682c9e1080eccdbadeabc633",
+   6429,
+   null
+  ],
+  "extensions/LeanNext/ADJointBridge82.lean": [
+   "e687abf78154d0af8d3327a2018941eb6afe0a6f7bdd2ad311f1775cb586844d",
+   4941,
+   null
+  ],
+  "extensions/LeanNext/ADJointCell.lean": [
+   "17529a091896ab55c3231dee8402e9e5bd83f217e94c8b1730e9753ebdcf763a",
+   3498,
+   null
+  ],
+  "extensions/LeanNext/ADJointConcrete.lean": [
+   "dd672a69175f5816f7ad3c736b5d21bac91ba6a028ba4716b3c3286082367a06",
+   2757,
+   null
+  ],
+  "extensions/LeanNext/ADJointCross.lean": [
+   "184a34938be5e2d1477ee9cec36af8c286b243270d566f813fc3cf642a604e5b",
+   2808,
+   null
+  ],
+  "extensions/LeanNext/ADJointCrossLow.lean": [
+   "085772b3542775c1bd0e6ad0e412334840b492bbae6d01d4988e57ac2962c306",
+   8520,
+   null
+  ],
+  "extensions/LeanNext/ADJointCurve.lean": [
+   "968c6eefd0272d3dd1485740a90d8a55c3b28869df4f16daa98639616eebd39d",
+   2137,
+   null
+  ],
+  "extensions/LeanNext/ADJointCut.lean": [
+   "e92be1c5b0f0d92146d1bc26e154076dafc615366ba8e715dfc5aeb080c01089",
+   1499,
+   null
+  ],
+  "extensions/LeanNext/ADJointData.lean": [
+   "2b5656d177f55639e0cbb9d9a989568435d36acc1208b46a87fc93a555f0302d",
+   5772,
+   null
+  ],
+  "extensions/LeanNext/ADJointEmpty.lean": [
+   "fcbd61f2adbb26deda80d89c42390d3b1f6ba2a8ae117a3d84aef57139a1e4f1",
+   4463,
+   null
+  ],
+  "extensions/LeanNext/ADJointEnd.lean": [
+   "acb830a1128aa8ad95e5a3e05480080ae6369c1108c2b1d7f46e735ded0898e3",
+   5204,
+   null
+  ],
+  "extensions/LeanNext/ADJointFinal.lean": [
+   "6cc5da60170f7d6b887272a989fdd6f1c6c27f3333b4442f4377c8ce3bd9ac8c",
+   2129,
+   null
+  ],
+  "extensions/LeanNext/ADJointFirst.lean": [
+   "13f00e8bf60ad1ac7a8b57450a07b211e94e7c068387e882eac06bed10f943ef",
+   5731,
+   null
+  ],
+  "extensions/LeanNext/ADJointFlexible.lean": [
+   "c7c71453e1c5acccb151c59486921f89a768540f6db430990dfbe0b3392e531d",
+   4869,
+   null
+  ],
+  "extensions/LeanNext/ADJointHigh.lean": [
+   "5a2e2db0d24c5e4039cf9dbbd1d6b7187d82332f693716f7e8e3d76a495551b7",
+   1430,
+   null
+  ],
+  "extensions/LeanNext/ADJointLift.lean": [
+   "8d4cdd9bd1b8d581d27e6871b3c4b95f386f5a932cc65562c9f1c2cd07198658",
+   4151,
+   null
+  ],
+  "extensions/LeanNext/ADJointLimit.lean": [
+   "e80daf788edffbe012a10908d3e7fd8790ffc08299722fa26fbcc6c1050dcbe0",
+   4025,
+   null
+  ],
+  "extensions/LeanNext/ADJointLong.lean": [
+   "f1a7e6952b7916110c92342a01379ece1e9738c811b9164ac779e869fc90ada9",
+   4601,
+   null
+  ],
+  "extensions/LeanNext/ADJointLowTall.lean": [
+   "29635fc54b6757d79b12fb9f753c576b0337376de7e3946a1d1266520cdab070",
+   1961,
+   null
+  ],
+  "extensions/LeanNext/ADJointLower.lean": [
+   "800fff32a084ee14c77ee65dc9e770d7591c73b5da1d8ff85ffa27008b24b95f",
+   4550,
+   null
+  ],
+  "extensions/LeanNext/ADJointLowerEnd.lean": [
+   "173e4da78c233963b70f753f457fe12975751ea17cb8c1922193d5651af4c788",
+   2504,
+   null
+  ],
+  "extensions/LeanNext/ADJointMarkCheck.lean": [
+   "2b7f23017e48b715a61258853ed4e92cfe412051f93f4e738b8346148ef2b37f",
+   2327,
+   null
+  ],
+  "extensions/LeanNext/ADJointMarkRates.lean": [
+   "04ef8e29534dc6e511b594c030859162a421e93eef4bac765fb4075aa705be25",
+   2149,
+   null
+  ],
+  "extensions/LeanNext/ADJointMarkShort.lean": [
+   "547c5482ce32a35c9c32cc2a81b6ef7d3a9105c28e77d20477f7c72ba4530323",
+   2322,
+   null
+  ],
+  "extensions/LeanNext/ADJointMarked.lean": [
+   "0a8bf8b5f38a626a17440eed8fea76bd0fff5018007395223fb9aed3c1119c92",
+   6034,
+   null
+  ],
+  "extensions/LeanNext/ADJointMarks.lean": [
+   "c5c6df3a164a5bea3ba529154e67a0a4a2750c20e69ffb41481680e003445bf2",
+   4422,
+   null
+  ],
+  "extensions/LeanNext/ADJointNarrow.lean": [
+   "a9a2f2988cf578db7038a5bbc9f1e513db2a7a053bfc0114563e993ad537fdeb",
+   1370,
+   null
+  ],
+  "extensions/LeanNext/ADJointOuter.lean": [
+   "80435de7aa5dbf360ecf4f4e9c992e05fd1e289eb002436b54b74af431df1df6",
+   14204,
+   null
+  ],
+  "extensions/LeanNext/ADJointPairTree.lean": [
+   "9f872ab0bf57a461047304c9446354975517954154d2ecb7bcc82b17b8714f57",
+   3249,
+   null
+  ],
+  "extensions/LeanNext/ADJointParity.lean": [
+   "7fc82f40c423b81a44e881ca46bc34c5d37837d365f658a9bbd82b5c7e8bc22e",
+   6347,
+   null
+  ],
+  "extensions/LeanNext/ADJointPure.lean": [
+   "cdb5e8116a418b91cb9487dd5e235850e7d7356bcac15ec0714c243cfab72e4b",
+   5896,
+   null
+  ],
+  "extensions/LeanNext/ADJointPureSum.lean": [
+   "98a0f275b7a7f604cee255ac4a4acc4404e2c89d98cda168f7155996a828a973",
+   3021,
+   null
+  ],
+  "extensions/LeanNext/ADJointRates.lean": [
+   "9a3d4e8a1c303279ae3d5d6121afd8e7b9fb572f73830bf2e0f535fa85e1c5fa",
+   2567,
+   null
+  ],
+  "extensions/LeanNext/ADJointScan.lean": [
+   "b6daccf6cccfb6846db877eab0fbade4fd06f324ea9ed7025d77f57d0696e0cc",
+   6078,
+   null
+  ],
+  "extensions/LeanNext/ADJointShift.lean": [
+   "49deb251e7972de4ded0c94aea6932f02a450f9dd7a149e4c0e88d09f068d9ac",
+   5969,
+   null
+  ],
+  "extensions/LeanNext/ADJointTall.lean": [
+   "f131595e1ceb78b5e1629644404f11f006831a5cf6740481d13625681b337e9e",
+   1959,
+   null
+  ],
+  "extensions/LeanNext/ADJointTen.lean": [
+   "97ee63c5c79a22d031bc8ade408216f9ba5b6b19669fce2b8705aeddce99baff",
+   2127,
+   null
+  ],
+  "extensions/LeanNext/ADJointTree.lean": [
+   "8e881f7401138785159567ef54fd2f6eff66f4c4b07209b4cf4e8f5b0e986f14",
+   3510,
+   null
+  ],
+  "extensions/LeanNext/ADJointTwenty.lean": [
+   "d5fdb556dfd36167b2d5051c6615be7991d1b47935d295b6fb95b916f7777a46",
+   4129,
+   null
+  ],
+  "extensions/LeanNext/ADJointTwin.lean": [
+   "bfcc425ecb68ae2488b57de2ebe0fb47cef3939b7f79fc3bf9b592f942c0d019",
+   2746,
+   null
+  ],
+  "extensions/LeanNext/ADJointWide.lean": [
+   "fb0820d3873a37b4b9975e37692d0e3a3df757032469aa5f504fafb95f73810b",
+   3170,
+   null
+  ],
+  "extensions/LeanNext/ADJointWindow.lean": [
+   "312c6cfe0de6d203655500d93c222d58ac5b036a44eb0878d3f49adfc2bd60e5",
+   4850,
+   null
+  ],
+  "extensions/LeanNext/ADJointWindows.lean": [
+   "1ac45f4ff4169e208bf6ddb5c473522042095cba0ffe537c3b9be37b1c31a8d1",
+   1560,
+   null
+  ],
+  "extensions/LeanNext/ADJointWindowsA.lean": [
+   "92a8f7bce70e18249ae47629b079ceb4fbce91ce7f1012c36df3994b55f46306",
+   5290,
+   null
+  ],
+  "extensions/LeanNext/ADJointWindowsB.lean": [
+   "a64b1304fc936a3a131e49f63da9d54b7b6df29499cac30687cc0b895382b1cf",
+   2913,
+   null
+  ],
+  "extensions/LeanNext/ADJointWindowsC.lean": [
+   "71108413195459a4a0cc7b8f14cbe2a093a191d9973d0149b6073f22483bfba6",
+   2953,
+   null
+  ],
+  "extensions/LeanNext/ADJointWindowsD.lean": [
+   "02afdea3b3dd9c93184192fc227acfd80d986bdc10c95d1d17c448c02dc7f320",
+   2385,
+   null
+  ],
+  "extensions/LeanNext/ADJointWindowsE.lean": [
+   "7a2ca6b3a7f03ecd336b9267fed9731ac20e20515e9ae27a133aa611706a7a5e",
+   2609,
+   null
+  ],
+  "extensions/LeanNext/ADLeaves.lean": [
+   "1d3e04d99101d4940e8d0d44972a257526ff2b702a841bc655dd7facb7deb25b",
+   4242,
+   null
+  ],
+  "extensions/LeanNext/ADLittle.lean": [
+   "c8fec0386e755c9b2f07c1704fa15e5e7f19d58a27f9139816cd97c74314e025",
+   4513,
+   null
+  ],
+  "extensions/LeanNext/ADLongGap.lean": [
+   "b2d84f69ebe927d60c9063048565dd5cc2c2bd385236b8cf162e8a46dccb4cc3",
+   7228,
+   null
+  ],
+  "extensions/LeanNext/ADLongHoles.lean": [
+   "e2223f436e1689132d5242c3a5fcf3d668ebe8bec8c14d3bfed105fc381bf172",
+   8628,
    null
   ],
   "extensions/LeanNext/ADLowCharge.lean": [
@@ -102651,14 +104346,59 @@
    7251,
    null
   ],
+  "extensions/LeanNext/ADLowerCosts.lean": [
+   "e7568014c2d6c72c3d577a34478fb16f45b7d698e166d358816d029070a4e591",
+   2850,
+   null
+  ],
+  "extensions/LeanNext/ADLowerCount.lean": [
+   "14c622bd0a6017cf8941585b63fe025b872ec113c7bb94e5b238621921c3605a",
+   4347,
+   null
+  ],
   "extensions/LeanNext/ADLowerDirect.lean": [
    "111138b977e11fa0d149f407f56eeeb661d49d4beaaec82db0ba70b603435054",
    2168,
    null
   ],
+  "extensions/LeanNext/ADLowerFive.lean": [
+   "64193f924939204239865cbd527aa390d3c723a5526529b23afaba74f8c2311a",
+   15319,
+   null
+  ],
+  "extensions/LeanNext/ADLowerFour.lean": [
+   "6df1fc64fdf036e6599f1a4e1d7eddcb409bc8121ae255a0465611a75e699f1b",
+   10111,
+   null
+  ],
   "extensions/LeanNext/ADLowerHigh.lean": [
    "7fa24fc444a42e3775bf1f2a70bf25f325efdb7a1be40719875eddadf1407c1e",
    4938,
+   null
+  ],
+  "extensions/LeanNext/ADLowerMissing.lean": [
+   "6707958ef9f6e368a15adf7e4b840c1b9a546ae3779b618e810a39b6ef24c309",
+   938,
+   null
+  ],
+  "extensions/LeanNext/ADLowerTree.lean": [
+   "6d82338e306b015d9b591d136574c84047662713c593a31cbd73b026738ed853",
+   5601,
+   null
+  ],
+  "extensions/LeanNext/ADLowerWindow.lean": [
+   "396da82aa1945648d3644db11f6a472e9408560321201ab1b7c46c913dabddcc",
+   13190,
+   null
+  ],
+  "extensions/LeanNext/ADMarker.lean": [
+   "63f395ae7ee463f8fb54fdcd48b9af324e85f99092e01260cb8cf623fa9ca955",
+   7013,
+   null
+  ],
+  "extensions/LeanNext/ADMaxHigh.lean": [
+   "9df9fc141e67e3969e0f01165f7c72fc2acb197f065c6cf83438f100bc075436",
+   4178,
    null
   ],
   "extensions/LeanNext/ADMidBlock.lean": [
@@ -102676,9 +104416,104 @@
    3874,
    null
   ],
+  "extensions/LeanNext/ADMixedOne.lean": [
+   "63f65dcf845fec5b200da6917302ad50a4e6d3df352aeab5434360d20bcbc792",
+   6788,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck00.lean": [
+   "5d9240ef0f4f7ccf810fba4384a6bc310d2627c94566334a778e81697632f34e",
+   733,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck01.lean": [
+   "4c45e6a7a92118b3a7e3aad4c06d127c4e7fc18b9784ac2cdad7f6dd3d581b51",
+   733,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck02.lean": [
+   "781d6109941f76445c9a8ef654ce17398d9d9e0210901028ca039ef39a47d8c6",
+   733,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck03.lean": [
+   "a522cf9ea73ec0f45932fbe7f6099be0720ec0c4ddf8e0b76cb60bf609eb0e25",
+   733,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck04.lean": [
+   "0d20374f65b16495e3e858572e4b5e0f9f3be3b85cbc7d9107913c200c51e97a",
+   733,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck05.lean": [
+   "9272d53fb8097ff4176633278e88b811f5b9af6d34688eeff0686d85200549ed",
+   733,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck06.lean": [
+   "612a84e8375941df02d70d46332180ff8e7f89e828ed6da54d60fea8af81d77f",
+   733,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck07.lean": [
+   "df434f0bb4f70c3f0eaf8d3794d2929c0e48c9cd69db57ada7a147ae545a56e8",
+   733,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck08.lean": [
+   "b92ae05563faf4ed11fbefeea68bd02ff3c62db7fdd4d37b5da32eef1c6f50d7",
+   733,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck09.lean": [
+   "1d9b7763c7bb90c945ddbb5b243982628abfd27554b2f6b1240b945007ae9c35",
+   733,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck10.lean": [
+   "0be0686dde325d0f52acb387ce73fe388152991fbf8fac12d7d42999a4ab93c4",
+   735,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck11.lean": [
+   "9b1dde303c9aeda7f064322f8d6355fc859d33d5f9955a6a2d37802a6664f97d",
+   735,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck12.lean": [
+   "0381c964ce72a27572f60b46ccc3b1faa21fd48b7404b4a1d4ce775ff46d08bc",
+   735,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck13.lean": [
+   "8052ff6dcb9a528013bc7e099142af9a08ba129a8891516b769ea7f4b6bd808d",
+   736,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck14.lean": [
+   "6d3eb371bbb99e4a5bd9212695f8658d3e949775186edf575a4be10e6b2a2a44",
+   683,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneCheck15.lean": [
+   "818df6f2870a314c6b539d710eafb41b0b3e3c0c371a0a02d540464bdbf2b454",
+   683,
+   null
+  ],
+  "extensions/LeanNext/ADMixedOneTable.lean": [
+   "266e47d29e10992d09d842735cd836bbcbdd94370b65153b1a833d536a7f67f2",
+   109428,
+   null
+  ],
   "extensions/LeanNext/ADMixedTight.lean": [
    "85b4a3d673b42c9badb97ef02dd760dac00353f98aae6740c6af6491e741a16f",
    29816,
+   null
+  ],
+  "extensions/LeanNext/ADMixedTwo.lean": [
+   "902ff5962e22182e3315c77fe984e7bfc8aa3320d4fd57f3cb148188bd1335e3",
+   58208,
    null
   ],
   "extensions/LeanNext/ADMosaic.lean": [
@@ -102706,6 +104541,26 @@
    6109,
    null
   ],
+  "extensions/LeanNext/ADNarrow.lean": [
+   "f9b4d87b080b835bd12ce8e408a4386d71d9556504a0a80bdbe1c3059f63d027",
+   7717,
+   null
+  ],
+  "extensions/LeanNext/ADNarrowBound.lean": [
+   "16be60546e3e5e69ecf19b30957263d692f210c225735d9280a18d63d48bf174",
+   10609,
+   null
+  ],
+  "extensions/LeanNext/ADNarrowData.lean": [
+   "907a75aa6623c4066908359c185f6636d3b9892cac8c30f82330ec1e80b27a49",
+   62862,
+   null
+  ],
+  "extensions/LeanNext/ADNarrowLow.lean": [
+   "48a579ea72935de493094082d2f220d92d85dbb7e312e78203fff7386a9fc595",
+   7703,
+   null
+  ],
   "extensions/LeanNext/ADNext.lean": [
    "e1c5d71342f4e808974498141f81c1ea3d5acac952388cc1ee6722e188655994",
    1506,
@@ -102719,6 +104574,11 @@
   "extensions/LeanNext/ADNineGap.lean": [
    "36915146346c874e1ab77ce4ffc68d860e371fc310acfa6f94519b7a4fb749e2",
    8071,
+   null
+  ],
+  "extensions/LeanNext/ADNineShort.lean": [
+   "79e3c1516b73c6d09829ed7a347dc6f1f89a79f391fab1f87ebcb041eb1c0e09",
+   13600,
    null
   ],
   "extensions/LeanNext/ADOrdinaryScore.lean": [
@@ -102736,6 +104596,16 @@
    6446,
    null
   ],
+  "extensions/LeanNext/ADParityChecks.lean": [
+   "f219d2472e11b26ea3e125183fb4b6fa7e9d7148b9f8cfb4168ee2fb8f5716b5",
+   1353,
+   null
+  ],
+  "extensions/LeanNext/ADParityFees.lean": [
+   "c42315f9a255efb25fa309e3cb747d30d909e6b2b05ca907ab5126d188addac9",
+   2050,
+   null
+  ],
   "extensions/LeanNext/ADParityScore.lean": [
    "76cb26d4b747b0052ad6c24030c75771187860bd7addb2914ca52a46634fa63d",
    5518,
@@ -102749,6 +104619,16 @@
   "extensions/LeanNext/ADPhaseHigh.lean": [
    "204b4fb7bdb517531c852fa656cb9f46270ff2f171103e07990d21ab77865649",
    2943,
+   null
+  ],
+  "extensions/LeanNext/ADPin.lean": [
+   "b16053ecde7f09b97106fc5de5a7d6dd2b3cce19fe3d99864b5eaf21e21e8146",
+   4991,
+   null
+  ],
+  "extensions/LeanNext/ADPinAt.lean": [
+   "32eaffa47b07c474f1a5aa9a1a2bfeedda1fbf2eaf712b9eaad3df7806565429",
+   7856,
    null
   ],
   "extensions/LeanNext/ADPrice.lean": [
@@ -102786,9 +104666,39 @@
    11690,
    null
   ],
+  "extensions/LeanNext/ADReachSmall.lean": [
+   "a992954e00e2ab3b6bf2235d10620d97acdd7b89445b17d918637f9bc7f133b0",
+   7167,
+   null
+  ],
+  "extensions/LeanNext/ADResidualBound.lean": [
+   "aa650a3c69958f766a79958048812564275ab1a12ee4cd8e500a3ca050576ace",
+   6377,
+   null
+  ],
+  "extensions/LeanNext/ADResidues.lean": [
+   "a401bd4faab8c027ec64946e29228c9ee8edc0a885d0d2813ba7bf051d5486e3",
+   4477,
+   null
+  ],
+  "extensions/LeanNext/ADSchedule.lean": [
+   "ad6d5daa11011b4e613c406d94aeac382d423fddf839c3f4dbbe2d62297bd637",
+   4093,
+   null
+  ],
   "extensions/LeanNext/ADSegment.lean": [
    "0a43482e200c91db936b38ed4335a6a93247cdc03f7d7c23ce0499b3f6c204f3",
    3590,
+   null
+  ],
+  "extensions/LeanNext/ADSeries.lean": [
+   "47afc68a0f10753efb6c4292f5940b9a640c533ea8f7f0c343539b7903ee123c",
+   8634,
+   null
+  ],
+  "extensions/LeanNext/ADSeventh.lean": [
+   "09497670a5d23dcb4a00cdd0ef2998bd07200f8dd3bf1e64cf86ea1a6a086829",
+   4374,
    null
   ],
   "extensions/LeanNext/ADSharp.lean": [
@@ -102806,14 +104716,109 @@
    8595,
    null
   ],
+  "extensions/LeanNext/ADShortParity.lean": [
+   "177b44719a6eb25c3c72a2afba0a3b58b55ef5f94ddadf7ec77c44135f82eaf4",
+   7905,
+   null
+  ],
+  "extensions/LeanNext/ADSixth.lean": [
+   "6138150b100f766ca5d3b72543042884e12bf8f538add73f71f07b957e0a0286",
+   7961,
+   null
+  ],
+  "extensions/LeanNext/ADSliver.lean": [
+   "3f6250cc88a2a0d0fec19b55dc692aadbaa1b98aae70e41565ebeb23f238c19b",
+   7274,
+   null
+  ],
   "extensions/LeanNext/ADSmall.lean": [
    "1c249f3a0b75e8e9ce38a5548934270f6d30d44279996856a3f5e90c6c08d392",
    7586,
    null
   ],
+  "extensions/LeanNext/ADSpan.lean": [
+   "73af4d9529a321ffcbe91a74d6da06c3e614b88f78b104bb6f0d1c83acc065b6",
+   3704,
+   null
+  ],
   "extensions/LeanNext/ADTen.lean": [
    "b9da38d32cc347220bee7571631d5183093f38bc532d2184885ca0759555c8fb",
    8062,
+   null
+  ],
+  "extensions/LeanNext/ADTerminal.lean": [
+   "f507ea108da169575d75e576815ac6aa508eef0090b5385851ef4ca8d80e8888",
+   3957,
+   null
+  ],
+  "extensions/LeanNext/ADTerminal94.lean": [
+   "449d9468ac614d55d96de9b65439c94d06aba8457ddcafe1c4067ff0423f05db",
+   3034,
+   null
+  ],
+  "extensions/LeanNext/ADTerminal95.lean": [
+   "f97b42a61e3a9541b1278ed38bfa538237d44d2376553ebe4e0f295564edaf77",
+   2738,
+   null
+  ],
+  "extensions/LeanNext/ADTerminal96.lean": [
+   "7a937eeb7741ef11fc8f0b8cb9261d9f7659f295683b3457f3848c8d6d7da449",
+   2738,
+   null
+  ],
+  "extensions/LeanNext/ADTerminal97.lean": [
+   "ac6f952e549a0d92a7ee49f29d920f2cb8b9812487ad82409e36e9462b01ccca",
+   2738,
+   null
+  ],
+  "extensions/LeanNext/ADTerminal98.lean": [
+   "92c87ce46e2985c2b0696b3c73b6884e0f3d8b1e9fdbcd44a9c46588d9de7947",
+   2738,
+   null
+  ],
+  "extensions/LeanNext/ADTerminal99.lean": [
+   "46b960c084915e525f585d0b434846e1e16fe33f2ed3da4bc82cbc24f48e1628",
+   2738,
+   null
+  ],
+  "extensions/LeanNext/ADTerminalConclusion.lean": [
+   "b8926908392bc5de7e94e6aff9a86312c5afb597054189f9316288a87fe86c1f",
+   1200,
+   null
+  ],
+  "extensions/LeanNext/ADTerminalNumbers.lean": [
+   "16dbe617381d27f16b4c969401fdbe25394906fd0c385004857f62495a7e6915",
+   1042,
+   null
+  ],
+  "extensions/LeanNext/ADThirdLedger.lean": [
+   "aeaa64795a6215400ecf30875d3de4456cc01175046622050ee12893a0e2ac15",
+   3919,
+   null
+  ],
+  "extensions/LeanNext/ADThirdReserve.lean": [
+   "968032032815a380ac82bc1c664d13faf863596ecfda0a3a522a760bee2956f6",
+   7294,
+   null
+  ],
+  "extensions/LeanNext/ADThreshold.lean": [
+   "fae03ea294a976296fa8e8f362859fded0f9c099363f0af2fece8ee2b11a7539",
+   1292,
+   null
+  ],
+  "extensions/LeanNext/ADTree.lean": [
+   "48a86a0725d7a6d70656efd1b5190652bb06e8497f2fa0e70bf1b0f42aa48e50",
+   7228,
+   null
+  ],
+  "extensions/LeanNext/ADTripleBlock.lean": [
+   "030545a4abafe624b3f7195c87327b053fa7b9f01887a8eadb0051057b7e21a6",
+   2448,
+   null
+  ],
+  "extensions/LeanNext/ADVolume.lean": [
+   "92c0cad83c0a949f4765268cf510e342eeff7eff6a1330676bd17392de4afe57",
+   6690,
    null
   ],
   "extensions/LeanNext/ADWide.lean": [
@@ -102871,6 +104876,211 @@
    16106,
    null
   ],
+  "extensions/LeanNext/FixedBlocked.lean": [
+   "a40848cecebe9995b424088643ce189c9da1d2581051e99dbfff85eb90f26d85",
+   9424,
+   null
+  ],
+  "extensions/LeanNext/FixedBlockedLow.lean": [
+   "3ec86c85a77b6e796d358fc19e4566e5c9e25dd1073d71de15e21d3e9f98ab78",
+   6059,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge.lean": [
+   "9300484491cfeedf7fce5e9f8ed0b32af77fa3f4f379dfb9bfaaeeefbc5aa6c9",
+   4214,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge15Bill.lean": [
+   "7b4a4ba6e155bac0cc4315ae534adc890c6f1f335737d50939ee9b5bf3786223",
+   6107,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge15Cross.lean": [
+   "319127ba4ef75473d0bad6b8129900bd715a8ad85324190d3275075cc2bef422",
+   5319,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge15CrossCount.lean": [
+   "3e9b0c72be3a0624baf7b063a17060eb8fd06ce08d0a6507ed149a56aebe51ac",
+   6472,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge15CrossPairs.lean": [
+   "07a7e38ed67460bc1ab0d7b8d637ec1f701ba81a333182fa7b3a87379782cf7f",
+   7768,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge15Full.lean": [
+   "cb0702edc77a0402f490792c9c6d6f7f1a7ee3f6ebef48bc6dfe9b9a804926d4",
+   7205,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge15Grid.lean": [
+   "6bd0510f0a33730d1dc6ab4a960738f6b6827e1526ef62a9bdb8c38e12e56941",
+   8102,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge15Integral.lean": [
+   "5634643d4551d3bb07e1e95244713739e6f022709e3d220ad995f84b7832a785",
+   3077,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge15Local.lean": [
+   "fa11ac5dca108bd0558e4197f71d9f0b6a6ccefc3dabd27333ac6385092be929",
+   4919,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge15Top.lean": [
+   "61c1545a3ed06ac66b423f0b85dfa29413148df2ca8362efe34ba53e595e6852",
+   3465,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge15Two.lean": [
+   "d65940d12b43ffbf8ba6d2b8233d1eafe7e072d4a352936bd1a69d622398942c",
+   4756,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge16.lean": [
+   "f3967b9e835eb60a35bd2d6f88d877f4564911b5622eb858f48add674daacb5f",
+   3651,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge16Local.lean": [
+   "cdff818000ec8bd0b4dc206752cfa5f331b3ef0678884da068ce227ed2cb6135",
+   6710,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge16Price.lean": [
+   "bbb0c9d9fc732cd94ac670c2ddee13e45e594d9a4a2f90d8833baed580515814",
+   5364,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge16Top.lean": [
+   "173cee5d030e6acbad6d1bd6d9ee8d95e4e820f8bef56212a928e97876e6cb5c",
+   7688,
+   null
+  ],
+  "extensions/LeanNext/FixedBridge17.lean": [
+   "f89ddbb7bbd0c087f7c389f29ba512f714e5039467e036ddb5b14e9ebb48edcc",
+   4962,
+   null
+  ],
+  "extensions/LeanNext/FixedBridgeBill.lean": [
+   "a9a1173553a95dec3fae406010e4e6b4f6f98b1d3cee74cc0045201422f5ac2d",
+   6423,
+   null
+  ],
+  "extensions/LeanNext/FixedBridgeCross.lean": [
+   "b566c28a5e323dff8deb0f069ce4d134cfebb96abf4cb3e9be9140c42a64fbf7",
+   5252,
+   null
+  ],
+  "extensions/LeanNext/FixedBridgeCrossPairs.lean": [
+   "eb32d32ffa0c2aaeac7d274bbad6b1176e2bf1cf80a451cf586be259f477fa02",
+   7225,
+   null
+  ],
+  "extensions/LeanNext/FixedBridgeDoubled.lean": [
+   "662f04adc550ea9c09c0a38be5a67c989e4f293bc7edfab4a90d3191881fd77e",
+   7093,
+   null
+  ],
+  "extensions/LeanNext/FixedBridgeOne17.lean": [
+   "efd8d9bb519168765d401066c445cb512fd8c758c2afd213d45283911f48762b",
+   4855,
+   null
+  ],
+  "extensions/LeanNext/FixedBridgeRange.lean": [
+   "a2ec4548262e9412c582abbe0deebc6488975b310b937f2344acebf58e5c8319",
+   2197,
+   null
+  ],
+  "extensions/LeanNext/FixedBridgeThird.lean": [
+   "ba56a6454daad6542bf942d3dd991ee292140febd48b2b25d7b9b3e551831191",
+   6683,
+   null
+  ],
+  "extensions/LeanNext/FixedBridgeThirdRange.lean": [
+   "d1387dda4c7c176ba9639750e8590693b8537d290a0548f01ba1cdc9564edd24",
+   2076,
+   null
+  ],
+  "extensions/LeanNext/FixedBridgeTiers.lean": [
+   "babb479d95957496c7c246d344e2b71b17b81481bf7f8a90ba4e071c9b56a51b",
+   7764,
+   null
+  ],
+  "extensions/LeanNext/FixedMarks.lean": [
+   "e6328f91bddb3a5b43f4154bc41700c2f66d24d8a951887bee13ccb22456b4bd",
+   6621,
+   null
+  ],
+  "extensions/LeanNext/FixedResidual.lean": [
+   "e25218b1a134029c8de9b6c8316ef88a9759f5c00437e059355dcea23cb46bcc",
+   2697,
+   null
+  ],
+  "extensions/LeanNext/FixedResidualLow.lean": [
+   "b96d28e8ea970b9e785c5dcd2ba3736fc45a2957efc5fcf5085e6fbdb4f8e80e",
+   3309,
+   null
+  ],
+  "extensions/LeanNext/FixedWeightedExtra.lean": [
+   "41e9b9247074363499976b5d7893b3d57b66cc644aaa3b1eff5c90baa6053d75",
+   3975,
+   null
+  ],
+  "extensions/LeanNext/FixedWeightedLow.lean": [
+   "7fb99ee4faf032d59b6e59253bfe2d4e7fea4525e994349a445dd8228277a1bf",
+   5508,
+   null
+  ],
+  "extensions/LeanNext/GramBridge.lean": [
+   "7e3247b7ec6ac8d327170d48d5331ab942521dec5b48ed14412754a94d4ed7b0",
+   7052,
+   null
+  ],
+  "extensions/LeanNext/GramBridgeCells.lean": [
+   "1e9fd256933670bc4e69cc994b428b2b6aec290d15b95273f1bad8dd83febb08",
+   7556,
+   null
+  ],
+  "extensions/LeanNext/GramBridgeExposure.lean": [
+   "eb13879e53e7af35a5e83c208d87e1f0d3c251d083e62142aa4ef4fdf7544eac",
+   5609,
+   null
+  ],
+  "extensions/LeanNext/GramBridgeHigh.lean": [
+   "19c9f280bdaea52019974fd58d76ab5d5e68e08cc6da5d8f98778d2bb094ee8e",
+   5475,
+   null
+  ],
+  "extensions/LeanNext/GramBridgePool.lean": [
+   "1020e424f87f28e03c090de1036fe47db14fb949e699b940a8ba1bed38434d10",
+   7535,
+   null
+  ],
+  "extensions/LeanNext/GramBridgeRate.lean": [
+   "6fcd85fb252619f061bc503d436b1f43274c3d51217a7cb8945a2e3c64bb657e",
+   6705,
+   null
+  ],
+  "extensions/LeanNext/GramBridgeSeparator.lean": [
+   "b229b77cab3dddbb9bd9975af2d523b024b3625fdebc121ae836c91c1a0dcd6c",
+   10801,
+   null
+  ],
+  "extensions/LeanNext/GramBridgeSixteen.lean": [
+   "655d4164391d7bb3d959dd1e7c67a3d53df31cbe846075c19f44a52918ca4d75",
+   5674,
+   null
+  ],
+  "extensions/LeanNext/GramBridgeThree.lean": [
+   "0d5cf1776fda1727572df3fd8577eba41af625647cf4deabbcec8b8cabbfd3ea",
+   13190,
+   null
+  ],
   "extensions/LeanNext/GramRank.lean": [
    "eb6d04c026cd5ea924b74ebe19b72e6092a315001c1e5696e3680e849942f722",
    9525,
@@ -102891,9 +105101,19 @@
    7378,
    null
   ],
+  "extensions/LeanNext/HeightCompression.lean": [
+   "b5bb6d85fa89851c2580667510e423e7e8fa09b4d44419cb9d5d5a96c6634870",
+   8549,
+   null
+  ],
   "extensions/LeanNext/HeightConclusion.lean": [
    "24e8c6b35997f4813ca620c3dd3cfd411129c35ca363d35b87b19ac376b082de",
    3875,
+   null
+  ],
+  "extensions/LeanNext/HeightCrossing.lean": [
+   "9c99598db19cc0af3f6eb65b2e64b82ff9a012318bf6bc4fc62a54566fa3a8de",
+   6530,
    null
   ],
   "extensions/LeanNext/HeightDual.lean": [
@@ -102901,9 +105121,94 @@
    7810,
    null
   ],
+  "extensions/LeanNext/HeightFifteenAlt.lean": [
+   "713f9e2b4b522e32356c557671b737af571d978536ce02594e93f426388ca0ff",
+   7615,
+   null
+  ],
+  "extensions/LeanNext/HeightFifteenHalfLabel.lean": [
+   "c72d6aa2310295c0f528625c2c434538da3d83bec59d5e15380b20d32b37ed5a",
+   8345,
+   null
+  ],
+  "extensions/LeanNext/HeightFifteenIntegral.lean": [
+   "426f32fe41c180123034964a712d75f0029765b4d018d0aa0a7983146afc7d3e",
+   9913,
+   null
+  ],
+  "extensions/LeanNext/HeightFifteenOffGrid.lean": [
+   "de50393ea9588645841b2e3072c785c227c10846903f8d78b11fb623f4558e5b",
+   14596,
+   null
+  ],
+  "extensions/LeanNext/HeightFifteenShort.lean": [
+   "6db39e2185b8128599a94e619ab695656bdfa87edd349e9016031e3ceac29f8d",
+   17782,
+   null
+  ],
+  "extensions/LeanNext/HeightFifteenThree.lean": [
+   "f29e19d76baa4867299970ecea653d9e1f2cc7a7c5156f5ccebfa14f88dfabaa",
+   2804,
+   null
+  ],
+  "extensions/LeanNext/HeightFifteenThreeGrid.lean": [
+   "a2ec2edf17288a69745ba322f68aeb023d28af6cf5276d867d2a1f013eb297f3",
+   7229,
+   null
+  ],
+  "extensions/LeanNext/HeightFifteenThreeRates.lean": [
+   "c795817d5f0162c8f988c0a1c78b7bb16f38a67b886a5edb13da4a752ff753f0",
+   3638,
+   null
+  ],
+  "extensions/LeanNext/HeightFifteenThreeWire.lean": [
+   "9e713fb25f9f1eb1ed0877b1edd10f534d3229e5a3ff8d221dd1b5bfbe9329db",
+   7151,
+   null
+  ],
+  "extensions/LeanNext/HeightOffGrid.lean": [
+   "3a8b010b632cb942d3c650360c03887d9328f42ec560e58278f4239b4c794374",
+   6865,
+   null
+  ],
+  "extensions/LeanNext/HeightOnGrid.lean": [
+   "546a41cfd13d7b70415a8cf9dcf355bf0d1e97f5c5f9f399cff0c078d4c865c6",
+   7071,
+   null
+  ],
+  "extensions/LeanNext/HeightSeventeenGrid.lean": [
+   "b80eadd2e7f3f436151e9ebbcf8543ca2e2825ea0676037a5fa07eba09e18b4e",
+   10357,
+   null
+  ],
+  "extensions/LeanNext/HeightSeventeenLabels.lean": [
+   "b9c6c37d069d2079ecb8f251c0ebbdde783d847943719fd3fafabc0ad6cca7f7",
+   5850,
+   null
+  ],
   "extensions/LeanNext/HeightSingle.lean": [
    "f10cac776a997469987a8059e4d06204482b9475531b9b5caf39f7355db48c0f",
    10620,
+   null
+  ],
+  "extensions/LeanNext/HeightSixteenGrid.lean": [
+   "1ccc057742a8c2210b15f75d318ff63971000fedc1dbed72d38ebb4933aa35bc",
+   10435,
+   null
+  ],
+  "extensions/LeanNext/HeightSixteenLabels.lean": [
+   "7d775b441217fafe8ca869b762871505c2c6c5a5d63d809e4032088bd948bcb2",
+   12222,
+   null
+  ],
+  "extensions/LeanNext/HeightSixteenMixed.lean": [
+   "67454f44b92ed2a44d4fdee5c459871a26851c8bfc8bcc12835b0db1fbe4c1ae",
+   5802,
+   null
+  ],
+  "extensions/LeanNext/HeightSixteenOffGrid.lean": [
+   "528667c7e9e656979b72ebbe92cd1efd3f076a32bda6cb4ee24922b68abfa284",
+   7281,
    null
   ],
   "extensions/LeanNext/HeightSmallSplit.lean": [
@@ -102926,9 +105231,404 @@
    1592,
    null
   ],
+  "extensions/LeanNext/HundredReduction.lean": [
+   "d4c865e8f22314b949f21b460e4584a46a765b9ac4e7c10c2559c8a6204deaee",
+   4520,
+   null
+  ],
+  "extensions/LeanNext/HundredWindow.lean": [
+   "e7641c8dfdab55606e5877bf7a937744c87b656907551001fd55a144d508be45",
+   6523,
+   null
+  ],
   "extensions/LeanNext/IntervalCells.lean": [
    "42b308175fd9fc78972dc3212ba722ae4b08e39f53915d1076e6a03ccea069b4",
    10976,
+   null
+  ],
+  "extensions/LeanNext/LargeClose.lean": [
+   "341ab8a88172bb41bf64f3292ca4c643206b5d9b506b1c0a5292e5c71d444b86",
+   722,
+   null
+  ],
+  "extensions/LeanNext/LargeHeight.lean": [
+   "082a01703543c2c7d32a279436bb28b7c9393c585bc161df1148e1159fa2114f",
+   6622,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightAnyCost.lean": [
+   "d03e28097424bed1392919abf4644eeda7205b2225e34975081cd1001b43765d",
+   4970,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightAnyExact.lean": [
+   "60e6f4b65eeda22ee8185732f6ba822ced6ac6c58d320be245939fa4377daf0e",
+   3676,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightAnyLabel.lean": [
+   "7c5b8ee411f85f1195d2e20785b66b6dca0af3aeae71aad84e7ede1d00d10324",
+   8658,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightAnyLabels.lean": [
+   "ffd18ec0a2921907499706df04e28b76524395a79c56c6597be7088faa7cb88c",
+   11767,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightAnySharp.lean": [
+   "f785549d3038d84e22b8dc49e63b2c75cf0d8759f8c57a1d1e17502b25d6d9e8",
+   6527,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightAtlas.lean": [
+   "b66f2e59ea9704a7a93fd6a008368ff5b106fc19e0535f59bdd8663034aceee8",
+   4188,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightCap.lean": [
+   "fe60a3fb9cbe0ed1331cf31835c24023b69d0219d5bd0af8f278b2b126d08ac1",
+   8039,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightColumns.lean": [
+   "4261ccf8eba07ac324aef9bace0109e2cf1a12fa7c172cafae8a7d3aab00c8e3",
+   4377,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightDouble.lean": [
+   "80ece89080ded41e7876fa3abafa0b1db3b2774e501cc412b91a147dfa3821f4",
+   4414,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast.lean": [
+   "450471ed70fb654fe2f24b9417d421fa7048e7e9e9b682fed0e78f408c9cbd80",
+   1439,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast110.lean": [
+   "2fb16285fb4b90dcc5d08cd7366ea8cfebec7e25179ac3bff4d090787d0741f0",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast120.lean": [
+   "81de7a52a1b57be81544d10b2f12e0e30ed249e4cec9dbe5dfb6447e33c2495c",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast130.lean": [
+   "a396c36883427b701feffb183cc4c3bfc48844bf8b9378f505a04515e30bcec7",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast140.lean": [
+   "39240feb26f1e008c4fbb314227a40d45c3abc544b0c5253a654ec5bd443d36a",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast150.lean": [
+   "86b75000697bcc0c4bc89bca545c93dfe2fe4308632446c9eb919e3a19a82d6b",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast160.lean": [
+   "36943522c2702258abd7bc3b79efa6c6a8e06b353b0f517dd82dbc54f761bef4",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast170.lean": [
+   "de645e1d5dcb7f29070389454c53c1fd2c4a453642724819eff2132cba25eaa8",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast180.lean": [
+   "4e6f9ce0d11e9e720410662842bcbd639c9cd55fa10e9951b9d47bce272df734",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast190.lean": [
+   "ed3aa18c442a27b14a3b00ba6748c870b13aca6007b2d8b399d8eed14e5fc4a3",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast200.lean": [
+   "e7e98a367aec66eb375cde5d88bfe96879637a50de4705ae9da6c010e23fc8e8",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast210.lean": [
+   "bcc0527c74fce89cbf8f4c3cfeee7df7be82ca43355afec5975d6029a4475477",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast220.lean": [
+   "8195693d8778e861aa1e4102b9d150e6084418569746f1adf900049a60ef465d",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast230.lean": [
+   "89c75858c07cbfebb530534e92a5309d32ab50e86588593ed517edd3bf446b5a",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast240.lean": [
+   "6857cf8e66c8b291ba97b5511838d78e79861fe5aa28f7a7b6871a2efc408c2a",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast250.lean": [
+   "3612ea32e27c2307ee01a5d6feaac74de706444c6f7f468ca66b22f2d7c79f15",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast260.lean": [
+   "8ebc2416d121ca33cc2ef174edb5388ecfdb0e6f76448671c955e657c9044d68",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast270.lean": [
+   "9f744a6fdbddd6d4799cf8df405ad4f656cad48d7927715dd481668fa52f70e0",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast280.lean": [
+   "7176d4f6b925cc62487724207e8fb3c4572fb78b99b208409e2657fbda847920",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFast290.lean": [
+   "7d7494c78db1c7fb028f613d6654b00731861fa06ec382982562fa09d67678c1",
+   507,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFastAll.lean": [
+   "3184f3dce0a5112ac55eba96e968946b4a7eb3762c25e4443e290ee8517f8860",
+   4582,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFastComplete.lean": [
+   "f5db23276f2182acc13ac519c34175ccd92e90b9e5e5a12f0a4ec3061c61df7d",
+   2754,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightFrame.lean": [
+   "7e61d4ba808c6550649432ddeb96675322f5f67fa2f8c4049f83834d493c5f89",
+   4836,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightGap.lean": [
+   "bbf4e558bee153eb20594bca780cf29f3fdad83a3a7d40105012ce0e73a62820",
+   649,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightGapRate.lean": [
+   "907374c4106494da32dd49b0e15316279564eb7a1ff4afd64d6f97c24500513e",
+   2320,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightGrid.lean": [
+   "1e3f5e5fa0b0836f118ee3d564145878f432068811856ce703110a827bedbb7e",
+   4853,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightLabelAll.lean": [
+   "4357c5dc790bd83d022ee639c47b8871ec5037bdf36316c158ec948a44748560",
+   4499,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightLabelFastComplete.lean": [
+   "53ab1f9cb583c259e0ed58b1192a3e862459fdb9a6d9493481131ccfdfa34e79",
+   5054,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightLabelPrice.lean": [
+   "7bb7eabd7e93f964e3da5031eb7cdb956366d6b725e1914f5a1e0fed8db39d38",
+   7429,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightLabelTable.lean": [
+   "8b96cd35971f8c0dede0b1200ae62a3b2ba77fd0f9c137a0092fab14c8044be0",
+   6760,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightLattice.lean": [
+   "2c208da1395a8959d0d415c26c636be510913aa9c3a6a87e4bea2741589536e4",
+   4566,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightLine.lean": [
+   "e0082cef431314e506b8e045b51495b7b92311095f645c2de7101dd230c47006",
+   4221,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightLinear.lean": [
+   "85dabc6b05cde0f9338adc5100ce2a00f2ae48a5597a84b476945ba73f7f7856",
+   3108,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightLookup.lean": [
+   "e51c203e7855bea1399fda26a39e4186175af130c237f8231ba4dd2432746d06",
+   6210,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightMiddle.lean": [
+   "713008dafcc3d446d68900cf34a6798046057aa2434ac0f62e69cc27d6b6bef7",
+   6821,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightOverlap.lean": [
+   "da62a044388c16d915cbd252786449e14048a1941e4ee2c5e19f6c753549a6ff",
+   6113,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightPlane.lean": [
+   "992127993d3b1b4796487d2758353f932d795da76edd80bda7d41121325ca987",
+   7624,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightPlaneCharge.lean": [
+   "bb26e090e5a9a18d3f849671103778523a7ddd0780a5fbdc991bebcd43d13b7a",
+   9322,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightPlaneSlot.lean": [
+   "0418e1bd260a9761944404b32e787588113028bff3cd5a1111d20cc312bca8ea",
+   6933,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightPlaneTable.lean": [
+   "6c2ecd61b0392c8ac87e1678b9e78e6ab00aa8f575780056e2b70e2e20a18538",
+   5680,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightPlaneTest.lean": [
+   "9c11e0670bc2c704ec8d80c7d65e64dbba6fcc8fd68fbbaacb0e066ff50601dd",
+   3186,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightPrime.lean": [
+   "49dabad7ed97582a66bb8b1765f6e51d506d3ab155a682a85d2c8adaee67d42a",
+   2882,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightPrimeFast.lean": [
+   "e9a001448a394d05074404e3e80d81fae9d9c3744ff27df99cd4c87a74ac3a09",
+   2093,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightPrimeFastAll.lean": [
+   "ba16f981ee69166d857472785237bd11fe4317509301150d7fa4e243b1ee40e6",
+   4565,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightPrimeShort.lean": [
+   "e22c70817905835d0a7dd0c9c3b483cfb3552a93126d2e519efa95494e5acbca",
+   2995,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightPrimeTable.lean": [
+   "3184c59de5b44c240d6d660cbcb2db0fde20b8833bfe2e865675821b8d9a5d33",
+   4705,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightPrimeTest.lean": [
+   "b1c0277f3086a9a90bc256441a111651983fc985b1dfc4aa67941eed4d3c8a53",
+   3668,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightRate.lean": [
+   "98c0536ba3540c013d32ddee83d030fda12880388276db0eb1fdab4cd590ecd9",
+   5337,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightRoot.lean": [
+   "abf60c4c4a6fe477add0aef58d51f713d9233c0f4c24e8bb793f28d58c0c47e2",
+   5084,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightSepArithmetic.lean": [
+   "af799f17eb8587507dac99fafc408521921d432c2bddcb0ab12bfa74378ac35f",
+   5197,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightSepBoost.lean": [
+   "d645c48a7ecfba7d1ffea8ff7486e3a355e90e0a1a9a712051e514e5b8712f8c",
+   3833,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightSepComplete.lean": [
+   "6b365de63307485267f8f22b371cd3c022698662e27e39f78fbce7713d46f721",
+   5423,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightSepEarly.lean": [
+   "a93883fca45104c302abb015dc14c479c31b03dcbf5e8d54e399e5c777d8a981",
+   3277,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightSepTable.lean": [
+   "5714816b77a23c9570cadb87e4b69e46c00acda954372604d81f7dc4221e3e7b",
+   4256,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightSepTest.lean": [
+   "9733acd27ad24fb30811eba06885a93daa5dde434b6a42f998fccefd872568b2",
+   6815,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightSeparator.lean": [
+   "42359c01ef3c6625621ddd220f2bc4a1445fded1eeadfcbf12c318bb8ffb0d22",
+   7058,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightSeventeen.lean": [
+   "380910bd2df9bb2ab41f469908cfad784a17872b4b611ba6071e7dcc6ffe8413",
+   4931,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightShort.lean": [
+   "9a9b2088e7c3859a7c169ac12897fab064de686a1e578696c59b5d1408ee06b4",
+   3613,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightShortA.lean": [
+   "58965d80abe8728c2b1f0d680cdb661a3693a376ce973d3843b57265a71a2f77",
+   575,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightShortTable.lean": [
+   "6610716f4a1f5f3f661e4280a995b2d38bffee22446477a4362735b4a84bd1de",
+   4652,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightShortTest.lean": [
+   "3474ec1921efd2e36cc8e866190a86ab9c003cae1fdb60fc5d43796b691162fd",
+   3345,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightSixteen.lean": [
+   "5d8144f14217eef397aa5eb5e91a56dab0979cb4e6754d9302538e04bcdcebfc",
+   6268,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightTest.lean": [
+   "577da119457b17916b3c10f3d0a65d10716ddd273bc03824e7ff304ef919d3af",
+   5495,
+   null
+  ],
+  "extensions/LeanNext/LargeHeightTwo.lean": [
+   "602727040a7701fb13d6986adecaaf950547c76a86bab036cac084ee1a0e9825",
+   3330,
+   null
+  ],
+  "extensions/LeanNext/LargeLabel.lean": [
+   "8a48464182d556cfb10350d439172dcda89dbaf5650735bfcd0a3625a2e3b0aa",
+   10954,
+   null
+  ],
+  "extensions/LeanNext/LargeLabels.lean": [
+   "802201448b6a2729ec3885960fc98e1c0f4df5ef5da03434feccc53930e80baa",
+   8944,
    null
   ],
   "extensions/LeanNext/MiddleBridge.lean": [
@@ -103026,6 +105726,11 @@
    6271,
    null
   ],
+  "extensions/LeanNext/ReducedMiddle.lean": [
+   "8095de0aae38b9e000734d1393fd7b1b249d1e8cfd585e0d56f3a10d0fca9fc9",
+   6172,
+   null
+  ],
   "extensions/LeanNext/ReducedPairs.lean": [
    "fa7c7f395dcf8466557f2a0f17df039d6588d8fd11f972675f0af92c1d7eb0c2",
    17219,
@@ -103036,9 +105741,404 @@
    4653,
    null
   ],
+  "extensions/LeanNext/SevenBridge.lean": [
+   "47ed3004451041d138506e2260291e70c2c2ab54db18eee883affc7546e5c22f",
+   4217,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeAggregate.lean": [
+   "8def4aeb2af8e476300990bd77897d8b3eb7ac63bc73745ddc825a6f50784ca3",
+   3282,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeApply.lean": [
+   "35a16a53c097d2ddb3c6b7c1327e0aa2bdb30e36417952dcdca6c9cf2a4b2516",
+   5897,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeBands.lean": [
+   "b057780177740e1aae04b6a10c6cfa48abfbdbfaf3f7fae82604fc2cadaff5db",
+   4297,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeCenter.lean": [
+   "9b8f0d9fcad5a7efe88a4537c89874e2cd17da0ee32862cf64d38f1d83974808",
+   4469,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeColumns.lean": [
+   "b72852b7064c98cc9f5ebc349490f6832cb4631be50b9a4d77db0e3b7f61d107",
+   6439,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeCount.lean": [
+   "ce5c1f730e02068da6672b86f65b808708c8c937c65c6b1864c91f33cb15cb62",
+   7165,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeEight.lean": [
+   "ef81dcdf7b5c0fe535ac5e45161e693b57355274765ec397f72f975398c6ac86",
+   4354,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeFee.lean": [
+   "e7bbd21010712646c4e9917bd7d465d10574c2c32ca3d27dca817b451c0cc7b0",
+   2936,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeHidden.lean": [
+   "1fff6631268c988172648724ece9e3e402dcf8c678b426eee851a267f33d9949",
+   4248,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeHiddenFan.lean": [
+   "843dc3dd309fa0dfbf7f9ac20e049cf1b6ced7b39d8dfcfe650c816ff4736708",
+   3341,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeHits.lean": [
+   "d5e7e69349968c74571c17174017817f6064efaa11eb5f69f9cc67a06005f583",
+   6944,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeMixed.lean": [
+   "50a999f612eee8cb9ac73c5b840a4e661ed4e8012922a1131da3fb6357a78795",
+   9950,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeRates.lean": [
+   "2067180ed801283490d1fa5a5530af462d5f9d13eb69b7905c49825363452c41",
+   6273,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeSeparator.lean": [
+   "53d276764dd28edbe9e6ec1d87792c780f817ced5fcb8be7518cfc25afc60553",
+   2640,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeSeven.lean": [
+   "e8beea6a53d10a64c3579693ac16828ca2155a450daa897018f605fbdc522512",
+   4911,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeSharp.lean": [
+   "f7eb1a82788ae8d4665a3122d8ba5f9f512ae44aeaace12a361b45c90dba894b",
+   4528,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeShort.lean": [
+   "69c099dff7435799d9723d8cfc932e0d267708f59977f3d06114638b77111c64",
+   6654,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeSparse.lean": [
+   "23414c0322c9ab2543a7c3d45ebfda5169929bd949a81fb3505085d20b60cad1",
+   5976,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeTest.lean": [
+   "36310d2bc30446da06552ebfbcaa802e6e7c0416d32d5b9443bb89db65f3f59c",
+   4273,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeThird.lean": [
+   "3f24f5d3f785432d0f90b61839e866e8cacc0455bc6e295521f9ce7dc8776c62",
+   4774,
+   null
+  ],
+  "extensions/LeanNext/SevenBridgeThreshold.lean": [
+   "a49a5c8b8407134032cc22a4a36b1a2ad31f65eb1c2e55fcda0fe57960ec7aa8",
+   2931,
+   null
+  ],
+  "extensions/LeanNext/ShortPairRebate.lean": [
+   "f06840b421d59f62a2322e7ac6c10d5463be56b5ae117d18165d2f76bc604742",
+   6121,
+   null
+  ],
+  "extensions/LeanNext/ShortPairRebateAtlas.lean": [
+   "703aa09129a0f07a72fcb4d8cbc967f0e82c1eb6066b3fe31815e48917532d10",
+   4224,
+   null
+  ],
+  "extensions/LeanNext/ShortPairSixteen.lean": [
+   "480040cf28640a4b98f2387d2a3c3316d197d07ddc7362aaa26fa011b2e08dc7",
+   9221,
+   null
+  ],
+  "extensions/LeanNext/ShortPairSupport.lean": [
+   "40d0339e41b8be47ba92176d0ef59d6f62c59bbf49cb3eb6568a285f87d411ad",
+   3458,
+   null
+  ],
   "extensions/LeanNext/SinglePair.lean": [
    "e37ba3fb469533fa443aca3ce9fcd1703189ffa9806f85d39baa997cf429e84a",
    19721,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeAll.lean": [
+   "dcbfa6a0d845251206d6925194909f9abd224d5da129fe3102b823cc259c1d58",
+   5229,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeBelow.lean": [
+   "29e23488b7dcbe8f7210a05cf7c48612be4032e38068adcb7abf12b996bc155b",
+   4490,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeBlock.lean": [
+   "5bc5d7a648e627a30258b10433b87f19ddaac6d44e1fd39b8cd417712ea4a961",
+   7953,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeBoost.lean": [
+   "c042f8581fe40bb7239c2d1fd0dd8031fae093953262fb3bfdf1c01c0244126e",
+   8080,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeColumns.lean": [
+   "b0c21ecae4254c1981c1e93c30e57a07d45abd1b6ecbe5606fb5b92eb5e81343",
+   2877,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeCost.lean": [
+   "b9bf1f375efbe64b5863feab2fedf23eab2cc51a3211c39510eb02485317d3fa",
+   4711,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeCurveTest.lean": [
+   "aacf1a38ccc62f234d2c844fcf9275e9f55cb62dfad9be59c0d0253bedadcc7b",
+   5124,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeCurved.lean": [
+   "fb7de2a54cf8bf6658c35cf58689940e045f1cbf7a2a687fc17bd2cf7d57131d",
+   3975,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeDense.lean": [
+   "ba8bc8f0fd1610292c37882b98eb4ef10e4b80a6009bfc378a271e9b243860e4",
+   3224,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeDensePrice.lean": [
+   "6e2e0061d7c8473219808d2c4bce1180c0a3e6c9450e42c3583e9902ed2bb4e1",
+   4936,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeDenseTest.lean": [
+   "a4d570bdeb898028de7fcc5777cfec46bb30ad98ebda79bb73878947bb1a8cdb",
+   5672,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeEarly.lean": [
+   "bdb6296c12948247983e07fe15721a76b91b53922ecd2a766f1803887f4d1f1f",
+   12448,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeExtend.lean": [
+   "68281da3d95e076dd12eafa072d6f5b3c62970b499bc47849c804e205bdca73f",
+   10699,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeFans.lean": [
+   "888658fad137b74544d767e38ae3506a4ddaea85b3ea1e31274d55c28466e75c",
+   4343,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeFine.lean": [
+   "2b7726e7a4357d640bed9f08e1eb73ac214650495d2367a443b1a08e61dd4f49",
+   5965,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeFirst.lean": [
+   "21d2d28e8f832b143e3c2efa33256b681862219ddcb91490e10c6ca205d83b6f",
+   6231,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeLow.lean": [
+   "90ba797bd33442658de4ad98bb2b7188ec663fffd073c6b063c736e0ceca8523",
+   4312,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeMedium.lean": [
+   "da684f2e4ab69fcb2725583c5a488eeb1f81144ad47f97dbaf444fde85b4df61",
+   6112,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeNarrow.lean": [
+   "e2aa41fa42832090da56456694e999f1f004b5ffc690f1773b2d502bfb9d44ba",
+   7255,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgePenalty.lean": [
+   "51fc6e170ba24994683de96e71840361344d0004af451d5fd772e6c29033cf4a",
+   5488,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgePenaltyBill.lean": [
+   "6be8eb4830acc5c3c7355fb3c89c1420209d5134e04ccb0c8e1b1252bada9862",
+   9064,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgePenaltyTest.lean": [
+   "1bd9c0740365cba28147172119fe0e46804b894d74531511820ead653d540d62",
+   3686,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgePrefix.lean": [
+   "c18260c4ba0d0ccd5463c1b774ddcb958f540fc49bae306dcc4601e90ac99733",
+   3689,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeRepeat.lean": [
+   "e1f57028b4ae15aa4ac82aed0ac09dd15489e9c13af19e681b9faab104e1be4d",
+   6758,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeReserve.lean": [
+   "136b9de48802b46a0039038b2694c166702daf5dbf281a95da29d8a62fbc82e3",
+   6091,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeRoot.lean": [
+   "a388052435a0467eec5f83272585102ad95a62408a3731c24d5d19ee2b52ae56",
+   6769,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeRows.lean": [
+   "6ab705b3ae681664d0307c725852227d9dba350f3673b47f959422ce892331dd",
+   7487,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeScalar.lean": [
+   "340fc60f40665796c2bec776b3f72188f7fb45fd1f1ccc75facabd6457a7d2ec",
+   4752,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeSep.lean": [
+   "7023cd5dc81f3b60bef98caf6af027b1015040015e26651c2b0a5b3b3de6eef6",
+   4801,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeSeparator.lean": [
+   "bc12b44dfcb757add6c7b2df7ec56208a8083a493a6010810de1d9e92ca11376",
+   6137,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeSlope.lean": [
+   "afe616eba75cca947819b72eecb3dbf05ae8ce79546983c3a4837588f7eb16a1",
+   4054,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeTable.lean": [
+   "ba22361764525d49f069fe214b53d2bfc9adf68c3bb12dceb06a76cc135199d9",
+   3257,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeTail.lean": [
+   "93b2b7ecbaa16422a792ef0db8fc2bfba9a9dcf12f14ef6d45338ce82d335b1a",
+   3987,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeTie.lean": [
+   "28c335c3d9d64b008be4b5c4832c85fcfa6950851e7188c09be3c8f02eab6d78",
+   6750,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeWindow.lean": [
+   "690e8ff43089c5c0c59451233c55adf60ef3d2ff3e1f57c5367b3a7a9f0b45ae",
+   11781,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeWindowTest.lean": [
+   "21fb10618e198a88e6a09f3289163b96cad11665006c0589a369d1383a0874b5",
+   3781,
+   null
+  ],
+  "extensions/LeanNext/SmallBridgeZones.lean": [
+   "f4c26b244e00df91094686787fdd796d61f062c7ff01211e42b259f4de8ac09e",
+   5348,
+   null
+  ],
+  "extensions/LeanNext/SmallHeight.lean": [
+   "8ec804fd2c0fe4b4e4bbacee3bdcf00d95ab77ddcb461e9cc34ef7abc2c8f4f5",
+   6779,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightBands.lean": [
+   "9f9d1e1427bce6c911828564f633839d3fbc15e5380915cb1c29c8dd0bd9df6e",
+   5115,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightChecks.lean": [
+   "8deced28a489833eb30e8e961ef4f55dce4dfce85a56376130259a06ca56ef68",
+   3897,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightExtra.lean": [
+   "6fa6a2970e77351d8d65ca6f76edffd2f5a8c8fdee84894aee09c55b36c70512",
+   5536,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightFans.lean": [
+   "a1a1e3965f9785be5062c1ce8dbfdbc5c13df0c02333d628d4364fd0aa3abee0",
+   6989,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightFinal.lean": [
+   "d37c94c6665e566b43e39042c2b7b2884a43cb01f9aa5ae1ed8ac85aba91038a",
+   4448,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightFive.lean": [
+   "67a4bf8e289e0493383adeea369c23fe838403051577a0d71959e8a4701e671b",
+   5095,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightFour.lean": [
+   "ebcd7d8ac4f7cf5a8e385a9870a32e1d34a76ae60a506e4414ec1de7dab01c09",
+   6376,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightInterior.lean": [
+   "0fdec0dd6c8997f5ec4b4c36bd473cbe6bc2f6d08932632a21d655db603f864e",
+   4718,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightJoint.lean": [
+   "aaa785e925cd93b35d7250781c638e0115e44dea00b398045579c54263d85ad5",
+   5272,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightNarrow.lean": [
+   "223cbc4803c95c73db102ee6599f8ef32c9c317170a0860bde73e23c91719684",
+   5247,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightRoot.lean": [
+   "1654dc7cb49d1851431366fc328db76a3c90bf329d77396967b73a0ba820ecb4",
+   5522,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightShort.lean": [
+   "0de2ddcdad7bb068bf8abf911ea7afbf95ae6c64c372fa285a76e1ce0fbcf1db",
+   6416,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightSix.lean": [
+   "fa7b9355947a0e3da0b5d002aca91cadf8fcaeca9384cad0dc09c6d2fb65babd",
+   8632,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightWeight.lean": [
+   "ad3b2833de41952900b6eb46ab76e044d87571eb6637f5e43e7927021b2e3107",
+   4652,
+   null
+  ],
+  "extensions/LeanNext/SmallHeightWide.lean": [
+   "6c46ca112084b5a347ce4fd7337de347528f7689d6387cbaf1083ad8d3c4db90",
+   4718,
    null
   ],
   "extensions/LeanNext/SpecialRoot.lean": [
@@ -103049,6 +106149,11 @@
   "extensions/LeanNext/StarBoxes.lean": [
    "7418e9e4444393edb37d5a460e13144f66a1ffc784a4037634452d4260524b8c",
    12122,
+   null
+  ],
+  "extensions/LeanNext/StarCFixedExtra.lean": [
+   "e4ce831981a0413e42a3582a278d2001b660c27933f24d923b05acf57c6d7faf",
+   5557,
    null
   ],
   "extensions/LeanNext/StarCertClips000.lean": [
@@ -103496,6 +106601,1291 @@
    802290,
    null
   ],
+  "extensions/LeanNext/StarEntries40.lean": [
+   "b58122e986cc7f9f9013ccafbe2745fe5f924b5387e92222642c4754fddacd5b",
+   75573,
+   null
+  ],
+  "extensions/LeanNext/StarExactFixed.lean": [
+   "7c4658a56724e3bc26f83b53404d1bd716d2fa78e9499917ee386033bbb3abea",
+   6531,
+   null
+  ],
+  "extensions/LeanNext/StarExactSpan.lean": [
+   "9b06b8e6734889179c32b19cd4571ed6d3bc85bad56f27ce9e21217834f7c6b6",
+   6661,
+   null
+  ],
+  "extensions/LeanNext/StarExtraCells.lean": [
+   "e2b715df0a39b554b97290de7c13b53f9491253e8c53ebb18338b3d689951599",
+   4508,
+   null
+  ],
+  "extensions/LeanNext/StarExtraCharge.lean": [
+   "19ad2ad8a21c0bc5187c261ee8d281f32308b2e3c8b49c99f8a039302c8bff34",
+   6823,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0000.lean": [
+   "48cf6814c00e9a6dc93541d3de4fdb6d378c24394ae8228938ba62d0b4efa344",
+   515,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0001.lean": [
+   "df8a3f8cdf4e67f69aab841797d38c7dbad20963d656c5ecc36801cde629282a",
+   1585,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0013.lean": [
+   "4822d0c00335bab1cc9f48c75307d4d5fa273429765609bf456971a5b68c6c11",
+   1606,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0025.lean": [
+   "420a59008ed5f8bb19014627ffc53f5890ea200008d5e2b5273427940a5695c7",
+   1608,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0037.lean": [
+   "33fec17843d205d03b6a67512588237f2aebca354edc3870a0f483cb603568c8",
+   1619,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0049.lean": [
+   "427605add10e51972be74e2cb06ec675f2325ecb8587f2786c227641d5248020",
+   1619,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0061.lean": [
+   "6d5d6f4ac1b890c8f2364e6ba4e6f339be325c8e3fe2d6b78a4c5fa69561fff6",
+   1606,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0073.lean": [
+   "966c27845ee69a211189aa5226d302ce4903f2f039dd312efecbe78870d473d7",
+   1606,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0085.lean": [
+   "9f64e828ece5636407c7ac739b691e03b6699513d4dbb47b8c224b08d5b07fa5",
+   1611,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0097.lean": [
+   "506b4b241b78f7ffa51f47588f02b84bf52a7bbe8aa6e7c30cbe743b62ddecb0",
+   1636,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0109.lean": [
+   "38f87c7275a23d8c98ec4b54b754aaf0d8c3275e24c9b3a568f9c3f8a8ad2b2a",
+   1644,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0121.lean": [
+   "279a128453645a81ce9c5a60619f3cdc923e60472b366af5328e6f5ed1a57b73",
+   1590,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0133.lean": [
+   "6d3c26cefe4873f19d9ffd0e2a183551d736872ca4bc344f43b29a35dec0288b",
+   1617,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0145.lean": [
+   "02fd8e6b2562c2d841eade4b9c7a6eddc742ed8cd54b8e4a11b17fd072e42746",
+   1608,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0157.lean": [
+   "a42c450398a7f8d6547c8dab5ae14671fa217c0743d085d5f3e9e36b80b9aa42",
+   1604,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0169.lean": [
+   "607e94fbb9e50491b68d4f1dde306f5d7c244a993a2ad7856907db1e479e9a60",
+   1598,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0181.lean": [
+   "2329caa71a3c577177631790581f5ef47d0cfca7eb1276d330685375452f9372",
+   1617,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0193.lean": [
+   "391a8d7c68ffdea48048ead7ff1c601ed78b090d052ce22ed5b960e630362419",
+   1611,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0205.lean": [
+   "78b1e1aa1a5f0c001175cb0ef6c34882cd8d85339a8df0308c2b480453ee4387",
+   1610,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0217.lean": [
+   "bc1b8050ecfd89b0faf960d3bcdc24ce0e28dfbb9f0485d98ee4dc3a322bda4b",
+   1620,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0229.lean": [
+   "df4c11f1e9c4673e366465b85e7eca2af0e4d6c4d5eca5d45ed08c846f4a9d12",
+   1586,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0241.lean": [
+   "d244fd65b27c6b536ffe5e74546be44dc350d5ba3380f32a02c4dea9bd1acb92",
+   1617,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0253.lean": [
+   "e5340aeb7bb5a5084c89611f708ae0dc47f96ea38891abb477f2aa48d8c86188",
+   1609,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0265.lean": [
+   "1d97bdbb7b4909d3cf8abeccee9ef40f78b779974e87da87a237cde8cdfea1a8",
+   1608,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0277.lean": [
+   "556ea6d1a278f08cf88e40f989b73f5f700a1c6652298e58a19d7bf80916313f",
+   1602,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0289.lean": [
+   "f95a7cb2d3b90fb9bfca92a62985bb0f6c77c001d432673c8bad39ec1937a8c9",
+   1613,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0301.lean": [
+   "f34d1cf9b4e5b9f634fb6b8f0f823316d37d2e5da94923b79962a4326176f55c",
+   1620,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0313.lean": [
+   "68523b0d20535626187cb275759824acc9999ec2b7f872594636a5c6f083617c",
+   1648,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0325.lean": [
+   "963109ed4120910e168b9f2f19252d84876c20caa34cafe81103dd56c099406a",
+   1635,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0337.lean": [
+   "240e05c791129cf35f328f930f8bed1476dcd082c9a17df5fb91d67773a4a8a9",
+   1643,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0349.lean": [
+   "a07e39d1176bfdda8d4e497ec31780e7b74a7254503df9c6946e335e3409b61d",
+   1629,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0361.lean": [
+   "ddfd5b50345c2ee1078803c89456179cedf7dda778a3b659e70532248c32e10c",
+   1629,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0373.lean": [
+   "398bf6b1fefef376de8522a262408500d71c2d315a7c98b0d127bbda0136cf10",
+   1628,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0385.lean": [
+   "7cc5c9794e2774623cee005453d1dc6c562990242d17d02182cfee1b947dab7c",
+   1627,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks22X0397.lean": [
+   "361eb4a869b798e2602c0bc19d2e9cfb511d496e44a273857bc5f3c7df76d534",
+   1529,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0000.lean": [
+   "3fceca88df7cbcb5fc9e64bb645e040f7f97467ffe645d724be86de54bcbdc6d",
+   517,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0001.lean": [
+   "41561ee00915ec3611d08731451ac800a9c81aa8b2220c2895caf6f03c8d86cd",
+   1585,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0013.lean": [
+   "5f686e49e05d08cbf6d9fb7192d764036ad3f4237ea32d8854e5dbffb5dacb62",
+   1606,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0025.lean": [
+   "c69e6a92b077bd3dd1fdc304aa7e55db2469aaaa5e486e4ce864cd857e468e0e",
+   1612,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0037.lean": [
+   "26e5c5566576eb37ce64138933795b35501c4b95f52cf0c6b52ff62c65e9e993",
+   1621,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0049.lean": [
+   "1d23fbf61037a3fa4c1f3b50e65b468e114534cf58738220ff72489f620814ad",
+   1617,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0061.lean": [
+   "56baed0898ed753167def062c56662eff5aac4bbf190b46c644ef22f861693e8",
+   1606,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0073.lean": [
+   "d87c81725f265bc4dfd201d4064bee8e1b855c18107d422b6fe6bf340ffccfaf",
+   1606,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0085.lean": [
+   "9b7713f1ded666ac76f85ec47d884c6073ecc53424e5ed2e063b569020535269",
+   1611,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0097.lean": [
+   "19d8b262fd73f27a6c94c432a39515b3e39151a5d58bc51cb19fe78649f680ca",
+   1636,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0109.lean": [
+   "6dc0e3cdbb8200d61775b5169c1e337c0abd037a8848c1baf6b2e673d050e09f",
+   1649,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0121.lean": [
+   "4ec6e845cf7c41d777b4cf03948257df014271f236b47709f3c7f22a6dd3c5a3",
+   1641,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0133.lean": [
+   "2f7f8c1576e599a129afb6d6bb57ec6cc1568c0544a1edf4545f29282c621bd0",
+   1632,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0145.lean": [
+   "13495c69eafdc21918d6b7c3a091350181fe0027e9e2f3766c9591b76d0d23fc",
+   1632,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0157.lean": [
+   "397dfe89997e68a90a12d7cdb2b835066c4899cf3f404fdf66e119cc2279c5c9",
+   1645,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0169.lean": [
+   "3b7d139b9d4f3b54a842eabf72cc0483d72cf5e1584095269e264c83d774ae97",
+   1648,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0181.lean": [
+   "3c024576a307964acf80daa5ede37b8a8a72edb74a862b461bdcff154b706710",
+   1646,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0193.lean": [
+   "dfadefb65ab3b6d7146ac99d63c75360128d5858f8a82ae6bf8250f0c6ab0551",
+   1632,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0205.lean": [
+   "54f6cc01a0b1e30e138d1116b9434ad3783126c0bd54089dd3b8e6c69eca33d4",
+   1632,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0217.lean": [
+   "63d0af138b7d2309e77082f2c62725072892b84aadd8ae94c4a2f028c77bc7c2",
+   1645,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0229.lean": [
+   "500874f9a79a4a58370f3a25459f3df5234d3559b41aef48d3782da08c85337a",
+   1646,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0241.lean": [
+   "05f9aa348c5d0c4e0e9f3745706a0b13fd9168e2324c6abb9a676c4f60b0ccc0",
+   1646,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0253.lean": [
+   "adcc9c0a34119e11e7ae1f6d71345f0d5349b441b197fce2e41ace325fe19ffc",
+   1632,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0265.lean": [
+   "08435616e9ae2d997a9354adb88f7e4ad01c91e8291ab18894e0fea3ab2f0a9c",
+   1638,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0277.lean": [
+   "e48c2280b0b76d7e84ec215b56c1dd30e59e990c9d5a7b8d7e41d58fe985aa48",
+   1651,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0289.lean": [
+   "8a572bbbae5605c4df2e6371de4e829ee5bc397caaf7071ac1662e15bf14bbce",
+   1632,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0301.lean": [
+   "96a3bd05ddeefabf41503c5aa2b47c4e3e4a1eacd97d17ceea7917c09b15b2e4",
+   1632,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0313.lean": [
+   "db6d42da3bb5585e220dbc8856cb42ae6186d9e52350d4257f844a228cfe93de",
+   1641,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0325.lean": [
+   "0dcb06900f368a71acbd11c1016b3c048e6678d78dce5ae3d70f498d7e0c33a7",
+   1647,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0337.lean": [
+   "7b30b8393fcbdd6e179eb55b241de2dbaed76cfabff68bfba8ee79910a858c41",
+   1638,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0349.lean": [
+   "003cbc85d5ccb0f80abe98a77d97931e7860024fc5338c86237c56196796c396",
+   1632,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0361.lean": [
+   "da18861d11431e5bd924d7eb9acdff59956dd056c1cd536a461e22583c2ac4c4",
+   1641,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0373.lean": [
+   "226219fcd5880cfbdf7267505e9cb6c1bc03f793616ee551fbbc2b68adecd5e9",
+   1637,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0385.lean": [
+   "cb5a3a39cd9989435e48c7eaf894560c90dd2fe72bd79ac51273b9f87ea1f606",
+   1632,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0397.lean": [
+   "b990e3c2e9a21fa4fb3583268acca93437d6e34951cee1454421ba3a7482eca8",
+   1636,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0409.lean": [
+   "9d017c09150b99cf407d315baaa39af9a6f2238f6c6ea8f60e5f0f9d347c4fcc",
+   1644,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0421.lean": [
+   "58e6b8b871ecc4f190008c18d5589f615729eda30a819e0afcd634f3ed0bd4c8",
+   1644,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0433.lean": [
+   "001b5a354468788b6568918eba522bfb712e9c07589025164f0469cc5ab72262",
+   1632,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0445.lean": [
+   "2c2b81a2ef60b87b6099defa8fc538a5f1d5d3516d0d3329c431b3adddc4d73c",
+   1639,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0457.lean": [
+   "8a9d16859c7017bdc5f80ce006069d8b26791af8bf367f30796969278b57628a",
+   1640,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0469.lean": [
+   "ac9a88e16ab4b82f60583127de596a3e746b8b4f6e97d8d3219ee6f23e138d49",
+   1635,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0481.lean": [
+   "cf73a054a98bec64df5719df1e32b8b58c3c44e85a35192ea40f073ae26f5682",
+   1620,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0493.lean": [
+   "0402727e21518c4739a0e10431b5170f6231824ac50adce7ca3ec23449220a4c",
+   1600,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0505.lean": [
+   "caaca33a5a26c59c80dbdd44ad4b0ebfd47be9c5d3d2600b6601475ef68e21e0",
+   1616,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0517.lean": [
+   "86b6d82f0516284b86516b5c4e0a7871f2542ae36e5f7dc28247efec1f3ac89d",
+   1617,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0529.lean": [
+   "8a2e91311cec90ec1329d2a1bf6d9b592e23c4a59782084f8b4dbaef40d2ec20",
+   1620,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0541.lean": [
+   "e07e939e3dcd7317229a202aa9db072c69ca8b03ab3da9debda305b318f0a5c8",
+   1622,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0553.lean": [
+   "8407992c1574261a36f4f2c0a7ac42b4f561a22998f48d483fc403d15773915f",
+   1590,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0565.lean": [
+   "eaaa0b8b15e6dead8f336ab360150c1d0baa794463a9b8c4ca764bd5f03436e5",
+   1615,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0577.lean": [
+   "e6ad56457a9da85a609da87ef4ea380743be9f1a25423e245436ba494069f77f",
+   1608,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0589.lean": [
+   "498e79ded41b9cefe488dfead58132003a3555a9c857b4fed06e823ced86f564",
+   1608,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0601.lean": [
+   "9b097ff05a9f45bb1eb5b61c07ac524636b25d59e384d87bf6d71559070d2e4e",
+   1619,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0613.lean": [
+   "fe17eced328c3beb3054a67ca3f0690d9a87c0eaecec753893d08a869c5efdd4",
+   1615,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0625.lean": [
+   "eab9ca91c88d280c3fc011e67791c1c0a6e1c95e1e9212c16a635bd4f66b8f34",
+   1608,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0637.lean": [
+   "16e56be040905ee73941552fa1e7293cf81b1ffbf8970735b6e1364c1015e582",
+   1618,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0649.lean": [
+   "8578ebc345ba696f84d7b7c77890b444fc3c6280f32650409030f8b082b9ec13",
+   1628,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0661.lean": [
+   "ed2b5c8a20e6ba551cd40384761699d59cb272a36e55303b790f886c1611205b",
+   1634,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0673.lean": [
+   "51a96cd661b22c6594975d1ccd40d43d87af391400f55749d7503c9666ac01e9",
+   1644,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0685.lean": [
+   "81283ed7f7431c58b20a60b89e49f2065b706e155a174211cbe367b44724d7c6",
+   1635,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0697.lean": [
+   "0eb08b745a1c1f3935cd676555b328d2e2e8748ceb0f508cbbf4c6c371a8760d",
+   1639,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0709.lean": [
+   "8d7744ffc2ffe73dad843978670c683e4aebace5faefe0deb3c701b826e5949b",
+   1633,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0721.lean": [
+   "68906027b1d5ed394fc5d441006473f57aa94ba8b537eccbdb9950d4f8784ccc",
+   1641,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0733.lean": [
+   "fdb60dd8026458bcf2fcb0e3768310b71d71da5228fffbc96baf7dd4b354fc2a",
+   1637,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0745.lean": [
+   "bf0809a0cbef6bb36d2d956627edbb41188acc78391c303ba503dff6d7a90837",
+   1637,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0757.lean": [
+   "7d2fb0a085aeb4b94b85b927e8802502734c4ecf47ac5f73e27a234d24de5477",
+   1636,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0769.lean": [
+   "6f5a82bc7009cbc58e682e5975cdbe3e62c09418ec51c55738327f1b2824b2c3",
+   1636,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0781.lean": [
+   "4506066759b673ebbdece2dc700c2f8b661742a1ff8659879e85cdbe35c26efa",
+   1643,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0793.lean": [
+   "00d9ded0f195fafa319f988db0ad5ecadf7ad7b9536ddaf489d1efae7cc672ce",
+   1633,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0805.lean": [
+   "a0d6827c15fbd22c210c92ccaea6c5d6c8d7bcfb430737680c13088e2b2440c0",
+   1639,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0817.lean": [
+   "dff208529e3671722eb10c475a09c9dda9ef44f1f9f6b80cbb9ab6740ed39a64",
+   1637,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0829.lean": [
+   "74b4e893fd33cd20caf43733aa72b74cc74fc14652ba67a362bcfd2b6b0047fd",
+   1595,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0841.lean": [
+   "b99f9db4d4503864d24428814dffebf899dbe728ceb8465501014e7b5806b954",
+   1605,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0853.lean": [
+   "2b6f7b9ff42215bf62da82cb06e18bd66102d34c09c0db4203c17dc4c1cbe824",
+   1612,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0865.lean": [
+   "65ddb7f5877692f2afb766de1c9ee32e5857bc10fb2ac695816de211ca07780c",
+   1610,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0877.lean": [
+   "9d30be40725451a0d9ee54646b25b71eec490d349fc854e80a44d4210c0c4960",
+   1620,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0889.lean": [
+   "47f1839e8071bf80b68a03dbf3f37b40f0b698b00deda2ca763aa73f3b39313c",
+   1610,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0901.lean": [
+   "ba6fda1f0bb71bb922dad80d73239cac013e1bbf58586c6edca7d21c35ba8799",
+   1616,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0913.lean": [
+   "0af353703e30fd093b749718d0b4fdc226f0bc09aaad29c29872566a134b9e7a",
+   1620,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0925.lean": [
+   "c3d4078b9fa3e63ae74360909bbe0ca99b6a7184f7161a6d6985823dff816693",
+   1611,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0937.lean": [
+   "46f50080abd5713a85a4add32612587bfe6576c06ebf3fcbb77365c5a6c194cc",
+   1644,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0949.lean": [
+   "ad8f1eef72bb177e95fe9974aaa294134b55486de5903577cf9125113916574a",
+   1636,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0961.lean": [
+   "5f6b0d29fcc710cce7a2e88fe1d02d03282354cbfd3b2fdad9231bd9e1459052",
+   1642,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0973.lean": [
+   "210db4b32d1c4f489ad8a723e50646062440107243a791224cc2709cf3a90ff4",
+   1638,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0985.lean": [
+   "efdcb9380694cbe6721424cb2c0160180a877adba0950129f0f1111951552d59",
+   1640,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X0997.lean": [
+   "65df88fb9b881443bb797e251503e745a3db51558252ea799b0a84eabe3f56ea",
+   1638,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1009.lean": [
+   "3ac30f8f0ae87cb5d155551367558a677ce1a306dd4d30ff7deae0d321e6a09e",
+   1643,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1021.lean": [
+   "c23dac98450d356b27c942f51118c89cd2ccac5d07aed9c0aeac9ac9bb9c1f17",
+   1637,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1033.lean": [
+   "5ff34e98376d4c98bf94696382f1cfcf71a35f1a8b67d9c279bc3ae337007577",
+   1645,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1045.lean": [
+   "f57bde39a6544c62de391a0ac957156d774db739eb698c419e5d4f8dd7c5bc7b",
+   1637,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1057.lean": [
+   "a1ea9525cd67d2b82230f017298664fe9cb80a59ab0b64e5ec0069bbd2128453",
+   1646,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1069.lean": [
+   "104383c2718a95614f528e7b517c0da8ba8701fdd75bf3ba973befc326a89bd1",
+   1638,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1081.lean": [
+   "5f30af9b93cdc5cd326707957590bac0e43b575b30e6cf86cc05abfdfea2e5d7",
+   1632,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1093.lean": [
+   "d24ccabb227cef0fbd844379a8e6e6789513cc34c71f73e7308362f00120fed5",
+   1598,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1105.lean": [
+   "9c4b028aeecaea35e0a1f1502ea0f1157f18d17188b05407237237df12b9443a",
+   1614,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1117.lean": [
+   "2c0cb6f90b7a09615607bb23140fc3641e1dd003f8f370e6fbe590d51fdc5eb0",
+   1615,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1129.lean": [
+   "90b125852f09c72972710de813b3c673a7d92f6ac756936db877408f951c0509",
+   1619,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1141.lean": [
+   "376917071eabe93975d39edba871e1664f635afd7f68b5ace9f07c9e0be7aa53",
+   1616,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1153.lean": [
+   "43b1c3ea702812755ecd399887617472bb023a0f791385a50f7afd7fe9b6b3fc",
+   1615,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1165.lean": [
+   "c7eeffa45724b4290d18b6a612f9668d32656268000e69725760422b05900c3f",
+   1615,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1177.lean": [
+   "519df96edd1115612059425453fa4d8dc349c1c3349107262d9b3be5ea70c4f7",
+   1615,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1189.lean": [
+   "8972c0965f5d46ad7ad2ef4fdbe2022b2596bd02aafc1e94b41b71e717d4462e",
+   1635,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1201.lean": [
+   "1694d00d566db620a1bd15dab43255a825cefe9d9bfc70c7e5dbbf1cd3705247",
+   1640,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1213.lean": [
+   "526590e5fb900f4b9ac18535c80f02aaf4419c9a4426028c7f9498ad0dc9badd",
+   1639,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1225.lean": [
+   "002e8a1377b86dd5ca9148b8767f5a1e77ad7b15ce4e03968357bf19ab694c7a",
+   1621,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1237.lean": [
+   "50b7bbee0d70fe387d08f6c2653325ad78f33c5772db666be442e7ceb2b82269",
+   1642,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1249.lean": [
+   "1589fabd821ee3e51f78b55576b4cd49c56d76faad636c48cb589645f3684ee9",
+   1654,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1261.lean": [
+   "624a6c89aff9fba77aa1d6853c66b344af0549079a2301848571802c61de6456",
+   1656,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1273.lean": [
+   "88f10bb639c477a5aa826abbc90371358bf3be1e03568322f8a6997ad0ef479a",
+   1657,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1285.lean": [
+   "09629fb29b7fec70bc77b2b71fa1960a34565f0ba68227b8db40fa8c6b7d46cc",
+   1656,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1297.lean": [
+   "5b310b62cd6c08ff8d4c5fe9ac776b6f2f3a9bbb07191e7f0ae1389e45e0279f",
+   1655,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1309.lean": [
+   "37ed28a7ec8fd3f68815a787f76b04aefcfd99d67184b944bd13d2185dfb1718",
+   1657,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1321.lean": [
+   "5bec431a445f47731628ebeda650bd47cd7e68a76fec946ac333309d0705d156",
+   1640,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1333.lean": [
+   "285b205c676f2af6c17ca0e7867e67f583a29fd7010c1f0b56bdb2da58590436",
+   1643,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1345.lean": [
+   "e5c94bfef25a098ac9075bbc306d2d6a97940aaace43f49d7aaea3cc9ceafaa6",
+   1652,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1357.lean": [
+   "ad36ba3aa2bbaffa5a529046c22eac566d86192fc32c936cc1934b7f6b4e5db2",
+   1656,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1369.lean": [
+   "e8f81dd0e00f74409dfdd36ed4248d6e4eede83f440b9ab391323f661c471a47",
+   1651,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1381.lean": [
+   "0222e02837800e7b163e58accfb65dfa3683cbdbd10bb170577af1cad836849f",
+   1654,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1393.lean": [
+   "772e027769b3f97ddf811dbb66384a96928262e254bc77f434f65ca775eaef4b",
+   1653,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1405.lean": [
+   "e6cc3ca0a16ded98a2f59f6563b51722c67b58a622ece4e89deeb7010c49bbcf",
+   1657,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1417.lean": [
+   "d6ffcc8dc0e038d96efa2cf4f9b891803a6b982646168f7fe52f8993d8dca260",
+   1657,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1429.lean": [
+   "9fbdeb04367959eb866222f37039bc623ef2198f1448fcd3a53c3332709c260c",
+   1677,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1441.lean": [
+   "7d39ec6f00861ede6944c5f194026b53c22ef1506f82d7dfcab536ab75579787",
+   1678,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1453.lean": [
+   "78ea84656755a2274934d1f05f56b4a5bf452b32942942a3a50887f6b7006059",
+   1643,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1465.lean": [
+   "615dfc0610b02b0d29de737ea61dc17026185773ec75a63315639e9617ecd6be",
+   1656,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1477.lean": [
+   "3930fca0ce792f9e67db731eff36a7aacbf99b3de4c7c88875f4e7ef6721d8e5",
+   1637,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1489.lean": [
+   "a537e9a712e3666e3ddc2ca19f50dd9129f8306b00fb722ca9fdca81dd50753d",
+   1650,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1501.lean": [
+   "36417cd495f0875fccfe9b1102d723e81c8756d88fbe27e0130569d9a2611c59",
+   1641,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1513.lean": [
+   "8827462baf291c54fcb0762c442d1007442443cb964199806cc0a63dc7804766",
+   1635,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1525.lean": [
+   "f0025567ffcb685bdc781bceee9b035ea347d1b0b5e898b85436df980d3e2948",
+   1658,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1537.lean": [
+   "9593b7d2a4d31c63e3bd17286a9e148b16182c37b197250845039c104e4d2ad7",
+   1640,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1549.lean": [
+   "4f5492af1bc7fb40235be19fcb9032bba2b0273e641f06c4fde83b297eeff3e8",
+   1653,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1561.lean": [
+   "252fb47552a8a55586a842a220fd9bcad8a024059748a6efb0c9c2372c035386",
+   1637,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1573.lean": [
+   "d68f133abd757478672cd7b98494f22d1f42ac0e555cbb6b0eda936b8e64b27f",
+   1650,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1585.lean": [
+   "bae696dda13cb12f0c564335402d36df6303c6a261e640249aee8b5a833adc47",
+   1641,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1597.lean": [
+   "eb72c810c4ef58e266a3c32e5fa659d04e7eaa5f5d1b8cd7cd9624b496a8f712",
+   1637,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1609.lean": [
+   "3390b8e9f8ca7ac0337827f8b58e81c0bb9a6a321af581c03ff05feba904f6c2",
+   1654,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks24X1621.lean": [
+   "96a46b75578784d87e18277f72446e103a079e5b64de661d4b047327a067cd4f",
+   1028,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0000.lean": [
+   "53d9c032f8b7868465e286cc2b4e3144488816078499f447bcab005f38c18b17",
+   515,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0001.lean": [
+   "2b740721b2afd9fb5454aa849f7e5ea927abc51b68c637c5d98b4e924f71f269",
+   1585,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0013.lean": [
+   "615bfcca11382a9be182cacde0c7e9f7666fd1b83102ebb401976d5afe6c5821",
+   1584,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0025.lean": [
+   "2fb16e8a476d4c3980c31931b388912cb82f4f9fdc2bd38e2f7f79b73e70e46f",
+   1606,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0037.lean": [
+   "ccb70485b058c718a55733d9f0c277961f73343d361f748214dde359524ce22b",
+   1611,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0049.lean": [
+   "30b4badb767ccbca1b122ad20bd60a9b4dda3b7201a0c94f632b3f6d3d759566",
+   1612,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0061.lean": [
+   "6b5e2842e03fcf81f4b161a17558069d0875119d2597fa7b1ada872d9b28e982",
+   1616,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0073.lean": [
+   "6fe94a30b54293573027faee9fa11261423c49a5d6361408ea72dc7893ba85ef",
+   1608,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0085.lean": [
+   "24e849a51810329a031f9518eeedfaa0d694cc29d68d1517c1c924f3af57becb",
+   1635,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0097.lean": [
+   "088c0ca9372c94c6bf008aec41a09df16cd6f5fd697965a458153b5ea0df6e99",
+   1651,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0109.lean": [
+   "455ebc8fef3c17251ad228e7b4cdeb4bb1a1056a15cb94161b232671f96b2cde",
+   1656,
+   null
+  ],
+  "extensions/LeanNext/StarExtraChecks34X0121.lean": [
+   "f4e5f8dfb1bee1298a346ad28dfec3121ad1197132013b1e6ccfec3560595b2e",
+   1135,
+   null
+  ],
+  "extensions/LeanNext/StarExtraDeep.lean": [
+   "8870e05e325f3fc8ec1648bb2f5aa7934d358fe54b8e0af5e724b8d532dd6c8d",
+   2752,
+   null
+  ],
+  "extensions/LeanNext/StarExtraFallback.lean": [
+   "302b209997a861cbef4c6e94d736f327c5b3841d73a00f69ee54574a523662c0",
+   4395,
+   null
+  ],
+  "extensions/LeanNext/StarExtraIndex22.lean": [
+   "7d094857648c62706f6624ce37b4ae6d4ed3ac2f03495d64b54d33a5c44bfdcd",
+   34010,
+   null
+  ],
+  "extensions/LeanNext/StarExtraIndex24.lean": [
+   "a2ebb7e9e8192304f3359d15abb5320cac4b59b1a9e45311c193b69a7b706a18",
+   133877,
+   null
+  ],
+  "extensions/LeanNext/StarExtraIndex34.lean": [
+   "ff7fb978a3522af8cdfecc200d2e0fd6a120552831177cd60d1c2574acd41c30",
+   12604,
+   null
+  ],
+  "extensions/LeanNext/StarExtraJoin.lean": [
+   "0494c170cf19709a9c0a0f6c133e7c519e5549094bfb70e64b05852a0496f9bf",
+   2424,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers22X002.lean": [
+   "e0023875f6d2f60401a2ba0e3a38bce1021cce8af5370822e63e2a3d62e18f82",
+   16422,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers22X006.lean": [
+   "48d64d93efffee3616dc01836248865b31555b1901a3530311d4ce96e8d424fa",
+   6414,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers22X010.lean": [
+   "bf161faa6b0541fcec82c67f737c14aaec2b76bc26bb4651218ef62de22cf572",
+   3658,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers22X014.lean": [
+   "0f3ce90df3577d712f3cd3c1fe72718c0661e2ddc1b689ab1acc78a78bea8e73",
+   2876,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers22X018.lean": [
+   "2262f9d50b0d49ef40c0c8acb06130ef6cd9ea033f0ee61c9b1ae025c91da31a",
+   2876,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers22X022.lean": [
+   "b5acc76b1e8e889858eebe1589c3fad1e1fa42d4574d087fbfc556216587ff79",
+   908,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers24X002.lean": [
+   "5e721731146a1dd1a2e86d3a7ce30133378d998c2161b18f5edda93f49ee8dc0",
+   85418,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers24X006.lean": [
+   "2b2306819ee32ada6f234035a53cde8f244839443511cbff5d06910d77151fe0",
+   34717,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers24X010.lean": [
+   "bb01fbe70bb51beded8abe18f5a39682a9257a5b8d649a8820a80a7a0ae2aa58",
+   20177,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers24X014.lean": [
+   "11462877fad0115623509f9cff8bd4f7fe8c844212d4cdd2633e4cfe1e04d990",
+   10582,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers24X018.lean": [
+   "30eb49288abc1b19f63822b09f802119d346e3dd41698b61d8bdaece9c88430d",
+   9299,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers24X022.lean": [
+   "acd420e95ae5f6a89d549b0efe859142857b247476331c12afff667fa87182cd",
+   7236,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers24X026.lean": [
+   "fa8336dd50a59a478f98eab3619af53b9a5cebb9bde7b0e78572c4b6169d3f28",
+   3700,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers24X030.lean": [
+   "8357f17c4ab0dee379facd3e48288cade137b82ee09fb3fd79747807c522df9a",
+   1663,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers34X002.lean": [
+   "b449404d616a73fdd9b738146c3a4f20f80695d297d9823917f2ca2ed72c81b3",
+   13667,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers34X006.lean": [
+   "50cd0108c17f327ec1e660bcd3229620a6a7802ee9bdc7c7cf181668375927ce",
+   11375,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers34X010.lean": [
+   "b68d257f2a92fbb18c9e9c8fda1c4ac778f8cce8fbf6dece9f9a7b31971565c8",
+   8723,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers34X014.lean": [
+   "4a74855d79f6a123a76981c9fbcbfb9e1d2774920542cf462d23f330cc4ecc8a",
+   3373,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers34X018.lean": [
+   "5110df0fa1a937fabb22cbbe4ab21de64cbb2d96ff353bc28258e9552f30f396",
+   3579,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers34X022.lean": [
+   "8edfd4f6e09826576d2faad138968c95e09d3aa12c10a2ad66154e7584ee2042",
+   1935,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers34X026.lean": [
+   "832b3b06915c48c9198317d0dcdbdc65db9cb7f54cb587425c5b9e448177770e",
+   1895,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers34X030.lean": [
+   "e0c00e3ee8de9d6d186e0022f9a0cb6bf7c058d76c6ba442d423d356cf5e6e87",
+   1975,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers34X034.lean": [
+   "e84cf758e6b649f7bdeeb896068cc34168af669020dea1be4be71fe7578deb31",
+   1831,
+   null
+  ],
+  "extensions/LeanNext/StarExtraMarkers34X038.lean": [
+   "06d41a0b5f6ea31bd45b94af8eb6d3248998689e3b088ad5f55e99e8f67127fd",
+   735,
+   null
+  ],
+  "extensions/LeanNext/StarExtraPages.lean": [
+   "97c71f388f6de7d8e20f95ef6e0007a7016c34c05489f8e6eef8f4851de5c759",
+   2422,
+   null
+  ],
+  "extensions/LeanNext/StarExtraPivot.lean": [
+   "5130bb68f29b52ef1d7552c98e1a8df65b7a289241d2fe07e3105243163cf3de",
+   5587,
+   null
+  ],
+  "extensions/LeanNext/StarExtraPlan22.lean": [
+   "25e8467c6ad69a8c3a9e7251f68abcba226b1015f68a670d48a64e8253af7e96",
+   595,
+   null
+  ],
+  "extensions/LeanNext/StarExtraPlan24.lean": [
+   "8e36d1d92cf7243bd0d68d94b3785ae704ef34879f24b21d000b68dd823fd9dd",
+   595,
+   null
+  ],
+  "extensions/LeanNext/StarExtraPlan34.lean": [
+   "b375ff4a17587117cf98419ef844eae09c3ef37098e4d3cc6e0cff8b0c27c3e7",
+   603,
+   null
+  ],
+  "extensions/LeanNext/StarExtraTree.lean": [
+   "ea78e1d081f5208700fd9fd98599654d434485ac79029d21dcbad099ad8639a9",
+   6569,
+   null
+  ],
+  "extensions/LeanNext/StarExtraTrees22.lean": [
+   "4a58642db82a5866cb02eaaeb15dd0f77a66667299a849e62d0ae248edf536ff",
+   21910,
+   null
+  ],
+  "extensions/LeanNext/StarExtraTrees24.lean": [
+   "479ff6035f1fcacf1ac2470efaca7d50063d8dd9f155322d7c7f2347dc94b59c",
+   72123,
+   null
+  ],
+  "extensions/LeanNext/StarExtraTrees34.lean": [
+   "2e26ec5fd54d83ddc6db0e7b754af300461d70ff462c64e1d842bc0af86183fb",
+   16801,
+   null
+  ],
+  "extensions/LeanNext/StarForty.lean": [
+   "1b116b10dfc63096ff07b656e47ebf03108cdd77d78c49fc6b8f2c1a46fc1d50",
+   1849,
+   null
+  ],
+  "extensions/LeanNext/StarGapData38.lean": [
+   "7c9688b549ab8f3ed1faa65ad1aada9252748820d31df13b06eafa4f8fbf1627",
+   807394,
+   null
+  ],
+  "extensions/LeanNext/StarGapExtra.lean": [
+   "becc69198b94626b0e9e6ab3dbb9ec5d043d3449f413b6657aa45da0d6b1ccc2",
+   8867,
+   null
+  ],
+  "extensions/LeanNext/StarGapExtraBase.lean": [
+   "fbde3cfcc02e73ae0ad7f5ba874477b15e8c2aebb7adfeedeed4785afd5f9ed4",
+   4257,
+   null
+  ],
+  "extensions/LeanNext/StarGapExtraScan.lean": [
+   "c8cb1aa2519ff004c13c6ce20262f203047364620ec2ca50b77758e0c81b72a4",
+   3174,
+   null
+  ],
+  "extensions/LeanNext/StarGapExtraTrue.lean": [
+   "672bedbf052ed9bcd93b33c2f640195e8b9f11a7a552441d7d43f9a407621eaf",
+   7071,
+   null
+  ],
+  "extensions/LeanNext/StarGapJoin38.lean": [
+   "9db2c72b95bedbe79d56b18a568ed0907de990eccb70a137aa3d8cbe666f1432",
+   2521,
+   null
+  ],
+  "extensions/LeanNext/StarGapMono38X001.lean": [
+   "0324ec71518b67ac5e2ed0e11386ab5ea6147936a34047e1beb7753bce9b7c10",
+   1337,
+   null
+  ],
+  "extensions/LeanNext/StarGapMono38X005.lean": [
+   "f22ff84dc31875f40063e14b1edd446eb7d7b38c55f2e9e9580c0d2ec0b0267a",
+   1337,
+   null
+  ],
+  "extensions/LeanNext/StarGapMono38X009.lean": [
+   "c0da1689de8058765c932cfe4557abed93398ea9f72679944a1383c88434700d",
+   1355,
+   null
+  ],
+  "extensions/LeanNext/StarGapMono38X013.lean": [
+   "891fa6031275b798fab15d85e90198144b63e3c9680a6702a3d3b6bc1278defd",
+   1362,
+   null
+  ],
+  "extensions/LeanNext/StarGapMono38X017.lean": [
+   "42a6d2a7a5607c84bb2d774c10361086abd1aab0f8f444d3913c63ce11c4561d",
+   1362,
+   null
+  ],
+  "extensions/LeanNext/StarGapMono38X021.lean": [
+   "d9f5c28685c91aa8e8c23f2b0c8d4e107c152880d8053175f0fbe1940e38f386",
+   1362,
+   null
+  ],
+  "extensions/LeanNext/StarGapMono38X025.lean": [
+   "522857fdb5858ff52470e7b6aae7057deea966d55b4cc216c9a524119ff745d3",
+   1362,
+   null
+  ],
+  "extensions/LeanNext/StarGapMono38X029.lean": [
+   "6a4e23ef1dd6e908bfaa6c2ebe238bd986b54c20a17e302f2933c9681eccb566",
+   1362,
+   null
+  ],
+  "extensions/LeanNext/StarGapMono38X033.lean": [
+   "155cc6e443efd88ad136709ceedcdeb85d304bec4d9d85830edbaba67771d50e",
+   1362,
+   null
+  ],
+  "extensions/LeanNext/StarGapMono38X037.lean": [
+   "4ed80c0a248d332fbaed65945754e7ef18d80a85d92bb019f01b168cbf90b926",
+   681,
+   null
+  ],
+  "extensions/LeanNext/StarGapMono38X038.lean": [
+   "8f55dfac7c3237c5664e582daa3888bb0c393def9f2abd8c5e4d14d9cf55d222",
+   681,
+   null
+  ],
+  "extensions/LeanNext/StarGapScan38X001.lean": [
+   "96cb34a91301b9aba8e032a786b248652723235b60d38476e07cc497ba8b5708",
+   1598,
+   null
+  ],
+  "extensions/LeanNext/StarGapScan38X005.lean": [
+   "1f9aecb641a69830e18503e15fbbdace4f128474bc7177f000fcd2fc3eb46ca3",
+   1598,
+   null
+  ],
+  "extensions/LeanNext/StarGapScan38X009.lean": [
+   "7f84a30aef39dba4efdff16af54d6b7d32002da8c7d47055d43c3d52b3ec7717",
+   1331,
+   null
+  ],
+  "extensions/LeanNext/StarGapScan38X012.lean": [
+   "de7eb47a97ae0147ad0222806b5d903d264a70967e9fdd3250467ba153f6c007",
+   768,
+   null
+  ],
+  "extensions/LeanNext/StarGapScan38X013.lean": [
+   "ec398c1324bfc68233d9d8bc45d9aec28d80572801cd096e4925f8780a9e2d86",
+   1623,
+   null
+  ],
+  "extensions/LeanNext/StarGapScan38X017.lean": [
+   "340cea70fef47682c3d950ec1975e78e4780c165c7c729ca845670babfb91af2",
+   1623,
+   null
+  ],
+  "extensions/LeanNext/StarGapScan38X021.lean": [
+   "d96b5cc73500e92d0b16812660316ffb9c5ed2d19597f4924b71653055e9d608",
+   1623,
+   null
+  ],
+  "extensions/LeanNext/StarGapScan38X025.lean": [
+   "9b512d20b86936da80d4413cac1d315362ea6ff08bcfd7bfce5216eb34710c75",
+   1623,
+   null
+  ],
+  "extensions/LeanNext/StarGapScan38X029.lean": [
+   "d6a6a72fb810ada668f1a6db5e43731a39179f90a107c730cccd9ee0ca09d72d",
+   1623,
+   null
+  ],
+  "extensions/LeanNext/StarGapScan38X033.lean": [
+   "3a9dfb27222fbea7e8b61be3555d3d95b4678124fc1ca53f24728a337e6cb3c0",
+   1623,
+   null
+  ],
+  "extensions/LeanNext/StarGapScan38X037.lean": [
+   "4375dd991fc9d3ce96c04b1e52fd67598c31ee321a56b477c9bfce54feb4e8b6",
+   768,
+   null
+  ],
   "extensions/LeanNext/StarHundred.lean": [
    "10f03316d52c00e72b97f7a98d224aa68e24e8de60c4d6904a73eeddcc9fe1ad",
    543,
@@ -103521,6 +107911,41 @@
    16764,
    null
   ],
+  "extensions/LeanNext/StarLowFixedCheck.lean": [
+   "1959a0afab0773f1124c3df89669597764e5bcf6a22b68abd718a325ac73dd67",
+   5542,
+   null
+  ],
+  "extensions/LeanNext/StarLowFixedCheckB.lean": [
+   "2bd17a69880f6dfc157f1f207e12c6e3cefbafaee2f574eb4d55d30a2852763d",
+   4558,
+   null
+  ],
+  "extensions/LeanNext/StarLowFixedCheckC.lean": [
+   "d31af3635d9ea8dc4841d5a36e18403d7287c0776ac74ebd67d9813417c274f5",
+   7520,
+   null
+  ],
+  "extensions/LeanNext/StarLowFixedCheckC120.lean": [
+   "26537da10919ef495ead49f3d53b6e93ab4b1c971d59caff2ba1853cae5fe225",
+   5639,
+   null
+  ],
+  "extensions/LeanNext/StarLowSheet.lean": [
+   "388a565e16f0e6f7c7f269271b6e4b4e26e716f8beaf4319cb041b49b368a9df",
+   7882,
+   null
+  ],
+  "extensions/LeanNext/StarLowSheet40.lean": [
+   "f26a540bb492c938bd12cbe559a83a0549fb590315d2ff1931d6318227001ac8",
+   6739,
+   null
+  ],
+  "extensions/LeanNext/StarLowWindow.lean": [
+   "20bd44789f9e8c023e167a4a315e0450a50671c91570ac215c77babdf75f607a",
+   6683,
+   null
+  ],
   "extensions/LeanNext/StarMixed.lean": [
    "fb2030ab28a42fec5c5a9ad687b6ed6e8ca6a04b2c16f9cfd33e197b2aa994a8",
    11351,
@@ -103541,14 +107966,54 @@
    9823,
    null
   ],
+  "extensions/LeanNext/StarRangeLow.lean": [
+   "cf4e36a37304cff8b7b31c352c0ff16b91dac9ca5d26acd0edb41bed594e1897",
+   16037,
+   null
+  ],
+  "extensions/LeanNext/StarRangeLowTrees.lean": [
+   "26d18a39b1c3947c78af1670a6e3354cfc5d096bfe56587c04569f46cb4d1dbf",
+   47228,
+   null
+  ],
+  "extensions/LeanNext/StarRangeLowTrees40.lean": [
+   "3ef1f5df6c42f7630ef61370a77e35a6a524ff0559e8c918f69ddcce92754d6e",
+   48066,
+   null
+  ],
+  "extensions/LeanNext/StarRangeLowTrees53.lean": [
+   "c1d792b6820c9afd3c8022f627b93a0159bda399b5b6de76e36d584db6af48af",
+   80530,
+   null
+  ],
+  "extensions/LeanNext/StarRangeLowTrees72.lean": [
+   "264fe64100f6bc2ffe8706ce62db52b93bf5a17715f3d87bfebaedd14d4b3327",
+   51370,
+   null
+  ],
   "extensions/LeanNext/StarRanges.lean": [
    "ba63ada01513d9452fc70cba1981fb59f383075ad66ca1c76d4ee3afa5f6fc61",
    7518,
    null
   ],
+  "extensions/LeanNext/StarResidual.lean": [
+   "73ad857c014736f422d4c25c4b4e6562b484af0b5d11443d6143b71a25ede01e",
+   10643,
+   null
+  ],
+  "extensions/LeanNext/StarResidualFees.lean": [
+   "a379ce4b1fb0b430f1e9df6b6da907c2f8f682c75aca192693da7a51bc70f1d2",
+   1298,
+   null
+  ],
   "extensions/LeanNext/StarSaturated.lean": [
    "03a0c85999b8f73da6c9838ada17010f04513f40255579cea4a873d272310753",
    6488,
+   null
+  ],
+  "extensions/LeanNext/StarSeventyTwo.lean": [
+   "8be5a61ed3b563cdf72389f177d014c41eebaab80769cb7dd586387cdd1f6017",
+   1076,
    null
   ],
   "extensions/LeanNext/StarSheet.lean": [
@@ -103571,6 +108036,181 @@
    10213,
    null
   ],
+  "extensions/LeanNext/StarTariffClip51U112.lean": [
+   "1c0450ce678ee387ba2855ca31497b3a439c9fe1400a2db762697d68f2aa4595",
+   3683,
+   null
+  ],
+  "extensions/LeanNext/StarTariffData51U112.lean": [
+   "7aa9240ae35a5e3dc2e9c8decd251e4312c728492154ed471a5f696ad28170dd",
+   174659,
+   null
+  ],
+  "extensions/LeanNext/StarTariffJoin51U112.lean": [
+   "47652c52f57f658dbde28d15e07c5c1b6fee4137c98191cd7f6d2c68160c701a",
+   2847,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X001.lean": [
+   "834364606e58407624786acdbead49a8e3c763bcce925f89561a3072ae764ba9",
+   1437,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X005.lean": [
+   "5ef58474af6901cbf2ba26e7cf815f07c745e51ca7f1efdac3c3f3406c155a08",
+   1437,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X009.lean": [
+   "714a707e5777119a2439b5533609c86e3f3faeab1f1d08565664b7a04f9a2c58",
+   1455,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X013.lean": [
+   "1c639dedf8887bd5da0fb5191e6bf350aa37455bf7cd134afe3596caccc92689",
+   1462,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X017.lean": [
+   "91da7f514f408e9d4ce500dd6d37ee1e27e7b26df8e3d85a3f9c9f725aa01ea7",
+   1462,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X021.lean": [
+   "245692c06bc7208d59360bdbc6cd24011c922dc4606cbf9fc465f043ca3d2505",
+   1462,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X025.lean": [
+   "fa7ba806f60a9a861ae546daecebfbdd7a01847c93f30ce971a4c6d5be3bbd87",
+   1462,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X029.lean": [
+   "450e0d1d9de52992ca36501526f2e0685dc6fc4f519e2920d61082d87ee8cb16",
+   1462,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X033.lean": [
+   "8cf9010b8e6f9cc66e30e30ab19830f3fdd477a509c782095d4b90608e21c75c",
+   1462,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X037.lean": [
+   "5308991ee0b47a8af5c843b180b44b65c640ac4298f36e3bac2792bfe70dfa4c",
+   1462,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X041.lean": [
+   "0c9f4c3587fc6680b1f7612f99ab2779eadc20a2e9198de557f3b785b4145c6b",
+   1462,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X045.lean": [
+   "14d6a1adde756499d529be9a46dc045bd8a2791f4b826e922322270b53151c09",
+   1462,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X049.lean": [
+   "2fc2d1e20cda6b374746495436ff01d2bda404e3357cc0ea3395e30cea4e56be",
+   976,
+   null
+  ],
+  "extensions/LeanNext/StarTariffMono51U112X051.lean": [
+   "f66629a016c240fb7bc0148db4de69665e4329ce278e16d3fca932d5d9e61c35",
+   733,
+   null
+  ],
+  "extensions/LeanNext/StarTariffRoot51U112.lean": [
+   "c502208c285bfa704436de5e5114ebce344a2538f5191db360e51d30e0681c2b",
+   3899,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X001.lean": [
+   "6a7e509cd329c8a997eb1f0a7156183788c798bedb226c442c3acf7041033738",
+   1531,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X005.lean": [
+   "b14b56be5051699c28357e1200c5e2002a0c35c2eee3c3d9ac7c5e90a1b0b020",
+   1531,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X009.lean": [
+   "0eb66fc61a882d1cca8c86ba4071c6bfb16b7297e26e40a78d3cb330bd12ed5b",
+   1549,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X013.lean": [
+   "76bf9c56b09019ad07f78068bbde8b431f9b197a2f8ae9c01e6c91d154043af5",
+   1556,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X017.lean": [
+   "ba928a4e38f0866378b9437af8e55e44756ac2f7c518865a385562447d4317fd",
+   791,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X018.lean": [
+   "6e32096257e5ce0ef9bb79f9edc9220bcf5b1748f2b2211d959a500479eda2d2",
+   1556,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X022.lean": [
+   "7e6fddac20d906a47e0e6b71c634373a5eb31cc9f28cab27dc34c064a362aee8",
+   1556,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X026.lean": [
+   "637cc00ebef7413f4f89fd930b9f4afc2346e5204b54e04ad4aae74f1d3b21b9",
+   1556,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X030.lean": [
+   "92d82de978c14fafafbd745145cbf44a680f2d618b65ef032075c855c28cdb6a",
+   1556,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X034.lean": [
+   "2d9559db613a29b7d4e28b38eda86f98ba899b9df20e7d9e77a0e50285c85494",
+   1556,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X038.lean": [
+   "8ea906405898ac43d22464d3af0e801b5fea712ea9be29c4a646835f9e9bd264",
+   1556,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X042.lean": [
+   "823e276f846e06009ee822b421a140ca6a55f6b7f9300483edcfa6b77c86487c",
+   1556,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X046.lean": [
+   "96f2eef55f30c82b4444e270fa8cf5d01e8c1820200834de0e711f8d654f0ca1",
+   1556,
+   null
+  ],
+  "extensions/LeanNext/StarTariffScan51U112X050.lean": [
+   "daaebb4dd0d98db9c7e93481b79888501b251c9e708bdcd322ac77220d147ff4",
+   791,
+   null
+  ],
+  "extensions/LeanNext/StarTiesBase.lean": [
+   "0a2250ed1957be492c7a5663b99b6ff4aa26a157870dbf20e88225512d1b2851",
+   3482,
+   null
+  ],
+  "extensions/LeanNext/StarTiesList.lean": [
+   "36cc58cb0ed893fc41229d9313b7564bfec77e73027acf12cebdd42249300425",
+   956,
+   null
+  ],
+  "extensions/LeanNext/StarTiesPrice.lean": [
+   "c5d9d37d822a77ed3f234e661789f8ebe42e48ec80a783d51dc6291e5a67e2aa",
+   3379,
+   null
+  ],
   "extensions/LeanNext/StarTrees.lean": [
    "9b49920a2c62827554acf679080377e139b13ee7c6872b4177747a5fb7c5a3b6",
    146724,
@@ -103581,9 +108221,214 @@
    11228,
    null
   ],
+  "extensions/LeanNext/StarWeightedClip.lean": [
+   "6b39fb04ee1d37a0658ddb32e77415c7fd28bc95f4e660bf9c4d0e0583581742",
+   3389,
+   null
+  ],
+  "extensions/LeanNext/StarWeightedRange.lean": [
+   "b457d77a601efe107e0eb7621d9476e4626879e301ecac629c31d53482e852b9",
+   9074,
+   null
+  ],
+  "extensions/LeanNext/StarWeightedRoot.lean": [
+   "47dc68a3076e01e384e1b635ad8fde15f195fef8e9d80c7db28fd3c995e40192",
+   2983,
+   null
+  ],
+  "extensions/LeanNext/StarWeightedScan.lean": [
+   "cda5d8ca798a890020092fad755d6e7356763b8086e7d197fbc90ff5b4ce7b9b",
+   4207,
+   null
+  ],
+  "extensions/LeanNext/StarWeightedShort.lean": [
+   "460ed86422e6d25b9a700e2ca75a0b71c95daf6c6ff7508ea0666ed99173e36a",
+   6067,
+   null
+  ],
   "extensions/LeanNext/StarWidths.lean": [
    "3c8b3bd9b0f8ab6aee15950d035d0f2fcb77ede3ad55c22832fed30493c19ada",
    12249,
+   null
+  ],
+  "extensions/LeanNext/StarWindowData60.lean": [
+   "8e4d836d3d8bc8405a903cb4f982da44a4bff234526137a667f9008b6a3d818a",
+   213684,
+   null
+  ],
+  "extensions/LeanNext/StarWindowGrid.lean": [
+   "9985d43827e867c0a2fd90a9f8e6da2685f00da9eee179c199b6a59b4193320b",
+   3089,
+   null
+  ],
+  "extensions/LeanNext/StarWindowJoin60.lean": [
+   "5d91e64c2210002991c1efb320c032899429f6f99a513c964092d69e3b5bbf75",
+   2932,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X001.lean": [
+   "425845b5fb9b7be438df886e2efbf42b9e2f18b503ccb65ffcdbe4ac4b33381b",
+   1423,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X005.lean": [
+   "56e167fb20e90c2e27d06a80d1e53e52055ccfc8c1b0cda87d3452439650dfdd",
+   1423,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X009.lean": [
+   "4f69d71e4f7e98a72f6357e6b6a013ad1ef551b4e27ee4d500d24d3201e7d9b6",
+   1441,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X013.lean": [
+   "7de4b481686c3441952ae8fd57d5db8161259a7e4e6d0c1eab5cd6d6a837a917",
+   1448,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X017.lean": [
+   "379a7c4bf59098e9381e200fe3f0854164ad56ed9f1d13b56202b863201fea38",
+   1448,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X021.lean": [
+   "c0ba7d04a6bb04eaa2874bd2353481639934ee50886e3e0f225fd4bfc1c18104",
+   1448,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X025.lean": [
+   "4c30f781b8c11338ca8948d457a7063d4eabce81cd717e5198b8cb67c9865dfa",
+   1448,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X029.lean": [
+   "48ef496d9ebd86d6f9981ddb4b82b65e7df3bb2bc0b18d5554cda679bc0d3b34",
+   1448,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X033.lean": [
+   "aca09345bc812e404beb644c6e4a6700368bc399d6ba5140362e94e1608c809b",
+   1448,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X037.lean": [
+   "59b0b4f9757c289241f5ba395ed454242f747e54277467606d4836ab033f50cd",
+   1448,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X041.lean": [
+   "bbd03c45fb1fb63b2723c83c3d000d3331b91bfc0ac24bc1b892d1b5676add25",
+   1448,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X045.lean": [
+   "0523206d52fbc4cbd3cc6a1d49a44b81daf76282a1846b16797434ae89a8b3c3",
+   1448,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X049.lean": [
+   "1f786bc0b06ff02bb2b06d59e6f1f07ba776b55ad0513caed9454bfa9a65c4d1",
+   1448,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X053.lean": [
+   "aeb062adc655546a5154331c8d3ee20dc7e79854adf8763a84198ade3e64ee8f",
+   1448,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X057.lean": [
+   "95db2df0e90c1f3d1a2f6beed236808a78e83e669723075e70008e9752b5879b",
+   1205,
+   null
+  ],
+  "extensions/LeanNext/StarWindowMono60X060.lean": [
+   "fb33000a5bd9213df709e6fae7c14decd7d1a0eef31abd1c486211d80afffb1d",
+   719,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan.lean": [
+   "48319614ccf493bc0e96a26b5b24eaf16963a417f375d7a504c708d70b8c6c08",
+   4340,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X001.lean": [
+   "941e8d484a2e081a674547a34c6cc3ee13e341cf59911ac4a1396f12a7d7dc0d",
+   1434,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X005.lean": [
+   "f895e745fc530a11551aba540cbbfcd4d023609be183401095dc995aee7cb976",
+   1434,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X009.lean": [
+   "79a97c02b3fa75f87575dba6a0a8decec511744f488413c89a5839adce16a318",
+   1452,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X013.lean": [
+   "795b53d11a73fa9b5451c1827edcab48f3e923444486332d3001e41a6f739c57",
+   1459,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X017.lean": [
+   "12630e5852edb03c4184a268d98ea9f7e28f640d0d63173fd055699a3188b51f",
+   1222,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X020.lean": [
+   "a86fc1f8a53c32d770aefb190fdc91cd85e3158ad3887ff31b9f3ae4c6ce77b6",
+   748,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X021.lean": [
+   "34025a8956b997f73897b08851987e32efe8bf24725f6de7bf5dd35bbaeffa3c",
+   1459,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X025.lean": [
+   "9174d9ca23b2c5245505892d26b314c0d10b0791795090cec4550348d15d1151",
+   1459,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X029.lean": [
+   "b073c5033cb7bd7cfc14d619f7a22c2c2d8f498af90b565d2eceeb4b4c135d1c",
+   1459,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X033.lean": [
+   "780bb5c0963f0c29f84e83b4149bcf96838caa59eaf92122d62c2486a062e461",
+   1459,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X037.lean": [
+   "8d8d15638cec4fa6ffcc8efdfa60a1a2a9d7daab1c44296b39faf7e97a840bf5",
+   1459,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X041.lean": [
+   "85efd623f740bbed5339084e17f1a5afd64c7db8dcdc835c714d9d9ae322348b",
+   1459,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X045.lean": [
+   "f8dafd8d6982f289cb5caa1249f0605c726f0e8c392c3a55bf23539b1b060e6e",
+   1459,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X049.lean": [
+   "ec12d1fd1899505a2747b009d044443c191bf4a1748d249749e379055bbfc39f",
+   1459,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X053.lean": [
+   "a91de9647d5eb2c626beadb059f3c802bd3f618cbb87d1292e68fa9a2f85dd8f",
+   1459,
+   null
+  ],
+  "extensions/LeanNext/StarWindowScan60X057.lean": [
+   "922304238ea5dcb288ee27a1c48acba5b10d01c5314e5e1ff0236da0c90ce478",
+   1222,
    null
   ],
   "extensions/LeanNext/TriangleAbsent.lean": [
@@ -103621,14 +108466,164 @@
    6249,
    null
   ],
+  "extensions/LeanNext/TripleAdjust.lean": [
+   "b0a1c4d8146412ce29dab02b981db62aa0338738576c228cae78454febee40e3",
+   2492,
+   null
+  ],
+  "extensions/LeanNext/TripleAntichain.lean": [
+   "125f827f5797627957bba9c7ae1aa75ae6850d8bb1a34bbcd088878988df2582",
+   5007,
+   null
+  ],
+  "extensions/LeanNext/TripleCases.lean": [
+   "fef232b8ae4713ff08dd54a795f0d3302f3930075637307a909d789eaecc53df",
+   5462,
+   null
+  ],
+  "extensions/LeanNext/TripleCheap.lean": [
+   "6f4e4ec1a9161d4762838af0364510a9a546493b1a6e8f0ec9466c564098980e",
+   5784,
+   null
+  ],
+  "extensions/LeanNext/TripleContacts.lean": [
+   "49a45f22b84c3faa4bca0360631ce7dbda3a9a6e51e78e5fc7fec8dcd0e64460",
+   7940,
+   null
+  ],
   "extensions/LeanNext/TripleCore.lean": [
    "8668b5401bc81c7e6c7083442c72bf0fe95fb6eab89f1b9a4b4b9d1b38f87966",
    19278,
    null
   ],
+  "extensions/LeanNext/TripleDiscount.lean": [
+   "a5568b989378501df66f45d517ba99c15c45612ad78e7b950a2712799f60f3a2",
+   5273,
+   null
+  ],
   "extensions/LeanNext/TripleEnd.lean": [
    "48afff80b3939e8864d8c2a3074e879e4994036fff07b3e588dbabd9b19991e4",
    4423,
+   null
+  ],
+  "extensions/LeanNext/TripleFinish.lean": [
+   "7c10e95f9db38058e8b82d8bbb9878f26937890afd93741af85b3ed6a036d329",
+   3227,
+   null
+  ],
+  "extensions/LeanNext/TripleGaps.lean": [
+   "65ba975ddb9d10c1a84e979975a13eb931a1c78640b2493f93d892afff6403ef",
+   5413,
+   null
+  ],
+  "extensions/LeanNext/TripleHoles.lean": [
+   "b61e31738632d2cc3ba668640d36ac419c9d75b2f7cdfef4e7d74c293810c678",
+   12597,
+   null
+  ],
+  "extensions/LeanNext/TripleInner.lean": [
+   "1f9eff9339d68cad966c97f7905d815f6a3b57f1477543c17cc344c596b1ef0c",
+   13435,
+   null
+  ],
+  "extensions/LeanNext/TripleInnerPair.lean": [
+   "b5fd734fd54e806cdb6c26804cbd5ad1254945022c05a5ccaa009a1f6b76a6d7",
+   2599,
+   null
+  ],
+  "extensions/LeanNext/TripleInnerStep.lean": [
+   "3dde00622db0e206a1c86b95d4c5b55a81d35f000960116da602fa2b3ca5b0fd",
+   9861,
+   null
+  ],
+  "extensions/LeanNext/TripleJoin.lean": [
+   "51e78dab571dc86c3e52c812ecbe6622643fe76180f3c54db5a1601dbd77538b",
+   3940,
+   null
+  ],
+  "extensions/LeanNext/TripleOrdinary.lean": [
+   "a387a426797d5f2b352d90db1c42542c67286993e9a80b99a297cd14d8c390b6",
+   4797,
+   null
+  ],
+  "extensions/LeanNext/TriplePerimeter.lean": [
+   "cdce70df454c946e28a7f3e9274b2ddf792c683df6d1b12a563977324ac0d249",
+   14409,
+   null
+  ],
+  "extensions/LeanNext/TripleReserve.lean": [
+   "58bdb2e58d55b720d13631a4ef6943ffac3a04bb96d53e0c024c284f54bac76e",
+   4981,
+   null
+  ],
+  "extensions/LeanNext/TripleSixty.lean": [
+   "6908dad10042b192844c44cbcd4e6347b39cfe11a521764dd20ac30ab65f66cc",
+   5991,
+   null
+  ],
+  "extensions/LeanNext/TripleSteps.lean": [
+   "7f6532445e418c0a523252d8ee8085949ec5dd2a98c3574831d43858b52a5338",
+   6407,
+   null
+  ],
+  "extensions/LeanNext/TripleTariff.lean": [
+   "85753be53cf304e126f035ef846e762ad7de0125bb8948ad72beca1a42355a77",
+   4627,
+   null
+  ],
+  "extensions/LeanNext/TripleTinyCost.lean": [
+   "f357b76d68a10764a1cc920bbed64c6dbb46904dfdce5c8480db8ec680dcd926",
+   7250,
+   null
+  ],
+  "extensions/LeanNext/TripleTinyIntervals.lean": [
+   "7262023b7140f62472e663f13b88dcf176394ec03b2d92c9085278f5dd033837",
+   3176,
+   null
+  ],
+  "extensions/LeanNext/TripleTinyNumbers.lean": [
+   "4a56b42a6e7f36cf63107457135068a3a08ec8fa7deea5eb8a5504fed0b1e5cc",
+   4430,
+   null
+  ],
+  "extensions/LeanNext/TripleTinyRates.lean": [
+   "bf65baa1900a2f7590999220c0571e4399bb975d7dda0bff7e584ff7f4e5795e",
+   2366,
+   null
+  ],
+  "extensions/LeanNext/TripleTinyStep.lean": [
+   "35ef35cc25520fbf7e7e826354ed6dd0399f6b46d0e8d340ded43807c2143cb0",
+   9276,
+   null
+  ],
+  "extensions/LeanNext/TripleTinyStepCross.lean": [
+   "ca956bc08a96a077c97fc00d5aee021dbc46ff12aefbcff745ca8eb68ebbe578",
+   6269,
+   null
+  ],
+  "extensions/LeanNext/TripleTinyStepExtra.lean": [
+   "0b40ad335e51c334b522f0af7ae2415ea1f569d62fd515cf929b31de088b208c",
+   5744,
+   null
+  ],
+  "extensions/LeanNext/TripleTinyWindow.lean": [
+   "baf098b28fed7d068aff24b1c308235a096dda710e9150051c42ee504f774f1d",
+   18001,
+   null
+  ],
+  "extensions/LeanNext/TripleTolls.lean": [
+   "c389c67b154a3cd152146b1a73b03413f2052ad3f0dfb5cf78396fb7623e3eb7",
+   5933,
+   null
+  ],
+  "extensions/LeanNext/TripleWeighted.lean": [
+   "ee5cbedf21425d1f8860a876168bacf462bd4f2c8955292a8343d8be1bc12de2",
+   4450,
+   null
+  ],
+  "extensions/LeanNext/TripleWidths.lean": [
+   "135d6d3fb16f98a6c2509efa0c285939ca3118e3cd4304e07c2ec7b5ccf168c9",
+   7715,
    null
   ],
   "extensions/LeanNext/Twelve.lean": [
@@ -103697,13 +108692,13 @@
    null
   ],
   "extensions/README.md": [
-   "9958a7ba9d18e926fd1c12d2367a57585f91d58118d8eec3529829dc531df1b1",
-   5916,
+   "81b4e41e42ac5ab8e3323d2562f61fc9a4342da2ecbe9235873f3a26094ef69c",
+   5648,
    null
   ],
   "extensions/SHA256SUMS": [
-   "bf9c31002d0d7f2aa2825a881b06ee1619bbc36603b2b956b77343791bc233ca",
-   21821,
+   "d97e9b3c38c0858d299e6f8fb85ec265bff0d0bb6d10c736520dde710e7b6d27",
+   119864,
    null
   ],
   "paper/Erdos-272.pdf": [

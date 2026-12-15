@@ -1,0 +1,137 @@
+module
+
+public import LeanNext.SmallBridgeZones
+public import LeanNext.LargeHeightAnySharp
+
+/-! Extend the graded reservation to height sixteen, independently of
+the direct cutoff in the size-three argument. At most nineteen steps
+can carry a visitor. Earlier steps retain their width-dependent cost. -/
+
+@[expose] public section
+set_option autoImplicit false
+set_option warningAsError true
+
+namespace Conjectures.Erdos272.Middle.SmallBridgeReserve
+open Finset WorstPoint ReserveGrid PairAggregate StarNegative
+open LargeHeightAnySharp (ceiling throughRate)
+open scoped BigOperators Classical
+noncomputable section
+
+variable {n h d : ℕ} {F : Family} {c x : ℤ} {W Y : Block} {B : Finset ℕ}
+
+theorem mixed (w : Witness F n c W) (hr : Right F c) (hu : n ≤ 299)
+    (hm : 16 ≤ W.card) (B : Finset ℕ) (act : d ∈ StarEarly.active F c) :
+    ADMultiCharge.Slot F n c B d
+      (ceiling ((n-1)/d) W.card - ADMultiGate.rate ((n-1)/d)) := by
+  have absorb {a : ℕ} (cost : ADMultiCharge.SlotAt (fun _ => 0) F n c B d a) :
+      ADMultiCharge.Slot F n c B d (a-ADMultiGate.rate ((n-1)/d)) := by
+    obtain ⟨R,sub,label,hp⟩ := cost
+    dsimp only at hp
+    exact ⟨R,sub,label,by omega⟩
+  unfold ceiling
+  split
+  next small =>
+    rcases le_total (ADMixedTwo.cost ((n-1)/d)) (ADResidues.newCharge ((n-1)/d) W.card) with h|h
+    · rw [min_eq_left h]
+      exact absorb (ADMixedTwo.slot w hr (by omega) B act small)
+    rw [min_eq_right h]
+    exact absorb (ADResidues.step_price w hr (by omega) B act small)
+  split
+  next mid => exact absorb (ADMixedOne.slot w hr B act mid)
+  exact ADMultiCharge.mixed_price w hr hu B act
+
+
+theorem slot (w : Witness F n c W) (hr : Right F c) (hu : n ≤ 299)
+    (hm : 16 ≤ W.card) (B : Finset ℕ) (hd : 0 < d) {flag : Bool}
+    (mark : flag = true ↔ (StarEarly.active F c).Nonempty) :
+    ADMultiCharge.SlotAt (throughRate flag) F n c B d
+      (if d ∈ StarEarly.active F c then LargeHeightAnySharp.extra n W.card flag d else 0) := by
+  by_cases pos : flag = true
+  case neg =>
+    rw [throughRate,ite_eq_right pos]
+    exact ADWide.through_price w hu B hd (fun h => (pos (mark.mpr ⟨d,h⟩)).elim)
+  rw [throughRate,ite_eq_left pos]
+  by_cases act : d ∈ StarEarly.active F c
+  case neg =>
+    exact ADMultiCharge.through_price w hr hu (mark.mp pos) B hd (fun h => (act h).elim)
+  obtain ⟨hd6,ha,hv⟩ := mem_filter.mp act
+  obtain ⟨α,p,q,β,l,r,_,_,win,_⟩ :=
+    PairWindow.aligned_window w.good w.inside w.point hd ha hr (card_pos.mp hv) w.lower
+      (by decide : 100 ≤ 115) B
+  have height : W.card ≤ (n-1)/d := by
+    have pa := win.firstSize
+    have p1 := win.pos
+    have p2 := win.upper
+    have top := win.bound
+    have room := StarWidths.room w.point d
+    omega
+  simp only [ite_eq_left act,LargeHeightAnySharp.extra,ite_eq_left (mem_Icc.mp hd6).2,
+    ite_eq_left (And.intro pos height)]
+  rcases le_total (ceiling ((n-1)/d) W.card - ADMultiGate.rate ((n-1)/d))
+      (115*StarEarly.fee n W.card d) with h|h
+  · rw [min_eq_left h]
+    exact mixed w hr hu hm B act
+  rw [min_eq_right h]
+  exact ADMultiCharge.through_price w hr hu (mark.mp pos) B hd
+    (fun _ => Nat.mul_le_mul_left _ (StarEarly.visit_fee w (by omega) hd))
+
+def amount (n h : ℕ) (flag : Bool) :=
+  ADFinal.total (fun d => throughRate flag ((n-1)/d)) n + ADFinal.total (LargeHeightAnySharp.extra n h flag) 19
+
+def expense (n h : ℕ) := max (amount n h false) (amount n h true)
+
+theorem oriented (w : Witness F n c W) (hr : Right F c)
+    (hn : 220 ≤ n) (hu : n ≤ 299) (hm : 16 ≤ W.card) :
+    HighAvoid.Charge F n c (expense n W.card) := by
+  obtain ⟨B,ho,hq,reserve⟩ := SmallBridgeZones.reserve_outside w hn hu hm
+  let flag := decide (StarEarly.active F c).Nonempty
+  have mark : flag = true ↔ (StarEarly.active F c).Nonempty := by simp [flag]
+  have cost := ADMultiCharge.aggregateAt (throughRate flag) w (by omega) (LargeHeightAnySharp.extra n W.card flag)
+    ho hq reserve (fun _ hd => slot w hr hu hm B hd mark) (by
+      intro i hi
+      simp only [LargeHeightAnySharp.extra,ite_eq_right (show ¬ i ≤ 6 by omega)]
+      exact Nat.mul_le_mul_left _ (StarEarly.visit_fee w (by omega) (by omega)))
+  have close : ∑ d ∈ Icc 1 19, LargeHeightAnySharp.extra n W.card flag d =
+      ∑ d ∈ Icc 1 n, LargeHeightAnySharp.extra n W.card flag d := by
+    apply sum_subset
+    · intro i hi
+      have := mem_Icc.mp hi
+      exact mem_Icc.mpr (by omega)
+    intro i hi absent
+    have low := (mem_Icc.mp hi).1
+    have big : 19 < i := by
+      by_contra! bad
+      exact absent (mem_Icc.mpr ⟨low,bad⟩)
+    have width : (n-1)/i < 15 :=
+      (Nat.div_lt_iff_lt_mul (show 0 < i by omega)).mpr (by omega)
+    simp only [LargeHeightAnySharp.extra,ite_eq_right (show ¬ i ≤ 6 by omega),StarEarly.fee,capacity,
+      ite_eq_left (show (n-1)/i+1 < W.card by omega),Nat.zero_div,Nat.mul_zero]
+  have total : amount n W.card flag ≤ expense n W.card := by
+    unfold expense
+    cases flag
+    · exact le_max_left _ _
+    exact le_max_right _ _
+  rw [amount,ADFinal.total_eq,ADFinal.total_eq,close] at total
+  exact cost.trans (Nat.add_le_add_left total _)
+
+theorem estimate (w : Witness F n c W) (hn : 220 ≤ n) (hu : n ≤ 299)
+    (hm : 16 ≤ W.card) : HighAvoid.Charge F n c (expense n W.card) := by
+  rcases ReserveGrid.orientation w.good n c with hr|hr
+  · exact oriented w hr hn hu hm
+  have cost := oriented (UnequalCentre.reverse_witness w) hr hn hu (by simpa using hm)
+  have rev (S : Block) : AP (reflected n S) ↔ AP S := by
+    refine ⟨fun a => ?_,fun a => (a.line.reverse n).ap⟩
+    simpa using (a.line.reverse n).ap
+  have rr : regular (reflect n F) = reflect n (regular F) := by
+    ext S
+    simp only [mem_regular,mem_reflect,reflected_card,rev]
+  have rc : crooked (through (reflect n F) (mirror n c)) =
+      reflect n (crooked (through F c)) := by
+    ext S
+    simp only [mem_crooked,mem_through,mem_reflect,mem_reflected,rev]
+  unfold HighAvoid.Charge at cost
+  rw [rc,rr,reflect_card,reflect_card,reflected_card] at cost
+  exact cost
+
+end
+end Conjectures.Erdos272.Middle.SmallBridgeReserve
