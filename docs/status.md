@@ -1,10 +1,12 @@
 # Verification record
 
-14 December 2026 · Preprint v3.7.2
+15 December 2026 · Preprint v3.7.2
 
 The proposed result is optimality for all positive integers. The proof combines a written argument, external calculations and Lean proofs. Its correctness depends both on the computations and on the mathematical reduction to the inputs they check. We welcome independent review of both parts.
 
 ## Reproduction in progress
+
+The [recorded group logs](logs/README.md) and [case assignment](coverage.md) accompany the numerical results. The [axiom report](axioms.md) records a separate inspection of an earlier build of the endpoint theorems and the linear-error variant.
 
 * A clean build of the 76 TeX files gives the [525-page manuscript](../paper/Erdos-272.pdf). The [19-page guide](../paper/guide/Erdos-272-guide.pdf) was also built from its source archive. The new [short calculation](../examples/partition.py) reproduces the parameter counts and the direct estimate for equal minima of three on 94–299. The least slack in that estimate is 14 at 97.
 * The release includes the [statement comparison](bridge.md) and the exact source statement. The Lean targets for 1–20 and 300 onward are separate from the 21–299 obligations. An implication whose premises include the middle range does not prove those premises.

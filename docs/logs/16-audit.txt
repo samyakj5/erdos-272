@@ -1,0 +1,4 @@
+Recorded 660 comparisons, 11071785 boxes and the separate margin 10685.
+61:5051 strict replacement verified, checked4=1143, 117691 boxes.
+Checked 684 fresh output files with 11071785 boxes.
+Matched all 660 comparisons including the margin calculation.

@@ -1,0 +1,22 @@
+BEGIN strict02 2026-12-14T14:28:46Z
+b9eaef2482046a44d496a3e54345c9abee060114e2fa1e77efb13383dc203ac3  examples/tables.py
+minimum 12 22 29 8089 attained at 22 9 9
+minimum 12 30 39 13704 attained at 30 13 13
+minimum 12 40 49 18326 attained at 49 0 24
+minimum 12 50 59 15000 attained at 59 0 30
+minimum 12 60 70 7742 attained at 70 0 35
+minimum 12 71 76 1650 attained at 76 0 39
+minimum 11 22 39 6487 attained at 22 9 9
+minimum 11 40 49 10804 attained at 49 0 24
+minimum 11 50 59 7459 attained at 59 0 30
+minimum 11 60 68 46 attained at 68 4 34
+one-sided comparison 42 59 72
+one-sided comparison 60 69 40
+one-sided comparison 70 79 40
+nine pairs with their costs at (7, 2, 38)
+PASS 10 minima, 19 tail rows, 69-point calculation, 152 inequalities, 9 label pairs
+
+real	0m39.357s
+user	0m39.222s
+sys	0m0.134s
+SUCCESS strict02 2026-12-14T14:29:25Z

@@ -1,0 +1,292 @@
+BEGIN uppergeo02 2026-12-14T13:58:05Z
+0 0 L2068 python
+0 1 cert294-7 python
+0 2 prior270 python
+0 3 L2328 python
+0 4 narrow269-13 python
+0 5 L0841 python
+0 6 L2011 python
+0 7 L2797 python
+0 8 L0850 python
+0 9 L0843 python
+0 10 L0844 python
+0 11 L2013 python
+0 12 L0853 python
+0 13 L2035 python
+0 14 L0840 python
+0 15 L0837 python
+0 16 L0851 python
+0 17 L0835 python
+0 18 L1647 python
+0 19 L2800 python
+0 20 L2804 python
+0 21 low262 python
+0 22 L0867 python
+0 23 L1682 python
+0 24 L0842 python
+0 25 L2890 fast
+0 26 L0874 python
+0 27 L0895 python
+0 28 L0912 python
+0 29 L0838 python
+0 30 L0890 python
+0 31 L0836 python
+0 32 L0892 python
+0 33 L0834 python
+0 34 bridge265 python
+0 35 narrow258-11 python
+0 36 L0913 python
+0 37 L0915 python
+0 38 L0926 python
+0 39 narrow260-11 python
+0 40 prior271 python
+0 41 L0877 python
+0 42 L0933 python
+0 43 L1763 python
+0 44 narrow259-13 python
+0 45 L1683 python
+0 46 L1752 python
+0 47 L1765 python
+0 48 cert282-6 python
+0 49 narrow258-13 python
+0 50 L2042 python
+0 51 narrow261-13 python
+0 52 L0903 fast
+0 53 L2085 python
+0 54 cert290-14 python
+0 55 narrow262-11 python
+0 56 prior272-6 python
+0 57 prior274-6 python
+0 58 L0878 python
+0 59 L0881 python
+0 60 narrow267-13 python
+0 61 prior276-6 python
+0 62 L0888 python
+0 63 cert280-6 python
+0 64 cert288-7 python
+0 65 narrow262-13 python
+0 66 L0946 python
+0 67 L1723 python
+0 68 L1747 python
+0 69 L1756 python
+0 70 L1773 python
+0 71 L2049 python
+0 72 cert284-7 python
+0 73 narrow260-13 python
+0 74 narrow264-11 python
+0 75 narrow266-13 python
+0 76 L0899 python
+0 77 L1690 python
+0 78 cert286-7 python
+0 79 prior276-14 python
+0 80 L0889 python
+0 81 L2076 python
+0 82 L2094 python
+0 83 cert296-7 python
+0 84 narrow263-13 python
+0 85 narrow266-11 python
+0 86 prior278-6 python
+0 87 L0887 python
+0 88 L0947 python
+0 89 L1708 python
+0 90 L1762 python
+0 91 L1837 python
+0 92 L2026 python
+0 93 L2059 python
+0 94 L2121 python
+0 95 L2139 python
+0 96 cert292-14 python
+0 97 cert298-7 python
+0 98 L0839 python
+0 99 L1802 python
+0 100 L1816 python
+0 101 L2086 python
+0 102 L2102 python
+0 103 L2154 python
+0 104 L2173 python
+0 105 L2416 python
+0 106 L2585 python
+0 107 L2620 python
+0 108 narrow268-13 python
+0 109 L0821 python
+0 110 L1509 python
+0 111 L2020 python
+0 112 L2127 python
+0 113 cert280-14 python
+0 114 narrow264-13 python
+0 115 narrow268-11 python
+0 116 L0970 python
+0 117 L1783 python
+0 118 L1796 python
+0 119 L1869 python
+0 120 L2024 python
+0 121 L2061 python
+0 122 L2078 python
+0 123 L2306 python
+0 124 L2646 python
+0 125 L2681 python
+0 126 prior274-14 python
+0 127 L0371 python
+0 128 L0576 python
+0 129 L0659 python
+0 130 L0704 python
+0 131 L0734 python
+0 132 L0829 python
+0 133 L1779 python
+0 134 L1789 python
+0 135 L2015 python
+0 136 L2018 python
+0 137 L2050 python
+0 138 L2238 python
+0 139 L2254 python
+0 140 L2268 python
+0 141 L2292 python
+0 142 L2819 python
+0 143 L2828 python
+0 144 cert288-14 python
+0 145 prior272-14 python
+0 146 prior278-14 python
+0 147 L0321 python
+0 148 L0349 python
+0 149 L0406 python
+0 150 L0551 python
+0 151 L0603 python
+0 152 L0614 python
+0 153 L0627 python
+0 154 L0679 python
+0 155 L0769 python
+0 156 L0804 python
+0 157 L0825 python
+0 158 L0827 python
+0 159 L0831 python
+0 160 L0977 python
+0 161 L1904 python
+0 162 L2022 python
+0 163 L2213 python
+0 164 L2280 python
+0 165 L2371 python
+0 166 L2403 python
+0 167 L2445 python
+0 168 L2716 python
+0 169 L2786 python
+0 170 L2820 python
+0 171 L2824 python
+0 172 cert286-14 python
+0 173 cert290-11 python
+0 174 cert290-13 python
+0 175 L0331 python
+0 176 L0511 python
+0 177 L0546 python
+0 178 L0558 python
+0 179 L0565 python
+0 180 L0593 python
+0 181 L0641 python
+0 182 L0906 python
+0 183 L1774 python
+0 184 L2030 python
+0 185 L2069 python
+0 186 L2199 python
+0 187 L2374 python
+0 188 L2380 python
+0 189 L2381 python
+0 190 L2390 python
+0 191 L2398 python
+0 192 L2408 python
+0 193 L2751 python
+0 194 L2849 python
+0 195 cert284-14 python
+0 196 cert292-11 python
+0 197 cert292-13 python
+0 198 L0441 python
+0 199 L0583 python
+0 200 L1771 python
+0 201 L1939 python
+0 202 L2360 python
+0 203 L2376 python
+0 204 L2386 python
+0 205 L2387 python
+0 206 L2395 python
+0 207 L2480 python
+0 208 L2515 python
+0 209 L2794 python
+0 210 L2895 fast
+0 211 low258 python
+0 212 low260 python
+0 213 low264 python
+0 217 L0476 python
+0 218 L0542 python
+0 219 L1299 python
+0 220 L1334 python
+0 221 L1769 python
+0 222 L1969 python
+0 223 L2043 python
+0 224 L2118 python
+0 225 L2372 python
+0 226 L2393 python
+0 227 L2887 python
+0 228 low266 python
+0 229 low268 python
+0 234 L1264 python
+0 235 L1369 python
+0 236 L1404 python
+0 237 L1439 python
+0 238 L1474 python
+0 239 L2370 python
+0 240 L2378 python
+0 241 L2385 python
+0 242 L2550 python
+0 243 L2805 python
+0 244 L2823 python
+0 245 cert290-7 python
+0 246 cert292-7 python
+0 250 L0855 python
+0 251 L0868 python
+0 252 L0875 python
+0 253 L0984 python
+0 254 L1019 python
+0 255 L1054 python
+0 256 L1089 python
+0 257 L1124 python
+0 258 L1159 python
+0 259 L1194 python
+0 260 L1229 python
+0 261 L1544 python
+0 262 L1579 python
+0 263 L1614 python
+0 264 L2004 python
+0 265 L2067 python
+Selected 256 groups covering 5298 early and 3696 late primary codes
+x86_64-linux-gnu-g++-15 (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Checking accel_side.py
+Agreement
+Checking accel_corr.py
+Agreement
+Checking accel_sharp.py
+Agreement
+Checking reactor.py 2000
+Agreement 1999 nonempty boxes of 2000
+Checking atlas.py --boost --audit 1500
+Agreement 1500 nonempty boxes of 1500
+Checking flank.py --boost --audit
+1800 numerical checks passed
+Checking contour.py --boost --audit
+3500 numerical checks passed
+Local native comparisons passed
+part 612019 success
+part 612020 success
+part 612021 success
+part 612022 success
+part 612023 success
+part 612024 success
+part 612025 success
+part 612026 success
+PASS upper geometry 256 groups, 8994 primary codes, 13260783 boxes
+
+real	244m7.875s
+user	1739m58.361s
+sys	1m48.596s
+SUCCESS uppergeo02 2026-12-14T18:02:13Z

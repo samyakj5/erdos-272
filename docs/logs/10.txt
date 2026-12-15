@@ -1,0 +1,324 @@
+BEGIN four01 2026-12-14T13:57:06Z
+PASS 70 21 same 21 {'boxes': 29676, 'descent': 14312, 'split': 7678, 'field': 943, 'cloud': 1038, 'peeled': 191, 'private': 11, 'loss': 4, 'parity': 104, 'double': 2, 'center': 125, 'hull': 1, 'dice': 4923, 'away': 50, 'radius': 273, 'clip': 4, 'tether': 4, 'mix1': 2, 'discount': 10, 'bridge': 1}
+PASS all 70 70 runs 21 different box paths 0 {'boxes': 29676, 'descent': 14312, 'split': 7678, 'field': 943, 'cloud': 1038, 'peeled': 191, 'private': 11, 'loss': 4, 'parity': 104, 'double': 2, 'center': 125, 'hull': 1, 'dice': 4923, 'away': 50, 'radius': 273, 'clip': 4, 'tether': 4, 'mix1': 2, 'discount': 10, 'bridge': 1}
+PASS 71 21 same 21 {'boxes': 37666, 'descent': 18161, 'split': 9751, 'field': 1136, 'cloud': 1741, 'peeled': 304, 'private': 13, 'parity': 87, 'hull': 2, 'center': 140, 'double': 1, 'loss': 8, 'dice': 5942, 'clip': 4, 'radius': 328, 'away': 38, 'bridge': 1, 'discount': 6, 'seat': 1, 'tether': 2}
+PASS all 71 71 runs 21 different box paths 0 {'boxes': 37666, 'descent': 18161, 'split': 9751, 'field': 1136, 'cloud': 1741, 'peeled': 304, 'private': 13, 'parity': 87, 'hull': 2, 'center': 140, 'double': 1, 'loss': 8, 'dice': 5942, 'clip': 4, 'radius': 328, 'away': 38, 'bridge': 1, 'discount': 6, 'seat': 1, 'tether': 2}
+PASS 72 21 same 21 {'boxes': 13398, 'descent': 6838, 'split': 3274, 'field': 459, 'cloud': 232, 'peeled': 126, 'loss': 2, 'parity': 37, 'hull': 3, 'center': 71, 'private': 1, 'dice': 2230, 'radius': 98, 'away': 23, 'tether': 2, 'discount': 1, 'seat': 1}
+PASS all 72 72 runs 21 different box paths 0 {'boxes': 13398, 'descent': 6838, 'split': 3274, 'field': 459, 'cloud': 232, 'peeled': 126, 'loss': 2, 'parity': 37, 'hull': 3, 'center': 71, 'private': 1, 'dice': 2230, 'radius': 98, 'away': 23, 'tether': 2, 'discount': 1, 'seat': 1}
+PASS 73 21 same 21 {'boxes': 44190, 'descent': 21157, 'split': 11515, 'field': 1299, 'cloud': 2468, 'peeled': 318, 'private': 22, 'parity': 131, 'center': 149, 'hull': 4, 'double': 1, 'loss': 7, 'dice': 6729, 'clip': 7, 'radius': 339, 'discount': 3, 'away': 36, 'tether': 3, 'clasp': 2}
+PASS all 73 73 runs 21 different box paths 0 {'boxes': 44190, 'descent': 21157, 'split': 11515, 'field': 1299, 'cloud': 2468, 'peeled': 318, 'private': 22, 'parity': 131, 'center': 149, 'hull': 4, 'double': 1, 'loss': 7, 'dice': 6729, 'clip': 7, 'radius': 339, 'discount': 3, 'away': 36, 'tether': 3, 'clasp': 2}
+PASS 74 21 same 21 {'boxes': 15445, 'descent': 7761, 'split': 3833, 'field': 535, 'cloud': 442, 'private': 4, 'hull': 4, 'peeled': 197, 'parity': 33, 'center': 72, 'dice': 2426, 'radius': 103, 'away': 23, 'clip': 3, 'discount': 7, 'seat': 1, 'loss': 1}
+PASS all 74 74 runs 21 different box paths 0 {'boxes': 15445, 'descent': 7761, 'split': 3833, 'field': 535, 'cloud': 442, 'private': 4, 'hull': 4, 'peeled': 197, 'parity': 33, 'center': 72, 'dice': 2426, 'radius': 103, 'away': 23, 'clip': 3, 'discount': 7, 'seat': 1, 'loss': 1}
+PASS 75 21 same 21 {'boxes': 10890, 'descent': 5489, 'split': 2693, 'field': 364, 'cloud': 256, 'peeled': 150, 'loss': 3, 'private': 2, 'parity': 15, 'center': 50, 'dice': 1787, 'radius': 58, 'clip': 2, 'away': 20, 'discount': 1}
+PASS all 75 75 runs 21 different box paths 0 {'boxes': 10890, 'descent': 5489, 'split': 2693, 'field': 364, 'cloud': 256, 'peeled': 150, 'loss': 3, 'private': 2, 'parity': 15, 'center': 50, 'dice': 1787, 'radius': 58, 'clip': 2, 'away': 20, 'discount': 1}
+PASS 76 21 same 21 {'boxes': 10145, 'descent': 5177, 'split': 2478, 'field': 371, 'cloud': 242, 'peeled': 151, 'hull': 1, 'parity': 19, 'center': 50, 'dice': 1559, 'loss': 1, 'seat': 1, 'clip': 2, 'away': 18, 'radius': 72, 'tether': 1, 'discount': 2}
+PASS all 76 76 runs 21 different box paths 0 {'boxes': 10145, 'descent': 5177, 'split': 2478, 'field': 371, 'cloud': 242, 'peeled': 151, 'hull': 1, 'parity': 19, 'center': 50, 'dice': 1559, 'loss': 1, 'seat': 1, 'clip': 2, 'away': 18, 'radius': 72, 'tether': 1, 'discount': 2}
+PASS 77 21 same 21 {'boxes': 9649, 'descent': 4888, 'split': 2372, 'field': 341, 'cloud': 255, 'peeled': 147, 'loss': 1, 'center': 48, 'parity': 10, 'dice': 1509, 'away': 16, 'radius': 56, 'clip': 3, 'discount': 1, 'seat': 2}
+PASS all 77 77 runs 21 different box paths 0 {'boxes': 9649, 'descent': 4888, 'split': 2372, 'field': 341, 'cloud': 255, 'peeled': 147, 'loss': 1, 'center': 48, 'parity': 10, 'dice': 1509, 'away': 16, 'radius': 56, 'clip': 3, 'discount': 1, 'seat': 2}
+PASS 78 21 same 21 {'boxes': 4981, 'descent': 2635, 'split': 1163, 'field': 180, 'cloud': 63, 'peeled': 85, 'private': 1, 'hull': 4, 'center': 17, 'dice': 791, 'parity': 7, 'radius': 22, 'away': 9, 'clip': 1, 'discount': 3}
+PASS all 78 78 runs 21 different box paths 0 {'boxes': 4981, 'descent': 2635, 'split': 1163, 'field': 180, 'cloud': 63, 'peeled': 85, 'private': 1, 'hull': 4, 'center': 17, 'dice': 791, 'parity': 7, 'radius': 22, 'away': 9, 'clip': 1, 'discount': 3}
+PASS 79 21 same 21 {'boxes': 7820, 'descent': 4011, 'split': 1894, 'field': 285, 'cloud': 168, 'peeled': 130, 'center': 35, 'parity': 6, 'loss': 1, 'dice': 1221, 'away': 23, 'radius': 43, 'discount': 3}
+PASS all 79 79 runs 21 different box paths 0 {'boxes': 7820, 'descent': 4011, 'split': 1894, 'field': 285, 'cloud': 168, 'peeled': 130, 'center': 35, 'parity': 6, 'loss': 1, 'dice': 1221, 'away': 23, 'radius': 43, 'discount': 3}
+PASS 80 21 same 21 {'boxes': 3360, 'descent': 1845, 'split': 747, 'field': 116, 'parity': 5, 'hull': 1, 'peeled': 64, 'cloud': 18, 'center': 20, 'dice': 522, 'away': 6, 'clip': 2, 'radius': 13, 'discount': 1}
+PASS all 80 80 runs 21 different box paths 0 {'boxes': 3360, 'descent': 1845, 'split': 747, 'field': 116, 'parity': 5, 'hull': 1, 'peeled': 64, 'cloud': 18, 'center': 20, 'dice': 522, 'away': 6, 'clip': 2, 'radius': 13, 'discount': 1}
+PASS 81 21 same 21 {'boxes': 5367, 'descent': 2802, 'split': 1273, 'field': 187, 'cloud': 108, 'peeled': 110, 'parity': 5, 'center': 22, 'private': 2, 'dice': 838, 'clip': 1, 'radius': 11, 'away': 8}
+PASS all 81 81 runs 21 different box paths 0 {'boxes': 5367, 'descent': 2802, 'split': 1273, 'field': 187, 'cloud': 108, 'peeled': 110, 'parity': 5, 'center': 22, 'private': 2, 'dice': 838, 'clip': 1, 'radius': 11, 'away': 8}
+PASS 82 21 same 21 {'boxes': 4018, 'descent': 2159, 'split': 919, 'field': 157, 'peeled': 72, 'cloud': 30, 'center': 17, 'double': 1, 'dice': 639, 'loss': 1, 'clip': 2, 'radius': 13, 'away': 4, 'discount': 3, 'parity': 1}
+PASS all 82 82 runs 21 different box paths 0 {'boxes': 4018, 'descent': 2159, 'split': 919, 'field': 157, 'peeled': 72, 'cloud': 30, 'center': 17, 'double': 1, 'dice': 639, 'loss': 1, 'clip': 2, 'radius': 13, 'away': 4, 'discount': 3, 'parity': 1}
+PASS 83 21 same 21 {'boxes': 3054, 'descent': 1667, 'split': 683, 'field': 115, 'peeled': 55, 'cloud': 19, 'private': 1, 'hull': 1, 'parity': 2, 'center': 17, 'dice': 481, 'away': 7, 'radius': 6}
+PASS all 83 83 runs 21 different box paths 0 {'boxes': 3054, 'descent': 1667, 'split': 683, 'field': 115, 'peeled': 55, 'cloud': 19, 'private': 1, 'hull': 1, 'parity': 2, 'center': 17, 'dice': 481, 'away': 7, 'radius': 6}
+PASS 84 21 same 21 {'boxes': 1449, 'descent': 898, 'split': 265, 'field': 48, 'peeled': 17, 'private': 1, 'hull': 1, 'center': 6, 'dice': 207, 'radius': 3, 'clip': 1, 'away': 2}
+PASS all 84 84 runs 21 different box paths 0 {'boxes': 1449, 'descent': 898, 'split': 265, 'field': 48, 'peeled': 17, 'private': 1, 'hull': 1, 'center': 6, 'dice': 207, 'radius': 3, 'clip': 1, 'away': 2}
+PASS 85 21 same 21 {'boxes': 3260, 'descent': 1795, 'split': 723, 'field': 116, 'peeled': 69, 'private': 2, 'cloud': 21, 'parity': 4, 'center': 15, 'dice': 499, 'clip': 5, 'away': 7, 'radius': 3, 'discount': 1}
+PASS all 85 85 runs 21 different box paths 0 {'boxes': 3260, 'descent': 1795, 'split': 723, 'field': 116, 'peeled': 69, 'private': 2, 'cloud': 21, 'parity': 4, 'center': 15, 'dice': 499, 'clip': 5, 'away': 7, 'radius': 3, 'discount': 1}
+PASS 86 21 same 21 {'boxes': 1937, 'descent': 1168, 'split': 374, 'field': 67, 'peeled': 35, 'cloud': 1, 'center': 11, 'dice': 276, 'parity': 1, 'clip': 1, 'radius': 1, 'away': 2}
+PASS all 86 86 runs 21 different box paths 0 {'boxes': 1937, 'descent': 1168, 'split': 374, 'field': 67, 'peeled': 35, 'cloud': 1, 'center': 11, 'dice': 276, 'parity': 1, 'clip': 1, 'radius': 1, 'away': 2}
+PASS 87 21 same 21 {'boxes': 1445, 'descent': 882, 'split': 271, 'field': 46, 'peeled': 22, 'private': 1, 'center': 6, 'dice': 206, 'clip': 2, 'radius': 4, 'away': 5}
+PASS all 87 87 runs 21 different box paths 0 {'boxes': 1445, 'descent': 882, 'split': 271, 'field': 46, 'peeled': 22, 'private': 1, 'center': 6, 'dice': 206, 'clip': 2, 'radius': 4, 'away': 5}
+PASS 88 21 same 21 {'boxes': 1109, 'descent': 704, 'split': 192, 'field': 31, 'peeled': 16, 'parity': 1, 'center': 3, 'dice': 160, 'radius': 1, 'away': 1}
+PASS all 88 88 runs 21 different box paths 0 {'boxes': 1109, 'descent': 704, 'split': 192, 'field': 31, 'peeled': 16, 'parity': 1, 'center': 3, 'dice': 160, 'radius': 1, 'away': 1}
+PASS 89 21 same 21 {'boxes': 1247, 'descent': 778, 'split': 224, 'field': 39, 'peeled': 22, 'hull': 1, 'center': 4, 'dice': 173, 'clip': 2, 'radius': 2, 'away': 2}
+PASS all 89 89 runs 21 different box paths 0 {'boxes': 1247, 'descent': 778, 'split': 224, 'field': 39, 'peeled': 22, 'hull': 1, 'center': 4, 'dice': 173, 'clip': 2, 'radius': 2, 'away': 2}
+PASS 90 21 same 21 {'boxes': 667, 'descent': 460, 'split': 93, 'field': 14, 'peeled': 7, 'center': 5, 'clip': 2, 'dice': 86}
+PASS all 90 90 runs 21 different box paths 0 {'boxes': 667, 'descent': 460, 'split': 93, 'field': 14, 'peeled': 7, 'center': 5, 'clip': 2, 'dice': 86}
+PASS 91 21 same 21 {'boxes': 1301, 'descent': 826, 'split': 227, 'field': 40, 'peeled': 18, 'hull': 2, 'center': 6, 'dice': 172, 'clip': 3, 'radius': 1, 'away': 6}
+PASS all 91 91 runs 21 different box paths 0 {'boxes': 1301, 'descent': 826, 'split': 227, 'field': 40, 'peeled': 18, 'hull': 2, 'center': 6, 'dice': 172, 'clip': 3, 'radius': 1, 'away': 6}
+PASS 92 21 same 21 {'boxes': 795, 'descent': 534, 'split': 120, 'field': 29, 'peeled': 6, 'dice': 102, 'center': 2, 'clip': 1, 'away': 1}
+PASS all 92 92 runs 21 different box paths 0 {'boxes': 795, 'descent': 534, 'split': 120, 'field': 29, 'peeled': 6, 'dice': 102, 'center': 2, 'clip': 1, 'away': 1}
+PASS 93 21 same 21 {'boxes': 762, 'descent': 517, 'split': 112, 'field': 20, 'peeled': 10, 'dice': 100, 'center': 3}
+PASS all 93 93 runs 21 different box paths 0 {'boxes': 762, 'descent': 517, 'split': 112, 'field': 20, 'peeled': 10, 'dice': 100, 'center': 3}
+PASS 94 21 same 21 {'boxes': 591, 'descent': 407, 'split': 82, 'field': 18, 'peeled': 6, 'clip': 1, 'center': 1, 'dice': 76}
+PASS all 94 94 runs 21 different box paths 0 {'boxes': 591, 'descent': 407, 'split': 82, 'field': 18, 'peeled': 6, 'clip': 1, 'center': 1, 'dice': 76}
+PASS 95 21 same 21 {'boxes': 482, 'descent': 343, 'split': 59, 'field': 11, 'peeled': 3, 'center': 6, 'dice': 59, 'away': 1}
+PASS all 95 95 runs 21 different box paths 0 {'boxes': 482, 'descent': 343, 'split': 59, 'field': 11, 'peeled': 3, 'center': 6, 'dice': 59, 'away': 1}
+PASS 96 21 same 21 {'boxes': 328, 'descent': 261, 'split': 23, 'field': 6, 'peeled': 2, 'center': 3, 'dice': 33}
+PASS all 96 96 runs 21 different box paths 0 {'boxes': 328, 'descent': 261, 'split': 23, 'field': 6, 'peeled': 2, 'center': 3, 'dice': 33}
+PASS 97 21 same 21 {'boxes': 592, 'descent': 407, 'split': 82, 'field': 20, 'peeled': 5, 'center': 2, 'dice': 76}
+PASS all 97 97 runs 21 different box paths 0 {'boxes': 592, 'descent': 407, 'split': 82, 'field': 20, 'peeled': 5, 'center': 2, 'dice': 76}
+PASS 98 21 same 21 {'boxes': 330, 'descent': 253, 'split': 28, 'field': 8, 'peeled': 3, 'center': 1, 'dice': 37}
+PASS all 98 98 runs 21 different box paths 0 {'boxes': 330, 'descent': 253, 'split': 28, 'field': 8, 'peeled': 3, 'center': 1, 'dice': 37}
+PASS 99 21 same 21 {'boxes': 324, 'descent': 257, 'split': 23, 'field': 6, 'peeled': 2, 'center': 3, 'dice': 33}
+PASS all 99 99 runs 21 different box paths 0 {'boxes': 324, 'descent': 257, 'split': 23, 'field': 6, 'peeled': 2, 'center': 3, 'dice': 33}
+PASS 100 21 same 21 {'boxes': 294, 'descent': 233, 'split': 20, 'field': 8, 'peeled': 2, 'dice': 31}
+PASS all 100 100 runs 21 different box paths 0 {'boxes': 294, 'descent': 233, 'split': 20, 'field': 8, 'peeled': 2, 'dice': 31}
+PASS 101 21 same 21 {'boxes': 327, 'descent': 256, 'split': 25, 'field': 7, 'peeled': 2, 'center': 2, 'dice': 35}
+PASS all 101 101 runs 21 different box paths 0 {'boxes': 327, 'descent': 256, 'split': 25, 'field': 7, 'peeled': 2, 'center': 2, 'dice': 35}
+PASS 102 21 same 21 {'boxes': 229, 'descent': 196, 'field': 5, 'center': 3, 'dice': 19, 'split': 6}
+PASS all 102 102 runs 21 different box paths 0 {'boxes': 229, 'descent': 196, 'field': 5, 'center': 3, 'dice': 19, 'split': 6}
+PASS 103 21 same 21 {'boxes': 269, 'descent': 214, 'split': 17, 'field': 3, 'peeled': 2, 'center': 3, 'dice': 30}
+PASS all 103 103 runs 21 different box paths 0 {'boxes': 269, 'descent': 214, 'split': 17, 'field': 3, 'peeled': 2, 'center': 3, 'dice': 30}
+PASS 104 21 same 21 {'boxes': 204, 'descent': 179, 'peeled': 2, 'field': 7, 'dice': 13, 'center': 1, 'split': 2}
+PASS all 104 104 runs 21 different box paths 0 {'boxes': 204, 'descent': 179, 'peeled': 2, 'field': 7, 'dice': 13, 'center': 1, 'split': 2}
+PASS 105 21 same 21 {'boxes': 211, 'descent': 184, 'field': 5, 'center': 4, 'dice': 15, 'split': 3}
+PASS all 105 105 runs 21 different box paths 0 {'boxes': 211, 'descent': 184, 'field': 5, 'center': 4, 'dice': 15, 'split': 3}
+PASS 106 21 same 21 {'boxes': 222, 'descent': 193, 'field': 6, 'center': 2, 'dice': 17, 'split': 4}
+PASS all 106 106 runs 21 different box paths 0 {'boxes': 222, 'descent': 193, 'field': 6, 'center': 2, 'dice': 17, 'split': 4}
+PASS 107 21 same 21 {'boxes': 197, 'descent': 172, 'peeled': 2, 'field': 5, 'center': 1, 'dice': 15, 'split': 2}
+PASS all 107 107 runs 21 different box paths 0 {'boxes': 197, 'descent': 172, 'peeled': 2, 'field': 5, 'center': 1, 'dice': 15, 'split': 2}
+PASS 108 21 same 21 {'boxes': 154, 'descent': 133, 'field': 8, 'center': 1, 'dice': 12}
+PASS all 108 108 runs 21 different box paths 0 {'boxes': 154, 'descent': 133, 'field': 8, 'center': 1, 'dice': 12}
+PASS 109 21 same 21 {'boxes': 196, 'descent': 171, 'peeled': 2, 'center': 2, 'field': 3, 'dice': 15, 'clip': 1, 'split': 2}
+PASS all 109 109 runs 21 different box paths 0 {'boxes': 196, 'descent': 171, 'peeled': 2, 'center': 2, 'field': 3, 'dice': 15, 'clip': 1, 'split': 2}
+PASS 110 21 same 21 {'boxes': 156, 'descent': 135, 'field': 8, 'dice': 12, 'center': 1}
+PASS all 110 110 runs 21 different box paths 0 {'boxes': 156, 'descent': 135, 'field': 8, 'dice': 12, 'center': 1}
+PASS 111 21 same 21 {'boxes': 161, 'descent': 140, 'peeled': 2, 'field': 6, 'dice': 13}
+PASS all 111 111 runs 21 different box paths 0 {'boxes': 161, 'descent': 140, 'peeled': 2, 'field': 6, 'dice': 13}
+PASS 112 21 same 21 {'boxes': 154, 'descent': 133, 'peeled': 1, 'center': 4, 'field': 4, 'dice': 12}
+PASS all 112 112 runs 21 different box paths 0 {'boxes': 154, 'descent': 133, 'peeled': 1, 'center': 4, 'field': 4, 'dice': 12}
+PASS 113 21 same 21 {'boxes': 161, 'descent': 140, 'peeled': 2, 'field': 5, 'dice': 14}
+PASS all 113 113 runs 21 different box paths 0 {'boxes': 161, 'descent': 140, 'peeled': 2, 'field': 5, 'dice': 14}
+PASS 114 21 same 21 {'boxes': 136, 'descent': 115, 'peeled': 1, 'field': 6, 'dice': 12, 'center': 2}
+PASS all 114 114 runs 21 different box paths 0 {'boxes': 136, 'descent': 115, 'peeled': 1, 'field': 6, 'dice': 12, 'center': 2}
+PASS 115 21 same 21 {'boxes': 154, 'descent': 133, 'peeled': 1, 'field': 6, 'center': 2, 'dice': 12}
+PASS all 115 115 runs 21 different box paths 0 {'boxes': 154, 'descent': 133, 'peeled': 1, 'field': 6, 'center': 2, 'dice': 12}
+PASS 116 21 same 21 {'boxes': 126, 'descent': 105, 'peeled': 2, 'field': 5, 'dice': 11, 'center': 3}
+PASS all 116 116 runs 21 different box paths 0 {'boxes': 126, 'descent': 105, 'peeled': 2, 'field': 5, 'dice': 11, 'center': 3}
+PASS 117 21 same 21 {'boxes': 120, 'descent': 99, 'peeled': 1, 'field': 6, 'dice': 11, 'center': 3}
+PASS all 117 117 runs 21 different box paths 0 {'boxes': 120, 'descent': 99, 'peeled': 1, 'field': 6, 'dice': 11, 'center': 3}
+PASS 118 21 same 21 {'boxes': 118, 'descent': 97, 'field': 6, 'peeled': 1, 'dice': 12, 'center': 2}
+PASS all 118 118 runs 21 different box paths 0 {'boxes': 118, 'descent': 97, 'field': 6, 'peeled': 1, 'dice': 12, 'center': 2}
+PASS 119 21 same 21 {'boxes': 106, 'descent': 85, 'field': 7, 'peeled': 1, 'dice': 12, 'center': 1}
+PASS all 119 119 runs 21 different box paths 0 {'boxes': 106, 'descent': 85, 'field': 7, 'peeled': 1, 'dice': 12, 'center': 1}
+PASS 120 21 same 21 {'boxes': 91, 'descent': 70, 'field': 7, 'dice': 12, 'center': 2}
+PASS all 120 120 runs 21 different box paths 0 {'boxes': 91, 'descent': 70, 'field': 7, 'dice': 12, 'center': 2}
+PASS 121 21 same 21 {'boxes': 136, 'descent': 115, 'peeled': 1, 'field': 6, 'center': 3, 'dice': 11}
+PASS all 121 121 runs 21 different box paths 0 {'boxes': 136, 'descent': 115, 'peeled': 1, 'field': 6, 'center': 3, 'dice': 11}
+PASS 122 21 same 21 {'boxes': 105, 'descent': 84, 'field': 6, 'peeled': 1, 'dice': 13, 'center': 1}
+PASS all 122 122 runs 21 different box paths 0 {'boxes': 105, 'descent': 84, 'field': 6, 'peeled': 1, 'dice': 13, 'center': 1}
+PASS 123 21 same 21 {'boxes': 99, 'descent': 78, 'field': 7, 'radius': 1, 'dice': 11, 'center': 2}
+PASS all 123 123 runs 21 different box paths 0 {'boxes': 99, 'descent': 78, 'field': 7, 'radius': 1, 'dice': 11, 'center': 2}
+PASS 124 21 same 21 {'boxes': 89, 'descent': 68, 'field': 7, 'dice': 13, 'center': 1}
+PASS all 124 124 runs 21 different box paths 0 {'boxes': 89, 'descent': 68, 'field': 7, 'dice': 13, 'center': 1}
+PASS 125 21 same 21 {'boxes': 87, 'descent': 66, 'field': 5, 'mix1': 1, 'dice': 12, 'center': 3}
+PASS all 125 125 runs 21 different box paths 0 {'boxes': 87, 'descent': 66, 'field': 5, 'mix1': 1, 'dice': 12, 'center': 3}
+PASS 126 21 same 21 {'boxes': 73, 'descent': 52, 'field': 7, 'peeled': 1, 'dice': 12, 'center': 1}
+PASS all 126 126 runs 21 different box paths 0 {'boxes': 73, 'descent': 52, 'field': 7, 'peeled': 1, 'dice': 12, 'center': 1}
+PASS 127 21 same 21 {'boxes': 90, 'descent': 69, 'field': 5, 'radius': 1, 'dice': 11, 'center': 4}
+PASS all 127 127 runs 21 different box paths 0 {'boxes': 90, 'descent': 69, 'field': 5, 'radius': 1, 'dice': 11, 'center': 4}
+PASS 128 21 same 21 {'boxes': 71, 'descent': 50, 'field': 8, 'dice': 12, 'center': 1}
+PASS all 128 128 runs 21 different box paths 0 {'boxes': 71, 'descent': 50, 'field': 8, 'dice': 12, 'center': 1}
+PASS 129 21 same 21 {'boxes': 74, 'descent': 53, 'field': 6, 'peeled': 1, 'dice': 13, 'center': 1}
+PASS all 129 129 runs 21 different box paths 0 {'boxes': 74, 'descent': 53, 'field': 6, 'peeled': 1, 'dice': 13, 'center': 1}
+PASS 130 21 same 21 {'boxes': 72, 'descent': 51, 'field': 9, 'dice': 10, 'center': 2}
+PASS all 130 130 runs 21 different box paths 0 {'boxes': 72, 'descent': 51, 'field': 9, 'dice': 10, 'center': 2}
+PASS 131 21 same 21 {'boxes': 73, 'descent': 52, 'field': 8, 'dice': 12, 'center': 1}
+PASS all 131 131 runs 21 different box paths 0 {'boxes': 73, 'descent': 52, 'field': 8, 'dice': 12, 'center': 1}
+PASS 132 21 same 21 {'boxes': 59, 'descent': 38, 'field': 7, 'mix1': 1, 'dice': 12, 'center': 1}
+PASS all 132 132 runs 21 different box paths 0 {'boxes': 59, 'descent': 38, 'field': 7, 'mix1': 1, 'dice': 12, 'center': 1}
+PASS 133 21 same 21 {'boxes': 71, 'descent': 50, 'field': 9, 'dice': 11, 'center': 1}
+PASS all 133 133 runs 21 different box paths 0 {'boxes': 71, 'descent': 50, 'field': 9, 'dice': 11, 'center': 1}
+PASS 134 21 same 21 {'boxes': 62, 'descent': 41, 'field': 6, 'mix1': 1, 'dice': 13, 'center': 1}
+PASS all 134 134 runs 21 different box paths 0 {'boxes': 62, 'descent': 41, 'field': 6, 'mix1': 1, 'dice': 13, 'center': 1}
+PASS 135 21 same 21 {'boxes': 58, 'descent': 37, 'field': 8, 'mix1': 1, 'dice': 11, 'center': 1}
+PASS all 135 135 runs 21 different box paths 0 {'boxes': 58, 'descent': 37, 'field': 8, 'mix1': 1, 'dice': 11, 'center': 1}
+PASS 136 21 same 21 {'boxes': 58, 'descent': 37, 'field': 7, 'mix1': 1, 'dice': 10, 'center': 3}
+PASS all 136 136 runs 21 different box paths 0 {'boxes': 58, 'descent': 37, 'field': 7, 'mix1': 1, 'dice': 10, 'center': 3}
+PASS 137 21 same 21 {'boxes': 60, 'descent': 39, 'field': 7, 'mix1': 1, 'dice': 10, 'center': 3}
+PASS all 137 137 runs 21 different box paths 0 {'boxes': 60, 'descent': 39, 'field': 7, 'mix1': 1, 'dice': 10, 'center': 3}
+PASS 138 21 same 21 {'boxes': 50, 'descent': 31, 'field': 5, 'dice': 13, 'center': 1}
+PASS all 138 138 runs 21 different box paths 0 {'boxes': 50, 'descent': 31, 'field': 5, 'dice': 13, 'center': 1}
+PASS 139 21 same 21 {'boxes': 55, 'descent': 34, 'field': 8, 'mix1': 1, 'dice': 11, 'center': 1}
+PASS all 139 139 runs 21 different box paths 0 {'boxes': 55, 'descent': 34, 'field': 8, 'mix1': 1, 'dice': 11, 'center': 1}
+PASS 140 21 same 21 {'boxes': 41, 'center': 3, 'descent': 24, 'field': 3, 'dice': 9, 'mix1': 1, 'radius': 1}
+PASS all 140 140 runs 21 different box paths 0 {'boxes': 41, 'center': 3, 'descent': 24, 'field': 3, 'dice': 9, 'mix1': 1, 'radius': 1}
+PASS 141 21 same 21 {'boxes': 51, 'descent': 32, 'field': 4, 'dice': 14, 'center': 1}
+PASS all 141 141 runs 21 different box paths 0 {'boxes': 51, 'descent': 32, 'field': 4, 'dice': 14, 'center': 1}
+PASS 142 21 same 21 {'boxes': 44, 'center': 3, 'descent': 27, 'field': 3, 'dice': 9, 'mix1': 1, 'radius': 1}
+PASS all 142 142 runs 21 different box paths 0 {'boxes': 44, 'center': 3, 'descent': 27, 'field': 3, 'dice': 9, 'mix1': 1, 'radius': 1}
+PASS 143 21 same 21 {'boxes': 39, 'center': 3, 'descent': 22, 'field': 4, 'mix1': 1, 'dice': 9}
+PASS all 143 143 runs 21 different box paths 0 {'boxes': 39, 'center': 3, 'descent': 22, 'field': 4, 'mix1': 1, 'dice': 9}
+PASS 144 21 same 21 {'boxes': 39, 'center': 2, 'descent': 22, 'field': 5, 'mix1': 1, 'dice': 9}
+PASS all 144 144 runs 21 different box paths 0 {'boxes': 39, 'center': 2, 'descent': 22, 'field': 5, 'mix1': 1, 'dice': 9}
+PASS 145 21 same 21 {'boxes': 45, 'center': 2, 'descent': 28, 'field': 3, 'dice': 11, 'mix1': 1}
+PASS all 145 145 runs 21 different box paths 0 {'boxes': 45, 'center': 2, 'descent': 28, 'field': 3, 'dice': 11, 'mix1': 1}
+PASS 146 21 same 21 {'boxes': 42, 'center': 3, 'descent': 25, 'field': 4, 'mix1': 1, 'dice': 9}
+PASS all 146 146 runs 21 different box paths 0 {'boxes': 42, 'center': 3, 'descent': 25, 'field': 4, 'mix1': 1, 'dice': 9}
+PASS 147 21 same 21 {'boxes': 38, 'center': 1, 'descent': 21, 'field': 5, 'mix1': 1, 'dice': 10}
+PASS all 147 147 runs 21 different box paths 0 {'boxes': 38, 'center': 1, 'descent': 21, 'field': 5, 'mix1': 1, 'dice': 10}
+PASS 148 21 same 21 {'boxes': 39, 'center': 3, 'descent': 22, 'field': 5, 'mix1': 1, 'dice': 8}
+PASS all 148 148 runs 21 different box paths 0 {'boxes': 39, 'center': 3, 'descent': 22, 'field': 5, 'mix1': 1, 'dice': 8}
+PASS 149 21 same 21 {'boxes': 39, 'center': 2, 'descent': 22, 'field': 5, 'mix1': 1, 'dice': 9}
+PASS all 149 149 runs 21 different box paths 0 {'boxes': 39, 'center': 2, 'descent': 22, 'field': 5, 'mix1': 1, 'dice': 9}
+PASS 150 24 same 24 {'boxes': 40, 'descent': 24, 'field': 3, 'dice': 9, 'mix1': 1, 'radius': 2, 'center': 1}
+PASS all 150 150 runs 24 different box paths 0 {'boxes': 40, 'descent': 24, 'field': 3, 'dice': 9, 'mix1': 1, 'radius': 2, 'center': 1}
+PASS 151 24 same 24 {'boxes': 50, 'center': 3, 'descent': 30, 'field': 4, 'dice': 12, 'mix1': 1}
+PASS all 151 151 runs 24 different box paths 0 {'boxes': 50, 'center': 3, 'descent': 30, 'field': 4, 'dice': 12, 'mix1': 1}
+PASS 152 24 same 24 {'boxes': 38, 'descent': 22, 'field': 3, 'dice': 11, 'mix1': 1, 'center': 1}
+PASS all 152 152 runs 24 different box paths 0 {'boxes': 38, 'descent': 22, 'field': 3, 'dice': 11, 'mix1': 1, 'center': 1}
+PASS 153 24 same 24 {'boxes': 40, 'descent': 24, 'field': 3, 'dice': 11, 'mix1': 1, 'center': 1}
+PASS all 153 153 runs 24 different box paths 0 {'boxes': 40, 'descent': 24, 'field': 3, 'dice': 11, 'mix1': 1, 'center': 1}
+PASS 154 24 same 24 {'boxes': 37, 'descent': 21, 'field': 4, 'mix1': 1, 'dice': 10, 'center': 1}
+PASS all 154 154 runs 24 different box paths 0 {'boxes': 37, 'descent': 21, 'field': 4, 'mix1': 1, 'dice': 10, 'center': 1}
+PASS 155 24 same 24 {'boxes': 38, 'descent': 22, 'field': 3, 'dice': 11, 'mix1': 1, 'center': 1}
+PASS all 155 155 runs 24 different box paths 0 {'boxes': 38, 'descent': 22, 'field': 3, 'dice': 11, 'mix1': 1, 'center': 1}
+PASS 156 24 same 24 {'boxes': 38, 'descent': 22, 'field': 5, 'mix1': 1, 'dice': 10}
+PASS all 156 156 runs 24 different box paths 0 {'boxes': 38, 'descent': 22, 'field': 5, 'mix1': 1, 'dice': 10}
+PASS 157 24 same 24 {'boxes': 38, 'descent': 22, 'field': 3, 'dice': 10, 'mix1': 1, 'center': 2}
+PASS all 157 157 runs 24 different box paths 0 {'boxes': 38, 'descent': 22, 'field': 3, 'dice': 10, 'mix1': 1, 'center': 2}
+PASS 158 24 same 24 {'boxes': 37, 'descent': 21, 'field': 5, 'mix1': 1, 'dice': 9, 'center': 1}
+PASS all 158 158 runs 24 different box paths 0 {'boxes': 37, 'descent': 21, 'field': 5, 'mix1': 1, 'dice': 9, 'center': 1}
+PASS 159 24 same 24 {'boxes': 35, 'descent': 19, 'field': 5, 'mix1': 2, 'dice': 8, 'center': 1}
+PASS all 159 159 runs 24 different box paths 0 {'boxes': 35, 'descent': 19, 'field': 5, 'mix1': 2, 'dice': 8, 'center': 1}
+PASS 160 24 same 24 {'boxes': 32, 'descent': 17, 'clip': 2, 'field': 2, 'dice': 9, 'mix1': 1, 'center': 1}
+PASS all 160 160 runs 24 different box paths 0 {'boxes': 32, 'descent': 17, 'clip': 2, 'field': 2, 'dice': 9, 'mix1': 1, 'center': 1}
+PASS 161 24 same 24 {'boxes': 36, 'descent': 20, 'field': 5, 'mix1': 2, 'dice': 9}
+PASS all 161 161 runs 24 different box paths 0 {'boxes': 36, 'descent': 20, 'field': 5, 'mix1': 2, 'dice': 9}
+PASS 162 24 same 24 {'boxes': 32, 'descent': 17, 'clip': 2, 'field': 2, 'dice': 10, 'mix1': 1}
+PASS all 162 162 runs 24 different box paths 0 {'boxes': 32, 'descent': 17, 'clip': 2, 'field': 2, 'dice': 10, 'mix1': 1}
+PASS 163 24 same 24 {'boxes': 35, 'descent': 19, 'field': 4, 'dice': 8, 'mix1': 2, 'radius': 1, 'center': 1}
+PASS all 163 163 runs 24 different box paths 0 {'boxes': 35, 'descent': 19, 'field': 4, 'dice': 8, 'mix1': 2, 'radius': 1, 'center': 1}
+PASS 164 24 same 24 {'boxes': 27, 'descent': 14, 'field': 3, 'dice': 9, 'mix1': 1}
+PASS all 164 164 runs 24 different box paths 0 {'boxes': 27, 'descent': 14, 'field': 3, 'dice': 9, 'mix1': 1}
+PASS 165 24 same 24 {'boxes': 27, 'descent': 14, 'field': 3, 'dice': 9, 'mix1': 1}
+PASS all 165 165 runs 24 different box paths 0 {'boxes': 27, 'descent': 14, 'field': 3, 'dice': 9, 'mix1': 1}
+PASS 166 24 same 24 {'boxes': 27, 'descent': 14, 'field': 4, 'mix1': 1, 'dice': 8}
+PASS all 166 166 runs 24 different box paths 0 {'boxes': 27, 'descent': 14, 'field': 4, 'mix1': 1, 'dice': 8}
+PASS 167 24 same 24 {'boxes': 27, 'descent': 14, 'field': 5, 'mix1': 1, 'dice': 7}
+PASS all 167 167 runs 24 different box paths 0 {'boxes': 27, 'descent': 14, 'field': 5, 'mix1': 1, 'dice': 7}
+PASS 168 24 same 24 {'boxes': 26, 'descent': 13, 'field': 4, 'clip': 1, 'mix1': 2, 'dice': 4, 'radius': 2}
+PASS all 168 168 runs 24 different box paths 0 {'boxes': 26, 'descent': 13, 'field': 4, 'clip': 1, 'mix1': 2, 'dice': 4, 'radius': 2}
+PASS 169 24 same 24 {'boxes': 27, 'descent': 14, 'field': 4, 'mix1': 1, 'dice': 8}
+PASS all 169 169 runs 24 different box paths 0 {'boxes': 27, 'descent': 14, 'field': 4, 'mix1': 1, 'dice': 8}
+PASS 170 24 same 24 {'boxes': 26, 'descent': 13, 'field': 5, 'mix1': 2, 'dice': 5, 'radius': 1}
+PASS all 170 170 runs 24 different box paths 0 {'boxes': 26, 'descent': 13, 'field': 5, 'mix1': 2, 'dice': 5, 'radius': 1}
+PASS 171 24 same 24 {'boxes': 26, 'descent': 13, 'field': 5, 'mix1': 2, 'dice': 5, 'radius': 1}
+PASS all 171 171 runs 24 different box paths 0 {'boxes': 26, 'descent': 13, 'field': 5, 'mix1': 2, 'dice': 5, 'radius': 1}
+PASS 172 24 same 24 {'boxes': 26, 'descent': 13, 'field': 5, 'mix1': 2, 'dice': 5, 'radius': 1}
+PASS all 172 172 runs 24 different box paths 0 {'boxes': 26, 'descent': 13, 'field': 5, 'mix1': 2, 'dice': 5, 'radius': 1}
+PASS 173 24 same 24 {'boxes': 26, 'descent': 13, 'field': 4, 'dice': 6, 'mix1': 2, 'radius': 1}
+PASS all 173 173 runs 24 different box paths 0 {'boxes': 26, 'descent': 13, 'field': 4, 'dice': 6, 'mix1': 2, 'radius': 1}
+PASS 174 24 same 24 {'boxes': 20, 'descent': 10, 'field': 3, 'dice': 6, 'mix1': 1}
+PASS all 174 174 runs 24 different box paths 0 {'boxes': 20, 'descent': 10, 'field': 3, 'dice': 6, 'mix1': 1}
+PASS 175 24 same 24 {'boxes': 22, 'descent': 11, 'clip': 1, 'field': 2, 'dice': 7, 'mix1': 1}
+PASS all 175 175 runs 24 different box paths 0 {'boxes': 22, 'descent': 11, 'clip': 1, 'field': 2, 'dice': 7, 'mix1': 1}
+PASS 176 24 same 24 {'boxes': 20, 'descent': 10, 'field': 4, 'mix1': 1, 'dice': 5}
+PASS all 176 176 runs 24 different box paths 0 {'boxes': 20, 'descent': 10, 'field': 4, 'mix1': 1, 'dice': 5}
+PASS 177 24 same 24 {'boxes': 20, 'descent': 10, 'field': 3, 'dice': 6, 'mix1': 1}
+PASS all 177 177 runs 24 different box paths 0 {'boxes': 20, 'descent': 10, 'field': 3, 'dice': 6, 'mix1': 1}
+PASS 178 24 same 24 {'boxes': 20, 'descent': 10, 'field': 4, 'mix1': 1, 'dice': 5}
+PASS all 178 178 runs 24 different box paths 0 {'boxes': 20, 'descent': 10, 'field': 4, 'mix1': 1, 'dice': 5}
+PASS 179 24 same 24 {'boxes': 20, 'descent': 10, 'field': 5, 'mix1': 2, 'dice': 2, 'radius': 1}
+PASS all 179 179 runs 24 different box paths 0 {'boxes': 20, 'descent': 10, 'field': 5, 'mix1': 2, 'dice': 2, 'radius': 1}
+PASS 180 24 same 24 {'boxes': 20, 'descent': 10, 'clip': 3, 'field': 1, 'dice': 5, 'mix1': 1}
+PASS all 180 180 runs 24 different box paths 0 {'boxes': 20, 'descent': 10, 'clip': 3, 'field': 1, 'dice': 5, 'mix1': 1}
+PASS 181 24 same 24 {'boxes': 20, 'descent': 10, 'field': 4, 'mix1': 1, 'dice': 5}
+PASS all 181 181 runs 24 different box paths 0 {'boxes': 20, 'descent': 10, 'field': 4, 'mix1': 1, 'dice': 5}
+PASS independent common comparison, 2448 runs, 222876 boxes, 0 different paths
+Running review4.py
+Running verify.py
+axes 14
+wing 89
+onion 94
+ramp 94
+centers 384
+upper 5542
+short 9022
+middle 41 3807662
+common 222876
+cells 130521 from local receipts 11904 depending on lg:high and prop:pairs-pre 118617
+center records 334832 arm records 9219 axis tasks 1997
+source counts [('axes393', 6), ('axes396', 8), ('balcony110', 1), ('balcony111', 1), ('balcony117', 4), ('balcony120', 1), ('balcony57', 2), ('balcony64', 1), ('balcony74', 1), ('balcony87', 4), ('balcony91', 1), ('balcony92', 1), ('centers', 140), ('common', 2448), ('cover144', 1), ('fern52', 8), ('fern54', 8), ('fern55', 1), ('fern56', 49), ('fern57', 1), ('fern58', 1), ('fern59', 8), ('fern60', 1), ('fern62', 2), ('fern63', 9), ('fern66', 2), ('fern72', 2), ('fern76', 4), ('fern77', 16), ('fern77g', 9), ('fern78', 2), ('fern79', 2), ('fern80g', 83), ('fern81', 7), ('fern83', 7), ('fern86', 7), ('fern87', 5), ('fern88', 2), ('fern89', 3), ('fern90', 4), ('lg:high', 56172), ('odd', 154), ('onion', 5), ('overlap+short', 139), ('partial4+short4+twins', 11), ('probe44', 94), ('prop:pairs-pre', 62445), ('railing102', 3), ('ripple48', 10), ('short', 3480), ('sweep144', 1), ('upper', 5004), ('weighted', 65), ('wing', 75)]
+sources.sha256 904 b684e4d6d59ad51f427b5d1a116267ca3889439448645f673db4bcdec03562f3
+notes.sha256 64 ed8100b88a963f961cc0df92bf480dbd79f0f473ea1472884bb9c62ad6643db5
+receipts.sha256 6287 011e4e870c5da8725f294eccdb3fddc41a1999b67717808ffd07253001cdc001
+tables.sha256 6 608a5cc883ae23d46d9db43ee671ae1d9e11102666afce9d7825efc5b41c0c3a
+PASS n=22..299 k=4, conditional on companions lg:high and prop:pairs-pre for upper h at n>=70
+Running edition3.py plan
+Running audit_routes4.py <work>/tmp/<dir>/schedule.txt
+RAMP 242 pivots, 372 tasks. ONION 23
+CENTERS 436 mode boards 334832 placements
+AXES 1997 groups 18192 uncollapsed placements
+WING 9219 arms across 50 board cases
+COVERAGE 130521 triples 9814 jobs, no scope gaps
+Running audit_small4.py
+SUBSETS 15 {'total': 16384, 'crooked': 16342, 'roots': 130865, 'singleton unrooted': 38} root_hypotheses 136 shapes [7, 10, 16, 18, 21, 16, 10, 10, 6] quadruples 1332 slots 13094
+MARKINGS 1155 grid parameters 584322 ideal scores
+PRIME overlap tables 5..69; CRT lifts checked through 69
+Running audit_onion4.py
+PASS hypergraph 170 64654 28 50030 (5888, 736, 533632, 9346, 1082400, 33825, 3840, 74880, 9360, 279616, 480, 17476)
+PASS crooked sevens 100944 11
+PASS overlap 22 54
+PASS overlap 23 66
+Running grid70audit.py
+checked 200 20580 226340
+checked 400 43152 224686
+checked 600 66260 224582
+checked 800 91360 171420
+checked 1000 117684 112944
+checked 1200 144784 73444
+PASS 1380 price vectors 171344 supplemental inequalities, minimum slack 61332
+PASS retained records, index coverage, shape and registration checks, and supplemental integer inequalities.
+The full arithmetic has not been rerun by this command.
+For n >= 70 the result still uses lg:high and prop:pairs-pre.
+Running smoke.py build 6
+Running smoke.py imports 4
+Running edition3.py plan
+Running audit_routes4.py <work>/source/buildkits/fourKit/agents/structure/four_packet/fresh4-traces/plan.out
+RAMP 242 pivots, 372 tasks. ONION 23
+CENTERS 436 mode boards 334832 placements
+AXES 1997 groups 18192 uncollapsed placements
+WING 9219 arms across 50 board cases
+COVERAGE 130521 triples 9814 jobs, no scope gaps
+Running guard04180.py run --main fresh4 --stage guard04180-stage --schedulers-idle --install-after-run
+04180 wing390 rank 875 preceding untouched jobs since nearest pending 874
+VERIFIED 04180 11/11 arms, identical counters, sha256 12c2a8f1703efd40481cbe11819e4e1450e0880258aa73cb82b234cfe6b67770
+04180 wing390 rank 875 preceding untouched jobs since nearest pending 874
+LINKED AND AUDITED <work>/source/buildkits/fourKit/agents/structure/four_packet/fresh4/04180.log one job only, full edition3 audit still required
+Running guard04180.py audit --main fresh4 --stage guard04180-stage
+VERIFIED 04180 11/11 arms, identical counters, sha256 12c2a8f1703efd40481cbe11819e4e1450e0880258aa73cb82b234cfe6b67770
+LINKED AND AUDITED <work>/source/buildkits/fourKit/agents/structure/four_packet/fresh4/04180.log one job only, full edition3 audit still required
+Running guard04180.py audit --main fresh4 --stage guard04180-stage
+VERIFIED 04180 11/11 arms, identical counters, sha256 12c2a8f1703efd40481cbe11819e4e1450e0880258aa73cb82b234cfe6b67770
+LINKED AND AUDITED <work>/source/buildkits/fourKit/agents/structure/four_packet/fresh4/04180.log one job only, full edition3 audit still required
+Running edition3.py audit --out fresh4
+Running checkgrid70.py <work>/source/buildkits/fourKit/agents/structure/four_packet/fresh4-traces/audit.out
+Audit transcript matches the domain of 1380 price vectors and 171344 inequalities.
+Reported minimum slack 61332
+This checks transcript structure only. Separate arithmetic and provenance checks are required.
+PASS guarded third-edition local arithmetic, 9814 receipts, index SHA256 6db14fad773ffdb9d2ef4cfb385f06495310f0b91ad70dcc194d9b277378587a
+The two high-h companion proofs are separate obligations.
+Running guard04180.py audit --main fresh4 --stage guard04180-stage
+VERIFIED 04180 11/11 arms, identical counters, sha256 12c2a8f1703efd40481cbe11819e4e1450e0880258aa73cb82b234cfe6b67770
+LINKED AND AUDITED <work>/source/buildkits/fourKit/agents/structure/four_packet/fresh4/04180.log one job only, full edition3 audit still required
+Running edition3.py audit --out fresh4
+checked 200 20580 226340
+checked 400 43152 224686
+checked 600 66260 224582
+checked 800 91360 171420
+checked 1000 117684 112944
+checked 1200 144784 73444
+PASS 1380 price vectors 171344 supplemental inequalities, minimum slack 61332
+JOBS 9814 of 9814 historical_hours 174.96
+TOTAL {'PASS': 9814} time 55.58
+COMPLETE all k4 local arithmetic. Separate companions required for high h at n>=70.
+Running checkgrid70.py <work>/source/buildkits/fourKit/agents/structure/four_packet/fresh4-traces/audit.out
+Audit transcript matches the domain of 1380 price vectors and 171344 inequalities.
+Reported minimum slack 61332
+This checks transcript structure only. Separate arithmetic and provenance checks are required.
+PASS guarded third-edition local arithmetic, 9814 receipts, index SHA256 6db14fad773ffdb9d2ef4cfb385f06495310f0b91ad70dcc194d9b277378587a
+The two high-h companion proofs are separate obligations.
+
+real	401m43.693s
+user	9058m39.947s
+sys	5m52.997s
+SUCCESS four01 2026-12-14T20:38:50Z

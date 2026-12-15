@@ -14,6 +14,8 @@ $$t(n)=\binom n2+\left\lceil\frac n4\right\rceil \qquad(n\ge 1).$$
 
 This is the value attained by Szabó's construction. The result addresses [Erdős problem 272](https://www.erdosproblems.com/272) and the conjecture in [Yang's paper](https://arxiv.org/abs/2607.23004). The theorem concerns the maximum size. It makes no assertion that every extremal family has a common point.
 
+[Why the cases cover every family](docs/coverage.md) · [Numerical replay logs](docs/logs/README.md) · [Endpoint axiom report](docs/axioms.md)
+
 ## Reading the proof
 
 The [short guide](paper/guide/Erdos-272-guide.pdf) gives the construction and proves the upper bound for families with a common point. Sections 4–8 explain how the proposed proof handles the remaining families. Section 9 assembles the ranges and cites the finite comparisons in the full preprint. The [guide’s LaTeX source](paper/guide/tex/main.tex) builds with pdfLaTeX.

@@ -1,0 +1,304 @@
+BEGIN upperdirect01 2026-12-14T13:57:27Z
+Checking gaps.py
+threshold 11 rate 80 mixed 24 integral pairs 774
+threshold 12 rate 97 mixed 38 integral pairs 1402
+threshold 13 rate 120 mixed 42 integral pairs 1674
+Printed and computed gap lists and pooled tail inequalities agree.
+Checking proof/large/minima/scalar/fee.py
+Max J_2 on 299 7 at gaps [30, 60]
+Max doubled-list top three sum 21
+Checking replay.py tables
+Running check.py
+SHA-256 matched 794 files
+Coverage confirmed for 9414 required parameter combinations using 2896 selected leaves in 426 records.
+Boxes on these leaves 7257176
+Complementary report coverage confirmed. This audits records. It does not recompute their inequalities.
+Passed 258 269 1296 board/k/h/branch choices 2195210 boxes 24 trials
+Passed 270 279 1080 board/k/h/branch choices 1336042 boxes 10 trials
+280 283 parameter bands 62 board/k/h/branch choices 432 boxes 427834
+284 289 parameter bands 84 board/k/h/branch choices 528 boxes 723729
+290 299 parameter bands 140 board/k/h/branch choices 880 boxes 1326665
+All required cases occur exactly once. 1840 choices and 2478228 boxes.
+Geometric intervals 9414 required plus 168 additional tuples
+Receipt arithmetic passed for 14,700 high pairs, 384 middle pairs and 43,713 contact boxes
+These checks do not reproduce the logged inequalities.
+Running gaps.py
+threshold 11 rate 80 mixed 24 integral pairs 774
+threshold 12 rate 97 mixed 38 integral pairs 1402
+threshold 13 rate 120 mixed 42 integral pairs 1674
+Printed and computed gap lists and pooled tail inequalities agree.
+Running proof/large/high/window.go
+Matched window.log
+Running proof/large/high/prices.py <work>/source/buildkits/upper150/independent/assembled150
+Matched prices.log
+Running independent/assembled150/pairs/nextcheck.py
+Matched nextcheck.log
+Running independent/assembled150/pairs/strong.py
+Matched strong.log
+Running independent/assembled150/algebra/audit_prices.py
+Half-grid cases 8 3 13 lower bound 62
+Half-grid cases 7 4 499 lower bound 62
+Half-grid cases 9 3 1102 lower bound 88
+Half-grid cases 8 4 22692 lower bound 88
+Half-grid cases 7 5 391758 lower bound 88
+Half-grid cases 10 3 171 lower bound 108
+Half-grid cases 9 4 9833 lower bound 108
+Half-grid cases 8 5 288771 lower bound 108
+Half-grid cases 9 5 16 lower bound 108
+all price checks passed
+Running independent/assembled150/algebra/active.py
+5 3 Counter({3: 340, 2: 65, 1: 10, 0: 1}) 30 [] 0 []
+6 3 Counter({3: 693, 2: 106, 1: 13, 0: 1}) 44 [-5.0, -3.0, -1.0] 0 []
+5 4 Counter({4: 1515, 3: 340, 2: 65, 1: 10, 0: 1}) 40 [] 0 []
+7 3 Counter({3: 1196, 2: 156, 1: 16, 0: 1}) 50 [2.5, 3.5, 4.5] 0 []
+6 4 Counter({4: 3917, 3: 693, 2: 106, 1: 13, 0: 1}) 60 [] 0 []
+8 3 Counter({3: 1988, 2: 220, 1: 19, 0: 1}) 72 [3.5, 4.5, 5.5] 0 []
+7 4 Counter({4: 7849, 3: 1196, 2: 156, 1: 16, 0: 1}) 84 [] 0 []
+6 5 Counter({5: 19712, 4: 3917, 3: 693, 2: 106, 1: 13, 0: 1}) 75 [] 0 []
+all active-label prices passed
+Running independent/assembled150/algebra/prices3.py
+7 3 Counter({3: 1196, 2: 156, 1: 16, 0: 1}) 50 [2.5, 3.5, 4.5] 8 [(50, (-3.0, -1.0, 9.0)), (50, (-1.0, 9.0, 11.0)), (50, (2.5, 3.5, 4.5)), (50, (3.5, 4.5, 5.5)), (52, (-5.0, -3.0, -1.0)), (52, (1.5, 2.5, 3.5)), (52, (4.5, 5.5, 6.5)), (52, (9.0, 11.0, 13.0))]
+6 4 Counter({4: 3917, 3: 693, 2: 106, 1: 13, 0: 1}) 65 [8.0] 0 []
+8 3 Counter({3: 1988, 2: 220, 1: 19, 0: 1}) 72 [3.5, 4.5, 5.5] 11 [(72, (3.5, 4.5, 5.5)), (73, (2.5, 3.5, 4.5)), (73, (4.5, 5.5, 6.5)), (74, (-5.0, -3.0, -1.0)), (74, (10.0, 12.0, 14.0)), (76, (1.5, 2.5, 3.5)), (76, (5.5, 6.5, 7.5)), (77, (-4.0, -1.0, 11.0)), (77, (-2.0, 10.0, 13.0)), (78, (-3.0, -1.0, 11.0)), (78, (-2.0, 10.0, 12.0))]
+7 4 Counter({4: 7849, 3: 1196, 2: 156, 1: 16, 0: 1}) 87 [-5.0, -1.0, 9.0, 11.0] 0 []
+6 5 Counter({5: 19712, 4: 3917, 3: 693, 2: 106, 1: 13, 0: 1}) 83 [8.0] 0 []
+all higher prices verified
+Running independent/assembled150/algebra/audit63.py
+7 3 Counter({3: 1196, 2: 156, 1: 16, 0: 1}) 50 [2.5, 3.5, 4.5] 20 [(50, (-3.0, -1.0, 9.0)), (50, (-1.0, 9.0, 11.0)), (50, (2.5, 3.5, 4.5)), (50, (3.5, 4.5, 5.5)), (52, (-5.0, -3.0, -1.0)), (52, (1.5, 2.5, 3.5)), (52, (4.5, 5.5, 6.5)), (52, (9.0, 11.0, 13.0)), (61, (-5.0, -1.0, 9.0)), (61, (-3.0, -1.0, 11.0)), (61, (-3.0, 9.0, 11.0)), (61, (-1.0, 9.0, 13.0)), (62, (-5.0, -2.0, 10.0)), (62, (-4.0, -1.0, 9.0)), (62, (-3.0, -2.0, -1.0)), (62, (-2.0, -1.0, 9.0)), (62, (-2.0, 10.0, 13.0)), (62, (-1.0, 9.0, 10.0)), (62, (-1.0, 9.0, 12.0)), (62, (9.0, 10.0, 11.0))]
+6 4 Counter({4: 3917, 3: 693, 2: 106, 1: 13, 0: 1}) 65 [8.0] 0 []
+all higher prices verified
+Running independent/assembled150/algebra/auditTail10.py
+6 4 (3, 3, 3)
+6 4 Counter({4: 3917, 3: 693, 2: 106, 1: 13, 0: 1}) 68 [2.5, 3.5] 0 []
+Size 10 with longest core 6 at price 68 passed.
+Running independent/assembled150/algebra/exact5.py
+five-pattern maps 2420
+closures Counter({10: 16120, 9: 2065, 8: 204, 7: 36, 6: 4, 5: 1})
+Running independent/assembled150/structure/price97.py
+Price 97 tables ([0, 21, 15, 6, 5, 3, 2, 2, 1, 0], [0, 12, 8, 3, 1, 0, 0, 0, 0, 0])
+Running independent/assembled150/structure/audit97.py
+11 1 10 30
+10 2 18 54
+9 3 36 63
+9 3 Counter({3: 2968, 2: 290, 1: 22, 0: 1}) 78 [-3.0, -1.0, 11.0] 12 [(78, (-3, -1, 11)), (78, (-1, 11, 13)), (84, (-5, -3, -1)), (84, (11, 13, 15)), (88, (-4, -1, 11)), (88, (-1, 11, 14)), (93, (-5, -1, 11)), (93, (-1, 11, 15)), (96, (-7, -1, 11)), (96, (-2, -1, 11)), (96, (-1, 11, 12)), (96, (-1, 11, 17))]
+8 4 52 68
+8 4 Counter({4: 15278, 3: 1988, 2: 220, 1: 19, 0: 1}) 108 [10.0, 12.0, 14.0, 16.0] 0 []
+7 5 82 55
+7 5 Counter({5: 45714, 4: 7849, 3: 1196, 2: 156, 1: 16, 0: 1}) 114 [-1.0] 0 []
+6 6 94 60
+6 6 Counter({6: 89969, 5: 19712, 4: 3917, 3: 693, 2: 106, 1: 13, 0: 1}) 101 [8.0] 0 []
+5 7 130 42
+4 8 154 32
+3 9 190 18
+2 10 220 10
+Size 12 at price 97 passed
+Running independent/assembled150/structure/audit99.py
+11 1 10 30
+10 2 18 54
+9 3 36 63
+9 3 Counter({3: 2968, 2: 290, 1: 22, 0: 1}) 78 [-3.0, -1.0, 11.0] 25 [(78, (-6, -2, 22)), (78, (-2, 22, 26)), (84, (-10, -6, -2)), (84, (22, 26, 30)), (88, (-8, -2, 22)), (88, (-2, 22, 28)), (93, (-10, -2, 22)), (93, (-2, 22, 30)), (96, (-14, -2, 22)), (96, (-4, -2, 22)), (96, (-2, 22, 24)), (96, (-2, 22, 34)), (97, (-12, -2, 22)), (97, (-6, -2, 26)), (97, (-6, 22, 26)), (97, (-2, 7, 22)), (97, (-2, 9, 22)), (97, (-2, 11, 22)), (97, (-2, 13, 22)), (97, (-2, 22)), (97, (-2, 22, 32)), (98, (-2, 5, 22)), (98, (-2, 15, 22)), (98, (7, 9, 11)), (98, (9, 11, 13))]
+8 4 52 68
+8 4 Counter({4: 15278, 3: 1988, 2: 220, 1: 19, 0: 1}) 108 [10.0, 12.0, 14.0, 16.0] 0 []
+7 5 82 55
+7 5 Counter({5: 45714, 4: 7849, 3: 1196, 2: 156, 1: 16, 0: 1}) 114 [-1.0] 0 []
+6 6 94 60
+6 6 Counter({6: 89969, 5: 19712, 4: 3917, 3: 693, 2: 106, 1: 13, 0: 1}) 101 [8.0] 0 []
+5 7 130 42
+4 8 154 32
+3 9 190 18
+2 10 220 10
+Size 12 at price 99 passed
+Running independent/assembled150/structure/audit120.py
+12 1 4 41
+11 2 24 60
+10 3 36 81
+10 3 Counter({3: 4299, 2: 373, 1: 25, 0: 1}) 114 [12.0, 14.0, 16.0] 2 [(114, (-5.0, -3.0, -1.0)), (114, (12.0, 14.0, 16.0))]
+9 4 60 84
+9 4 Counter({4: 25760, 3: 2968, 2: 290, 1: 22, 0: 1}) 114 [-3.0, -1.0, 11.0, 13.0] 6 [(114, (-3.0, -1.0, 11.0, 13.0)), (114, (3.5, 4.5, 5.5, 6.5)), (115, (-5.0, -3.0, -1.0, 11.0)), (115, (-1.0, 11.0, 13.0, 15.0)), (115, (2.5, 3.5, 4.5, 5.5)), (115, (4.5, 5.5, 6.5, 7.5))]
+8 5 80 85
+8 5 Counter({5: 103794, 4: 15278, 3: 1988, 2: 220, 1: 19, 0: 1}) 151 [10.0] 0 []
+7 6 116 66
+7 6 Counter({6: 241033, 5: 45714, 4: 7849, 3: 1196, 2: 156, 1: 16, 0: 1}) 134 [9.0] 0 []
+6 7 132 70
+5 8 176 48
+4 9 206 36
+3 10 250 20
+2 11 286 11
+Size 13 at price 120 passed
+Running independent/assembled150/structure/auditTail.py
+6 6 (3, 3, 4, 4, 3)
+6 6 Counter({6: 89969, 5: 19712, 4: 3917, 3: 693, 2: 106, 1: 13, 0: 1}) 120 [3.5, 4.5] 0 []
+7 5 (3, 3, 4, 4)
+7 5 Counter({5: 45714, 4: 7849, 3: 1196, 2: 156, 1: 16, 0: 1}) 121 [2.5, 3.5, 4.5] 0 []
+Size 12 with longest core 6 or 7 at price 120 passed.
+Running independent/assembled150/structure/auditTail11.py
+6 5 (3, 3, 4, 3)
+6 5 Counter({5: 19712, 4: 3917, 3: 693, 2: 106, 1: 13, 0: 1}) 95 [3.5, 4.5] 0 []
+Size 11 with longest core 6 at price 95 passed.
+Completed tables
+Checking replay.py small
+Running check.py
+SHA-256 matched 794 files
+Coverage confirmed for 9414 required parameter combinations using 2896 selected leaves in 426 records.
+Boxes on these leaves 7257176
+Complementary report coverage confirmed. This audits records. It does not recompute their inequalities.
+Passed 258 269 1296 board/k/h/branch choices 2195210 boxes 24 trials
+Passed 270 279 1080 board/k/h/branch choices 1336042 boxes 10 trials
+280 283 parameter bands 62 board/k/h/branch choices 432 boxes 427834
+284 289 parameter bands 84 board/k/h/branch choices 528 boxes 723729
+290 299 parameter bands 140 board/k/h/branch choices 880 boxes 1326665
+All required cases occur exactly once. 1840 choices and 2478228 boxes.
+Geometric intervals 9414 required plus 168 additional tuples
+Receipt arithmetic passed for 14,700 high pairs, 384 middle pairs and 43,713 contact boxes
+These checks do not reproduce the logged inequalities.
+Running proof/large/minima/scalar/scalar.py
+Matched scalar.log
+Running proof/large/minima/window/fourhigh.py
+Running agents/structure/four_packet/short.py
+Matched short.log
+Running proof/large/minima/window/highwindow.py
+Matched highwindow.log
+Running proof/large/minima/window/audit.py
+PASS 1950 distinct indexed alternatives, reconstructed all targets over 9294 boxes
+PASS index union 1073990 + 2206 = 1076196
+Running independent/assembled150/algebra/sixhigh.py
+Matched sixhigh.log
+Running independent/assembled150/algebra/lowfive.py
+Matched lowfive.log
+Completed small
+Checking replay.py high
+Running check.py
+SHA-256 matched 794 files
+Coverage confirmed for 9414 required parameter combinations using 2896 selected leaves in 426 records.
+Boxes on these leaves 7257176
+Complementary report coverage confirmed. This audits records. It does not recompute their inequalities.
+Passed 258 269 1296 board/k/h/branch choices 2195210 boxes 24 trials
+Passed 270 279 1080 board/k/h/branch choices 1336042 boxes 10 trials
+280 283 parameter bands 62 board/k/h/branch choices 432 boxes 427834
+284 289 parameter bands 84 board/k/h/branch choices 528 boxes 723729
+290 299 parameter bands 140 board/k/h/branch choices 880 boxes 1326665
+All required cases occur exactly once. 1840 choices and 2478228 boxes.
+Geometric intervals 9414 required plus 168 additional tuples
+Receipt arithmetic passed for 14,700 high pairs, 384 middle pairs and 43,713 contact boxes
+These checks do not reproduce the logged inequalities.
+Running proof/large/high/descents.py <work>/source/buildkits/upper150/independent/assembled150
+Matched descents.log
+Running proof/large/high/short.py <work>/source/buildkits/upper150/independent/assembled150
+Matched short.log
+Completed high
+Checking replay.py contacts
+Running check.py
+SHA-256 matched 794 files
+Coverage confirmed for 9414 required parameter combinations using 2896 selected leaves in 426 records.
+Boxes on these leaves 7257176
+Complementary report coverage confirmed. This audits records. It does not recompute their inequalities.
+Passed 258 269 1296 board/k/h/branch choices 2195210 boxes 24 trials
+Passed 270 279 1080 board/k/h/branch choices 1336042 boxes 10 trials
+280 283 parameter bands 62 board/k/h/branch choices 432 boxes 427834
+284 289 parameter bands 84 board/k/h/branch choices 528 boxes 723729
+290 299 parameter bands 140 board/k/h/branch choices 880 boxes 1326665
+All required cases occur exactly once. 1840 choices and 2478228 boxes.
+Geometric intervals 9414 required plus 168 additional tuples
+Receipt arithmetic passed for 14,700 high pairs, 384 middle pairs and 43,713 contact boxes
+These checks do not reproduce the logged inequalities.
+Running independent/assembled150/review/band150/structural.py
+Matched structural.log
+Completed contacts
+Checking replay.py special
+Running check.py
+SHA-256 matched 794 files
+Coverage confirmed for 9414 required parameter combinations using 2896 selected leaves in 426 records.
+Boxes on these leaves 7257176
+Complementary report coverage confirmed. This audits records. It does not recompute their inequalities.
+Passed 258 269 1296 board/k/h/branch choices 2195210 boxes 24 trials
+Passed 270 279 1080 board/k/h/branch choices 1336042 boxes 10 trials
+280 283 parameter bands 62 board/k/h/branch choices 432 boxes 427834
+284 289 parameter bands 84 board/k/h/branch choices 528 boxes 723729
+290 299 parameter bands 140 board/k/h/branch choices 880 boxes 1326665
+All required cases occur exactly once. 1840 choices and 2478228 boxes.
+Geometric intervals 9414 required plus 168 additional tuples
+Receipt arithmetic passed for 14,700 high pairs, 384 middle pairs and 43,713 contact boxes
+These checks do not reproduce the logged inequalities.
+Running independent/assembled150/structure/block11.py 150,162,11,11,20 163,163,11,11,6 164,168,11,11,20
+Matched block11.log
+Running independent/assembled150/structure/dualcost.py 199,209,12,12,25
+Matched dual12.log
+Running independent/assembled150/structure/split13.py 210,257,13,13,400
+Matched split13.log
+Running independent/assembled150/structure/split14.py 210,239,14,16,400 240,257,14,15,400
+Matched split14.log
+Running independent/assembled150/structure/eleven.py 169 186
+Passed 169 33 {11: 33}
+Passed 170 34 {11: 34}
+Passed 171 34 {11: 34}
+Passed 172 36 {11: 36}
+Passed 173 37 {11: 37}
+Passed 174 37 {11: 37}
+Passed 175 39 {11: 39}
+Passed 176 40 {11: 40}
+Passed 177 50 {11: 48, 5: 2}
+Passed 178 49 {2: 1, 11: 46, 5: 2}
+Passed 179 47 {11: 47}
+Passed 180 45 {11: 45}
+Passed 181 138 {5: 41, 11: 57, 2: 40}
+Passed 182 80 {11: 56, 5: 22, 2: 2}
+Passed 183 102 {11: 58, 5: 28, 2: 16}
+Passed 184 91 {11: 59, 5: 24, 2: 8}
+Passed 185 187 {11: 59, 5: 38, 2: 63, 1: 27}
+Passed 186 105 {11: 57, 5: 32, 2: 16}
+Running independent/assembled150/structure/twelve.py 210 257
+Passed 210 45 {12: 45}
+Passed 211 45 {12: 45}
+Passed 212 46 {12: 46}
+Passed 213 46 {12: 46}
+Passed 214 47 {12: 47}
+Passed 215 47 {12: 47}
+Passed 216 48 {5: 1, 12: 47}
+Passed 217 48 {12: 48}
+Passed 218 48 {12: 48}
+Passed 219 49 {12: 49}
+Passed 220 49 {12: 49}
+Passed 221 50 {12: 50}
+Passed 222 50 {12: 50}
+Passed 223 51 {12: 51}
+Passed 224 51 {12: 51}
+Passed 225 52 {5: 1, 12: 51}
+Passed 226 52 {12: 52}
+Passed 227 52 {12: 52}
+Passed 228 53 {12: 53}
+Passed 229 55 {12: 55}
+Passed 230 56 {12: 56}
+Passed 231 58 {12: 58}
+Passed 232 59 {12: 59}
+Passed 233 63 {12: 63}
+Passed 234 58 {12: 58}
+Passed 235 66 {12: 66}
+Passed 236 65 {12: 65}
+Passed 237 65 {12: 65}
+Passed 238 66 {5: 1, 12: 65}
+Passed 239 68 {12: 68}
+Passed 240 65 {5: 1, 12: 64}
+Passed 241 115 {12: 81, 5: 26, 2: 8}
+Passed 242 84 {2: 1, 12: 73, 5: 10}
+Passed 243 84 {12: 74, 5: 10}
+Passed 244 85 {2: 1, 12: 74, 5: 10}
+Passed 245 85 {12: 75, 5: 10}
+Passed 246 83 {12: 75, 5: 8}
+Passed 247 92 {12: 80, 5: 12}
+Passed 248 92 {12: 82, 5: 10}
+Passed 249 99 {12: 83, 5: 16}
+Passed 250 95 {12: 83, 5: 12}
+Passed 251 104 {12: 86, 5: 18}
+Passed 252 90 {12: 80, 5: 10}
+Passed 253 567 {12: 113, 5: 48, 2: 213, 1: 193}
+Passed 254 172 {2: 33, 12: 101, 5: 38}
+Passed 255 136 {12: 100, 5: 26, 2: 10}
+Passed 256 151 {2: 15, 12: 104, 5: 32}
+Passed 257 211 {12: 121, 5: 42, 2: 48}
+Completed special
+Passed upper150 direct checks only
+
+real	8m8.266s
+user	8m3.844s
+sys	0m4.407s
+SUCCESS upperdirect01 2026-12-14T14:05:35Z

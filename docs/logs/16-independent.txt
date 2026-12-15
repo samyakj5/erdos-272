@@ -1,0 +1,10 @@
+Pinned records cover 660 alternatives, 683 subdivision rows and one separate comparison.
+216 whole first cases, 11 + 8 + 8 partition rows, 440 other cases, 11071785 boxes.
+Short supports k=5 count 12, excess over n by minimum size [2, 1, -2].
+Short supports k=6 count 30, excess over n by minimum size [7, 6, 3, -2].
+Signed shapes 312 at each diameter, positive weights 58/144/104, fees 75/140/66.
+Reconstructed aggregate fee tables at 5, 6 and 7 on integer supports of diameter at most 78.
+Direct calculation at 60,61,62 by forward recurrence, margins 13345,10685,9821.
+Matched 684 full replay logs to the selected outcomes, ranges and auxiliary outputs.
+PASS 660/660 schedule and support checks, full replay receipts matched.
+No independent proof of process exits, scalar search, or unprinted subdivision steps.

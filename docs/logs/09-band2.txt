@@ -1,0 +1,64 @@
+Checking prior270
+Validated 1 groups {'late': 130873}
+Checking L0844
+Validated 1 groups {'early': 43214}
+Checking L1647
+Validated 1 groups {'early': 32909}
+Checking L0874
+Validated 1 groups {'early': 60798}
+Checking bridge265
+Validated 1 groups {'late': 9170}
+Checking L0933
+Validated 1 groups {'early': 39560}
+Checking L2042
+Validated 1 groups {'early': 109931}
+Checking L0878
+Validated 1 groups {'early': 37898}
+Checking L0946
+Validated 1 groups {'early': 23275}
+Checking narrow264-11
+Validated 1 groups {'late': 119684}
+Checking L2094
+Validated 1 groups {'early': 47829}
+Checking L1762
+Validated 1 groups {'early': 24834}
+Checking L0839
+Validated 1 groups {'early': 19928}
+Checking L2585
+Validated 1 groups {'early': 40318}
+Checking narrow264-13
+Validated 1 groups {'late': 60763}
+Checking L2078
+Validated 1 groups {'early': 42473}
+Checking L0704
+Validated 1 groups {'early': 46956}
+Checking L2238
+Validated 1 groups {'early': 45366}
+Checking prior278-14
+Validated 1 groups {'late': 57903}
+Checking L0679
+Validated 1 groups {'early': 47659}
+Checking L2022
+Validated 1 groups {'early': 23882}
+Checking L2820
+Validated 1 groups {'early': 43209}
+Checking L0558
+Validated 1 groups {'early': 46889}
+Checking L2199
+Validated 1 groups {'early': 45396}
+Checking L2849
+Validated 1 groups {'early': 42916}
+Checking L2360
+Validated 1 groups {'early': 42545}
+Checking L2895
+Validated 1 groups {'early': 4438}
+Checking L1769
+Validated 1 groups {'early': 28566}
+Checking low268
+Validated 1 groups {'late': 10736}
+Checking L2385
+Validated 1 groups {'early': 4398}
+Checking L0875
+Validated 1 groups {'early': 57}
+Checking L1229
+Validated 1 groups {'early': 471}

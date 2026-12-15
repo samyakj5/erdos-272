@@ -1,0 +1,14 @@
+BEGIN geometry01 2026-12-14T14:24:30Z
+Fixed-pair iterations 12997
+Additional avoidance threshold 8 iterations 1526
+Additional avoidance threshold 9 iterations 2753
+Archived core 499 invocations 1917 alternatives 5869948 boxes counted by the driver
+Archived nine 296 invocations 531 alternatives 587866 boxes counted by the driver
+core source plan 499
+nine source plan 296
+Both plans and all selected arithmetic checks reproduced
+
+real	600m13.723s
+user	597m36.807s
+sys	2m35.174s
+SUCCESS geometry01 2026-12-15T00:24:44Z

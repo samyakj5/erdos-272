@@ -1,0 +1,118 @@
+BEGIN supplement02 2026-12-14T15:16:58Z
+b905d0936bc25bf5facc5b82ca94877bb6bcf3b2dd4cc93d2365f5f5eb162343  AuditSupplement.lean
+d349e4b9baf937051ea8adc554dff4113388c6c6228dedacfadee0bb22b59103  SHA256SUMS
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+modules 52 212
+PASS Conjectures.Erdos272.TriplePrice c4b600455cce9d149e7d2b39ac7a99c1371c63ae03f2550e652158b96452032f
+PASS Lean272.AntichainPricing bc08c4088515186964b5c02ca6c654d33e710a196af7badfb5ea679d992d8dad
+PASS Lean272.BoxTree 42ba434eb87fc38ec2f7c401edae144a78fb6c0df89d02c1f152385e224b9242
+PASS Lean272.CliqueBranch a59f9fe9ec7e71a04882615ffee654cc4c536ec383ee66689ff0babd76c46465
+PASS Lean272.ConditionalPivots ab047b992433d7f0eb6a5903a0ebb2bd0eaaa2c3d053f5cf6b7b6a8f5cf8f3a9
+PASS Lean272.CommonFive b0da3eed834bb2b2e1c398c3e0562f5104fad671a742e44c37ddd669e81202dd
+PASS Lean272.CoverMultiplicity 3dd25caca8d9e673121d8682c5cb61bf8370761b3e3ee0d74677a0991cada15c
+PASS Lean272.Board61 4c2c94eee30ae6311ce51cfe62532acd3f282b376965d4b219fb3b71d8d61cfe
+PASS Lean272.FractionalCover be9370bc33465e14bfc0edc7f269921d16d97dbe4b8c9dca33f2cde15299023a
+PASS Lean272.Endpoint48 f9d3b2e2bf8149c9ce5d8880792577d6d22cd12891b0d606d122247348a57c82
+PASS Lean272.GapCount eac5a691603743154f0d24ee74a96c7e9fa3007a1b657ed706c63bc4a3fc4a11
+PASS Lean272.FourIndex b901fed23d65010d14eb9d182b65b6fa2710287a2b941bc9f3e4de1d8c592cf8
+PASS Lean272.GramBound 9f2eee16da191dc7dccf76742235352dc62f1d854df2b64f5aaf6743907c3f94
+PASS Lean272.GapBlocks c8c3104cdd96dd3062e39063fc3575dc143111c13e242ba74a7d7951534b85a1
+PASS Lean272.InsertClass 039d3dddcce111a0654216f197824257c75b973899e78480b6f48069b587e5e6
+PASS Lean272.MiddleGoal 5d8366738342544c1ac78fdae48ae1e2fd19109aae1452f72991c5558309484b
+PASS Lean272.LowLoss cb0f50a81625db78ce2d2526229b66d6c795de5284691305ce0efa61db1c8ed3
+PASS Lean272.LowPrivate 0f5db338bc785b660fd8b2e9cc32d2c7862f029a03945b3b106d1ceb516211e2
+PASS Lean272.PivotInside 21cb3ae429f6cc0d114dba94c59719143cf7969c363c7cdcf58b3cc3e29bef0c
+PASS Lean272.PairContact 4c12ac544794b757659bf589165f47f1e2e3bf86928daa6415f06e0f31df13fb
+PASS Lean272.MirrorModes f343cfaefa8f3057d09bbbe1ddb530bcc44896af6dd3d4d981e908dccfc99503
+PASS Lean272.PlaneCompletion 16c04df4deeca82449abadc2a15637c76317b3765e42af5117f60498c8eacac9
+PASS Lean272.PlanePrice 825b4823fe05bf9f02c53dd8c4eb13862e1347d8328a9645b42351726883315e
+PASS Lean272.PlaneUnion f95a23a5299250cb877c041a4ce74cea77d90a12119e7b6c33a5e8b3350a2558
+PASS Lean272.PlaneDeficit 80abea64598c47c8d08f66ed059e691c019543734637265344521e34f0ef81a6
+PASS Lean272.SmallIncidence 3fbb270838c0df657bbaaae6fd126d3e7e5f834459e65399ec671f7d91bcba26
+PASS Lean272.TinyCap d91aec0664aa1b90b717166c901a37b9440539f6bdb0ffec3cb7e2bffb1e5713
+PASS Lean272.LocalSix 0f185b3c3c79fb655bfa39f9531d4b31e86dc12edf28796a42deeb11d8914380
+PASS Lean272.TripleClass 7547e6ac6311b1290311b75579de1f8fc54e8f996cc9c62f8afcc17b35e8e403
+PASS Lean272.ThresholdIndex 8d541d7eaeb9ab7d76d1567b4348d882673dc62cdb082785dbadfe25f86e615b
+PASS Lean272.Portico bba0feea9983efe41429abf23f2d226ee684dbb0a327a96081175cc532395225
+PASS Lean272.TwoPairs 106653abe7b8e2e13e55d09068003a23a0f0ebd97f667616747812cc511548f0
+PASS Lean272.UniformIncidence 2aa54ee1b7cd6390a59d4ed557af020c8baf5fd9900ecd23d32cea62130ffed0
+PASS Lean272.WitnessSplit c092ad3650711f719f9bc192e246df7d4a8a0499d7261d6e58942273fe705537
+PASS Lean272.UpperIndex 4cf662d22f86815e9d0ee4f8fa268852d129a62aaeb3e13adb42cd9bfdb30e5b
+PASS Lean272.ContactCapacity 63ae4a40143fd193925804d9608b61b1408f2ebf90359b026a91332f2c645f5c
+PASS Lean272.CertificateLeaf bc9b2a9a14944e3cce2ecba92d35c4e74430bb82b90eec4e961c2e1fce57cbe6
+PASS Lean272.CenterTriples eff7e8f27e74aee31647e7bb69b1eb1a42ce6635cd107cbf33899e9e47d85fc8
+PASS Conjectures.Erdos272.TripleSupply 8f7303ce031e5f10897a026d29b38addd41a3cdca67c7c36a5f12d08763315d2
+PASS Lean272.GramClasses 11aa59dd3194d8ef9d17df34456750823ed46a22454c86cb4343ef1e7d56dbd8
+PASS Lean272.PlaneClosure 5803ce23ceb890e826a4b864a39e5534f87ae5e7986c86054c7ebe4e22c67dd8
+PASS Lean272.RankOverlap 10e83b47b20cc12307f615d2e8362650695700cbc86a3214f00b8b0e3b563525
+PASS Lean272.LocalFive 42936ee2f7b1675e932be8d0cb301dcbb0674d2b5af7b354662174b79c9aaf23
+PASS Lean272.TenTerminal fc9d4dbe61e63df060a5b63b0c7ef262dd7ea22ed2c31c4cb42584adf22a21c9
+PASS Lean272.TotientTail 6bde2c6ef7dd7872f2fdd014bd4cce2b1b9030bd976c6d1430467d81e1b368f9
+PASS Lean272.Denominator 5fb63c56d72c2f0eb0151a6b1350dfe9504077554c72a499560b8540c6c38b8f
+PASS Lean272.GridCharge cb3798e40856550618742d5585453781982ffce954dd8b97dc8e44aba82c9da2
+PASS Lean272.WitnessLemma 78be82717c756acce37ad736541a0671d87241c9097fcb4b6979ff4b93369c48
+PASS Lean272.PrivateTriples 4d0b3987e1dbbe8fe4e509be784265c9e7d9ac52151783ca4523c5bf27b3e69e
+PASS Lean272.PierModes 06a48551d8e95a84eb62b87ed895c3e031b0c77e0ed3aa125c321f901a7da727
+PASS Lean272.MiddlePartition 9a538a3c1ecc6c8d9cb4891c87160bc337223668498e41f980d2518a1507bacb
+PASS Lean272 405e64dd65d49430c4b511cf943ad4957d2c16f61c3eee2665b20fd006a4a298
+failed 0 []
+Lean272.AntichainPricing passed. Checked 14 declarations.
+Lean272.Board61 passed. Checked 39 declarations.
+Lean272.BoxTree passed. Checked 115 declarations.
+Conjectures.Erdos272.TriplePrice passed. Checked 15 declarations.
+Lean272.CenterTriples passed. Checked 13 declarations.
+Lean272.CliqueBranch passed. Checked 41 declarations.
+Lean272.InsertClass passed. Checked 32 declarations.
+Lean272.CoverMultiplicity passed. Checked 31 declarations.
+Lean272.TripleClass passed. Checked 26 declarations.
+Lean272.FractionalCover passed. Checked 37 declarations.
+Lean272.CertificateLeaf passed. Checked 111 declarations.
+Lean272.CommonFive passed. Checked 33 declarations.
+Lean272.ConditionalPivots passed. Checked 29 declarations.
+Lean272.PairContact passed. Checked 14 declarations.
+Lean272.ContactCapacity passed. Checked 3 declarations.
+Lean272.GapBlocks passed. Checked 33 declarations.
+Lean272.GapCount passed. Checked 12 declarations.
+Lean272.TotientTail passed. Checked 24 declarations.
+Lean272.Denominator passed. Checked 6 declarations.
+Lean272.Endpoint48 passed. Checked 10 declarations.
+Lean272.FourIndex passed. Checked 73 declarations.
+Lean272.GramBound passed. Checked 7 declarations.
+Lean272.WitnessSplit passed. Checked 20 declarations.
+Lean272.GramClasses passed. Checked 16 declarations.
+Conjectures.Erdos272.TripleSupply passed. Checked 7 declarations.
+Lean272.GridCharge passed. Checked 51 declarations.
+Lean272.LocalFive passed. Checked 95 declarations.
+Lean272.LocalSix passed. Checked 72 declarations.
+Lean272.LowLoss passed. Checked 50 declarations.
+Lean272.LowPrivate passed. Checked 39 declarations.
+Lean272.MiddleGoal passed. Checked 4 declarations.
+Lean272.TwoPairs passed. Checked 5 declarations.
+Lean272.UniformIncidence passed. Checked 7 declarations.
+Lean272.SmallIncidence passed. Checked 4 declarations.
+Lean272.WitnessLemma passed. Checked 3 declarations.
+Lean272.PivotInside passed. Checked 9 declarations.
+Lean272.UpperIndex passed. Checked 92 declarations.
+Lean272.ThresholdIndex passed. Checked 64 declarations.
+Lean272.Portico passed. Checked 28 declarations.
+Lean272.MiddlePartition passed. Checked 71 declarations.
+Lean272.MirrorModes passed. Checked 97 declarations.
+Lean272.RankOverlap passed. Checked 13 declarations.
+Lean272.PierModes passed. Checked 44 declarations.
+Lean272.PlaneUnion passed. Checked 10 declarations.
+Lean272.PlaneDeficit passed. Checked 13 declarations.
+Lean272.PlaneCompletion passed. Checked 12 declarations.
+Lean272.PlaneClosure passed. Checked 15 declarations.
+Lean272.PlanePrice passed. Checked 14 declarations.
+Lean272.PrivateTriples passed. Checked 12 declarations.
+Lean272.TenTerminal passed. Checked 51 declarations.
+Lean272.TinyCap passed. Checked 41 declarations.
+Supplement passed. Checked 1677 declarations in 51 modules.
+Starting kernel audit
+replaying Lean272 with --fresh
+Lean272 PASS
+
+real	3m17.127s
+user	3m56.467s
+sys	0m12.148s
+SUCCESS supplement02 2026-12-14T15:20:15Z

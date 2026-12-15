@@ -1,0 +1,11 @@
+BEGIN five02 2026-12-14T13:58:05Z
+Portico 54 + 16 and Penthouse 42 passed
+Full numerical replay and independent exception check passed
+Size five passed 1106 + 935 inputs, D at 51 8 25
+PASS Portico, Penthouse, weighted triples and size-five ledger
+PASS size-six endpoints 37 48 59
+
+real	718m34.154s
+user	718m17.176s
+sys	0m16.143s
+SUCCESS five02 2026-12-15T01:56:39Z

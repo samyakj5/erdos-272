@@ -1,0 +1,893 @@
+BEGIN pivots01 2026-12-14T13:57:27Z
+conditional45Ledger.sha256
+conditional45Ledger/audit45.py
+conditional45Ledger/review3/extend45/conditional45.py
+conditional45Ledger/review3/extend45/extend45.py
+conditional45Ledger/review3/extendAll/close.py
+conditional45Ledger/review3/extendAll/extendAll.py
+conditional45Ledger/review3/extendAll/phases.py
+conditional9Ledger.sha256
+conditional9Ledger/audit9.py
+conditional9Ledger/review3/extendAll/phasefee.py
+conditional9Ledger/review3/extendAll/tariff.py
+conditionalLedger.sha256
+conditionalLedger/audit.py
+conditionalLedger/check33/mid56/agents/algebra/check42/arcades5.py
+conditionalLedger/check33/mid56/agents/algebra/check42/axis6.py
+conditionalLedger/check33/mid56/agents/algebra/check42/castle11.py
+conditionalLedger/check33/mid56/agents/algebra/check42/castle12.py
+conditionalLedger/check33/mid56/agents/algebra/check42/castle69.py
+conditionalLedger/check33/mid56/agents/algebra/check42/fullcastle.py
+conditionalLedger/check33/mid56/agents/algebra/check42/penthouse5.py
+conditionalLedger/check33/mid56/agents/algebra/check42/portico5.py
+conditionalLedger/check33/mid56/agents/algebra/check42/turrets.py
+conditionalLedger/check33/mid56/agents/algebra/check60/tables.py
+conditionalLedger/check33/mid56/agents/algebra/fabric2.py
+conditionalLedger/check33/mid56/agents/algebra/figaudit.py
+conditionalLedger/check33/mid56/agents/algebra/figprice.py
+conditionalLedger/check33/mid56/agents/algebra/gridpaper.py
+conditionalLedger/check33/mid56/agents/algebra/paper31.py
+conditionalLedger/check33/mid56/agents/algebra/thread31.py
+conditionalLedger/rank/shape_check.cpp
+conditionalLedger/review3/shortcut43/conditional43.py
+conditionalLedger/review3/shortcut43/shortcut43.py
+conditionalLedger/swarm/boards/284/central42.py
+replay710/SHA256SUMS
+replay710/audit710.py
+replay710/cases.py
+replay710/checksix.py
+replay710/fees/charges.py
+replay710/fees/count.py
+replay710/fees/cover.py
+replay710/fees/fixed_pair59.py
+replay710/ledger.tsv
+replay710/solvers/beach6/build.sh
+replay710/solvers/beach6/color422.hpp
+replay710/solvers/beach6/filter.hpp
+replay710/solvers/beach6/soft425.cpp
+replay710/solvers/beach6/sound.py
+replay710/solvers/beach6/trace.hpp
+replay710/solvers/beach6/turn422.hpp
+replay710/solvers/cut6/build.sh
+replay710/solvers/cut6/color422.hpp
+replay710/solvers/cut6/filter.hpp
+replay710/solvers/cut6/soft425.cpp
+replay710/solvers/cut6/sound.py
+replay710/solvers/cut6/trace.hpp
+replay710/solvers/cut6/triaudit59.hpp
+replay710/solvers/cut6/turn422.hpp
+replay710/solvers/ebb6/build.sh
+replay710/solvers/ebb6/color422.hpp
+replay710/solvers/ebb6/filter.hpp
+replay710/solvers/ebb6/soft425.cpp
+replay710/solvers/ebb6/sound.py
+replay710/solvers/ebb6/trace.hpp
+replay710/solvers/ebb6/triaudit59.hpp
+replay710/solvers/ebb6/turn422.hpp
+replay710/solvers/helm6/build.sh
+replay710/solvers/helm6/color422.hpp
+replay710/solvers/helm6/degree.hpp
+replay710/solvers/helm6/filter.hpp
+replay710/solvers/helm6/soft425.cpp
+replay710/solvers/helm6/sound.py
+replay710/solvers/helm6/trace.hpp
+replay710/solvers/helm6/triaudit59.hpp
+replay710/solvers/helm6/turn422.hpp
+replay710/solvers/helm6/witness.hpp
+replay710/solvers/inlet6/build.sh
+replay710/solvers/inlet6/color422.hpp
+replay710/solvers/inlet6/filter.hpp
+replay710/solvers/inlet6/soft425.cpp
+replay710/solvers/inlet6/sound.py
+replay710/solvers/inlet6/trace.hpp
+replay710/solvers/inlet6/triaudit59.hpp
+replay710/solvers/inlet6/turn422.hpp
+replay710/solvers/keel6/build.sh
+replay710/solvers/keel6/color422.hpp
+replay710/solvers/keel6/degree.hpp
+replay710/solvers/keel6/filter.hpp
+replay710/solvers/keel6/incremental.hpp
+replay710/solvers/keel6/soft425.cpp
+replay710/solvers/keel6/sound.py
+replay710/solvers/keel6/splitcost.hpp
+replay710/solvers/keel6/trace.hpp
+replay710/solvers/keel6/triaudit59.hpp
+replay710/solvers/keel6/turn422.hpp
+replay710/solvers/keel6/witness.hpp
+replay710/solvers/sail6/build.sh
+replay710/solvers/sail6/color422.hpp
+replay710/solvers/sail6/filter.hpp
+replay710/solvers/sail6/soft425.cpp
+replay710/solvers/sail6/sound.py
+replay710/solvers/sail6/trace.hpp
+replay710/solvers/sail6/triaudit59.hpp
+replay710/solvers/sail6/turn422.hpp
+replay710/solvers/shore6/build.sh
+replay710/solvers/shore6/color422.hpp
+replay710/solvers/shore6/filter.hpp
+replay710/solvers/shore6/soft425.cpp
+replay710/solvers/shore6/sound.py
+replay710/solvers/shore6/trace.hpp
+replay710/solvers/shore6/turn422.hpp
+replay710/solvers/skiff6/build.sh
+replay710/solvers/skiff6/color422.hpp
+replay710/solvers/skiff6/filter.hpp
+replay710/solvers/skiff6/soft425.cpp
+replay710/solvers/skiff6/sound.py
+replay710/solvers/skiff6/trace.hpp
+replay710/solvers/skiff6/triaudit59.hpp
+replay710/solvers/skiff6/turn422.hpp
+replay710/solvers/surf6/build.sh
+replay710/solvers/surf6/color422.hpp
+replay710/solvers/surf6/filter.hpp
+replay710/solvers/surf6/soft425.cpp
+replay710/solvers/surf6/sound.py
+replay710/solvers/surf6/trace.hpp
+replay710/solvers/surf6/triaudit59.hpp
+replay710/solvers/surf6/turn422.hpp
+replay710/solvers/tack6/build.sh
+replay710/solvers/tack6/color422.hpp
+replay710/solvers/tack6/filter.hpp
+replay710/solvers/tack6/soft425.cpp
+replay710/solvers/tack6/sound.py
+replay710/solvers/tack6/trace.hpp
+replay710/solvers/tack6/triaudit59.hpp
+replay710/solvers/tack6/turn422.hpp
+replay710/solvers/tack6/witness.hpp
+replay710/solvers/tide6/build.sh
+replay710/solvers/tide6/color422.hpp
+replay710/solvers/tide6/filter.hpp
+replay710/solvers/tide6/soft425.cpp
+replay710/solvers/tide6/sound.py
+replay710/solvers/tide6/trace.hpp
+replay710/solvers/tide6/triaudit59.hpp
+replay710/solvers/tide6/turn422.hpp
+replay710/solvers/wake6/build.sh
+replay710/solvers/wake6/color422.hpp
+replay710/solvers/wake6/degree.hpp
+replay710/solvers/wake6/filter.hpp
+replay710/solvers/wake6/incremental.hpp
+replay710/solvers/wake6/soft425.cpp
+replay710/solvers/wake6/sound.py
+replay710/solvers/wake6/splitcost.hpp
+replay710/solvers/wake6/trace.hpp
+replay710/solvers/wake6/triaudit59.hpp
+replay710/solvers/wake6/turn422.hpp
+replay710/solvers/wake6/witness.hpp
+Computing independent-shapes.txt
+length 1 visited 1 minCrooked 21 split 0 rank 0 copies 0
+length 2 visited 52 minCrooked 21 split 0 rank 0 copies 0
+length 3 visited 1326 minCrooked 21 split 0 rank 0 copies 0
+length 4 visited 22100 minCrooked 21 split 0 rank 0 copies 0
+length 5 visited 270725 minCrooked 21 split 0 rank 0 copies 0
+length 6 visited 2598960 minCrooked 6 split 7468 rank 0 copies 120517
+length 7 visited 881 minCrooked 11 split 18 rank 873 copies 15765
+length 8 visited 79 minCrooked 14 split 0 rank 72 copies 1730
+length 9 visited 16 minCrooked 19 split 0 rank 10 copies 260
+length 10 visited 5 minCrooked 21 split 0 rank 0 copies 0
+length 11 visited 5 minCrooked 21 split 0 rank 0 copies 0
+Computing penthouse5.log
+Computing conditional43p18.log
+Computing conditional44p20.log
+Computing conditional44p21.log
+Computing extend45p19.log
+Computing fix45p19.log
+Computing tf46p19t9.log
+Computing tf46p19t9B.log
+Computing tf47p20t9.log
+Computing tf47p20t9B.log
+Computing cover59.log
+Computing fixedpair59.log
+PASS 59 30 retained pairs, 11223 translations
+Computing 38_7_7_0_6.log
+Computing 38_7_7_1_6.log
+Computing 38_7_7_2_6.log
+Computing 38_7_7_3_6.log
+Computing 38_7_7_4_6.log
+Computing 38_7_7_5_6.log
+Computing 38_7_7_6_6.log
+Computing 38_7_7_7_6.log
+Computing 38_7_7_8_6.log
+Computing 38_7_7_9_6.log
+Computing 38_7_7_10_6.log
+Computing 38_7_7_11_6.log
+Computing 38_7_7_12_6.log
+Computing 38_7_7_13_6.log
+Computing 38_7_7_14_6.log
+Computing 38_7_7_15_6.log
+Computing 38_7_7_16_6.log
+Computing 38_7_7_17_6.log
+Computing 38_7_7_18_6.log
+Computing 39_7_7_0_6.log
+Computing 39_7_7_1_6.log
+Computing 39_7_7_2_6.log
+Computing 39_7_7_3_6.log
+Computing 39_7_7_4_6.log
+Computing 39_7_7_5_6.log
+Computing 39_7_7_6_6.log
+Computing 39_7_7_7_6.log
+Computing 39_7_7_8_6.log
+Computing 39_7_7_9_6.log
+Computing 39_7_7_10_6.log
+Computing 39_7_7_11_6.log
+Computing 39_7_7_12_6.log
+Computing 39_7_7_13_6.log
+Computing 39_7_7_14_6.log
+Computing 39_7_7_15_6.log
+Computing 39_7_7_16_6.log
+Computing 39_7_7_17_6.log
+Computing 39_7_7_18_6.log
+Computing 39_7_7_19_6.log
+Computing 40_7_7_0_6.log
+Computing 40_7_7_1_6.log
+Computing 40_7_7_2_6.log
+Computing 40_7_7_3_6.log
+Computing 40_7_7_4_6.log
+Computing 40_7_7_5_6.log
+Computing 40_7_7_6_6.log
+Computing 40_7_7_7_6.log
+Computing 40_7_7_8_6.log
+Computing 40_7_7_9_6.log
+Computing 40_7_7_10_6.log
+Computing 40_7_7_11_6.log
+Computing 40_7_7_12_6.log
+Computing 40_7_7_13_6.log
+Computing 40_7_7_14_6.log
+Computing 40_7_7_15_6.log
+Computing 40_7_7_16_6.log
+Computing 40_7_7_17_6.log
+Computing 40_7_7_18_6.log
+Computing 40_7_7_19_6.log
+Computing 41_7_7_0_6.log
+Computing 41_7_7_1_6.log
+Computing 41_7_7_2_6.log
+Computing 41_7_7_3_6.log
+Computing 41_7_7_4_6.log
+Computing 41_7_7_5_6.log
+Computing 41_7_7_6_6.log
+Computing 41_7_7_7_6.log
+Computing 41_7_7_8_6.log
+Computing 41_7_7_9_6.log
+Computing 41_7_7_10_6.log
+Computing 41_7_7_11_6.log
+Computing 41_7_7_12_6.log
+Computing 41_7_7_13_6.log
+Computing 41_7_7_14_6.log
+Computing 41_7_7_15_6.log
+Computing 41_7_7_16_6.log
+Computing 41_7_7_17_6.log
+Computing 41_7_7_18_6.log
+Computing 41_7_7_19_6.log
+Computing 41_7_7_20_6.log
+Computing 42_7_7_0_6.log
+Computing 42_7_7_1_6.log
+Computing 42_7_7_2_6.log
+Computing 42_7_7_3_6.log
+Computing 42_7_7_4_6.log
+Computing 42_7_7_5_6.log
+Computing 42_7_7_6_6.log
+Computing 42_7_7_7_6.log
+Computing 42_7_7_8_6.log
+Computing 42_7_7_9_6.log
+Computing 42_7_7_10_6.log
+Computing 42_7_7_11_6.log
+Computing 42_7_7_12_6.log
+Computing 42_7_7_13_6.log
+Computing 42_7_7_14_6.log
+Computing 42_7_7_15_6.log
+Computing 42_7_7_16_6.log
+Computing 42_7_7_17_6.log
+Computing 42_7_7_18_6.log
+Computing 42_7_7_19_6.log
+Computing 42_7_7_20_6.log
+Computing 43_7_8_0_6.log
+Computing 43_7_8_1_6.log
+Computing 43_7_8_2_6.log
+Computing 43_7_8_3_6.log
+Computing 43_7_8_4_6.log
+Computing 43_7_8_5_6.log
+Computing 43_7_8_6_6.log
+Computing 43_7_8_7_6.log
+Computing 43_7_8_8_6.log
+Computing 43_7_8_9_6.log
+Computing 43_7_8_10_6.log
+Computing 43_7_8_11_6.log
+Computing 43_7_8_12_6.log
+Computing 43_7_8_13_6.log
+Computing 43_7_8_14_6.log
+Computing 43_7_8_15_6.log
+Computing 43_7_8_16_6.log
+Computing 43_7_8_17_6.log
+Computing 43_7_8_19_6.log
+Computing 43_7_8_20_6.log
+Computing 43_7_8_21_6.log
+Computing 44_7_8_0_6.log
+Computing 44_7_8_1_6.log
+Computing 44_7_8_2_6.log
+Computing 44_7_8_3_6.log
+Computing 44_7_8_4_6.log
+Computing 44_7_8_5_6.log
+Computing 44_7_8_6_6.log
+Computing 44_7_8_7_6.log
+Computing 44_7_8_8_6.log
+Computing 44_7_8_9_6.log
+Computing 44_7_8_10_6.log
+Computing 44_7_8_11_6.log
+Computing 44_7_8_12_6.log
+Computing 44_7_8_13_6.log
+Computing 44_7_8_14_6.log
+Computing 44_7_8_15_6.log
+Computing 44_7_8_16_6.log
+Computing 44_7_8_17_6.log
+Computing 44_7_8_18_6.log
+Computing 44_7_8_19_6.log
+Computing 45_7_8_0_6.log
+Computing 45_7_8_1_6.log
+Computing 45_7_8_2_6.log
+Computing 45_7_8_3_6.log
+Computing 45_7_8_4_6.log
+Computing 45_7_8_5_6.log
+Computing 45_7_8_6_6.log
+Computing 45_7_8_7_6.log
+Computing 45_7_8_8_6.log
+Computing 45_7_8_9_6.log
+Computing 45_7_8_10_6.log
+Computing 45_7_8_11_6.log
+Computing 45_7_8_12_6.log
+Computing 45_7_8_13_6.log
+Computing 45_7_8_14_6.log
+Computing 45_7_8_15_6.log
+Computing 45_7_8_16_6.log
+Computing 45_7_8_17_6.log
+Computing 45_7_8_18_6.log
+Computing 45_7_8_20_6.log
+Computing 45_7_8_21_6.log
+Computing 45_7_8_22_6.log
+Computing 46_7_8_0_6.log
+Computing 46_7_8_1_6.log
+Computing 46_7_8_2_6.log
+Computing 46_7_8_3_6.log
+Computing 46_7_8_4_6.log
+Computing 46_7_8_5_6.log
+Computing 46_7_8_6_6.log
+Computing 46_7_8_7_6.log
+Computing 46_7_8_8_6.log
+Computing 46_7_8_9_6.log
+Computing 46_7_8_10_6.log
+Computing 46_7_8_11_6.log
+Computing 46_7_8_12_6.log
+Computing 46_7_8_13_6.log
+Computing 46_7_8_14_6.log
+Computing 46_7_8_15_6.log
+Computing 46_7_8_16_6.log
+Computing 46_7_8_17_6.log
+Computing 46_7_8_18_6.log
+Computing 46_7_8_19_6.log
+Computing 46_7_8_20_6.log
+Computing 46_7_8_21_6.log
+Computing 46_7_8_22_6.log
+Computing 47_7_8_0_6.log
+Computing 47_7_8_1_6.log
+Computing 47_7_8_2_6.log
+Computing 47_7_8_3_6.log
+Computing 47_7_8_4_6.log
+Computing 47_7_8_5_6.log
+Computing 47_7_8_6_6.log
+Computing 47_7_8_7_6.log
+Computing 47_7_8_8_6.log
+Computing 47_7_8_9_6.log
+Computing 47_7_8_10_6.log
+Computing 47_7_8_11_6.log
+Computing 47_7_8_12_6.log
+Computing 47_7_8_13_6.log
+Computing 47_7_8_14_6.log
+Computing 47_7_8_15_6.log
+Computing 47_7_8_16_6.log
+Computing 47_7_8_17_6.log
+Computing 47_7_8_18_6.log
+Computing 47_7_8_19_6.log
+Computing 47_7_8_21_6.log
+Computing 47_7_8_22_6.log
+Computing 47_7_8_23_6.log
+Computing 48_7_8_0_6.log
+Computing 48_7_8_1_6.log
+Computing 48_7_8_2_6.log
+Computing 48_7_8_3_6.log
+Computing 48_7_8_4_6.log
+Computing 48_7_8_5_6.log
+Computing 48_7_8_6_6.log
+Computing 48_7_8_7_6.log
+Computing 48_7_8_8_6.log
+Computing 48_7_8_9_6.log
+Computing 48_7_8_10_6.log
+Computing 48_7_8_11_6.log
+Computing 48_7_8_12_6.log
+Computing 48_7_8_13_6.log
+Computing 48_7_8_14_6.log
+Computing 48_7_8_15_6.log
+Computing 48_7_8_16_6.log
+Computing 48_7_8_17_6.log
+Computing 48_7_8_18_6.log
+Computing 48_7_8_19_6.log
+Computing 48_7_8_20_6.log
+Computing 48_7_8_21_6.log
+Computing 48_7_8_22_6.log
+Computing 48_7_8_23_6.log
+Computing 49_7_8_0_6.log
+Computing 49_7_8_1_6.log
+Computing 49_7_8_2_6.log
+Computing 49_7_8_3_6.log
+Computing 49_7_8_4_6.log
+Computing 49_7_8_5_6.log
+Computing 49_7_8_6_6.log
+Computing 49_7_8_7_6.log
+Computing 49_7_8_8_6.log
+Computing 49_7_8_9_6.log
+Computing 49_7_8_10_6.log
+Computing 49_7_8_11_6.log
+Computing 49_7_8_12_6.log
+Computing 49_7_8_13_6.log
+Computing 49_7_8_14_6.log
+Computing 49_7_8_15_6.log
+Computing 49_7_8_16_6.log
+Computing 49_7_8_17_6.log
+Computing 49_7_8_18_6.log
+Computing 49_7_8_19_6.log
+Computing 49_7_8_20_6.log
+Computing 49_7_8_21_6.log
+Computing 49_7_8_22_6.log
+Computing 49_7_8_23_6.log
+Computing 49_7_8_24_6.log
+Computing 50_7_8_0_6.log
+Computing 50_7_8_1_6.log
+Computing 50_7_8_2_6.log
+Computing 50_7_8_3_6.log
+Computing 50_7_8_4_6.log
+Computing 50_7_8_5_6.log
+Computing 50_7_8_6_6.log
+Computing 50_7_8_7_6.log
+Computing 50_7_8_8_6.log
+Computing 50_7_8_9_6.log
+Computing 50_7_8_10_6.log
+Computing 50_7_8_11_6.log
+Computing 50_7_8_12_6.log
+Computing 50_7_8_13_6.log
+Computing 50_7_8_14_6.log
+Computing 50_7_8_15_6.log
+Computing 50_7_8_16_6.log
+Computing 50_7_8_17_6.log
+Computing 50_7_8_18_6.log
+Computing 50_7_8_19_6.log
+Computing 50_7_8_20_6.log
+Computing 50_7_8_21_6.log
+Computing 50_7_8_22_6.log
+Computing 50_7_8_23_6.log
+Computing 50_7_8_24_6.log
+Computing 51_7_8_0_6.log
+Computing 51_7_8_1_6.log
+Computing 51_7_8_2_6.log
+Computing 51_7_8_3_6.log
+Computing 51_7_8_4_6.log
+Computing 51_7_8_5_6.log
+Computing 51_7_8_6_6.log
+Computing 51_7_8_7_6.log
+Computing 51_7_8_8_6.log
+Computing 51_7_8_9_6.log
+Computing 51_7_8_10_6.log
+Computing 51_7_8_11_6.log
+Computing 51_7_8_12_6.log
+Computing 51_7_8_13_6.log
+Computing 51_7_8_14_6.log
+Computing 51_7_8_15_6.log
+Computing 51_7_8_16_6.log
+Computing 51_7_8_17_6.log
+Computing 51_7_8_18_6.log
+Computing 51_7_8_19_6.log
+Computing 51_7_8_20_6.log
+Computing 51_7_8_21_6.log
+Computing 51_7_8_22_6.log
+Computing 51_7_8_23_6.log
+Computing 51_7_8_24_6.log
+Computing 51_7_8_25_6.log
+Computing 52_7_8_0_6.log
+Computing 52_7_8_1_6.log
+Computing 52_7_8_2_6.log
+Computing 52_7_8_3_6.log
+Computing 52_7_8_4_6.log
+Computing 52_7_8_5_6.log
+Computing 52_7_8_6_6.log
+Computing 52_7_8_7_6.log
+Computing 52_7_8_8_6.log
+Computing 52_7_8_9_6.log
+Computing 52_7_8_10_6.log
+Computing 52_7_8_11_6.log
+Computing 52_7_8_12_6.log
+Computing 52_7_8_13_6.log
+Computing 52_7_8_14_6.log
+Computing 52_7_8_15_6.log
+Computing 52_7_8_16_6.log
+Computing 52_7_8_17_6.log
+Computing 52_7_8_18_6.log
+Computing 52_7_8_19_6.log
+Computing 52_7_8_20_6.log
+Computing 52_7_8_21_6.log
+Computing 52_7_8_22_6.log
+Computing 52_7_8_23_6.log
+Computing 52_7_8_24_6.log
+Computing 52_7_8_25_6.log
+Computing 53_7_9_0_6.log
+Computing 53_7_9_1_6.log
+Computing 53_7_9_2_6.log
+Computing 53_7_9_3_6.log
+Computing 53_7_9_4_6.log
+Computing 53_7_9_5_6.log
+Computing 53_7_9_6_6.log
+Computing 53_7_9_7_6.log
+Computing 53_7_9_8_6.log
+Computing 53_7_9_9_6.log
+Computing 53_7_9_10_6.log
+Computing 53_7_9_11_6.log
+Computing 53_7_9_12_6.log
+Computing 53_7_9_13_6.log
+Computing 53_7_9_14_6.log
+Computing 53_7_9_15_6.log
+Computing 53_7_9_16_6.log
+Computing 53_7_9_17_6.log
+Computing 53_7_9_18_6.log
+Computing 53_7_9_19_6.log
+Computing 53_7_9_20_6.log
+Computing 53_7_9_21_6.log
+Computing 53_7_9_22_6.log
+Computing 53_7_9_23_6.log
+Computing 53_7_9_24_6.log
+Computing 53_7_9_25_6.log
+Computing 53_7_9_26_6.log
+Computing 54_6_9_0_6.log
+Computing 54_6_9_1_6.log
+Computing 54_6_9_2_6.log
+Computing 54_6_9_3_6.log
+Computing 54_6_9_4_6.log
+Computing 54_6_9_5_6.log
+Computing 54_6_9_6_6.log
+Computing 54_6_9_7_6.log
+Computing 54_6_9_8_6.log
+Computing 54_6_9_9_6.log
+Computing 54_6_9_10_6.log
+Computing 54_6_9_11_6.log
+Computing 54_6_9_12_6.log
+Computing 54_6_9_13_6.log
+Computing 54_6_9_14_6.log
+Computing 54_6_9_15_6.log
+Computing 54_6_9_16_6.log
+Computing 54_6_9_17_6.log
+Computing 54_6_9_18_6.log
+Computing 54_6_9_19_6.log
+Computing 54_6_9_20_6.log
+Computing 54_6_9_21_6.log
+Computing 54_6_9_22_6.log
+Computing 54_6_9_23_6.log
+Computing 54_6_9_24_6.log
+Computing 54_6_9_25_6.log
+Computing 54_6_9_26_6.log
+Computing 54_6_9_0_7.log
+Computing 54_6_9_1_7.log
+Computing 54_6_9_2_7.log
+Computing 54_6_9_3_7.log
+Computing 54_6_9_4_7.log
+Computing 54_6_9_5_7.log
+Computing 54_6_9_6_7.log
+Computing 54_6_9_7_7.log
+Computing 54_6_9_8_7.log
+Computing 54_6_9_9_7.log
+Computing 54_6_9_10_7.log
+Computing 54_6_9_11_7.log
+Computing 54_6_9_12_7.log
+Computing 54_6_9_13_7.log
+Computing 54_6_9_14_7.log
+Computing 54_6_9_15_7.log
+Computing 54_6_9_16_7.log
+Computing 54_6_9_17_7.log
+Computing 54_6_9_18_7.log
+Computing 54_6_9_19_7.log
+Computing 54_6_9_20_7.log
+Computing 54_6_9_21_7.log
+Computing 54_6_9_22_7.log
+Computing 54_6_9_23_7.log
+Computing 54_6_9_24_7.log
+Computing 54_6_9_25_7.log
+Computing 54_6_9_26_7.log
+Computing 55_6_9_0_6.log
+Computing 55_6_9_1_6.log
+Computing 55_6_9_2_6.log
+Computing 55_6_9_3_6.log
+Computing 55_6_9_4_6.log
+Computing 55_6_9_5_6.log
+Computing 55_6_9_6_6.log
+Computing 55_6_9_7_6.log
+Computing 55_6_9_8_6.log
+Computing 55_6_9_9_6.log
+Computing 55_6_9_10_6.log
+Computing 55_6_9_11_6.log
+Computing 55_6_9_12_6.log
+Computing 55_6_9_13_6.log
+Computing 55_6_9_14_6.log
+Computing 55_6_9_15_6.log
+Computing 55_6_9_16_6.log
+Computing 55_6_9_17_6.log
+Computing 55_6_9_18_6.log
+Computing 55_6_9_19_6.log
+Computing 55_6_9_20_6.log
+Computing 55_6_9_21_6.log
+Computing 55_6_9_22_6.log
+Computing 55_6_9_23_6.log
+Computing 55_6_9_24_6.log
+Computing 55_6_9_25_6.log
+Computing 55_6_9_26_6.log
+Computing 55_6_9_27_6.log
+Computing 55_6_9_0_7.log
+Computing 55_6_9_1_7.log
+Computing 55_6_9_2_7.log
+Computing 55_6_9_3_7.log
+Computing 55_6_9_4_7.log
+Computing 55_6_9_5_7.log
+Computing 55_6_9_6_7.log
+Computing 55_6_9_7_7.log
+Computing 55_6_9_8_7.log
+Computing 55_6_9_9_7.log
+Computing 55_6_9_10_7.log
+Computing 55_6_9_11_7.log
+Computing 55_6_9_12_7.log
+Computing 55_6_9_13_7.log
+Computing 55_6_9_14_7.log
+Computing 55_6_9_15_7.log
+Computing 55_6_9_16_7.log
+Computing 55_6_9_17_7.log
+Computing 55_6_9_18_7.log
+Computing 55_6_9_19_7.log
+Computing 55_6_9_20_7.log
+Computing 55_6_9_21_7.log
+Computing 55_6_9_22_7.log
+Computing 55_6_9_23_7.log
+Computing 55_6_9_24_7.log
+Computing 55_6_9_25_7.log
+Computing 55_6_9_26_7.log
+Computing 55_6_9_27_7.log
+Computing 56_6_9_0_6.log
+Computing 56_6_9_1_6.log
+Computing 56_6_9_2_6.log
+Computing 56_6_9_3_6.log
+Computing 56_6_9_4_6.log
+Computing 56_6_9_5_6.log
+Computing 56_6_9_6_6.log
+Computing 56_6_9_7_6.log
+Computing 56_6_9_8_6.log
+Computing 56_6_9_9_6.log
+Computing 56_6_9_10_6.log
+Computing 56_6_9_11_6.log
+Computing 56_6_9_12_6.log
+Computing 56_6_9_13_6.log
+Computing 56_6_9_14_6.log
+Computing 56_6_9_15_6.log
+Computing 56_6_9_16_6.log
+Computing 56_6_9_17_6.log
+Computing 56_6_9_18_6.log
+Computing 56_6_9_19_6.log
+Computing 56_6_9_20_6.log
+Computing 56_6_9_21_6.log
+Computing 56_6_9_22_6.log
+Computing 56_6_9_23_6.log
+Computing 56_6_9_24_6.log
+Computing 56_6_9_25_6.log
+Computing 56_6_9_26_6.log
+Computing 56_6_9_27_6.log
+Computing 56_6_9_0_7.log
+Computing 56_6_9_1_7.log
+Computing 56_6_9_2_7.log
+Computing 56_6_9_3_7.log
+Computing 56_6_9_4_7.log
+Computing 56_6_9_5_7.log
+Computing 56_6_9_6_7.log
+Computing 56_6_9_7_7.log
+Computing 56_6_9_8_7.log
+Computing 56_6_9_9_7.log
+Computing 56_6_9_10_7.log
+Computing 56_6_9_11_7.log
+Computing 56_6_9_12_7.log
+Computing 56_6_9_13_7.log
+Computing 56_6_9_14_7.log
+Computing 56_6_9_15_7.log
+Computing 56_6_9_16_7.log
+Computing 56_6_9_17_7.log
+Computing 56_6_9_18_7.log
+Computing 56_6_9_19_7.log
+Computing 56_6_9_20_7.log
+Computing 56_6_9_21_7.log
+Computing 56_6_9_22_7.log
+Computing 56_6_9_23_7.log
+Computing 56_6_9_24_7.log
+Computing 56_6_9_25_7.log
+Computing 56_6_9_26_7.log
+Computing 56_6_9_27_7.log
+Computing 57_6_9_0_6.log
+Computing 57_6_9_1_6.log
+Computing 57_6_9_2_6.log
+Computing 57_6_9_3_6.log
+Computing 57_6_9_4_6.log
+Computing 57_6_9_5_6.log
+Computing 57_6_9_6_6.log
+Computing 57_6_9_7_6.log
+Computing 57_6_9_8_6.log
+Computing 57_6_9_9_6.log
+Computing 57_6_9_10_6.log
+Computing 57_6_9_11_6.log
+Computing 57_6_9_12_6.log
+Computing 57_6_9_13_6.log
+Computing 57_6_9_14_6.log
+Computing 57_6_9_15_6.log
+Computing 57_6_9_16_6.log
+Computing 57_6_9_17_6.log
+Computing 57_6_9_18_6.log
+Computing 57_6_9_19_6.log
+Computing 57_6_9_20_6.log
+Computing 57_6_9_21_6.log
+Computing 57_6_9_22_6.log
+Computing 57_6_9_23_6.log
+Computing 57_6_9_24_6.log
+Computing 57_6_9_25_6.log
+Computing 57_6_9_26_6.log
+Computing 57_6_9_27_6.log
+Computing 57_6_9_28_6.log
+Computing 57_6_9_0_7.log
+Computing 57_6_9_1_7.log
+Computing 57_6_9_2_7.log
+Computing 57_6_9_3_7.log
+Computing 57_6_9_4_7.log
+Computing 57_6_9_5_7.log
+Computing 57_6_9_6_7.log
+Computing 57_6_9_7_7.log
+Computing 57_6_9_8_7.log
+Computing 57_6_9_9_7.log
+Computing 57_6_9_10_7.log
+Computing 57_6_9_11_7.log
+Computing 57_6_9_12_7.log
+Computing 57_6_9_13_7.log
+Computing 57_6_9_14_7.log
+Computing 57_6_9_15_7.log
+Computing 57_6_9_16_7.log
+Computing 57_6_9_17_7.log
+Computing 57_6_9_18_7.log
+Computing 57_6_9_19_7.log
+Computing 57_6_9_20_7.log
+Computing 57_6_9_21_7.log
+Computing 57_6_9_22_7.log
+Computing 57_6_9_23_7.log
+Computing 57_6_9_24_7.log
+Computing 57_6_9_25_7.log
+Computing 57_6_9_26_7.log
+Computing 57_6_9_27_7.log
+Computing 57_6_9_28_7.log
+Computing 58_6_9_0_6.log
+Computing 58_6_9_1_6.log
+Computing 58_6_9_2_6.log
+Computing 58_6_9_3_6.log
+Computing 58_6_9_4_6.log
+Computing 58_6_9_5_6.log
+Computing 58_6_9_6_6.log
+Computing 58_6_9_7_6.log
+Computing 58_6_9_8_6.log
+Computing 58_6_9_9_6.log
+Computing 58_6_9_10_6.log
+Computing 58_6_9_11_6.log
+Computing 58_6_9_12_6.log
+Computing 58_6_9_13_6.log
+Computing 58_6_9_14_6.log
+Computing 58_6_9_15_6.log
+Computing 58_6_9_16_6.log
+Computing 58_6_9_17_6.log
+Computing 58_6_9_18_6.log
+Computing 58_6_9_19_6.log
+Computing 58_6_9_20_6.log
+Computing 58_6_9_21_6.log
+Computing 58_6_9_22_6.log
+Computing 58_6_9_23_6.log
+Computing 58_6_9_24_6.log
+Computing 58_6_9_25_6.log
+Computing 58_6_9_26_6.log
+Computing 58_6_9_27_6.log
+Computing 58_6_9_28_6.log
+Computing 58_6_9_0_7.log
+Computing 58_6_9_1_7.log
+Computing 58_6_9_2_7.log
+Computing 58_6_9_3_7.log
+Computing 58_6_9_4_7.log
+Computing 58_6_9_5_7.log
+Computing 58_6_9_6_7.log
+Computing 58_6_9_7_7.log
+Computing 58_6_9_8_7.log
+Computing 58_6_9_9_7.log
+Computing 58_6_9_10_7.log
+Computing 58_6_9_11_7.log
+Computing 58_6_9_12_7.log
+Computing 58_6_9_13_7.log
+Computing 58_6_9_14_7.log
+Computing 58_6_9_15_7.log
+Computing 58_6_9_16_7.log
+Computing 58_6_9_17_7.log
+Computing 58_6_9_18_7.log
+Computing 58_6_9_19_7.log
+Computing 58_6_9_20_7.log
+Computing 58_6_9_21_7.log
+Computing 58_6_9_22_7.log
+Computing 58_6_9_23_7.log
+Computing 58_6_9_24_7.log
+Computing 58_6_9_25_7.log
+Computing 58_6_9_26_7.log
+Computing 58_6_9_27_7.log
+Computing 58_6_9_28_7.log
+Computing 59_6_9_0_6.log
+Computing 59_6_9_1_6.log
+Computing 59_6_9_2_6.log
+Computing 59_6_9_3_6.log
+Computing 59_6_9_4_6.log
+Computing 59_6_9_5_6.log
+Computing 59_6_9_6_6.log
+Computing 59_6_9_7_6.log
+Computing 59_6_9_8_6.log
+Computing 59_6_9_9_6.log
+Computing 59_6_9_10_6.log
+Computing 59_6_9_11_6.log
+Computing 59_6_9_12_6.log
+Computing 59_6_9_13_6.log
+Computing 59_6_9_14_6.log
+Computing 59_6_9_15_6.log
+Computing 59_6_9_16_6.log
+Computing 59_6_9_17_6.log
+Computing 59_6_9_18_6.log
+Computing 59_6_9_19_6.log
+Computing 59_6_9_20_6.log
+Computing 59_6_9_21_6.log
+Computing 59_6_9_22_6.log
+Computing 59_6_9_23_6.log
+Computing 59_6_9_24_6.log
+Computing 59_6_9_25_6.log
+Computing 59_6_9_26_6.log
+Computing 59_6_9_27_6.log
+Computing 59_6_9_28_6.log
+Computing 59_6_9_29_6.log
+Computing 59_6_9_0_7.log
+Computing 59_6_9_1_7.log
+Computing 59_6_9_2_7.log
+Computing 59_6_9_3_7.log
+Computing 59_6_9_4_7.log
+Computing 59_6_9_5_7.log
+Computing 59_6_9_6_7.log
+Computing 59_6_9_7_7.log
+Computing 59_6_9_8_7.log
+Computing 59_6_9_9_7.log
+Computing 59_6_9_10_7.log
+Computing 59_6_9_11_7.log
+Computing 59_6_9_12_7.log
+Computing 59_6_9_13_7.log
+Computing 59_6_9_14_7.log
+Computing 59_6_9_15_7.log
+Computing 59_6_9_16_7.log
+Computing 59_6_9_17_7.log
+Computing 59_6_9_18_7.log
+Computing 59_6_9_19_7.log
+Computing 59_6_9_20_7.log
+Computing 59_6_9_21_7.log
+Computing 59_6_9_22_7.log
+Computing 59_6_9_23_7.log
+Computing 59_6_9_24_7.log
+Computing 59_6_9_25_7.log
+Computing 59_6_9_26_7.log
+Computing 59_6_9_27_7.log
+Computing 59_6_9_28_7.log
+Computing 59_6_9_29_7.log
+Ordinary trials 467381 base certificates 176 zero trials 175
+CHECKED union 710 nominal inputs, 705 ordinary plus 6 supplements minus 1 overlap
+
+real	663m17.645s
+user	663m5.215s
+sys	0m9.243s
+SUCCESS pivots01 2026-12-15T01:00:44Z

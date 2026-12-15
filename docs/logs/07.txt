@@ -1,0 +1,188 @@
+BEGIN high01 2026-12-14T13:57:27Z
+Platform 3.14.4 go1.26.8 linux amd64
+Pinned 94 source entries, 56 stages, 15 expected residual exits and 83 targets.
+Verified source inventory and 56-stage schedule.
+(82, 11, 4, 80, 403, 444) (-74, -99, -14)
+(82, 11, 4, 81, 410, 438) (-73, -96, -12)
+(82, 12, 0, 82, 389, 408) (-170, -224, -160)
+(85, 11, 0, 84, 335, 442) (-119, -175, -107)
+Checked 199 direct cells. The indicated domain has 115440 triples.
+Half-grid cases 10 3 4 lower bound 100
+Half-grid cases 9 4 716 lower bound 100
+Half-grid cases 8 5 23216 lower bound 100
+Half-grid cases 11 3 32 lower bound 120
+Half-grid cases 10 4 0 lower bound 120
+Half-grid cases 9 5 1579 lower bound 120
+Half-grid cases 12 3 10 lower bound 150
+Half-grid cases 11 4 5 lower bound 150
+Half-grid cases 10 5 2011 lower bound 150
+Half-grid cases 9 6 53423 lower bound 150
+Half-grid cases 13 3 24 lower bound 170
+Half-grid cases 11 5 16 lower bound 170
+Half-grid cases 10 6 660 lower bound 170
+Half-grid cases 14 3 8 lower bound 196
+Half-grid cases 11 6 5 lower bound 196
+Half-grid cases 9 3 14 lower bound 78
+Half-grid cases 8 4 1037 lower bound 78
+all price checks passed
+all active-label prices passed
+all higher prices verified
+Size 12 at price 99 passed
+Size 13 at price 120 passed
+Regenerating the prerequisite step table.
+Matched 1 boost.tab
+Matched 2 boost119.tab
+Matched 3 stage119.tab
+Matched 4 tail119.tab
+Matched 5 prelim79.log
+Matched 6 over79.in
+Matched 7 attic79.in
+Matched 8 attic79.res
+Matched 9 hi79.in
+Matched 10 hi79.res
+Matched 11 heron79.in
+Matched 12 canal79.in
+Matched 13 canal79.res
+Matched 14 summit79.in
+Matched 15 summit79.res
+Matched 16 summit79a.in
+Matched 17 summit79a.res
+Matched 18 prelim119.log
+Matched 19 over119.in
+Matched 20 attic119.in
+Matched 21 attic119.res
+Matched 22 in1
+Matched 23 out1
+Matched 24 in2
+Matched 25 out2
+Matched 26 hi113.in
+Matched 27 hi113.res
+Matched 28 hi112.in
+Matched 29 hi112.res
+Matched 30 hi99.in
+Matched 31 hi99.res
+Matched 32 hi95.in
+Matched 33 hi95.res
+Matched 34 hi89.in
+Matched 35 hi89.res
+Matched 36 r90.in
+Matched 37 s90.res
+Matched 38 a80.in
+Matched 39 s80.res
+Matched 40 a81.in
+Matched 41 s81.res
+Matched 42 a84.in
+Matched 43 s84.res
+Matched 44 fixA.in
+Matched 45 fixA.res
+Matched 46 clearA.in
+Matched 47 clearA.res
+Matched 48 lateA.in
+Matched 49 lateA.res
+Matched 50 fixB.in
+Matched 51 clearB.res
+Matched 52 lateB.in
+Matched 53 lateB.res
+Matched 54 pre149.log
+Matched 55 gate149.in
+Matched 56 gate149.res
+fixA.in 6109 106
+fixB.in 17542 63
+over79 280 0 0 0
+over119 1620 0 0 0
+attic119 1140 6 6 102
+gate149 600 162 229 3234
+Checked 169 omissions, initial pair sets and terminal passes.
+Matched all 83 generated files and completed the linkage checks.
+agents/pairs/medium-steps.log: OK
+agents/structure/boost.tab: OK
+agents/structure/boost119.tab: OK
+agents/structure/stage119.tab: OK
+agents/structure/tail119.tab: OK
+agents/structure/prelim79.log: OK
+agents/structure/over79.in: OK
+agents/structure/over79.err: OK
+agents/structure/attic79.in: OK
+agents/structure/attic79.err: OK
+agents/structure/attic79.res: OK
+agents/structure/hi79.in: OK
+agents/structure/hi79.err: OK
+agents/structure/hi79.res: OK
+agents/structure/heron79.in: OK
+agents/structure/heron79.log: OK
+agents/structure/canal79.in: OK
+agents/structure/canal79.log: OK
+agents/structure/canal79.res: OK
+agents/structure/summit79.in: OK
+agents/structure/summit79.log: OK
+agents/structure/summit79.res: OK
+agents/structure/summit79a.in: OK
+agents/structure/summit79a.res: OK
+agents/structure/prelim119.log: OK
+agents/structure/over119.in: OK
+agents/structure/over119.err: OK
+agents/structure/attic119.in: OK
+agents/structure/attic119.err: OK
+agents/structure/attic119.res: OK
+independent/vault119/in1: OK
+independent/vault119/err1: OK
+independent/vault119/out1: OK
+independent/vault119/in2: OK
+independent/vault119/err2: OK
+independent/vault119/out2: OK
+agents/algebra/check42/hi113.in: OK
+agents/algebra/check42/hi113.err: OK
+agents/algebra/check42/hi113.res: OK
+agents/structure/hi112.in: OK
+agents/structure/hi112.err: OK
+agents/structure/hi112.res: OK
+agents/structure/hi99.in: OK
+agents/structure/hi99.err: OK
+agents/structure/hi99.res: OK
+agents/structure/hi95.in: OK
+agents/structure/hi95.err: OK
+agents/structure/hi95.res: OK
+agents/structure/hi89.in: OK
+agents/structure/hi89.err: OK
+agents/structure/hi89.res: OK
+agents/structure/r90.in: OK
+agents/structure/r90.err: OK
+agents/structure/s90.res: OK
+agents/structure/a80.in: OK
+agents/structure/a80.err: OK
+agents/structure/s80.res: OK
+agents/structure/a81.in: OK
+agents/structure/a81.err: OK
+agents/structure/s81.res: OK
+agents/structure/a84.in: OK
+agents/structure/a84.err: OK
+agents/structure/s84.res: OK
+agents/structure/fixA.in: OK
+agents/structure/fixA.log: OK
+agents/structure/fixA.res: OK
+agents/structure/clearA.in: OK
+agents/structure/clearA.res: OK
+agents/structure/lateA.in: OK
+agents/structure/lateA.res: OK
+agents/structure/fixB.in: OK
+agents/structure/fixB.log: OK
+agents/structure/clearB.res: OK
+agents/structure/lateB.in: OK
+agents/structure/lateB.res: OK
+agents/structure/pre149.log: OK
+agents/structure/gate149.in: OK
+agents/structure/gate149.log: OK
+agents/structure/gate149.res: OK
+agents/structure/a80.res: OK
+agents/structure/a81.res: OK
+agents/structure/a84.res: OK
+agents/structure/clearB.in: OK
+Pinned 94 source entries, 56 stages, 15 expected residual exits and 83 targets.
+Rechecked 83 generated digests, all copied code and 23 contact reports.
+Verified the staged replay in 1443 seconds. Records are in <work>/source/new-high
+Checked highV2 residual domains, restarts and iteration ceilings.
+
+real	24m2.944s
+user	23m45.167s
+sys	0m17.716s
+SUCCESS high01 2026-12-14T14:21:30Z

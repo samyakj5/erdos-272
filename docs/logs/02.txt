@@ -1,0 +1,83 @@
+BEGIN small01 2026-12-14T14:33:15Z
+Running python3 -IB check21.py --hash-evidence
+PASS witness 216 intersections 23220
+PASS orbit counts 792 3015 and common-point candidate counts {10: 1572478, 0: 1572443, 17: 1572428}
+PASS configurations 636345 and divisor widths
+PASS recorded jobs 825 tails 3016, main nodes 386629 classes 94147979
+PASS uncompressed evidence hashes 2395185679 bytes
+The Go proof checks require a separate replay.
+Running bash certified21/replay.sh
+PASS n=21 size=216 23220 witness intersections, 791 ordinary roots, 3016 tail cases, 386629 nodes and 94147979 classes in the main proof. Root 166 passed separately.
+Running python3 -IBu verify_tiny.py
+PASS pinned sources, input and enumeration log 19
+PASS exact run keys 38
+PASS normalized shapes (size, count, minimum) [(5, 8850, 4), (6, 33645, 6), (7, 100944, 11), (8, 245154, 14)]
+PASS forms 192 retained by size [(6, 176), (7, 16)]
+PASS 22 pivots 11 arched visits 6002 input 27527 5155 short witnesses 64757 by trial [64757, 0, 0, 0] by fallback 0
+PASS 23 pivots 12 arched visits 71270 input 35024 6065 short witnesses 85723 by trial [85616, 107, 0, 0] by fallback 0
+PASS coarse fallback p 10 minimum required 449 maximum available 252
+PASS coarse fallback p 11 minimum required 529 maximum available 252
+PASS 24 pivots 12 arched visits 7708524 input 44071 7031 short witnesses 99958 by trial [93711, 5888, 347, 0] by fallback 12
+PASS normalized SHA-256 22fae50fb722a76d4e239990b8aadf8bb8be53994ac48a174c452cd10d6977d2
+Receipt audit complete. Native clique and weighted searches require a separate replay.
+Running c++ -std=c++17 -O2 -fsanitize=undefined -fno-sanitize-recover=all residual/last.cpp -o <work>/tmp/<dir>/check_residual
+Checked residual input
+Running python3 -IBu replay_tiny.py
+PASS exact run keys 38
+PASS at n 24 crooked shapes 100944 minimum 11
+Checking 22m
+Checking 22:0
+Checking 22:1
+Checking 22:2
+Checking 22:3
+Checking 22:4
+Checking 22:5
+Checking 22:6
+Checking 22:7
+Checking 22:8
+Checking 22:9
+Checking 22:10
+Checking 23m
+Checking 23:0
+Checking 23:1
+Checking 23:2
+Checking 23:3
+Checking 23:4
+Checking 23:5
+Checking 23:6
+Checking 23:7
+Checking 23:8
+Checking 23:9
+Checking 23:10
+Checking 23:11
+Checking 24m
+Checking 24:0
+Checking 24:1
+Checking 24:2
+Checking 24:3
+Checking 24:4
+Checking 24:5
+Checking 24:6
+Checking 24:7
+Checking 24:8
+Checking 24:9
+Checking 24:10
+Checking 24:11
+PASS pinned sources, input and enumeration log 19
+PASS exact run keys 38
+PASS normalized shapes (size, count, minimum) [(5, 8850, 4), (6, 33645, 6), (7, 100944, 11), (8, 245154, 14)]
+PASS forms 192 retained by size [(6, 176), (7, 16)]
+PASS 22 pivots 11 arched visits 6002 input 27527 5155 short witnesses 64757 by trial [64757, 0, 0, 0] by fallback 0
+PASS 23 pivots 12 arched visits 71270 input 35024 6065 short witnesses 85723 by trial [85616, 107, 0, 0] by fallback 0
+PASS coarse fallback p 10 minimum required 449 maximum available 252
+PASS coarse fallback p 11 minimum required 529 maximum available 252
+PASS 24 pivots 12 arched visits 7708524 input 44071 7031 short witnesses 99958 by trial [93711, 5888, 347, 0] by fallback 12
+PASS normalized SHA-256 22fae50fb722a76d4e239990b8aadf8bb8be53994ac48a174c452cd10d6977d2
+Receipt audit complete. Native clique and weighted searches require a separate replay.
+PASS 38 fresh native checks and the arithmetic audit
+PASS n=21 and the common-pair cases for n=22,23,24
+
+real	76m50.618s
+user	82m34.988s
+sys	0m5.533s
+SUCCESS small01 2026-12-14T15:50:06Z

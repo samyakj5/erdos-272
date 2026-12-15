@@ -1,0 +1,31 @@
+tree.tar.gz: OK
+FILES.json: OK
+Verified 13,795 files (61,833,641 bytes).
+Pinned definitions, proposed answer and statement text match.
+The full equality occurs as one side of equivalences.
+Verified 155 pivot input paths and source hashes.
+Positive excess by gap {6: 4, 10: 2, 12: 6, 14: 1, 15: 1, 18: 2, 20: 1, 24: 2, 30: 3, 60: 2} sum 24
+One direction [0, 6, 6, 6, 6, 6, 6] both directions [0, 6, 12, 12, 12, 12, 12]
+F_2(7,r) for r=0..6 [0, 62, 123, 177, 230, 282, 333]
+Pair supply 26784 whole traces 20 Q 31224
+Four added lines 1522 five added lines 1577 adjusted 1567 plane bound 1567
+Array base 1275 through marginal 56 array marginal 55
+Selected 256 groups covering 5298 early and 3696 late primary codes
+Verified 530 file digests
+Checked shared inputs, 41 mixed cases and the 7,295 diagnostic placements.
+Startup checks passed. The long mathematical replays are separate.
+Verified 13,795 files (61,833,641 bytes).
+Restored erdos-272-lean-01.tar.gz
+Restored erdos-272-lean-02.tar.gz
+Restored erdos-272-lean-03.tar.gz
+Restored erdos-272-lean-04.tar.gz
+Verified 5,956 files (3,496,463,432 bytes).
+All selected archive contents match FILES.json.
+Verified 19,751 files (3,558,297,073 bytes).
+Verified 13,795 files (61,833,641 bytes).
+Restored erdos-272-n21-01.tar
+Restored erdos-272-n21-02.tar
+Verified 828 files (1,040,407,487 bytes).
+All selected archive contents match FILES.json.
+Verified 14,623 files (1,102,241,128 bytes).
+Verified 20,579 files (4,598,704,560 bytes).

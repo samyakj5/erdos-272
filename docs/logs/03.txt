@@ -1,0 +1,32 @@
+BEGIN pairs01 2026-12-14T13:57:27Z
+Checking inventory
+Inventory and validation self-tests passed. No arithmetic executed.
+Checking pair-sources
+Source pins and imports verified. No table was calculated.
+Checking pair-53
+PASS anchored and list prices 53
+Checking pair-59
+PASS anchored and list prices 59
+Checking pair-69
+PASS anchored price at B=4 and list costs through 69
+Checking additional-run
+Completed all seven additional comparisons
+Checking additional-check
+Matched seven receipts without repeating their calculations
+Checking cove
+Checking through size 25
+Checking through size 30
+Checking through size 35
+Checking through size 40
+Checking through size 45
+Checking through size 50
+Checks passed
+PASS cove, anchored prices 53/59/69 and seven supplements
+Fixed-pair iterations 12997
+Additional avoidance threshold 8 iterations 1526
+Additional avoidance threshold 9 iterations 2753
+
+real	24m58.358s
+user	49m55.464s
+sys	0m14.332s
+SUCCESS pairs01 2026-12-14T14:22:25Z

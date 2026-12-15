@@ -1,0 +1,49 @@
+BEGIN mixed01 2026-12-14T13:57:27Z
+COMMON5 PASS 66 8 8 1 83 {'boxes': 8, 'descent': 7, 'spacing': 1}
+COMMON5 PASS 67 8 8 1 88 {'boxes': 9, 'descent': 8, 'spacing': 1}
+COMMON5 PASS 68 8 8 1 93 {'boxes': 9, 'descent': 8, 'spacing': 1}
+COMMON5 PASS 69 8 8 1 98 {'boxes': 11, 'descent': 10, 'spacing': 1}
+COMMON5 PASS 70 8 8 1 105 {'boxes': 12, 'descent': 11, 'spacing': 1}
+COMMON5 PASS 71 8 8 1 113 {'boxes': 15, 'descent': 14, 'spacing': 1}
+COMMON5 PASS 72 8 8 1 120 {'boxes': 15, 'descent': 14, 'spacing': 1}
+COMMON5 PASS 73 8 8 1 130 {'boxes': 39, 'descent': 34, 'split': 2, 'spacing': 3}
+COMMON5 PASS 74 8 8 1 138 {'boxes': 39, 'descent': 34, 'split': 2, 'spacing': 3}
+COMMON5 PASS 75 8 8 1 145 {'boxes': 50, 'descent': 41, 'split': 4, 'spacing': 5}
+COMMON5 PASS 76 8 8 1 152 {'boxes': 59, 'descent': 48, 'split': 5, 'spacing': 6}
+COMMON5 PASS 77 8 8 1 160 {'boxes': 92, 'descent': 75, 'split': 8, 'spacing': 9}
+COMMON5 PASS 78 8 8 1 166 {'boxes': 109, 'descent': 90, 'split': 9, 'spacing': 9, 'parity': 1}
+COMMON5 PASS 79 8 8 1 175 {'boxes': 808, 'descent': 591, 'split': 108, 'spacing': 90, 'cover': 5, 'common5': 12, 'empty': 1, 'parity': 1}
+COMMON5 PASS 80 8 8 1 181 {'boxes': 529, 'descent': 376, 'split': 76, 'spacing': 64, 'cover': 7, 'common5': 5, 'parity': 1}
+COMMON5 PASS 81 8 8 1 188 {'boxes': 886, 'descent': 637, 'split': 124, 'spacing': 107, 'cover': 7, 'common5': 11}
+COMMON5 PASS 82 8 8 1 196 {'boxes': 757, 'descent': 536, 'split': 110, 'spacing': 93, 'cover': 14, 'common5': 3, 'parity': 1}
+COMMON5 PASS 83 8 8 1 203 {'boxes': 636, 'descent': 457, 'split': 89, 'spacing': 75, 'cover': 10, 'common5': 5}
+COMMON5 PASS 84 8 8 1 209 {'boxes': 521, 'descent': 368, 'split': 76, 'spacing': 62, 'cover': 14, 'parity': 1}
+COMMON5 PASS 85 8 8 1 217 {'boxes': 1269, 'descent': 912, 'split': 178, 'spacing': 153, 'cover': 20, 'common5': 6}
+COMMON5 PASS 86 8 8 1 224 {'boxes': 1472, 'descent': 1019, 'split': 226, 'spacing': 182, 'cover': 35, 'parity': 7, 'common5': 3}
+COMMON5 PASS 87 8 8 1 231 {'boxes': 1046, 'descent': 743, 'split': 151, 'spacing': 119, 'cover': 28, 'common5': 5}
+COMMON5 PASS 88 8 8 1 236 {'boxes': 716, 'descent': 516, 'split': 100, 'spacing': 80, 'cover': 18, 'parity': 1, 'common5': 1}
+COMMON5 PASS 89 8 8 1 241 {'boxes': 1048, 'descent': 745, 'split': 151, 'spacing': 123, 'cover': 25, 'parity': 1, 'common5': 3}
+COMMON5 PASS 90 8 8 1 245 {'boxes': 594, 'descent': 435, 'split': 79, 'spacing': 66, 'cover': 9, 'parity': 3, 'common5': 2}
+COMMON5 PASS 91 8 8 1 255 {'boxes': 1064, 'descent': 759, 'split': 152, 'spacing': 130, 'cover': 19, 'common5': 4}
+COMMON5 PASS 92 8 8 1 261 {'boxes': 853, 'descent': 606, 'split': 123, 'spacing': 106, 'cover': 14, 'parity': 2, 'common5': 2}
+COMMON5 PASS 93 8 8 1 266 {'boxes': 1012, 'descent': 715, 'split': 148, 'spacing': 126, 'cover': 17, 'common5': 6}
+COMMON5 PASS 94 8 8 1 271 {'boxes': 771, 'descent': 554, 'split': 108, 'spacing': 96, 'cover': 11, 'parity': 1, 'common5': 1}
+COMMON5 PASS 95 8 8 1 277 {'boxes': 653, 'descent': 470, 'split': 91, 'spacing': 78, 'cover': 12, 'common5': 2}
+COMMON5 PASS 96 8 8 1 282 {'boxes': 453, 'descent': 326, 'split': 63, 'spacing': 55, 'cover': 9}
+COMMON5 PASS 97 8 8 1 288 {'boxes': 940, 'descent': 665, 'split': 137, 'spacing': 118, 'cover': 14, 'common5': 5, 'parity': 1}
+COMMON5 PASS 98 8 8 1 294 {'boxes': 586, 'descent': 425, 'split': 80, 'spacing': 71, 'cover': 8, 'parity': 2}
+COMMON5 PASS 99 8 8 1 300 {'boxes': 533, 'descent': 378, 'split': 77, 'spacing': 68, 'cover': 9, 'common5': 1}
+COMMON5 PASS 100 8 8 1 306 {'boxes': 464, 'descent': 331, 'split': 66, 'spacing': 61, 'cover': 3, 'common5': 1, 'parity': 2}
+COMMON5 PASS 101 8 8 1 312 {'boxes': 530, 'descent': 387, 'split': 71, 'spacing': 65, 'cover': 5, 'common5': 2}
+COMMON5 PASS 102 8 8 1 318 {'boxes': 357, 'descent': 258, 'split': 49, 'spacing': 44, 'cover': 3, 'parity': 3}
+COMMON5 PASS 103 8 8 1 324 {'boxes': 484, 'descent': 355, 'split': 64, 'spacing': 57, 'cover': 5, 'common5': 3}
+COMMON5 PASS 105 8 8 1 338 {'boxes': 379, 'descent': 274, 'split': 52, 'spacing': 49, 'cover': 2, 'common5': 2}
+COMMON5 PASS 106 8 8 1 345 {'boxes': 356, 'descent': 251, 'split': 52, 'spacing': 49, 'parity': 3, 'common5': 1}
+COMMON5 PASS 109 8 8 1 364 {'boxes': 415, 'descent': 302, 'split': 56, 'spacing': 51, 'cover': 1, 'common5': 5}
+COMMON5 RECORDS 760ed7d667ba06166fc06e5af42a7db78688257acbdcabd6fa7971c131795f95
+COMMON5 COMPLETE 41 boards 20599 boxes
+
+real	2m25.103s
+user	2m23.985s
+sys	0m1.115s
+SUCCESS mixed01 2026-12-14T13:59:52Z

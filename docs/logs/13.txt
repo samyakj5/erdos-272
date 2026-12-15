@@ -1,0 +1,1058 @@
+BEGIN six01 2026-12-14T13:57:27Z
+audit.py: OK
+checkshort6.py: OK
+deficits.py: OK
+rank/checklogs.py: OK
+rank/grid.cpp: OK
+rank/grid.py: OK
+rank/independent.cpp: OK
+rank/independent.sh: OK
+rank/replay.sh: OK
+rank/shape_check.cpp: OK
+rank/tricap6_short.py: OK
+receipts/direct.log: OK
+receipts/rank.log: OK
+receipts/short/31_0.log: OK
+receipts/short/31_1.log: OK
+receipts/short/31_10.log: OK
+receipts/short/31_11.log: OK
+receipts/short/31_12.log: OK
+receipts/short/31_13.log: OK
+receipts/short/31_14.log: OK
+receipts/short/31_15.log: OK
+receipts/short/31_2.log: OK
+receipts/short/31_3.log: OK
+receipts/short/31_4.log: OK
+receipts/short/31_5.log: OK
+receipts/short/31_6.log: OK
+receipts/short/31_7.log: OK
+receipts/short/31_8.log: OK
+receipts/short/31_9.log: OK
+receipts/short/32_0.log: OK
+receipts/short/32_1.log: OK
+receipts/short/32_10.log: OK
+receipts/short/32_11.log: OK
+receipts/short/32_12.log: OK
+receipts/short/32_13.log: OK
+receipts/short/32_14.log: OK
+receipts/short/32_15.log: OK
+receipts/short/32_2.log: OK
+receipts/short/32_3.log: OK
+receipts/short/32_4.log: OK
+receipts/short/32_5.log: OK
+receipts/short/32_6.log: OK
+receipts/short/32_7.log: OK
+receipts/short/32_8.log: OK
+receipts/short/32_9.log: OK
+receipts/short/33_0.log: OK
+receipts/short/33_1.log: OK
+receipts/short/33_10.log: OK
+receipts/short/33_11.log: OK
+receipts/short/33_12.log: OK
+receipts/short/33_13.log: OK
+receipts/short/33_14.log: OK
+receipts/short/33_15.log: OK
+receipts/short/33_16.log: OK
+receipts/short/33_2.log: OK
+receipts/short/33_3.log: OK
+receipts/short/33_4.log: OK
+receipts/short/33_5.log: OK
+receipts/short/33_6.log: OK
+receipts/short/33_7.log: OK
+receipts/short/33_8.log: OK
+receipts/short/33_9.log: OK
+receipts/short/34_0.log: OK
+receipts/short/34_1.log: OK
+receipts/short/34_10.log: OK
+receipts/short/34_11.log: OK
+receipts/short/34_12.log: OK
+receipts/short/34_13.log: OK
+receipts/short/34_14.log: OK
+receipts/short/34_15.log: OK
+receipts/short/34_16.log: OK
+receipts/short/34_2.log: OK
+receipts/short/34_3.log: OK
+receipts/short/34_4.log: OK
+receipts/short/34_5.log: OK
+receipts/short/34_6.log: OK
+receipts/short/34_7.log: OK
+receipts/short/34_8.log: OK
+receipts/short/34_9.log: OK
+receipts/split/35_0.log: OK
+receipts/split/35_1.log: OK
+receipts/split/35_10.log: OK
+receipts/split/35_11.log: OK
+receipts/split/35_12.log: OK
+receipts/split/35_13.log: OK
+receipts/split/35_14.log: OK
+receipts/split/35_15.log: OK
+receipts/split/35_16.log: OK
+receipts/split/35_17.log: OK
+receipts/split/35_2.log: OK
+receipts/split/35_3.log: OK
+receipts/split/35_4.log: OK
+receipts/split/35_5.log: OK
+receipts/split/35_6.log: OK
+receipts/split/35_7.log: OK
+receipts/split/35_8.log: OK
+receipts/split/35_9.log: OK
+receipts/split/36_0.log: OK
+receipts/split/36_1.log: OK
+receipts/split/36_10.log: OK
+receipts/split/36_11.log: OK
+receipts/split/36_12.log: OK
+receipts/split/36_13.log: OK
+receipts/split/36_14.log: OK
+receipts/split/36_15.log: OK
+receipts/split/36_16.log: OK
+receipts/split/36_17.log: OK
+receipts/split/36_2.log: OK
+receipts/split/36_3.log: OK
+receipts/split/36_4.log: OK
+receipts/split/36_5.log: OK
+receipts/split/36_6.log: OK
+receipts/split/36_7.log: OK
+receipts/split/36_8.log: OK
+receipts/split/36_9.log: OK
+receipts/split/37_0.log: OK
+receipts/split/37_1.log: OK
+receipts/split/37_10.log: OK
+receipts/split/37_11.log: OK
+receipts/split/37_12.log: OK
+receipts/split/37_13.log: OK
+receipts/split/37_14.log: OK
+receipts/split/37_15.log: OK
+receipts/split/37_16.log: OK
+receipts/split/37_17.log: OK
+receipts/split/37_18.log: OK
+receipts/split/37_2.log: OK
+receipts/split/37_3.log: OK
+receipts/split/37_4.log: OK
+receipts/split/37_5.log: OK
+receipts/split/37_6.log: OK
+receipts/split/37_7.log: OK
+receipts/split/37_8.log: OK
+receipts/split/37_9.log: OK
+receipts/split/38_0.log: OK
+receipts/split/38_1.log: OK
+receipts/split/38_10.log: OK
+receipts/split/38_11.log: OK
+receipts/split/38_12.log: OK
+receipts/split/38_13.log: OK
+receipts/split/38_14.log: OK
+receipts/split/38_15.log: OK
+receipts/split/38_16.log: OK
+receipts/split/38_17.log: OK
+receipts/split/38_18.log: OK
+receipts/split/38_2.log: OK
+receipts/split/38_3.log: OK
+receipts/split/38_4.log: OK
+receipts/split/38_5.log: OK
+receipts/split/38_6.log: OK
+receipts/split/38_7.log: OK
+receipts/split/38_8.log: OK
+receipts/split/38_9.log: OK
+receipts/split/39_0.log: OK
+receipts/split/39_1.log: OK
+receipts/split/39_10.log: OK
+receipts/split/39_11.log: OK
+receipts/split/39_12.log: OK
+receipts/split/39_13.log: OK
+receipts/split/39_14.log: OK
+receipts/split/39_15.log: OK
+receipts/split/39_16.log: OK
+receipts/split/39_17.log: OK
+receipts/split/39_18.log: OK
+receipts/split/39_19.log: OK
+receipts/split/39_2.log: OK
+receipts/split/39_3.log: OK
+receipts/split/39_4.log: OK
+receipts/split/39_5.log: OK
+receipts/split/39_6.log: OK
+receipts/split/39_7.log: OK
+receipts/split/39_8.log: OK
+receipts/split/39_9.log: OK
+receipts/split/40_0.log: OK
+receipts/split/40_1.log: OK
+receipts/split/40_10.log: OK
+receipts/split/40_11.log: OK
+receipts/split/40_12.log: OK
+receipts/split/40_13.log: OK
+receipts/split/40_14.log: OK
+receipts/split/40_15.log: OK
+receipts/split/40_16.log: OK
+receipts/split/40_17.log: OK
+receipts/split/40_18.log: OK
+receipts/split/40_19.log: OK
+receipts/split/40_2.log: OK
+receipts/split/40_3.log: OK
+receipts/split/40_4.log: OK
+receipts/split/40_5.log: OK
+receipts/split/40_6.log: OK
+receipts/split/40_7.log: OK
+receipts/split/40_8.log: OK
+receipts/split/40_9.log: OK
+receipts/split/41_0.log: OK
+receipts/split/41_1.log: OK
+receipts/split/41_10.log: OK
+receipts/split/41_11.log: OK
+receipts/split/41_12.log: OK
+receipts/split/41_13.log: OK
+receipts/split/41_14.log: OK
+receipts/split/41_15.log: OK
+receipts/split/41_16.log: OK
+receipts/split/41_17.log: OK
+receipts/split/41_18.log: OK
+receipts/split/41_19.log: OK
+receipts/split/41_2.log: OK
+receipts/split/41_20.log: OK
+receipts/split/41_3.log: OK
+receipts/split/41_4.log: OK
+receipts/split/41_5.log: OK
+receipts/split/41_6.log: OK
+receipts/split/41_7.log: OK
+receipts/split/41_8.log: OK
+receipts/split/41_9.log: OK
+receipts/split/42_0.log: OK
+receipts/split/42_1.log: OK
+receipts/split/42_10.log: OK
+receipts/split/42_11.log: OK
+receipts/split/42_12.log: OK
+receipts/split/42_13.log: OK
+receipts/split/42_14.log: OK
+receipts/split/42_15.log: OK
+receipts/split/42_16.log: OK
+receipts/split/42_17.log: OK
+receipts/split/42_18.log: OK
+receipts/split/42_19.log: OK
+receipts/split/42_2.log: OK
+receipts/split/42_20.log: OK
+receipts/split/42_3.log: OK
+receipts/split/42_4.log: OK
+receipts/split/42_5.log: OK
+receipts/split/42_6.log: OK
+receipts/split/42_7.log: OK
+receipts/split/42_8.log: OK
+receipts/split/42_9.log: OK
+receipts/split/43_0.log: OK
+receipts/split/43_1.log: OK
+receipts/split/43_10.log: OK
+receipts/split/43_11.log: OK
+receipts/split/43_12.log: OK
+receipts/split/43_13.log: OK
+receipts/split/43_14.log: OK
+receipts/split/43_15.log: OK
+receipts/split/43_16.log: OK
+receipts/split/43_17.log: OK
+receipts/split/43_18.log: OK
+receipts/split/43_19.log: OK
+receipts/split/43_2.log: OK
+receipts/split/43_20.log: OK
+receipts/split/43_21.log: OK
+receipts/split/43_3.log: OK
+receipts/split/43_4.log: OK
+receipts/split/43_5.log: OK
+receipts/split/43_6.log: OK
+receipts/split/43_7.log: OK
+receipts/split/43_8.log: OK
+receipts/split/43_9.log: OK
+receipts/split/44_0.log: OK
+receipts/split/44_1.log: OK
+receipts/split/44_10.log: OK
+receipts/split/44_11.log: OK
+receipts/split/44_12.log: OK
+receipts/split/44_13.log: OK
+receipts/split/44_14.log: OK
+receipts/split/44_15.log: OK
+receipts/split/44_16.log: OK
+receipts/split/44_17.log: OK
+receipts/split/44_18.log: OK
+receipts/split/44_19.log: OK
+receipts/split/44_2.log: OK
+receipts/split/44_20.log: OK
+receipts/split/44_21.log: OK
+receipts/split/44_3.log: OK
+receipts/split/44_4.log: OK
+receipts/split/44_5.log: OK
+receipts/split/44_6.log: OK
+receipts/split/44_7.log: OK
+receipts/split/44_8.log: OK
+receipts/split/44_9.log: OK
+receipts/split/45_0.log: OK
+receipts/split/45_1.log: OK
+receipts/split/45_10.log: OK
+receipts/split/45_11.log: OK
+receipts/split/45_12.log: OK
+receipts/split/45_13.log: OK
+receipts/split/45_14.log: OK
+receipts/split/45_15.log: OK
+receipts/split/45_16.log: OK
+receipts/split/45_17.log: OK
+receipts/split/45_18.log: OK
+receipts/split/45_19.log: OK
+receipts/split/45_2.log: OK
+receipts/split/45_20.log: OK
+receipts/split/45_21.log: OK
+receipts/split/45_22.log: OK
+receipts/split/45_3.log: OK
+receipts/split/45_4.log: OK
+receipts/split/45_5.log: OK
+receipts/split/45_6.log: OK
+receipts/split/45_7.log: OK
+receipts/split/45_8.log: OK
+receipts/split/45_9.log: OK
+receipts/split/46_0.log: OK
+receipts/split/46_1.log: OK
+receipts/split/46_10.log: OK
+receipts/split/46_11.log: OK
+receipts/split/46_12.log: OK
+receipts/split/46_13.log: OK
+receipts/split/46_14.log: OK
+receipts/split/46_15.log: OK
+receipts/split/46_16.log: OK
+receipts/split/46_17.log: OK
+receipts/split/46_18.log: OK
+receipts/split/46_19.log: OK
+receipts/split/46_2.log: OK
+receipts/split/46_20.log: OK
+receipts/split/46_21.log: OK
+receipts/split/46_22.log: OK
+receipts/split/46_3.log: OK
+receipts/split/46_4.log: OK
+receipts/split/46_5.log: OK
+receipts/split/46_6.log: OK
+receipts/split/46_7.log: OK
+receipts/split/46_8.log: OK
+receipts/split/46_9.log: OK
+receipts/split/47_0.log: OK
+receipts/split/47_1.log: OK
+receipts/split/47_10.log: OK
+receipts/split/47_11.log: OK
+receipts/split/47_12.log: OK
+receipts/split/47_13.log: OK
+receipts/split/47_14.log: OK
+receipts/split/47_15.log: OK
+receipts/split/47_16.log: OK
+receipts/split/47_17.log: OK
+receipts/split/47_18.log: OK
+receipts/split/47_19.log: OK
+receipts/split/47_2.log: OK
+receipts/split/47_20.log: OK
+receipts/split/47_21.log: OK
+receipts/split/47_22.log: OK
+receipts/split/47_23.log: OK
+receipts/split/47_3.log: OK
+receipts/split/47_4.log: OK
+receipts/split/47_5.log: OK
+receipts/split/47_6.log: OK
+receipts/split/47_7.log: OK
+receipts/split/47_8.log: OK
+receipts/split/47_9.log: OK
+receipts/split/48_0.log: OK
+receipts/split/48_1.log: OK
+receipts/split/48_10.log: OK
+receipts/split/48_11.log: OK
+receipts/split/48_12.log: OK
+receipts/split/48_13.log: OK
+receipts/split/48_14.log: OK
+receipts/split/48_15.log: OK
+receipts/split/48_16.log: OK
+receipts/split/48_17.log: OK
+receipts/split/48_18.log: OK
+receipts/split/48_19.log: OK
+receipts/split/48_2.log: OK
+receipts/split/48_20.log: OK
+receipts/split/48_21.log: OK
+receipts/split/48_22.log: OK
+receipts/split/48_23.log: OK
+receipts/split/48_3.log: OK
+receipts/split/48_4.log: OK
+receipts/split/48_5.log: OK
+receipts/split/48_6.log: OK
+receipts/split/48_7.log: OK
+receipts/split/48_8.log: OK
+receipts/split/48_9.log: OK
+receipts/split/49_0.log: OK
+receipts/split/49_1.log: OK
+receipts/split/49_10.log: OK
+receipts/split/49_11.log: OK
+receipts/split/49_12.log: OK
+receipts/split/49_13.log: OK
+receipts/split/49_14.log: OK
+receipts/split/49_15.log: OK
+receipts/split/49_16.log: OK
+receipts/split/49_17.log: OK
+receipts/split/49_18.log: OK
+receipts/split/49_19.log: OK
+receipts/split/49_2.log: OK
+receipts/split/49_20.log: OK
+receipts/split/49_21.log: OK
+receipts/split/49_22.log: OK
+receipts/split/49_23.log: OK
+receipts/split/49_24.log: OK
+receipts/split/49_3.log: OK
+receipts/split/49_4.log: OK
+receipts/split/49_5.log: OK
+receipts/split/49_6.log: OK
+receipts/split/49_7.log: OK
+receipts/split/49_8.log: OK
+receipts/split/49_9.log: OK
+receipts/split/50_0.log: OK
+receipts/split/50_1.log: OK
+receipts/split/50_10.log: OK
+receipts/split/50_11.log: OK
+receipts/split/50_12.log: OK
+receipts/split/50_13.log: OK
+receipts/split/50_14.log: OK
+receipts/split/50_15.log: OK
+receipts/split/50_16.log: OK
+receipts/split/50_17.log: OK
+receipts/split/50_18.log: OK
+receipts/split/50_19.log: OK
+receipts/split/50_2.log: OK
+receipts/split/50_20.log: OK
+receipts/split/50_21.log: OK
+receipts/split/50_22.log: OK
+receipts/split/50_23.log: OK
+receipts/split/50_24.log: OK
+receipts/split/50_3.log: OK
+receipts/split/50_4.log: OK
+receipts/split/50_5.log: OK
+receipts/split/50_6.log: OK
+receipts/split/50_7.log: OK
+receipts/split/50_8.log: OK
+receipts/split/50_9.log: OK
+receipts/split/51_0.log: OK
+receipts/split/51_1.log: OK
+receipts/split/51_10.log: OK
+receipts/split/51_11.log: OK
+receipts/split/51_12.log: OK
+receipts/split/51_13.log: OK
+receipts/split/51_14.log: OK
+receipts/split/51_15.log: OK
+receipts/split/51_16.log: OK
+receipts/split/51_17.log: OK
+receipts/split/51_18.log: OK
+receipts/split/51_19.log: OK
+receipts/split/51_2.log: OK
+receipts/split/51_20.log: OK
+receipts/split/51_21.log: OK
+receipts/split/51_22.log: OK
+receipts/split/51_23.log: OK
+receipts/split/51_24.log: OK
+receipts/split/51_25.log: OK
+receipts/split/51_3.log: OK
+receipts/split/51_4.log: OK
+receipts/split/51_5.log: OK
+receipts/split/51_6.log: OK
+receipts/split/51_7.log: OK
+receipts/split/51_8.log: OK
+receipts/split/51_9.log: OK
+receipts/split/52_0.log: OK
+receipts/split/52_1.log: OK
+receipts/split/52_10.log: OK
+receipts/split/52_11.log: OK
+receipts/split/52_12.log: OK
+receipts/split/52_13.log: OK
+receipts/split/52_14.log: OK
+receipts/split/52_15.log: OK
+receipts/split/52_16.log: OK
+receipts/split/52_17.log: OK
+receipts/split/52_18.log: OK
+receipts/split/52_19.log: OK
+receipts/split/52_2.log: OK
+receipts/split/52_20.log: OK
+receipts/split/52_21.log: OK
+receipts/split/52_22.log: OK
+receipts/split/52_23.log: OK
+receipts/split/52_24.log: OK
+receipts/split/52_25.log: OK
+receipts/split/52_3.log: OK
+receipts/split/52_4.log: OK
+receipts/split/52_5.log: OK
+receipts/split/52_6.log: OK
+receipts/split/52_7.log: OK
+receipts/split/52_8.log: OK
+receipts/split/52_9.log: OK
+receipts/split/53_0.log: OK
+receipts/split/53_1.log: OK
+receipts/split/53_10.log: OK
+receipts/split/53_11.log: OK
+receipts/split/53_12.log: OK
+receipts/split/53_13.log: OK
+receipts/split/53_14.log: OK
+receipts/split/53_15.log: OK
+receipts/split/53_16.log: OK
+receipts/split/53_17.log: OK
+receipts/split/53_18.log: OK
+receipts/split/53_19.log: OK
+receipts/split/53_2.log: OK
+receipts/split/53_20.log: OK
+receipts/split/53_21.log: OK
+receipts/split/53_22.log: OK
+receipts/split/53_23.log: OK
+receipts/split/53_24.log: OK
+receipts/split/53_25.log: OK
+receipts/split/53_26.log: OK
+receipts/split/53_3.log: OK
+receipts/split/53_4.log: OK
+receipts/split/53_5.log: OK
+receipts/split/53_6.log: OK
+receipts/split/53_7.log: OK
+receipts/split/53_8.log: OK
+receipts/split/53_9.log: OK
+run_pre6.py: OK
+short6/build.sh: OK
+short6/cedrus.cpp: OK
+short6/cedrus.py: OK
+six/build.sh: OK
+six/color422.hpp: OK
+six/color426.hpp: OK
+six/color489.hpp: OK
+six/fir6.cpp: OK
+six/fir6.py: OK
+six/flare.cpp: OK
+six/flare.py: OK
+six/gust489.cpp: OK
+six/gust489.py: OK
+six/lever489_copy.inc: OK
+six/project487.py: OK
+six/stacks487.hpp: OK
+six/sumac6.cpp: OK
+six/sumac6.py: OK
+six/triaudit16.cpp: OK
+six/tricap6.py: OK
+six/tririse6.cpp: OK
+six/tririse6.py: OK
+six/turn422.hpp: OK
+six/verify.py: OK
+small.py: OK
+tariffs.py: OK
+triple.py: OK
+Verified 530 file digests
+unit intercepts [7, 6, 3, -2] clique states CacheInfo(hits=9392, misses=2864, maxsize=None, currsize=2864)
+weighted intercepts [(67, 28), (67, 28), (67, 28), (67, 28), (67, 28), (67, 28), (70, 34), (70, 34), (70, 34), (70, 34), (70, 34), (70, 34), (73, 40), (73, 40), (73, 40), (73, 40), (73, 40), (73, 40), (73, 41), (73, 41), (73, 41), (73, 41), (73, 41)]
+6 tested 92593 prefixes 8328 exceptions 7468 primitive 5479 max deficit 5
+7 tested 28595 prefixes 725 exceptions 18 primitive 3 max deficit 2
+8 tested 21512 prefixes 19 exceptions 0 primitive 0 max deficit 0
+9 tested 477 prefixes 6 exceptions 0 primitive 0 max deficit 0
+Complete 423 pivots on 19 boards; 583 rectangles; 503 leaves
+Flows used at [(53, 26, 46), (53, 25, 18), (53, 24, 11)]
+Paired lists agree. No duplicates or missing pivots.
+length 1 visited 1 minCrooked 21 split 0 rank 0 copies 0
+length 2 visited 52 minCrooked 21 split 0 rank 0 copies 0
+length 3 visited 1326 minCrooked 21 split 0 rank 0 copies 0
+length 4 visited 22100 minCrooked 21 split 0 rank 0 copies 0
+length 5 visited 270725 minCrooked 21 split 0 rank 0 copies 0
+length 6 visited 2598960 minCrooked 6 split 7468 rank 0 copies 120517
+length 7 visited 881 minCrooked 11 split 18 rank 873 copies 15765
+length 8 visited 79 minCrooked 14 split 0 rank 72 copies 1730
+length 9 visited 16 minCrooked 19 split 0 rank 10 copies 260
+length 10 visited 5 minCrooked 21 split 0 rank 0 copies 0
+length 11 visited 5 minCrooked 21 split 0 rank 0 copies 0
+PASS triple table [(8328, 7468, 5479), (725, 18, 3), (19, 0, 0), (6, 0, 0)] primitive rows 5482
+Computing 1 of 489 short/31_0.log
+Computing 2 of 489 short/31_1.log
+Computing 3 of 489 short/31_2.log
+Computing 4 of 489 short/31_3.log
+Computing 5 of 489 short/31_4.log
+Computing 6 of 489 short/31_5.log
+Computing 7 of 489 short/31_6.log
+Computing 8 of 489 short/31_7.log
+Computing 9 of 489 short/31_8.log
+Computing 10 of 489 short/31_9.log
+Computing 11 of 489 short/31_10.log
+Computing 12 of 489 short/31_11.log
+Computing 13 of 489 short/31_12.log
+Computing 14 of 489 short/31_13.log
+Computing 15 of 489 short/31_14.log
+Computing 16 of 489 short/31_15.log
+Computing 17 of 489 short/32_0.log
+Computing 18 of 489 short/32_1.log
+Computing 19 of 489 short/32_2.log
+Computing 20 of 489 short/32_3.log
+Computing 21 of 489 short/32_4.log
+Computing 22 of 489 short/32_5.log
+Computing 23 of 489 short/32_6.log
+Computing 24 of 489 short/32_7.log
+Computing 25 of 489 short/32_8.log
+Computing 26 of 489 short/32_9.log
+Computing 27 of 489 short/32_10.log
+Computing 28 of 489 short/32_11.log
+Computing 29 of 489 short/32_12.log
+Computing 30 of 489 short/32_13.log
+Computing 31 of 489 short/32_14.log
+Computing 32 of 489 short/32_15.log
+Computing 33 of 489 short/33_0.log
+Computing 34 of 489 short/33_1.log
+Computing 35 of 489 short/33_2.log
+Computing 36 of 489 short/33_3.log
+Computing 37 of 489 short/33_4.log
+Computing 38 of 489 short/33_5.log
+Computing 39 of 489 short/33_6.log
+Computing 40 of 489 short/33_7.log
+Computing 41 of 489 short/33_8.log
+Computing 42 of 489 short/33_9.log
+Computing 43 of 489 short/33_10.log
+Computing 44 of 489 short/33_11.log
+Computing 45 of 489 short/33_12.log
+Computing 46 of 489 short/33_13.log
+Computing 47 of 489 short/33_14.log
+Computing 48 of 489 short/33_15.log
+Computing 49 of 489 short/33_16.log
+Computing 50 of 489 short/34_0.log
+Computing 51 of 489 short/34_1.log
+Computing 52 of 489 short/34_2.log
+Computing 53 of 489 short/34_3.log
+Computing 54 of 489 short/34_4.log
+Computing 55 of 489 short/34_5.log
+Computing 56 of 489 short/34_6.log
+Computing 57 of 489 short/34_7.log
+Computing 58 of 489 short/34_8.log
+Computing 59 of 489 short/34_9.log
+Computing 60 of 489 short/34_10.log
+Computing 61 of 489 short/34_11.log
+Computing 62 of 489 short/34_12.log
+Computing 63 of 489 short/34_13.log
+Computing 64 of 489 short/34_14.log
+Computing 65 of 489 short/34_15.log
+Computing 66 of 489 short/34_16.log
+Computing 67 of 489 split/35_0.log
+Computing 68 of 489 split/35_1.log
+Computing 69 of 489 split/35_2.log
+Computing 70 of 489 split/35_3.log
+Computing 71 of 489 split/35_4.log
+Computing 72 of 489 split/35_5.log
+Computing 73 of 489 split/35_6.log
+Computing 74 of 489 split/35_7.log
+Computing 75 of 489 split/35_8.log
+Computing 76 of 489 split/35_9.log
+Computing 77 of 489 split/35_10.log
+Computing 78 of 489 split/35_11.log
+Computing 79 of 489 split/35_12.log
+Computing 80 of 489 split/35_13.log
+Computing 81 of 489 split/35_14.log
+Computing 82 of 489 split/35_15.log
+Computing 83 of 489 split/35_16.log
+Computing 84 of 489 split/35_17.log
+Computing 85 of 489 split/36_0.log
+Computing 86 of 489 split/36_1.log
+Computing 87 of 489 split/36_2.log
+Computing 88 of 489 split/36_3.log
+Computing 89 of 489 split/36_4.log
+Computing 90 of 489 split/36_5.log
+Computing 91 of 489 split/36_6.log
+Computing 92 of 489 split/36_7.log
+Computing 93 of 489 split/36_8.log
+Computing 94 of 489 split/36_9.log
+Computing 95 of 489 split/36_10.log
+Computing 96 of 489 split/36_11.log
+Computing 97 of 489 split/36_12.log
+Computing 98 of 489 split/36_13.log
+Computing 99 of 489 split/36_14.log
+Computing 100 of 489 split/36_15.log
+Computing 101 of 489 split/36_16.log
+Computing 102 of 489 split/36_17.log
+Computing 103 of 489 split/37_0.log
+Computing 104 of 489 split/37_1.log
+Computing 105 of 489 split/37_2.log
+Computing 106 of 489 split/37_3.log
+Computing 107 of 489 split/37_4.log
+Computing 108 of 489 split/37_5.log
+Computing 109 of 489 split/37_6.log
+Computing 110 of 489 split/37_7.log
+Computing 111 of 489 split/37_8.log
+Computing 112 of 489 split/37_9.log
+Computing 113 of 489 split/37_10.log
+Computing 114 of 489 split/37_11.log
+Computing 115 of 489 split/37_12.log
+Computing 116 of 489 split/37_13.log
+Computing 117 of 489 split/37_14.log
+Computing 118 of 489 split/37_15.log
+Computing 119 of 489 split/37_16.log
+Computing 120 of 489 split/37_17.log
+Computing 121 of 489 split/37_18.log
+Computing 122 of 489 split/38_0.log
+Computing 123 of 489 split/38_1.log
+Computing 124 of 489 split/38_2.log
+Computing 125 of 489 split/38_3.log
+Computing 126 of 489 split/38_4.log
+Computing 127 of 489 split/38_5.log
+Computing 128 of 489 split/38_6.log
+Computing 129 of 489 split/38_7.log
+Computing 130 of 489 split/38_8.log
+Computing 131 of 489 split/38_9.log
+Computing 132 of 489 split/38_10.log
+Computing 133 of 489 split/38_11.log
+Computing 134 of 489 split/38_12.log
+Computing 135 of 489 split/38_13.log
+Computing 136 of 489 split/38_14.log
+Computing 137 of 489 split/38_15.log
+Computing 138 of 489 split/38_16.log
+Computing 139 of 489 split/38_17.log
+Computing 140 of 489 split/38_18.log
+Computing 141 of 489 split/39_0.log
+Computing 142 of 489 split/39_1.log
+Computing 143 of 489 split/39_2.log
+Computing 144 of 489 split/39_3.log
+Computing 145 of 489 split/39_4.log
+Computing 146 of 489 split/39_5.log
+Computing 147 of 489 split/39_6.log
+Computing 148 of 489 split/39_7.log
+Computing 149 of 489 split/39_8.log
+Computing 150 of 489 split/39_9.log
+Computing 151 of 489 split/39_10.log
+Computing 152 of 489 split/39_11.log
+Computing 153 of 489 split/39_12.log
+Computing 154 of 489 split/39_13.log
+Computing 155 of 489 split/39_14.log
+Computing 156 of 489 split/39_15.log
+Computing 157 of 489 split/39_16.log
+Computing 158 of 489 split/39_17.log
+Computing 159 of 489 split/39_18.log
+Computing 160 of 489 split/39_19.log
+Computing 161 of 489 split/40_0.log
+Computing 162 of 489 split/40_1.log
+Computing 163 of 489 split/40_2.log
+Computing 164 of 489 split/40_3.log
+Computing 165 of 489 split/40_4.log
+Computing 166 of 489 split/40_5.log
+Computing 167 of 489 split/40_6.log
+Computing 168 of 489 split/40_7.log
+Computing 169 of 489 split/40_8.log
+Computing 170 of 489 split/40_9.log
+Computing 171 of 489 split/40_10.log
+Computing 172 of 489 split/40_11.log
+Computing 173 of 489 split/40_12.log
+Computing 174 of 489 split/40_13.log
+Computing 175 of 489 split/40_14.log
+Computing 176 of 489 split/40_15.log
+Computing 177 of 489 split/40_16.log
+Computing 178 of 489 split/40_17.log
+Computing 179 of 489 split/40_18.log
+Computing 180 of 489 split/40_19.log
+Computing 181 of 489 split/41_0.log
+Computing 182 of 489 split/41_1.log
+Computing 183 of 489 split/41_2.log
+Computing 184 of 489 split/41_3.log
+Computing 185 of 489 split/41_4.log
+Computing 186 of 489 split/41_5.log
+Computing 187 of 489 split/41_6.log
+Computing 188 of 489 split/41_7.log
+Computing 189 of 489 split/41_8.log
+Computing 190 of 489 split/41_9.log
+Computing 191 of 489 split/41_10.log
+Computing 192 of 489 split/41_11.log
+Computing 193 of 489 split/41_12.log
+Computing 194 of 489 split/41_13.log
+Computing 195 of 489 split/41_14.log
+Computing 196 of 489 split/41_15.log
+Computing 197 of 489 split/41_16.log
+Computing 198 of 489 split/41_17.log
+Computing 199 of 489 split/41_18.log
+Computing 200 of 489 split/41_19.log
+Computing 201 of 489 split/41_20.log
+Computing 202 of 489 split/42_0.log
+Computing 203 of 489 split/42_1.log
+Computing 204 of 489 split/42_2.log
+Computing 205 of 489 split/42_3.log
+Computing 206 of 489 split/42_4.log
+Computing 207 of 489 split/42_5.log
+Computing 208 of 489 split/42_6.log
+Computing 209 of 489 split/42_7.log
+Computing 210 of 489 split/42_8.log
+Computing 211 of 489 split/42_9.log
+Computing 212 of 489 split/42_10.log
+Computing 213 of 489 split/42_11.log
+Computing 214 of 489 split/42_12.log
+Computing 215 of 489 split/42_13.log
+Computing 216 of 489 split/42_14.log
+Computing 217 of 489 split/42_15.log
+Computing 218 of 489 split/42_16.log
+Computing 219 of 489 split/42_17.log
+Computing 220 of 489 split/42_18.log
+Computing 221 of 489 split/42_19.log
+Computing 222 of 489 split/42_20.log
+Computing 223 of 489 split/43_0.log
+Computing 224 of 489 split/43_1.log
+Computing 225 of 489 split/43_2.log
+Computing 226 of 489 split/43_3.log
+Computing 227 of 489 split/43_4.log
+Computing 228 of 489 split/43_5.log
+Computing 229 of 489 split/43_6.log
+Computing 230 of 489 split/43_7.log
+Computing 231 of 489 split/43_8.log
+Computing 232 of 489 split/43_9.log
+Computing 233 of 489 split/43_10.log
+Computing 234 of 489 split/43_11.log
+Computing 235 of 489 split/43_12.log
+Computing 236 of 489 split/43_13.log
+Computing 237 of 489 split/43_14.log
+Computing 238 of 489 split/43_15.log
+Computing 239 of 489 split/43_16.log
+Computing 240 of 489 split/43_17.log
+Computing 241 of 489 split/43_18.log
+Computing 242 of 489 split/43_19.log
+Computing 243 of 489 split/43_20.log
+Computing 244 of 489 split/43_21.log
+Computing 245 of 489 split/44_0.log
+Computing 246 of 489 split/44_1.log
+Computing 247 of 489 split/44_2.log
+Computing 248 of 489 split/44_3.log
+Computing 249 of 489 split/44_4.log
+Computing 250 of 489 split/44_5.log
+Computing 251 of 489 split/44_6.log
+Computing 252 of 489 split/44_7.log
+Computing 253 of 489 split/44_8.log
+Computing 254 of 489 split/44_9.log
+Computing 255 of 489 split/44_10.log
+Computing 256 of 489 split/44_11.log
+Computing 257 of 489 split/44_12.log
+Computing 258 of 489 split/44_13.log
+Computing 259 of 489 split/44_14.log
+Computing 260 of 489 split/44_15.log
+Computing 261 of 489 split/44_16.log
+Computing 262 of 489 split/44_17.log
+Computing 263 of 489 split/44_18.log
+Computing 264 of 489 split/44_19.log
+Computing 265 of 489 split/44_20.log
+Computing 266 of 489 split/44_21.log
+Computing 267 of 489 split/45_0.log
+Computing 268 of 489 split/45_1.log
+Computing 269 of 489 split/45_2.log
+Computing 270 of 489 split/45_3.log
+Computing 271 of 489 split/45_4.log
+Computing 272 of 489 split/45_5.log
+Computing 273 of 489 split/45_6.log
+Computing 274 of 489 split/45_7.log
+Computing 275 of 489 split/45_8.log
+Computing 276 of 489 split/45_9.log
+Computing 277 of 489 split/45_10.log
+Computing 278 of 489 split/45_11.log
+Computing 279 of 489 split/45_12.log
+Computing 280 of 489 split/45_13.log
+Computing 281 of 489 split/45_14.log
+Computing 282 of 489 split/45_15.log
+Computing 283 of 489 split/45_16.log
+Computing 284 of 489 split/45_17.log
+Computing 285 of 489 split/45_18.log
+Computing 286 of 489 split/45_19.log
+Computing 287 of 489 split/45_20.log
+Computing 288 of 489 split/45_21.log
+Computing 289 of 489 split/45_22.log
+Computing 290 of 489 split/46_0.log
+Computing 291 of 489 split/46_1.log
+Computing 292 of 489 split/46_2.log
+Computing 293 of 489 split/46_3.log
+Computing 294 of 489 split/46_4.log
+Computing 295 of 489 split/46_5.log
+Computing 296 of 489 split/46_6.log
+Computing 297 of 489 split/46_7.log
+Computing 298 of 489 split/46_8.log
+Computing 299 of 489 split/46_9.log
+Computing 300 of 489 split/46_10.log
+Computing 301 of 489 split/46_11.log
+Computing 302 of 489 split/46_12.log
+Computing 303 of 489 split/46_13.log
+Computing 304 of 489 split/46_14.log
+Computing 305 of 489 split/46_15.log
+Computing 306 of 489 split/46_16.log
+Computing 307 of 489 split/46_17.log
+Computing 308 of 489 split/46_18.log
+Computing 309 of 489 split/46_19.log
+Computing 310 of 489 split/46_20.log
+Computing 311 of 489 split/46_21.log
+Computing 312 of 489 split/46_22.log
+Computing 313 of 489 split/47_0.log
+Computing 314 of 489 split/47_1.log
+Computing 315 of 489 split/47_2.log
+Computing 316 of 489 split/47_3.log
+Computing 317 of 489 split/47_4.log
+Computing 318 of 489 split/47_5.log
+Computing 319 of 489 split/47_6.log
+Computing 320 of 489 split/47_7.log
+Computing 321 of 489 split/47_8.log
+Computing 322 of 489 split/47_9.log
+Computing 323 of 489 split/47_10.log
+Computing 324 of 489 split/47_11.log
+Computing 325 of 489 split/47_12.log
+Computing 326 of 489 split/47_13.log
+Computing 327 of 489 split/47_14.log
+Computing 328 of 489 split/47_15.log
+Computing 329 of 489 split/47_16.log
+Computing 330 of 489 split/47_17.log
+Computing 331 of 489 split/47_18.log
+Computing 332 of 489 split/47_19.log
+Computing 333 of 489 split/47_20.log
+Computing 334 of 489 split/47_21.log
+Computing 335 of 489 split/47_22.log
+Computing 336 of 489 split/47_23.log
+Computing 337 of 489 split/48_0.log
+Computing 338 of 489 split/48_1.log
+Computing 339 of 489 split/48_2.log
+Computing 340 of 489 split/48_3.log
+Computing 341 of 489 split/48_4.log
+Computing 342 of 489 split/48_5.log
+Computing 343 of 489 split/48_6.log
+Computing 344 of 489 split/48_7.log
+Computing 345 of 489 split/48_8.log
+Computing 346 of 489 split/48_9.log
+Computing 347 of 489 split/48_10.log
+Computing 348 of 489 split/48_11.log
+Computing 349 of 489 split/48_12.log
+Computing 350 of 489 split/48_13.log
+Computing 351 of 489 split/48_14.log
+Computing 352 of 489 split/48_15.log
+Computing 353 of 489 split/48_16.log
+Computing 354 of 489 split/48_17.log
+Computing 355 of 489 split/48_18.log
+Computing 356 of 489 split/48_19.log
+Computing 357 of 489 split/48_20.log
+Computing 358 of 489 split/48_21.log
+Computing 359 of 489 split/48_22.log
+Computing 360 of 489 split/48_23.log
+Computing 361 of 489 split/49_0.log
+Computing 362 of 489 split/49_1.log
+Computing 363 of 489 split/49_2.log
+Computing 364 of 489 split/49_3.log
+Computing 365 of 489 split/49_4.log
+Computing 366 of 489 split/49_5.log
+Computing 367 of 489 split/49_6.log
+Computing 368 of 489 split/49_7.log
+Computing 369 of 489 split/49_8.log
+Computing 370 of 489 split/49_9.log
+Computing 371 of 489 split/49_10.log
+Computing 372 of 489 split/49_11.log
+Computing 373 of 489 split/49_12.log
+Computing 374 of 489 split/49_13.log
+Computing 375 of 489 split/49_14.log
+Computing 376 of 489 split/49_15.log
+Computing 377 of 489 split/49_16.log
+Computing 378 of 489 split/49_17.log
+Computing 379 of 489 split/49_18.log
+Computing 380 of 489 split/49_19.log
+Computing 381 of 489 split/49_20.log
+Computing 382 of 489 split/49_21.log
+Computing 383 of 489 split/49_22.log
+Computing 384 of 489 split/49_23.log
+Computing 385 of 489 split/49_24.log
+Computing 386 of 489 split/50_0.log
+Computing 387 of 489 split/50_1.log
+Computing 388 of 489 split/50_2.log
+Computing 389 of 489 split/50_3.log
+Computing 390 of 489 split/50_4.log
+Computing 391 of 489 split/50_5.log
+Computing 392 of 489 split/50_6.log
+Computing 393 of 489 split/50_7.log
+Computing 394 of 489 split/50_8.log
+Computing 395 of 489 split/50_9.log
+Computing 396 of 489 split/50_10.log
+Computing 397 of 489 split/50_11.log
+Computing 398 of 489 split/50_12.log
+Computing 399 of 489 split/50_13.log
+Computing 400 of 489 split/50_14.log
+Computing 401 of 489 split/50_15.log
+Computing 402 of 489 split/50_16.log
+Computing 403 of 489 split/50_17.log
+Computing 404 of 489 split/50_18.log
+Computing 405 of 489 split/50_19.log
+Computing 406 of 489 split/50_20.log
+Computing 407 of 489 split/50_21.log
+Computing 408 of 489 split/50_22.log
+Computing 409 of 489 split/50_23.log
+Computing 410 of 489 split/50_24.log
+Computing 411 of 489 split/51_0.log
+Computing 412 of 489 split/51_1.log
+Computing 413 of 489 split/51_2.log
+Computing 414 of 489 split/51_3.log
+Computing 415 of 489 split/51_4.log
+Computing 416 of 489 split/51_5.log
+Computing 417 of 489 split/51_6.log
+Computing 418 of 489 split/51_7.log
+Computing 419 of 489 split/51_8.log
+Computing 420 of 489 split/51_9.log
+Computing 421 of 489 split/51_10.log
+Computing 422 of 489 split/51_11.log
+Computing 423 of 489 split/51_12.log
+Computing 424 of 489 split/51_13.log
+Computing 425 of 489 split/51_14.log
+Computing 426 of 489 split/51_15.log
+Computing 427 of 489 split/51_16.log
+Computing 428 of 489 split/51_17.log
+Computing 429 of 489 split/51_18.log
+Computing 430 of 489 split/51_19.log
+Computing 431 of 489 split/51_20.log
+Computing 432 of 489 split/51_21.log
+Computing 433 of 489 split/51_22.log
+Computing 434 of 489 split/51_23.log
+Computing 435 of 489 split/51_24.log
+Computing 436 of 489 split/51_25.log
+Computing 437 of 489 split/52_0.log
+Computing 438 of 489 split/52_1.log
+Computing 439 of 489 split/52_2.log
+Computing 440 of 489 split/52_3.log
+Computing 441 of 489 split/52_4.log
+Computing 442 of 489 split/52_5.log
+Computing 443 of 489 split/52_6.log
+Computing 444 of 489 split/52_7.log
+Computing 445 of 489 split/52_8.log
+Computing 446 of 489 split/52_9.log
+Computing 447 of 489 split/52_10.log
+Computing 448 of 489 split/52_11.log
+Computing 449 of 489 split/52_12.log
+Computing 450 of 489 split/52_13.log
+Computing 451 of 489 split/52_14.log
+Computing 452 of 489 split/52_15.log
+Computing 453 of 489 split/52_16.log
+Computing 454 of 489 split/52_17.log
+Computing 455 of 489 split/52_18.log
+Computing 456 of 489 split/52_19.log
+Computing 457 of 489 split/52_20.log
+Computing 458 of 489 split/52_21.log
+Computing 459 of 489 split/52_22.log
+Computing 460 of 489 split/52_23.log
+Computing 461 of 489 split/52_24.log
+Computing 462 of 489 split/52_25.log
+Computing 463 of 489 split/53_0.log
+Computing 464 of 489 split/53_1.log
+Computing 465 of 489 split/53_2.log
+Computing 466 of 489 split/53_3.log
+Computing 467 of 489 split/53_4.log
+Computing 468 of 489 split/53_5.log
+Computing 469 of 489 split/53_6.log
+Computing 470 of 489 split/53_7.log
+Computing 471 of 489 split/53_8.log
+Computing 472 of 489 split/53_9.log
+Computing 473 of 489 split/53_10.log
+Computing 474 of 489 split/53_11.log
+Computing 475 of 489 split/53_12.log
+Computing 476 of 489 split/53_13.log
+Computing 477 of 489 split/53_14.log
+Computing 478 of 489 split/53_15.log
+Computing 479 of 489 split/53_16.log
+Computing 480 of 489 split/53_17.log
+Computing 481 of 489 split/53_18.log
+Computing 482 of 489 split/53_19.log
+Computing 483 of 489 split/53_20.log
+Computing 484 of 489 split/53_21.log
+Computing 485 of 489 split/53_22.log
+Computing 486 of 489 split/53_23.log
+Computing 487 of 489 split/53_24.log
+Computing 488 of 489 split/53_25.log
+Computing 489 of 489 split/53_26.log
+Primitive shapes [(0, 1, 2, 3, 4, 5, 6, 8), (0, 2, 3, 4, 5, 6, 7, 8)] clique bounds [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 4, 4, 4, 4, 5, 6]
+PASS 31 16 pivots 0 recursive calls
+PASS 32 16 pivots 0 recursive calls
+PASS 33 17 pivots 82648 recursive calls
+PASS 34 17 pivots 3052463 recursive calls
+Total 66 jobs 66 pivots
+Short or split 35 35 (18, 8089, 1044, 0, 0, 0, 6)
+Short or split 36 51 (352, 164508, 13103, 205, 37, 35, 11)
+Short or split 52 53 (53, 14897, 954, 12, 3, 3, 0)
+Verified 530 file digests
+PASS 66 common-pair pivots, 423 rank pivots, 423 short-or-split pivots
+
+real	344m59.465s
+user	344m53.383s
+sys	0m5.454s
+SUCCESS six01 2026-12-14T19:42:26Z

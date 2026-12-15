@@ -1,0 +1,10 @@
+checked 200 20580 226340
+checked 400 43152 224686
+checked 600 66260 224582
+checked 800 91360 171420
+checked 1000 117684 112944
+checked 1200 144784 73444
+PASS 1380 price vectors 171344 supplemental inequalities, minimum slack 61332
+JOBS 9814 of 9814 historical_hours 174.96
+TOTAL {'PASS': 9814} time 55.57
+COMPLETE all k4 local arithmetic. Separate companions required for high h at n>=70.
