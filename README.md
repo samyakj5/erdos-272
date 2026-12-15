@@ -18,6 +18,8 @@ This is the value attained by Szabó's construction. The result addresses [Erdő
 
 The [linear-error theorem](https://github.com/samyakj5/erdos-272/actions/runs/49543497638/job/152538632778) passed a public build from source and a fresh Lean kernel replay on 15 December 2026. It establishes $t(n)=n^2/2+O(n)$ without using the middle-range computations.
 
+The [public endpoint check](https://github.com/samyakj5/erdos-272/actions/runs/49595510452/job/152817911584) passed the same day. It built all 9,277 modules from source and checked the exact formula for $1\le n\le20$ and $n\ge300$. The [Lean output](docs/ci-endpoints/PrintEndpoints.txt) gives the statements and their axiom dependencies.
+
 ## Reading the proof
 
 The [short guide](paper/guide/Erdos-272-guide.pdf) gives the construction and proves the upper bound for families with a common point. Sections 4–8 explain how the proposed proof handles the remaining families. Section 9 assembles the ranges and cites the finite comparisons in the full preprint. The [guide’s LaTeX source](paper/guide/tex/main.tex) builds with pdfLaTeX.

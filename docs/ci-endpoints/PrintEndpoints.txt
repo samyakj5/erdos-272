@@ -1,0 +1,22 @@
+Conjectures.Erdos272.erdos_272_outer_20_300 (n : ℕ) :
+  1 ≤ n →
+    n ≤ 20 ∨ 300 ≤ n →
+      IsGreatest
+        {t |
+          ∃ A,
+            Function.Injective A ∧
+              (∀ (i : Fin t), A i ⊆ Finset.Icc 1 n) ∧
+                ∀ (i j : Fin t),
+                  i ≠ j → ∃ a d k, 0 < d ∧ 0 < k ∧ A i ∩ A j = Finset.image (fun u => a + u * d) (Finset.range k)}
+        (n.choose 2 + (n + 3) / 4)
+'Conjectures.Erdos272.erdos_272_outer_20_300' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos272.outer_value_20_300 (n : ℕ) (hn : 1 ≤ n) (hr : n ≤ 20 ∨ 300 ≤ n) :
+  Erdos272.maxArithInterCard n = Erdos272.erdos_272.answer n
+'Erdos272.outer_value_20_300' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos272.erdos_272.variants.szabo_strong :
+  (fun N => ↑(Erdos272.maxArithInterCard N) - ↑N ^ 2 / 2) =O[Filter.atTop] fun N => ↑N
+'Erdos272.erdos_272.variants.szabo_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos272.remaining_values_21_299 :
+  (∀ N ≥ 1, Erdos272.maxArithInterCard N = Erdos272.erdos_272.answer N) ↔
+    ∀ (N : ℕ), 21 ≤ N → N ≤ 299 → Erdos272.maxArithInterCard N = Erdos272.erdos_272.answer N
+'Erdos272.remaining_values_21_299' depends on axioms: [propext, Classical.choice, Quot.sound]

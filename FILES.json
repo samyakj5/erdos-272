@@ -37,8 +37,8 @@
    null
   ],
   "README.md": [
-   "fc4a355d4eb2ef096ec0c223c00a0ca148c1a47d7613edcd9b3f56e19648abc7",
-   5898,
+   "07c4338c5997c4433cbb52370f00bd5e7e2b684a669f5e1693ae3214837bc2db",
+   6238,
    null
   ],
   "REPLAY.md": [
@@ -102441,14 +102441,34 @@
    2819,
    null
   ],
+  "docs/ci-endpoints/Audit.txt": [
+   "f440949ffa96dd45a7e429cf3a43a8b8ca5fab5ebeb113ee72786912a7043198",
+   1691,
+   null
+  ],
+  "docs/ci-endpoints/PrintEndpoints.txt": [
+   "171276c39286d92760e8b5a582e0c47a37a9f4056957633566ed294ae48b5f03",
+   1334,
+   null
+  ],
+  "docs/ci-endpoints/modules.tsv": [
+   "83d89c146abe55136cf459fccbd8fb709d79a33363a75b46e86b4d929b0630da",
+   1661131,
+   null
+  ],
+  "docs/ci-endpoints/receipt.json": [
+   "5f3a0a31079488f54bfd1386db763770d8960a91a191ce72db77b503baeed30f",
+   569,
+   null
+  ],
   "docs/coverage.md": [
    "3b90aff92148f204b3bf3784d5ea1764cc0e2535ac487ceb0c733da14ced828b",
    5904,
    null
   ],
   "docs/endpoint-ci.md": [
-   "32bea1ffce0032714b21c2234017e22828dd7b7e1246344d28467956dd2e0297",
-   5487,
+   "b462051d5a0a18be5ec9786389a9669026b0dae6bbd98d1d9ae214dd96eca833",
+   6344,
    null
   ],
   "docs/endpoints.md": [

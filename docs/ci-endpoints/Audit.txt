@@ -1,0 +1,18 @@
+Conjectures.Erdos272.erdos_272_to_19 passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.erdos_272_twenty passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.erdos_272_300 passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.erdos_272_outer_20_300 passed the axiom audit. Dependencies: [propext,
+ Classical.choice,
+ Quot.sound]
+Erdos272.erdos_272.answer passed the axiom audit. Dependencies: []
+Erdos272.ap_equiv passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Erdos272.sizes_eq passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Erdos272.maximum_attained passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Erdos272.statement_equiv passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Erdos272.full_statement_equiv passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Erdos272.missing_range_iff passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Erdos272.eventual_formula passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Erdos272.erdos_272.variants.szabo_strong passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Erdos272.outer_value_20_300 passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Erdos272.remaining_21_299 passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Erdos272.remaining_values_21_299 passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
