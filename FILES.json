@@ -102761,14 +102761,29 @@
    396,
    null
   ],
+  "examples/PrintStrong.lean": [
+   "fc552aa3515975d7481766e13c8000ba710b1cdfaf99d91adc8ff6369c129a42",
+   303,
+   null
+  ],
   "examples/check_run_logs.py": [
    "3304625ad394219f380cceb0f23248f2d038e8c55538604543282a7ac768c6f9",
    3397,
    null
   ],
+  "examples/install_lean_ci.sh": [
+   "5a98ba4ef922cae8250bdddb7c7fa3b2def24902da8b363d09eb984fb784922e",
+   2430,
+   null
+  ],
   "examples/lean_from_source.py": [
    "8bd56df72c840b60fd0b3e8c0d2e613350b176814194dec0306fecc8c6bbd7ba",
    9666,
+   null
+  ],
+  "examples/linear_error.py": [
+   "e10600098db64a10fbe8d82af314f0e5de807b029b2d3300155460c5a1194e35",
+   4374,
    null
   ],
   "examples/partition.py": [

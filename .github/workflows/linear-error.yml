@@ -1,0 +1,35 @@
+name: Lean linear-error theorem
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: erdos-272-linear-error
+  cancel-in-progress: false
+
+jobs:
+  strong:
+    if: github.repository == 'samyakj5/erdos-272'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - name: Check out the requested revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validate the statements and install the pinned dependencies
+        working-directory: buildkits/Lean/endpoint-review-v2
+        run: |
+          set -euo pipefail
+          echo "Source revision $GITHUB_SHA"
+          python3 -ISBu ../../../examples/linear_error.py --imports "$RUNNER_TEMP/mathlib.txt"
+          bash ../../../examples/install_lean_ci.sh "$RUNNER_TEMP/tools" "$RUNNER_TEMP/mathlib.txt"
+      - name: Build from source, print axioms and replay the linear-error theorem
+        working-directory: buildkits/Lean/endpoint-review-v2
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          export PATH="$RUNNER_TEMP/tools/bin:$PATH"
+          python3 -ISBu ../../../examples/linear_error.py --jobs 3 --out "$RUNNER_TEMP/strong"
