@@ -47,13 +47,17 @@ def split(deps):
     join = {m for m in residual if not m.startswith('Conjectures.Erdos272.') or
             len(closure(residual, [m])) > 8}
     roots = sorted(set().union(*(deps[m] for m in join)) - (core | join))
-    bands = [('upper', 'ThreeHundred', 12), ('small', 'FiniteNineteen', 6), ('twenty', 'Twenty', 2)]
-    parts = {}
-    for label, name, count in bands:
+    # These names identify slots in the existing workflow. Spread each
+    # of the three ranges over all twenty slots to avoid concentrating
+    # the large certificates for N = 20 on just two runners.
+    slots = [p + str(i) for p, k in [('upper', 12), ('small', 6), ('twenty', 2)]
+             for i in range(k)]
+    parts = {slot: set() for slot in slots}
+    for name in ('ThreeHundred', 'FiniteNineteen', 'Twenty'):
         band = closure(deps, ['Conjectures.Erdos272.' + name])
         branches = [m for m in roots if m in band]
-        for i in range(count):
-            parts[label + str(i)] = closure(residual, branches[i::count])
+        for i, slot in enumerate(slots):
+            parts[slot].update(closure(residual, branches[i::len(slots)]))
     assigned = {**parts, 'core': core, 'join': join}
     require(all(assigned.values()) and Counter(m for group in assigned.values() for m in group)
             == Counter(deps.keys()), 'Incomplete or overlapping membership')
@@ -98,9 +102,12 @@ def compile_part(name, out, env, deps, groups, files, workers):
         for dep in local:
             children[dep].add(m)
     ready, pending, done = [], {}, set()
+    # The N = 20 certificates can have high peak memory use. Give each
+    # the entire runner. The shared inputs have their own build step.
+    solo = set() if name == 'core' else part & closure(deps, ['Conjectures.Erdos272.Twenty'])
 
     def enqueue(m):
-        heapq.heappush(ready, (-len(children[m]), -src(m).stat().st_size, m))
+        heapq.heappush(ready, (m not in solo, -len(children[m]), -src(m).stat().st_size, m))
 
     def compile_one(m):
         target = obj / name_of(m, '.olean')
@@ -129,7 +136,9 @@ def compile_part(name, out, env, deps, groups, files, workers):
     with (out / (name + '.tsv')).open('x') as log, futures.ThreadPoolExecutor(workers) as pool:
         while ready or pending:
             while ready and len(pending) < workers:
-                m = heapq.heappop(ready)[2]
+                if pending and (ready[0][-1] in solo or any(m in solo for m in pending.values())):
+                    break
+                m = heapq.heappop(ready)[-1]
                 pending[pool.submit(compile_one, m)] = m
             require(pending, 'Unsatisfied imports')
             for future in futures.wait(pending, return_when=futures.FIRST_COMPLETED).done:

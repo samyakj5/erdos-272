@@ -31,11 +31,13 @@ The [build driver](../examples/endpoint_ci.py) determines the work as follows.
 
 1. Verify the four Lean source archives, the 9,288 inventory entries and the source statements. Reconstruct the project import graph from the files. Require that all 9,277 modules are reachable from `OuterBridge`. The separate `Audit.lean` and the printer do not contribute modules.
 2. Build the 1,287 shared prerequisites once. These are dependencies with multiple users and everything they import. Removing them leaves each remaining module with at most one user.
-3. Retain the 126 modules joining the branches and the statement bridge for the final job. Distribute the other 7,864 modules among 20 jobs. The branches cover 1–19, 20, and 300 onward. A check requires the assignments to be disjoint and exhaustive, with every prerequisite available at the step that uses it.
+3. Retain the 126 modules joining the branches and the statement bridge for the final job. Distribute the other 7,864 modules among 20 jobs. Each runner takes a share of the work for 1–19, 20 and 300 onward. The labels `upper`, `small` and `twenty` identify the existing workflow slots. The driver compiles the $N=20$ certificates one at a time on each runner. A check requires the assignments to be disjoint and exhaustive, with every prerequisite available at the step that uses it.
 4. For each job verify the workflow run, revision, module set, source hashes and object hashes. Only the project's own outputs from this run pass between jobs. The shared prerequisites include the files needed to evaluate tactics. Each branch exports the public Lean interfaces for the concluding imports. All declarations in the branch have already been compiled from source in that job.
 5. Compile the remaining modules. Lean's module setup names the imported interfaces. It leaves each import list in the original source. Match all 9,277 module records, run [the 16 checks](../buildkits/Lean/endpoint-review-v2/Audit.lean), print four theorem types and require the three standard dependencies for each.
 
 A successful endpoint workflow establishes a clean source build and the printed axiom lists. The [separate release procedure](lean.md) also asks Lean to replay the entire imported environment from scratch. To reproduce the source build on one machine without passing interfaces between jobs, use the [single-machine driver](axioms.md).
+
+In [the first run](https://github.com/samyakj5/erdos-272/actions/runs/49544808672), GitHub lost contact with the two runners assigned to $N=20$. The shared prerequisites and the other 18 branches passed. The final job did not run. The revised split keeps the same sources and shared prerequisites. Each new run rebuilds all its project modules from source.
 
 The [separate kernel replays](range-replays.md) for the two ranges passed using earlier builds. These checks took place outside GitHub Actions.
 

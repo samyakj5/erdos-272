@@ -102447,8 +102447,8 @@
    null
   ],
   "docs/endpoint-ci.md": [
-   "b6de7eecc6c22d45d803671417e78e7fe9295777d9bc10666f7409125f231d3a",
-   4954,
+   "32bea1ffce0032714b21c2234017e22828dd7b7e1246344d28467956dd2e0297",
+   5487,
    null
   ],
   "docs/endpoints.md": [
@@ -102807,8 +102807,8 @@
    null
   ],
   "examples/endpoint_ci.py": [
-   "8dcfd7bf6eae1a0e6291896b6517237df4d0a95ab46dba768c0f33ad2304a8b2",
-   13196,
+   "05d785e33021e7f93286a124e7f684c7d15b3d05d07733b2787fd2aaef7f1f05",
+   13852,
    null
   ],
   "examples/install_lean_ci.sh": [
