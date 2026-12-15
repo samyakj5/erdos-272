@@ -10,8 +10,16 @@ The proposed result is optimality for all positive integers. The proof combines 
 * The release includes the [statement comparison](bridge.md) and the exact source statement. The Lean targets for 1–20 and 300 onward are separate from the 21–299 obligations. An implication whose premises include the middle range does not prove those premises.
 * The [228 additional Lean modules](../extensions/README.md) passed an axiom audit of 3,388 declarations and a fresh kernel replay. They prove the estimate for second minimum two for 100–299 and second minimum three for 124–299. For 124–299 the remaining estimates concern second minima of at least four. Further Lean proofs are needed in 21–299.
 * The fresh [21-point replay](small.md) passed. It checked all 23,220 intersections among 216 sets. For the upper bound, the Go verifier checked 791 ordinary roots and 3,016 tail cases, with 386,629 nodes and 94,147,979 classes. Root 166 passed its separate check. This is an external certificate verification. The middle interval uses the written argument and calculations listed in the [verification guide](../REPLAY.md). A successful startup check alone does not reproduce these calculations.
-* The fresh Linux replay uses the same computation sources, input files and six archives as v3.7.1. Preliminary successes include the pair and price checks, all 41 mixed cases and the calculation for 80–149 in Appendix A (2,310 alternatives, 669,882 boxes). The additional table checks in v3.7.2 also passed, including the comparison at 69 and the 152 inequalities. Other cases on the same boards require separate checks. The full numerical and endpoint replays are still in progress.
+* All numerical groups in the internal Linux replay passed. The [replay record](replay-numerical.json) includes all 660 Appendix B comparisons, 710 upper pivots at size six and the two size-five lists of 1,106 and 935 inputs. The optional Lean supplements also passed. The endpoint Lean replay is the last group still in progress.
 * The reviews so far have been internal and AI-assisted. The author has not personally checked the entire proof. No external acceptance or priority is claimed.
+
+## What was replayed
+
+The run began with the v3.7.1 source inventory. We compared it with the [v3.7.2 inventory](https://github.com/samyakj5/erdos-272/blob/v3.7.2/FILES.json). All 20,477 entries under `buildkits/` agree, as do the sizes and SHA-256 digests of all six data archives. The new [printed-table check](../examples/tables.py) ran separately against v3.7.2. It passed the calculation at 69 and all 152 inequalities. The replay record lists each completed group, selected output and transcript digests.
+
+The [four-point audit](four.md) covered all 9,814 jobs. It included the separate guarded calculation for 04180 from this run and all 15 leaves of the subdivision of 03229. The [upper-board calculations](upper-groups.md) and [21-point certificate](small.md) have their own checks. These results concern the stated inputs. The written reduction of arbitrary families to those inputs still warrants independent review.
+
+For the endpoint build we prepared the pinned Mathlib dependencies, including `Mathlib.Data.ENat.Lattice` and `Mathlib.Analysis.Asymptotics.Defs` for the bridge. Those two external imports were added to the dependency cache from source during the build, before bridge verification. We kept the release sources, verifier and existing objects unchanged.
 
 ## Changes from v3.7.1
 

@@ -1,0 +1,312 @@
+{
+  "description": "Internal Linux replay. Each finished group includes its transcript digest and selected output lines. The endpoint Lean replay was still running at this checkpoint. Reproduction of the calculations does not establish the written reductions or a Lean proof of the middle interval.",
+  "input_inventory_sha256": "5b6f1825ed9a3c844e04c06dc0cfc8691979ae06c24d6c54e0c7fbed4a2e6db1",
+  "buildkits_sha256": "772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+  "environment": [
+    "Linux x86_64",
+    "Python 3.14.4",
+    "Go 1.26.8",
+    "GCC and G++ 15.2.0",
+    "Lean 4.36.0"
+  ],
+  "results": [
+    {
+      "component": "Distribution",
+      "started_utc": "2026-12-14T13:56:21Z",
+      "finished_utc": "2026-12-14T14:33:29Z",
+      "exit_code": 0,
+      "transcript_sha256": "915c08fdfea20c97070f5a5d10e5dbd00791c4143f4d47d2d4ef3d2ce8347d35",
+      "matched_lines": [
+        "Startup checks passed. The long mathematical replays are separate.",
+        "Verified 5,956 files (3,496,463,432 bytes).",
+        "Verified 828 files (1,040,407,487 bytes).",
+        "Verified 20,579 files (4,598,704,560 bytes)."
+      ]
+    },
+    {
+      "component": "21 through 24",
+      "started_utc": "2026-12-14T14:33:15Z",
+      "finished_utc": "2026-12-14T15:50:06Z",
+      "exit_code": 0,
+      "transcript_sha256": "62e80e9e9de77ea635b5ac5c2cff78273fd26db2d08866dea1aa9c01550dc6c2",
+      "matched_lines": [
+        "PASS uncompressed evidence hashes 2395185679 bytes",
+        "PASS n=21 size=216 23220 witness intersections, 791 ordinary roots, 3016 tail cases, 386629 nodes and 94147979 classes in the main proof. Root 166 passed separately.",
+        "Checked residual input",
+        "PASS 38 fresh native checks and the arithmetic audit",
+        "PASS n=21 and the common-pair cases for n=22,23,24"
+      ],
+      "command_sha256": "5bfe7868fce40e150ad5d3afad6de6af37397e0a490d896c41956a07e32b5201"
+    },
+    {
+      "component": "Pairs and prices",
+      "started_utc": "2026-12-14T13:57:27Z",
+      "finished_utc": "2026-12-14T14:22:25Z",
+      "exit_code": 0,
+      "transcript_sha256": "5011cc37b4c9e2ee92732331a66453e5b7a4c83b57f5528247a847147e9d6522",
+      "matched_lines": [
+        "Completed all seven additional comparisons",
+        "PASS cove, anchored prices 53/59/69 and seven supplements",
+        "Fixed-pair iterations 12997",
+        "Additional avoidance threshold 8 iterations 1526",
+        "Additional avoidance threshold 9 iterations 2753"
+      ],
+      "command_sha256": "a60ed34d1a85e78b98a0ce648c40618d59ee47a7800090b1c481195b0ce1394e"
+    },
+    {
+      "component": "Additional printed tables",
+      "started_utc": "2026-12-14T14:28:46Z",
+      "finished_utc": "2026-12-14T14:29:25Z",
+      "exit_code": 0,
+      "transcript_sha256": "3caaa4a6adc4b8a9c32633a7ad3247ae04ae0410e9544b86a0f2394fee99bd0e",
+      "matched_lines": [
+        "b9eaef2482046a44d496a3e54345c9abee060114e2fa1e77efb13383dc203ac3  examples/tables.py",
+        "PASS 10 minima, 19 tail rows, 69-point calculation, 152 inequalities, 9 label pairs"
+      ],
+      "command_sha256": "38fcadf86c4a45f39e6e4af1f19b9c3ff36478d61a76e45622ac0a18c8df597b"
+    },
+    {
+      "component": "Middle geometry",
+      "started_utc": "2026-12-14T14:24:30Z",
+      "finished_utc": "2026-12-15T00:24:44Z",
+      "exit_code": 0,
+      "transcript_sha256": "a23850550e93f7fbc2cacfed95a0206da83bf99a835e528d5a37c72ca9b5d9f3",
+      "matched_lines": [
+        "Both plans and all selected arithmetic checks reproduced",
+        "Regenerated 42 tests",
+        "Recomputed 499 invocations covering 1917 choices",
+        "Recomputed 296 invocations covering 531 choices"
+      ],
+      "command_sha256": "a258c49a2a504e673271f87a21e869d83ef05fb0c57888958b1e86bceb181c58"
+    },
+    {
+      "component": "Common five-set",
+      "started_utc": "2026-12-14T13:57:27Z",
+      "finished_utc": "2026-12-14T13:59:52Z",
+      "exit_code": 0,
+      "transcript_sha256": "12213f1ad36083889546b7bc607939c2fa6f589e45f86e7fe11cd95abbd81213",
+      "matched_lines": [
+        "COMMON5 RECORDS 760ed7d667ba06166fc06e5af42a7db78688257acbdcabd6fa7971c131795f95",
+        "COMMON5 COMPLETE 41 boards 20599 boxes"
+      ],
+      "command_sha256": "02ff8ad2bbf5254e0db61d6712f4d0396ae7e65966e31df8e94e90c4d59a9d7b"
+    },
+    {
+      "component": "Long avoiders on 70–149",
+      "started_utc": "2026-12-14T13:57:27Z",
+      "finished_utc": "2026-12-14T14:21:30Z",
+      "exit_code": 0,
+      "transcript_sha256": "1713b04e829772339eb5443b97d773665d9fe0f8b98e6261204fc0c0da87c19d",
+      "matched_lines": [
+        "Checked 199 direct cells. The indicated domain has 115440 triples.",
+        "Checked 169 omissions, initial pair sets and terminal passes.",
+        "Matched all 83 generated files and completed the linkage checks.",
+        "Rechecked 83 generated digests, all copied code and 23 contact reports.",
+        "Checked highV2 residual domains, restarts and iteration ceilings."
+      ],
+      "command_sha256": "4540bf75e053b57d39519ad5bc186b7a09fa06b1fe072d0e07b5082ba7b158f4"
+    },
+    {
+      "component": "Direct comparisons on 150–299",
+      "started_utc": "2026-12-14T13:57:27Z",
+      "finished_utc": "2026-12-14T14:05:35Z",
+      "exit_code": 0,
+      "transcript_sha256": "e9c0b70b081765d46ced518f2841f229117269ae78f56fbc6728a8fcabc09cf3",
+      "matched_lines": [
+        "Completed tables",
+        "Completed small",
+        "Completed high",
+        "Completed contacts",
+        "Completed special",
+        "Passed upper150 direct checks only"
+      ],
+      "command_sha256": "e0a8afdd495a70f89285234251412e232b69fcad6320f3b3c536c3c27b789891"
+    },
+    {
+      "component": "Geometric comparisons on 150–299",
+      "started_utc": "2026-12-14T13:58:05Z",
+      "finished_utc": "2026-12-14T18:02:13Z",
+      "exit_code": 0,
+      "transcript_sha256": "02fc090810e6547cb5a6daaa0111f8387b742bc466e18709015ccf045216190c",
+      "matched_lines": [
+        "Local native comparisons passed",
+        "PASS upper geometry 256 groups, 8994 primary codes, 13260783 boxes"
+      ],
+      "command_sha256": "a44124bba536142f5b724016b4841068e7034688d57b33f7109f1cf92222ccf7",
+      "parts_sha256": [
+        "d78510b1183b2d63d25ed9d9d15a1dd46b1af52e870a0f9a27dd2f6fca72edf1",
+        "9669dd763589d0132b74ae11d9af5f87ee67d4be7fac769eb2a51f18836b2d05",
+        "88cb6aeb2685ef1d78f115cd02f3027ba86b5674df2bb9ace170fdd2633a3621",
+        "91a7117177aff5cb4f67268a41580f5a1b2259d9aebf50f4b3819c06cfff1766",
+        "1c508653011413381a6255c55650eff81167650d5c341bbec492dfb60a2f7379",
+        "acb8c8e33f8e50d8750941a80320d6a344e92a66b48710d6892da631f9e3404c",
+        "64a3e6327dd1ec1c8c6899bd615a0627ce85b28e595cafa13aff0f3509846357",
+        "592f1383abf426955e6b485120f484bd3cab038dc4b437e857d3358d31ef6402"
+      ]
+    },
+    {
+      "component": "Four-point comparisons",
+      "started_utc": "2026-12-14T13:57:06Z",
+      "finished_utc": "2026-12-14T20:38:50Z",
+      "exit_code": 0,
+      "transcript_sha256": "396236a0f8c5519396b06000089aa07b4ad064d03919eae7b958d2e5d4bf83ad",
+      "matched_lines": [
+        "PASS independent common comparison, 2448 runs, 222876 boxes, 0 different paths",
+        "Audit transcript matches the domain of 1380 price vectors and 171344 inequalities.",
+        "PASS 1380 price vectors 171344 supplemental inequalities, minimum slack 61332"
+      ],
+      "command_sha256": "d2fe2a3a483265c2dfc3149bfad68093099078f2b046f1c7dc17ead6f81c9296",
+      "index_sha256": "6db14fad773ffdb9d2ef4cfb385f06495310f0b91ad70dcc194d9b277378587a",
+      "progress_sha256": "675ed461c4af88aa4ab74be96d68b0792197b59deba6a1b19c1686edc580ef68",
+      "audit_sha256": "6e78bcb61288027e5c73c40cfda94f787be628012eab3dec9f2dd8310cd481f6"
+    },
+    {
+      "component": "Guarded diagnostic",
+      "started_utc": "2026-12-14T13:57:27Z",
+      "finished_utc": "2026-12-14T16:51:29Z",
+      "exit_code": 0,
+      "transcript_sha256": "6ae4d1b9313a4f7df2a49cd3c2ce28d31db24aac2e2a9ff27b50326da75396bc",
+      "matched_lines": [
+        "PASS spark full 7295 read_before 0 overflow 0"
+      ],
+      "command_sha256": "cc9f3b8e6ad87e123adeed400bf5f9edbda116c5fc21b63f5672498874a28b24"
+    },
+    {
+      "component": "Weighted triples, size five and common-pair endpoints at size six",
+      "started_utc": "2026-12-14T13:58:05Z",
+      "finished_utc": "2026-12-15T01:56:39Z",
+      "exit_code": 0,
+      "transcript_sha256": "8be0ae4a97ccbda9d533e2ef0389d37c2315d04273e51fed2a54319bb3fde581",
+      "matched_lines": [
+        "Portico 54 + 16 and Penthouse 42 passed",
+        "Full numerical replay and independent exception check passed",
+        "Size five passed 1106 + 935 inputs, D at 51 8 25",
+        "PASS Portico, Penthouse, weighted triples and size-five ledger",
+        "PASS size-six endpoints 37 48 59"
+      ],
+      "command_sha256": "9a6f50e24a65533ad06e8f534ea89c74cb78e0dd94c56dcb61e54e19d1230c80",
+      "lower_search": {
+        "trials": 157975,
+        "direct": 15662,
+        "directstep": 1478
+      },
+      "endpoint_crosscheck_sha256": "7bf6943801056515785c56df52555732061a14ec024837b782226af556d07179",
+      "five_ledger_sha256": "cdf0a25aa458085539982e9436a9a50eddddd4f76eba7bdb3a83bae86949ae8b"
+    },
+    {
+      "component": "Lower pivots for size six",
+      "started_utc": "2026-12-14T13:57:26Z",
+      "finished_utc": "2026-12-14T19:42:26Z",
+      "exit_code": 0,
+      "transcript_sha256": "714e50298f441f3ee6895e167b8d5e8855c0b37ba142aa11823f53af2d8fc829",
+      "matched_lines": [
+        "PASS 66 common-pair pivots, 423 rank pivots, 423 short-or-split pivots"
+      ],
+      "command_sha256": "3aac840d2aeb4086ada8bec18f96938db934be21ce3e12bcc37dedc5f32b036f"
+    },
+    {
+      "component": "Upper pivots for size six",
+      "started_utc": "2026-12-14T13:57:26Z",
+      "finished_utc": "2026-12-15T01:00:44Z",
+      "exit_code": 0,
+      "transcript_sha256": "c2b0905e847d8429d004566fe7a7e54184f024a52a827c5ad84f1890c24e0b98",
+      "matched_lines": [
+        "Ordinary trials 467381 base certificates 176 zero trials 175",
+        "CHECKED union 710 nominal inputs, 705 ordinary plus 6 supplements minus 1 overlap"
+      ],
+      "command_sha256": "9e3011062246144fa4a5fa0d43a5f8e30141400f790dcdd1c3895b13a3a86fe5"
+    },
+    {
+      "component": "Appendix A",
+      "started_utc": "2026-12-14T13:57:26Z",
+      "finished_utc": "2026-12-14T14:19:29Z",
+      "exit_code": 0,
+      "transcript_sha256": "50cac6fb266f7c21a0ea37ec5aae6ca951159f9b43cad7b2b6d3a43c6c507400",
+      "matched_lines": [
+        "PASS replay 70 boards, 770 triples, 2310 alternatives, 669882 boxes, 0 unresolved"
+      ],
+      "command_sha256": "478151073413455927b16ee86e9feecf1b2f4cae5b4e2a29b56f4b513b0b691a"
+    },
+    {
+      "component": "Appendix B",
+      "started_utc": "2026-12-14T13:57:26Z",
+      "finished_utc": "2026-12-14T21:54:17Z",
+      "exit_code": 0,
+      "transcript_sha256": "6b503d120074d588331e3c596c77f253813a01cfedc7acffb6b519d9059d5387",
+      "matched_lines": [
+        "Checked 684 fresh output files with 11071785 boxes.",
+        "Matched all 660 comparisons including the margin calculation.",
+        "PASS 660/660 schedule and support checks, full replay receipts matched."
+      ],
+      "command_sha256": "bc7c989c9e993190b50087698e61bcfc666e08cbb35c91f230cd70afa157db97",
+      "run_sha256": "cdcd70333039f71a92acac252d9420bac6a238fc9daae3a0313c209a7156eb38",
+      "audit_sha256": "4f0fe77def6a63bd63916191af982c0a00ee928089d2613c690f49bb555c4ec2",
+      "independent_sha256": "3ec224dde79f8e30eaa7c6a1dcd8123d54713129cb5872d7a64841dc695a4a9e"
+    },
+    {
+      "component": "Optional middle lemmas",
+      "started_utc": "2026-12-14T15:16:58Z",
+      "finished_utc": "2026-12-14T15:20:15Z",
+      "exit_code": 0,
+      "transcript_sha256": "9299150b08c819fd0ad97cf472f73d9cdf0098c39df95a0779aa11e2f859e2df",
+      "matched_lines": [
+        "Supplement passed. Checked 1677 declarations in 51 modules.",
+        "replaying Lean272 with --fresh",
+        "Lean272 PASS"
+      ],
+      "command_sha256": "1440f4302abf6a2c6bd26b8cdcecf4aab484996111483347d5a3b32a7cf588d0",
+      "kernel_replay_sha256": "767a690ef8505ed3933af9f46e162fcf3d8a795fb6665e4c9637c8dad3dbdec3"
+    },
+    {
+      "component": "Additional middle lemmas",
+      "started_utc": "2026-12-14T15:13:25Z",
+      "finished_utc": "2026-12-14T15:16:29Z",
+      "exit_code": 0,
+      "transcript_sha256": "3891265971ba5948585443b603774cad36c8399a73d7e6a0229f93ecd9cd1e00",
+      "matched_lines": [
+        "Extensions passed. Checked 422 declarations in 16 modules.",
+        "replaying LeanNext with --fresh",
+        "LeanNext PASS"
+      ],
+      "command_sha256": "a9ecfdc926d482a3418aaf1f5897f95f0dd211aa551e5c7fd9c47b1387d3406f",
+      "kernel_replay_sha256": "e587d7f813b5e6294e7021288a8f872a2213dfa44b7572e04d46c7e5b2a40f43"
+    }
+  ],
+  "buildkits_entries": 20477,
+  "pending": [
+    "Lean endpoint replay"
+  ],
+  "discrepancies": [],
+  "input_inventory_version": "3.7.1",
+  "release_tag": "v3.7.2",
+  "release_tag_commit": "8910434b97fc9a1b093d46a80a2c963d1f9d5723",
+  "release_inventory_sha256": "211b2ab5ea201f4a07d2553cae30d3a8bb2ad4ba4b2aafb1e12be3d04c78244e",
+  "release_archives_sha256_and_bytes": {
+    "erdos-272-lean-01.tar.gz": [
+      "64a3df8b3444b82d6501e83851eded23c1228efeb278b667afa815930272d752",
+      211561954
+    ],
+    "erdos-272-lean-02.tar.gz": [
+      "50eeab2694e6dc462a8e75763b08e2713627d95d4fc47e83c39bb16302a93b0f",
+      175225043
+    ],
+    "erdos-272-lean-03.tar.gz": [
+      "bb9380b73c11b37820d63440e0ba2f36b6a580fc3569de46c6cd0eeead3b8460",
+      151817640
+    ],
+    "erdos-272-lean-04.tar.gz": [
+      "45c4a7422974e9a963a5e909eabda0e3d6b367ebfa911df7dec95eb50d58c181",
+      198515342
+    ],
+    "erdos-272-n21-01.tar": [
+      "a43e9de07af9f8fe20b07e16279f1d1db00bf07166d9407eae412efd0a4e309e",
+      555345920
+    ],
+    "erdos-272-n21-02.tar": [
+      "f696d011e727953f09fe623b1202bc64b736d915f7b25090ce4d849826cf918c",
+      485713920
+    ]
+  },
+  "buildkits_digest_method": "SHA-256 of UTF-8 json.dumps({k:v for k,v in inventory['files'].items() if k.startswith('buildkits/')},sort_keys=True,separators=(',',':')). The two inventories agree on this restriction.",
+  "added_in_3_7_2": "The separate examples/tables.py check is listed under Additional printed tables."
+}
