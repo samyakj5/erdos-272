@@ -14,7 +14,9 @@ $$t(n)=\binom n2+\left\lceil\frac n4\right\rceil \qquad(n\ge 1).$$
 
 This is the value attained by Szabó's construction. The result addresses [Erdős problem 272](https://www.erdosproblems.com/272) and the conjecture in [Yang's paper](https://arxiv.org/abs/2607.23004). The theorem concerns the maximum size. It makes no assertion that every extremal family has a common point.
 
-[Why the cases cover every family](docs/coverage.md) · [Numerical replay logs](docs/logs/README.md) · [Endpoint axiom report](docs/axioms.md)
+[Why the cases cover every family](docs/coverage.md) · [Numerical replay logs](docs/logs/README.md) · [Endpoint axiom report](docs/axioms.md) · [Public Lean checks](docs/endpoint-ci.md)
+
+The [linear-error theorem](https://github.com/samyakj5/erdos-272/actions/runs/49543497638/job/152538632778) passed a public build from source and a fresh Lean kernel replay on 15 December 2026. It establishes $t(n)=n^2/2+O(n)$ without using the middle-range computations.
 
 ## Reading the proof
 
