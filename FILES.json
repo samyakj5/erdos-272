@@ -102447,8 +102447,8 @@
    null
   ],
   "docs/endpoint-ci.md": [
-   "77ce73fc5d90a8dbad924b8af364f81d06b0ff674b37ad42fb1944a71a13fef6",
-   4809,
+   "b6de7eecc6c22d45d803671417e78e7fe9295777d9bc10666f7409125f231d3a",
+   4954,
    null
   ],
   "docs/endpoints.md": [
@@ -102726,6 +102726,16 @@
    1526,
    null
   ],
+  "docs/range-replays.md": [
+   "c70ee7e387861c1dcbede8ae608b89734b41ced5d75a1d112164525e1a09121c",
+   4124,
+   null
+  ],
+  "docs/range-replays.txt": [
+   "8eafcdb78b0b3ee4494f521c46123c5b2f419e034bee308e877af9fc9a67f351",
+   6531,
+   null
+  ],
   "docs/replay-numerical.json": [
    "c9e2b03fbdd852c71d680b634de2103113690122ce2972be20631733eeef049a",
    14377,
@@ -102747,8 +102757,8 @@
    null
   ],
   "docs/status.md": [
-   "1a4bf4492871fddc22a3564e68716c4003664a05e2beab0853c05fbe2c5c5be7",
-   4941,
+   "5ee4ddffaa796e24985d300d91d7c8fd0d62a13683773026e05d4a6bb6c3e369",
+   5245,
    null
   ],
   "docs/upper-70-149.md": [
@@ -102764,6 +102774,21 @@
   "docs/upper-groups.md": [
    "8ad16e03311af585976326cf7d234ea8bef4742f0915a7ed698f248981437a81",
    2064,
+   null
+  ],
+  "examples/ArchivedSmall.lean": [
+   "20a207fbee1e749d06bd18990f8fcf43f3884f7d78503b9fce2b2546da0bed5d",
+   640,
+   null
+  ],
+  "examples/Audit300.lean": [
+   "32f1ba5032fd205609cea00596e297e090f8fdadbdd50332f67ef6100f921bf3",
+   1200,
+   null
+  ],
+  "examples/InspectSmall.lean": [
+   "2756c1fac311100389cfdd55c54e86324710474056c4a945f08f249419e2617f",
+   791,
    null
   ],
   "examples/PrintEndpoints.lean": [

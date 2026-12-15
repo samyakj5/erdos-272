@@ -1,0 +1,145 @@
+e1ba28c3e3c7286fd9482c71099c60192b80ca7b7000144f059fd02b45044f89  log
+BEGIN archivedLow01 2026-12-14T22:47:34Z
+built 9269 bytes 2302197432 manifest 9271 diff 0 []
+FAILED join-outer.log
+FINAL 4981 4981 0 []
+src/.proof/built.tsv: OK
+src/MODULES: OK
+src/DAG.json: OK
+leanpath: OK
+verify300.out: OK
+src/Audit300.lean: OK
+src/follow.sh: OK
+build300.out: OK
+kernel-300.log: OK
+audit-300.log: OK
+high 4288 low 5048 shared 67 unique 9269
+release source correspondence passed for both dependency sets
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Conjectures.Erdos272.erdos_272_to_19 passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.erdos_272_twenty passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+low_board_maximum passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+BEGIN low kernel 2026-12-14T22:47:39Z
+replaying ArchivedSmall with --fresh
+replaying ArchivedSmall with --fresh
+ArchivedSmall.lean: OK
+InspectSmall.lean: OK
+ArchivedSmall.olean: OK
+PASS low kernel 2026-12-15T12:51:15Z
+
+real	843m41.027s
+user	832m43.629s
+sys	10m53.417s
+SUCCESS archivedLow01 2026-12-15T12:51:15Z
+b34c7f2ee9c892bb1bb03df718cb4f77e144b49c3eeefcc5dc7b18d0206e21a1  audit
+Conjectures.Erdos272.erdos_272_to_19 passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.erdos_272_twenty passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+low_board_maximum passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+169f1017823d894e123d41b10d04e28d0867052cbc8b4570b509c75b349b5da3  checker.log
+replaying ArchivedSmall with --fresh
+e398c0eeef2fc5f22f35e38232e85824ad55a70d55fea46fcebd674470423781  audit-300.log
+Conjectures.Erdos272.erdos_272_300 passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.bound_300 passed the axiom audit. Dependencies: [propext, Classical.choice, Quot.sound]
+PASS audit-300.log
+874a340222096893de55fb48e126643c298b587cf29734480e84b2b786499c26  kernel-300.log
+replaying Conjectures.Erdos272.ThreeHundred with --fresh
+PASS kernel-300.log
+b13715160030df65ff8933c8942e505efa5f1ca7348d142a5c74015546f4e0b8  verify300.out
+2026-12-14T01:04:54Z
+build300 compiled and checked
+2026-12-14T01:04:54Z
+BEGIN audit-300.log
+2026-12-14T01:04:55Z
+PASS audit-300.log
+2026-12-14T01:04:55Z
+BEGIN kernel-300.log
+2026-12-14T22:41:03Z
+PASS kernel-300.log
+VERIFIED
+9825d4365e058e5ac8746bb40e739aaef9d57bd162b99108f51ea4210d6ec59c  start
+2026-12-14T22:47:34Z
+f2a64902506221982518d8321021d1c00e45ae3708e2cec19275ffcff511f9ce  end
+2026-12-15T12:51:15Z
+9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  exit
+0
+7fe082951d5fb03cb8242bbd6186aae9ad1a63a6fed1cacbebee953946195655  small.sha
+20a207fbee1e749d06bd18990f8fcf43f3884f7d78503b9fce2b2546da0bed5d  ArchivedSmall.lean
+2756c1fac311100389cfdd55c54e86324710474056c4a945f08f249419e2617f  InspectSmall.lean
+afcc64956301a92aa02e89a659c55f510a9b415c72fa0aaae29ebff838c7614a  ArchivedSmall.olean
+20a207fbee1e749d06bd18990f8fcf43f3884f7d78503b9fce2b2546da0bed5d  ArchivedSmall.lean
+module
+public import Conjectures.Erdos272.FiniteNineteen
+public import Conjectures.Erdos272.Twenty
+@[expose] public section
+open Conjectures.Erdos272
+theorem low_board_maximum {n : ℕ} (hn : 1 ≤ n) (hu : n ≤ 20) :
+    IsGreatest
+      {t : ℕ | ∃ A : Fin t → Finset ℕ, Function.Injective A ∧
+        (∀ i, A i ⊆ Finset.Icc 1 n) ∧ ∀ i j, i ≠ j → ∃ a d k : ℕ, 0 < d ∧ 0 < k ∧
+          A i ∩ A j = (Finset.range k).image (fun x => a + x*d)}
+      (n.choose 2 + (n+3)/4) := by
+  by_cases small : n ≤ 19
+  · exact erdos_272_to_19 hn small
+  have eq : n = 20 := by omega
+  subst n
+  exact erdos_272_twenty
+2756c1fac311100389cfdd55c54e86324710474056c4a945f08f249419e2617f  InspectSmall.lean
+module
+import ArchivedSmall
+public meta import Lean.Elab.Command
+public meta import Lean.Util.CollectAxioms
+
+open Lean Elab Command in
+/-- Fail the build if the named proof depends on an extra assumption. -/
+elab "#audit_proof " id:ident : command => do
+  let decl ← liftCoreM <| realizeGlobalConstNoOverloadWithInfo id
+  let axioms ← collectAxioms decl
+  let allowed := #[``propext, ``Classical.choice, ``Quot.sound]
+  let unexpected := axioms.filter fun ax => !allowed.contains ax
+  unless unexpected.isEmpty do
+    throwErrorAt id "{decl} depends on unexpected axioms {unexpected}"
+  logInfo m!"{decl} passed the axiom audit. Dependencies: {axioms}"
+
+
+#audit_proof Conjectures.Erdos272.erdos_272_to_19
+#audit_proof Conjectures.Erdos272.erdos_272_twenty
+#audit_proof low_board_maximum
+32f1ba5032fd205609cea00596e297e090f8fdadbdd50332f67ef6100f921bf3  Audit300.lean
+module
+import Conjectures.Erdos272.ThreeHundred
+public meta import Lean.Elab.Command
+public meta import Lean.Util.CollectAxioms
+
+open Lean Elab Command in
+/-- Fail the build if the named proof depends on an extra assumption. -/
+elab "#audit_proof " id:ident : command => do
+  let decl ← liftCoreM <| realizeGlobalConstNoOverloadWithInfo id
+  let axioms ← collectAxioms decl
+  let allowed := #[``propext, ``Classical.choice, ``Quot.sound]
+  let unexpected := axioms.filter fun ax => !allowed.contains ax
+  unless unexpected.isEmpty do
+    throwErrorAt id "{decl} depends on unexpected axioms {unexpected}"
+  logInfo m!"{decl} passed the axiom audit. Dependencies: {axioms}"
+
+-- The exact cutoff, with the original quantifiers and no auxiliary definitions.
+example : ∀ n : ℕ, 300 ≤ n → IsGreatest
+    {t : ℕ | ∃ A : Fin t → Finset ℕ, Function.Injective A ∧
+      (∀ i, A i ⊆ Finset.Icc 1 n) ∧ ∀ i j, i ≠ j → ∃ a d k : ℕ, 0 < d ∧ 0 < k ∧
+        A i ∩ A j = (Finset.range k).image (fun u => a + u*d)}
+    (n.choose 2 + (n+3)/4) := Conjectures.Erdos272.erdos_272_300
+
+#audit_proof Conjectures.Erdos272.erdos_272_300
+#audit_proof Conjectures.Erdos272.bound_300
+fccd417f779342c2d607f4cce4885b342aaea8aa735f06b59d81c301c66873d2  earlier-join.txt
+2026-12-14T01:04:54Z
+build300 compiled and checked
+2026-12-14T05:07:37Z
+buildSmall compiled and checked
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+Build 9269 already complete 9269 ready 0
+FINAL 9269 9269 0 []
+2026-12-14T05:07:40Z
+BEGIN join-outer.log
+Conjectures/Erdos272/Outer.lean:11:8: error: `Conjectures.Erdos272.erdos_272_outer` has already been declared
+FAILED join-outer.log

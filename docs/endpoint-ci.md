@@ -37,4 +37,6 @@ The [build driver](../examples/endpoint_ci.py) determines the work as follows.
 
 A successful endpoint workflow establishes a clean source build and the printed axiom lists. The [separate release procedure](lean.md) also asks Lean to replay the entire imported environment from scratch. To reproduce the source build on one machine without passing interfaces between jobs, use the [single-machine driver](axioms.md).
 
+The [separate kernel replays](range-replays.md) for the two ranges passed using earlier builds. These checks took place outside GitHub Actions.
+
 Neither endpoint establishes the equality at $21\le N\le299$. See the [numerical logs](logs/README.md), [argument for the case partition](coverage.md) and [verification record](status.md) for that range.
