@@ -38,6 +38,8 @@ The [range table](../paper/tex/coverage.tex#L4) can be read as a decision proced
 
 For example, all $k\ge7$ and all $k\ge5$ with $n\ge150$ are in the union. The gap at 150–181 for $k=4$ is also in that union. For smaller boards the height bounds begin at 11 except at $k=4$ below 70. These observations give the first and last three rows. The other height thresholds at $k=4$ are 12, 13 and 16, giving the second row.
 
+For $k\ge7$, the [case reader](geometry-cases.md) identifies the separate estimate or the exact geometry output line assigned to $(n,k,h,j)$. It compares the indices of the grouped tests with the public outputs.
+
 An interval pivot always exists. The largest left endpoint of the members is at most their smallest right endpoint, since even the two members attaining these endpoints intersect. A reflection sends every point $x$ to $n+1-x$. Reflect the entire family, the witnesses and the pivot together. One cannot reflect the pivot and centre independently. When a computation subdivides a case, follow its actual integer parameters through the children. The written bounds must justify every discarded child and every use of a conditional estimate. See [§9 on subdivisions](../paper/tex/coverage.tex#L263).
 
 ## What can be checked independently?

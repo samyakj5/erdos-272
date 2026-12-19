@@ -48,7 +48,9 @@ Run `python3 -ISB examples/compare_numerical_ci.py` from the same checkout. It c
 * **Appendix B.** Reconstruct the 660 indices and 684 logs, check the three subdivisions of board 61 for gaps or overlap, and compare the outcome counts and direct margin against the released records.
 * **Four points.** Compare the 9,813 ordinary commands and the identifiers and methods of all 9,814 index entries. Match the new log hashes to the new index, including the guarded case, and compare the common calculation and every SPARK placement against the original outputs.
 
-For a more detailed check, run `python3 -ISB examples/read_four_ci.py`. This applies the [release readers](four-ci.md#reading-the-saved-outputs) to all 9,814 four-point logs, including the 11 arms of the guarded case.
+For $k\ge7$, use the [case reader](geometry-cases.md) to match all 11,442 required geometry codes and the 41 extra common-five results to the logs. It also locates an individual case by board, sizes and alternative.
+
+For a more detailed four-point check, run `python3 -ISB examples/read_four_ci.py`. This applies the [release readers](four-ci.md#reading-the-saved-outputs) to all 9,814 four-point logs, including the 11 arms of the guarded case.
 
 The comparison checks the recorded data. It cannot recover an unprinted branch of a search or establish the mathematical rules used to discard it.
 

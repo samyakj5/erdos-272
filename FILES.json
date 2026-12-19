@@ -102517,8 +102517,8 @@
    null
   ],
   "docs/coverage.md": [
-   "34f2afb3c2ef9373de508e7c0b970af2e3841dd97216098de2f550ba2c872dba",
-   5990,
+   "a282b7c291e045831e899dbfe82cfea26c334d3a89f6f4920a4cf32e33e86812",
+   6203,
    null
   ],
   "docs/endpoint-ci.md": [
@@ -102564,6 +102564,11 @@
   "docs/geometric.md": [
    "22ae98b68abd61e3e9ddd1a471a8f9c07ed95b61f625c43cb68371c46d7064de",
    1588,
+   null
+  ],
+  "docs/geometry-cases.md": [
+   "f9d9f89f028f2dd79ee05106450d989cded330948e423344a804dde5d3027756",
+   4238,
    null
   ],
   "docs/geometry-ci.md": [
@@ -102812,8 +102817,8 @@
    null
   ],
   "docs/numerical-ci.md": [
-   "d63c0b2cc9946a3dc6e7d3cc2440b6fe290c5b969af302658e0b9d33908675ac",
-   8546,
+   "5bd4fd0c069c25d0ab64e2d369fe9b8c2fe2a29047d3073ffe4ca48b5da90cc0",
+   8774,
    null
   ],
   "docs/pivots-ci.md": [
@@ -102964,6 +102969,11 @@
   "examples/endpoint_ci.py": [
    "05d785e33021e7f93286a124e7f684c7d15b3d05d07733b2787fd2aaef7f1f05",
    13852,
+   null
+  ],
+  "examples/geometry_cases.py": [
+   "bcb98a1724a9f036f29280fc5049e2c9ab6cdfdbb54ad98ed3eabc1d2771e4f4",
+   9295,
    null
   ],
   "examples/install_lean_ci.sh": [
