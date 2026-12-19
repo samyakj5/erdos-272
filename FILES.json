@@ -102431,6 +102431,11 @@
    4121,
    null
   ],
+  "docs/appendix-ci.md": [
+   "577f8d5476029ef7fef730d6e15ec27c30fc4e67800389ea82033067188192ce",
+   1619,
+   null
+  ],
   "docs/axioms.md": [
    "d6f6f9ad9640fd975776a3a100fc509a1c4191bf035200444091e66cfdbdf165",
    3422,
@@ -102869,6 +102874,11 @@
   "examples/prices.py": [
    "f65c0c8ea0378ce6a968ab327e0bdac43c3e6eb02fe35a3bb42e6fa4fa2756dd",
    5017,
+   null
+  ],
+  "examples/replay_ci/appendix.py": [
+   "eeca61bef888a4fc1ca7305993cc0ff5ddecc0ca9fb07cc264b4e85f61fc896e",
+   7730,
    null
   ],
   "examples/replay_ci/batches.py": [

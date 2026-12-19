@@ -1,0 +1,120 @@
+name: Appendix B on 60–79 and the board-61 margin
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: erdos-272-appendix
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+jobs:
+  separate:
+    name: Standalone / ${{ matrix.part }}
+    if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        part:
+          - support
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Replay the complete release calculation
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/appendix.py "$PART"
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: appendix-${{ matrix.part }}
+          path: ${{ runner.temp }}/out/${{ matrix.part }}.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  compare:
+    name: Recompute labelled ranges / ${{ matrix.part }}
+    if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        part:
+          - range-00
+          - range-01
+          - range-02
+          - range-03
+          - range-04
+          - range-05
+          - range-06
+          - range-07
+          - range-08
+          - range-09
+          - range-10
+          - range-11
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build the required profiles and replay these labels
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/appendix.py "$PART"
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: appendix-${{ matrix.part }}
+          path: ${{ runner.temp }}/out/${{ matrix.part }}.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  audit:
+    name: Read all 684 outputs with both full verifiers
+    needs: [separate, compare]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 160
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download this run's evidence
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: appendix-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Verify the complete results against the unsplit schedules
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/appendix.py join
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: audit-appendix
+          path: ${{ runner.temp }}/out/appendix-report.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
