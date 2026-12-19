@@ -2,7 +2,7 @@
 
 **Samyak Jain** · University of Illinois Urbana-Champaign · December 2026
 
-**Erdős #272 · Preprint for review.** The manuscript presents a computer-assisted proof for every positive integer. All 19 groups in the [internal replay](docs/status.md) passed. The [public numerical checks](docs/numerical-ci.md) are in progress. The reductions and calculations for 21–299 still require independent review.
+**Erdős #272 · Preprint for review.** The manuscript presents a computer-assisted proof for every positive integer. All 19 groups of the [internal replay](docs/status.md) and all [five public numerical audits](docs/numerical-ci.md#saved-audit-results) passed. Independent review of the middle range remains open, including the written bounds connecting families to the calculations.
 
 [19-page guide](paper/guide/Erdos-272-guide.pdf) · [525-page preprint](paper/Erdos-272.pdf) · [Paper, code and six archives](https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2) · [LaTeX](paper/tex/main.tex) · [Verification guide](REPLAY.md) · [Lean statements](docs/bridge.md) · [Further Lean results](extensions/README.md)
 
@@ -19,6 +19,17 @@ This is the value attained by Szabó's construction. The result addresses [Erdő
 The [linear-error theorem](https://github.com/samyakj5/erdos-272/actions/runs/49543497638/job/152538632778) passed a public build from source and a fresh Lean kernel replay on 15 December 2026. It establishes $t(n)=n^2/2+O(n)$ without using the middle-range computations.
 
 The [public endpoint check](https://github.com/samyakj5/erdos-272/actions/runs/49595510452/job/152817911584) passed the same day. It built all 9,277 modules from source and checked the exact formula for $1\le n\le20$ and $n\ge300$. The [Lean output](docs/ci-endpoints/PrintEndpoints.txt) gives the statements and their axiom dependencies.
+
+## Checking the numerical evidence
+
+The [public record](docs/numerical-ci.md#saved-audit-results) includes the certificate at 21 and the longer calculations for 22–299. To check the saved outputs against their hashes and the original logs, run these commands from a checkout with Python 3.11 or later.
+
+```sh
+python3 -ISB examples/check_numerical_ci.py
+python3 -ISB examples/compare_numerical_ci.py
+```
+
+The commands read the saved outputs without rerunning the solvers. See the [verification guide](REPLAY.md) for a fresh computation and the [coverage argument](docs/coverage.md) for the mathematical reduction.
 
 ## Reading the proof
 

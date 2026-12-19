@@ -1,0 +1,1016 @@
+{
+  "audit_lines": [
+    "PASS clean v3.7.2 buildkit sources and 20,477-entry inventory 772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+    "Checked native 99 files, ZIP SHA256 0ed644efa51167fb137e97338ef06c2fd681abe379ff511dbc1976b9e37d197b",
+    "Checked common 1 files, ZIP SHA256 a8fdef11baeead50b9ef4606d24214cc5620229fddc0450bd184e48347f1b861",
+    "Checked spark 1 files, ZIP SHA256 3068808afca4b39d47490d47f1ff01fa49ea165070c0a4b19527c3af1f52d4ad",
+    "VERIFIED 04180 11/11 arms, identical counters, sha256 cc4615bdbc5bd5237371531d113e57c4cb1ca8f8cf4ab892f51d8e4e381521bc",
+    "VERIFIED 04180 11/11 arms, identical counters, sha256 cc4615bdbc5bd5237371531d113e57c4cb1ca8f8cf4ab892f51d8e4e381521bc",
+    "Checked part-00 201 files, ZIP SHA256 3c3b1dbe55972c3cb24004cc3d8d76fed42917f237c744e22da803457747cd69",
+    "Checked part-01 203 files, ZIP SHA256 bbc80d082cb39545f11563968de9c0b231a1c080e58d11c76ed30ec1e266719d",
+    "Checked part-02 205 files, ZIP SHA256 bd771aca1013ff5d93c751d6a548ac6cb6bbee7bedf758a0645a11bd0c6e543e",
+    "Checked part-03 205 files, ZIP SHA256 5f8bef782101bcbff02d56d6ce7915d16f18d86997dad939abdddc04326dec12",
+    "Checked part-04 205 files, ZIP SHA256 c562f3c1081b9f6f282b52f0a421bb47fbbea05beed2060f3929dc47f6b5ca77",
+    "Checked part-05 205 files, ZIP SHA256 bee5a5bebcf92f3e391e45ce1fd1a48e7b1ba1fe402a8028fb5e4d5e4815b105",
+    "Checked part-06 205 files, ZIP SHA256 621d92fc529ffee6b27be85e140abde16a24e0a0c2683b69e4b31cd30d150fb8",
+    "Checked part-07 205 files, ZIP SHA256 47de4671df9863fc16b1300aa1f3ed5e3e589e1fc789fd607a3d89dbd5dfa684",
+    "Checked part-08 205 files, ZIP SHA256 edd94aec0de61e1d626fd2661b33cee97f19e3aec144b4a90eb907275bc7dd46",
+    "Checked part-09 205 files, ZIP SHA256 11012ba338ba5d4e8cda10a33007ac0345c0873715f6a23e5a3b285b66fad4bb",
+    "Checked part-10 205 files, ZIP SHA256 cd5a861eb8e1b5e0fb765536e80f6fc2e510b635913cb4846aa0935d39e776ff",
+    "Checked part-11 205 files, ZIP SHA256 8f8752fceec04b2cc421eb0b08fff99fc3aa0361128512f2a52856fd87e60b0d",
+    "Checked part-12 205 files, ZIP SHA256 b2072ce15621094dbf0fa23defc41b43dbd20507cc9cbf5dfaeb05a8aa168fe6",
+    "Checked part-13 205 files, ZIP SHA256 d770550c015a28f8a0e578688cee6f2d29d9b3d58546b6eb0db8a85a59e3385f",
+    "Checked part-14 205 files, ZIP SHA256 35d71dbc922f1e9ccce44fcccbabd08d7dfa29af11e70180368cc2169fe482bb",
+    "Checked part-15 205 files, ZIP SHA256 f3b40ac72c33d42bea5bf59b5c81733ea8d1601938c4e853d3ce38a728c7deff",
+    "Checked part-16 205 files, ZIP SHA256 2a8465c4f6cc77c5621a3f2097b1ef334ae44f7a209376c6c3fe1a0b1df4c819",
+    "Checked part-17 206 files, ZIP SHA256 68a541627b72eed801db4114a854453431187c0114c127d30f346e32fb86bfbd",
+    "Checked part-18 206 files, ZIP SHA256 2266991ca9abea9d32ccd629845b831429663ac1bb05ca98459c81a7288f55f2",
+    "Checked part-19 206 files, ZIP SHA256 de62e0219dcece3eebcd1f41af5e60dc0113c45abe3e5d0c0dc66631f70969d2",
+    "Checked part-20 206 files, ZIP SHA256 0c91f69e144d3fc8f38984a18b796d6cadd59a1e8044c6ce1e72c51e79158d53",
+    "Checked part-21 206 files, ZIP SHA256 047eb09507282fafeb6c8d8d63746ec2db70f53b5f13cc7b296c2e6c9be23ba0",
+    "Checked part-22 206 files, ZIP SHA256 c187fc4bccdc33223a94fed3c1c32ed852171f34bcd087180ded213861f9ae7c",
+    "Checked part-23 206 files, ZIP SHA256 28d2cee5d7ddf40d44dcc4dba354de5ac54d3118b977c2941996aa8d067e1b3d",
+    "Checked part-24 206 files, ZIP SHA256 668d32c4b02d137e615164591908f763f92a8edd2d2394fd8606d39a4061f090",
+    "Checked part-25 206 files, ZIP SHA256 df83eee65fdaa3d8e6333a9922dc7316845dfcaa4744e574acbd2d80d5cd9511",
+    "Checked part-26 206 files, ZIP SHA256 073d889f9ccfd3a2514b3a066b85375ef88a00e3455533026c10051ca161a790",
+    "Checked part-27 206 files, ZIP SHA256 5369a89c943d69e80e7eb66cdba710684c42653be7847050faa5754090fdcb7a",
+    "Checked part-28 206 files, ZIP SHA256 0ef8c730871de8f62c9912dad6c4f5e19517c558c3f94218f4ef3d452b3e8d33",
+    "Checked part-29 206 files, ZIP SHA256 e419784d5455a49a38ccab6aaf6cf568cf4fdf66f8b381847e2d855e25c66f84",
+    "Checked part-30 206 files, ZIP SHA256 574da84af24eb03ae00d84005e9864829ba9950d005affd6e65fb1028b1c4e3c",
+    "Checked part-31 206 files, ZIP SHA256 6bb9a6130c06dc9ea16761b6e84be497af85b34519bec074c781dde7fe30c1e8",
+    "Checked part-32 206 files, ZIP SHA256 10b647a46e3890e1472773957219432a2bf153579f949fb766847accecbd80ff",
+    "Checked part-33 206 files, ZIP SHA256 1fbce30081414aafcbd0335738b42807b7f792f8fba3419b3dd088eb28191b8b",
+    "Checked part-34 206 files, ZIP SHA256 8d12b24cd30bccd5a8d700ce7da3b47d1be737acf8cb4431952463492f1d7294",
+    "Checked part-35 206 files, ZIP SHA256 99730f1b540eec32f8f5f2840f51f7764951e8faf8536e124a8540212340d92f",
+    "Checked part-36 206 files, ZIP SHA256 a124f6bd421e63445c290b264ccb2d984ae095818417432f03e04471ffe4d264",
+    "Checked part-37 206 files, ZIP SHA256 657057dc4268bce6c0ab40ec820c0ea60ba86d3d51262c37a412a878f418a7ba",
+    "Checked part-38 206 files, ZIP SHA256 01098f1e39815be466a5a2203c75241315fabc15a95287b60e7367d5abb13ce8",
+    "Checked part-39 206 files, ZIP SHA256 d634dbbb31cd5d5945ce9fe8e88395a896483ecca3edeed3025227bd33126e22",
+    "Checked part-40 206 files, ZIP SHA256 eb5a8172f5f3850533f2a0906f8286ae6ca07117ddd362cada1248474adcf77b",
+    "Checked part-41 206 files, ZIP SHA256 212aaf82208491b3c4e51b7aa2a3731a460bd390126c8a45ec36f76af233d68a",
+    "Checked part-42 206 files, ZIP SHA256 c6b6109277eee93302937339139f218ec0f01148a0d83734965a1e709cc49d2b",
+    "Checked part-43 206 files, ZIP SHA256 45b758c49d2dea873b1573658491a2e93107d48d09b4a66dc40a93c4b4a15032",
+    "Checked part-44 205 files, ZIP SHA256 4d1ed2c4017f489cab0b6b0858ec03a0c8c0a3ec9f345cfca03442677d400794",
+    "Checked part-45 205 files, ZIP SHA256 dff74f34e3d02ccdaeb0875719b871d67347a9432b1d2b3e97e47975ba4251b8",
+    "Checked part-46 205 files, ZIP SHA256 2a1bb201730a557d0a6fbb0fc9ea48848b1b3e99dc3e6e3f458987987850b05c",
+    "Checked part-47 205 files, ZIP SHA256 6a154e261323ee216bee6d5eadd836c9225b70b80fbf3888d35bdbb8d576c43d",
+    "VERIFIED 04180 11/11 arms, identical counters, sha256 cc4615bdbc5bd5237371531d113e57c4cb1ca8f8cf4ab892f51d8e4e381521bc",
+    "PASS 9813 START and DONE pairs, 48 disjoint shards, guard checked separately",
+    "PASS guarded third-edition local arithmetic, 9814 receipts, index SHA256 253ce208f81c11def6207574fa46d0a0cb25fa394c9829b3e859c0608c1f8644",
+    "VERIFIED 04180 11/11 arms, identical counters, sha256 cc4615bdbc5bd5237371531d113e57c4cb1ca8f8cf4ab892f51d8e4e381521bc",
+    "PASS 9813 START and DONE pairs, 48 disjoint shards, guard checked separately",
+    "PASS 1380 price vectors 171344 supplemental inequalities, minimum slack 61332",
+    "PASS guarded third-edition local arithmetic, 9814 receipts, index SHA256 253ce208f81c11def6207574fa46d0a0cb25fa394c9829b3e859c0608c1f8644",
+    "PASS 7295 guarded placements agree individually, 10021208 nodes",
+    "four-report 60 files, ZIP SHA256 4576af7314f8c2f096c9c23bfbd1c4031dea80cc2a37ddcbf9581d08bdebd32e"
+  ],
+  "buildkits_sha256": "772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+  "jobs": [
+    {
+      "artifact": {
+        "bytes": 3933,
+        "files": 1,
+        "id": 17315007852,
+        "manifest_sha256": "308ef7ea7ce2189f98025e05fe59f298a56bcd17af7de7bf2f8af7c93759bc25",
+        "name": "four-common",
+        "sha256": "b18af69593250c9b761c5073634b3d9645c28e003d818bacb9430e80256a0657",
+        "zip_sha256": "a8fdef11baeead50b9ef4606d24214cc5620229fddc0450bd184e48347f1b861"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T14:52:30Z",
+      "id": 155817449703,
+      "label": "common",
+      "name": "Independent check / common",
+      "started": "2026-12-19T14:27:12Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155817449703"
+    },
+    {
+      "artifact": {
+        "bytes": 868052,
+        "files": 60,
+        "id": 17334470416,
+        "manifest_sha256": "8130efa740222d8774be077df0d5486afb41454ce37b32087fb65caa7e3b94dc",
+        "name": "audit-four",
+        "sha256": "e8c01c660f98256115df148e37fbd3a06b1d60292e64e330a178f9b77a5e8c2b",
+        "zip_sha256": "4576af7314f8c2f096c9c23bfbd1c4031dea80cc2a37ddcbf9581d08bdebd32e"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T22:34:09Z",
+      "id": 155969626453,
+      "label": "four-report",
+      "name": "Check every receipt, inequality and SPARK node count",
+      "started": "2026-12-19T22:26:21Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155969626453"
+    },
+    {
+      "artifact": {
+        "bytes": 3295772,
+        "files": 99,
+        "id": 17313154939,
+        "manifest_sha256": "e33453659d9598221d713a3c041e964d31e5fff0129b928ed3f102ab901dfb68",
+        "name": "four-native",
+        "sha256": "b5457c59bbcf6a3782baf1e91273830e93a021d2821658d1ef497937ee338c92",
+        "zip_sha256": "0ed644efa51167fb137e97338ef06c2fd681abe379ff511dbc1976b9e37d197b"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T14:30:42Z",
+      "id": 155817450213,
+      "label": "native",
+      "name": "Check inputs, compile and generate the complete plan",
+      "started": "2026-12-19T14:27:12Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155817450213"
+    },
+    {
+      "artifact": {
+        "bytes": 85060,
+        "files": 201,
+        "id": 17317428638,
+        "manifest_sha256": "9bbb048b51224ea272fffa0c8ddbc7c65a9a8355d02c5898b4cdc574e8cae303",
+        "name": "four-part-00",
+        "sha256": "bf5ec989eeb5b9c831cd61dcf734f9a2cf9e23e11102dd1c9770a4fed5c29f1b",
+        "zip_sha256": "3c3b1dbe55972c3cb24004cc3d8d76fed42917f237c744e22da803457747cd69"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:03:10Z",
+      "id": 155818531781,
+      "label": "part-00",
+      "name": "Four-point receipts / part-00",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531781"
+    },
+    {
+      "artifact": {
+        "bytes": 81753,
+        "files": 203,
+        "id": 17317403819,
+        "manifest_sha256": "69b28b58186c01d170717e1856bb7d93899be94b41835f2d0a17d1bd1cd85796",
+        "name": "four-part-01",
+        "sha256": "493625501925f0b263ff807ae76a6da3299cf8deab6839ee89749108e9b4e5c5",
+        "zip_sha256": "bbc80d082cb39545f11563968de9c0b231a1c080e58d11c76ed30ec1e266719d"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:06:18Z",
+      "id": 155818531744,
+      "label": "part-01",
+      "name": "Four-point receipts / part-01",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531744"
+    },
+    {
+      "artifact": {
+        "bytes": 80763,
+        "files": 205,
+        "id": 17316883756,
+        "manifest_sha256": "4e65f3e2b8c7132868c1464e6e28b937e8f79a3668e071db5d8c640e78e0e944",
+        "name": "four-part-02",
+        "sha256": "64d93a28902cb58c64aae6ce3de106c0423b3f41730ed53687ff82963e4158ae",
+        "zip_sha256": "bd771aca1013ff5d93c751d6a548ac6cb6bbee7bedf758a0645a11bd0c6e543e"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T15:43:49Z",
+      "id": 155818531701,
+      "label": "part-02",
+      "name": "Four-point receipts / part-02",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531701"
+    },
+    {
+      "artifact": {
+        "bytes": 75800,
+        "files": 205,
+        "id": 17317513797,
+        "manifest_sha256": "0137ff5c90406b2c2e6316dc6bfe00cdda81dcc9a1fda1fbdd7ebcc3b64d3151",
+        "name": "four-part-03",
+        "sha256": "bb82c20ced16db3c1951680684ef37edb52de3861acd27d52dfe02c37e16b518",
+        "zip_sha256": "5f8bef782101bcbff02d56d6ce7915d16f18d86997dad939abdddc04326dec12"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:08:45Z",
+      "id": 155818531674,
+      "label": "part-03",
+      "name": "Four-point receipts / part-03",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531674"
+    },
+    {
+      "artifact": {
+        "bytes": 83527,
+        "files": 205,
+        "id": 17317550567,
+        "manifest_sha256": "bd03cf243888ab3e35db0455cfbe299fed109b600c91a43e6b59a82b8584dc4b",
+        "name": "four-part-04",
+        "sha256": "f8e07304123acbe2f4fc31f5aac26e271c3280d9205702919fe45d16c01ab0e3",
+        "zip_sha256": "c562f3c1081b9f6f282b52f0a421bb47fbbea05beed2060f3929dc47f6b5ca77"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T15:46:11Z",
+      "id": 155818531712,
+      "label": "part-04",
+      "name": "Four-point receipts / part-04",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531712"
+    },
+    {
+      "artifact": {
+        "bytes": 73499,
+        "files": 205,
+        "id": 17318397949,
+        "manifest_sha256": "f4be3883f9b5d81c7a3d5e86eb8a45394c862750bccade3b2dc8f9491c3fa37d",
+        "name": "four-part-05",
+        "sha256": "add71a91f87029a18c70ae8d77e29c5c0753e343a96605650b94f1f9bfd13ca6",
+        "zip_sha256": "bee5a5bebcf92f3e391e45ce1fd1a48e7b1ba1fe402a8028fb5e4d5e4815b105"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:23:32Z",
+      "id": 155818531727,
+      "label": "part-05",
+      "name": "Four-point receipts / part-05",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531727"
+    },
+    {
+      "artifact": {
+        "bytes": 80194,
+        "files": 205,
+        "id": 17317500471,
+        "manifest_sha256": "5126181f3f9c7607c19aba2e4b07d0e581e93bdd4eba36e5cd46c05e158e0ff8",
+        "name": "four-part-06",
+        "sha256": "cfd7cb491aec03a5b8af461df3186debadaeb47a7e671a49c7747bfe3b9fe193",
+        "zip_sha256": "621d92fc529ffee6b27be85e140abde16a24e0a0c2683b69e4b31cd30d150fb8"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T15:44:04Z",
+      "id": 155818531739,
+      "label": "part-06",
+      "name": "Four-point receipts / part-06",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531739"
+    },
+    {
+      "artifact": {
+        "bytes": 75977,
+        "files": 205,
+        "id": 17317962942,
+        "manifest_sha256": "37a6e854f0b1a3fbad60eb065be6d1d499337795e53758d34d1d9001ea2da36f",
+        "name": "four-part-07",
+        "sha256": "9c3ab2ac7b03e401bef4b513b22ca7a0d61de994716f7b88a2d8970676963551",
+        "zip_sha256": "47de4671df9863fc16b1300aa1f3ed5e3e589e1fc789fd607a3d89dbd5dfa684"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:10:02Z",
+      "id": 155818531736,
+      "label": "part-07",
+      "name": "Four-point receipts / part-07",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531736"
+    },
+    {
+      "artifact": {
+        "bytes": 80947,
+        "files": 205,
+        "id": 17318288861,
+        "manifest_sha256": "ec50d9e2baa68704b558c687094250cc5bf7fd7788366e21be3b61cf58973d2d",
+        "name": "four-part-08",
+        "sha256": "290519bf2dfcb404cda3c6295d2367c0ea6aaa33457e125b9d0a4fc8a8cc8553",
+        "zip_sha256": "edd94aec0de61e1d626fd2661b33cee97f19e3aec144b4a90eb907275bc7dd46"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:24:32Z",
+      "id": 155818531761,
+      "label": "part-08",
+      "name": "Four-point receipts / part-08",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531761"
+    },
+    {
+      "artifact": {
+        "bytes": 82531,
+        "files": 205,
+        "id": 17317887751,
+        "manifest_sha256": "90c868889ba91f84297245c80df6dec746c037ace283ecb7a60bc8b85d96f0db",
+        "name": "four-part-09",
+        "sha256": "1d1bc1ceb5d73a69013e05212c84a5f16c30f89388fc51468609b87a70372854",
+        "zip_sha256": "11012ba338ba5d4e8cda10a33007ac0345c0873715f6a23e5a3b285b66fad4bb"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:07:19Z",
+      "id": 155818531776,
+      "label": "part-09",
+      "name": "Four-point receipts / part-09",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531776"
+    },
+    {
+      "artifact": {
+        "bytes": 75534,
+        "files": 205,
+        "id": 17316724225,
+        "manifest_sha256": "c62b6ca14485ec33455acba70270b81f742b52ec6778eb35d7337b58bbadec93",
+        "name": "four-part-10",
+        "sha256": "1184e36201fa0345ed4ff0408f6c9149966bda99864d3398c82360b9db7507a5",
+        "zip_sha256": "cd5a861eb8e1b5e0fb765536e80f6fc2e510b635913cb4846aa0935d39e776ff"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T15:49:00Z",
+      "id": 155818531758,
+      "label": "part-10",
+      "name": "Four-point receipts / part-10",
+      "started": "2026-12-19T14:30:44Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531758"
+    },
+    {
+      "artifact": {
+        "bytes": 98718,
+        "files": 205,
+        "id": 17319043074,
+        "manifest_sha256": "024002644aefe107b3ada3a745b95638fb82dfb3b39b0295ffafbb5ba817bfa1",
+        "name": "four-part-11",
+        "sha256": "7cbb9bc5ee4e15e32278b58959e5e5d19765b3084c4aca1364b9f8ebbd1e73c2",
+        "zip_sha256": "8f8752fceec04b2cc421eb0b08fff99fc3aa0361128512f2a52856fd87e60b0d"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:33:39Z",
+      "id": 155818531842,
+      "label": "part-11",
+      "name": "Four-point receipts / part-11",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531842"
+    },
+    {
+      "artifact": {
+        "bytes": 86954,
+        "files": 205,
+        "id": 17318775958,
+        "manifest_sha256": "531148fe3e9e12c54349a1d68878cd70f358ae0a5c5564dc9477c85265cce62b",
+        "name": "four-part-12",
+        "sha256": "bb54080106b45ee5f159dd2129be7546321f23d0de82ceca3cbb06439a2961fe",
+        "zip_sha256": "b2072ce15621094dbf0fa23defc41b43dbd20507cc9cbf5dfaeb05a8aa168fe6"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:15:07Z",
+      "id": 155818531855,
+      "label": "part-12",
+      "name": "Four-point receipts / part-12",
+      "started": "2026-12-19T14:30:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531855"
+    },
+    {
+      "artifact": {
+        "bytes": 81485,
+        "files": 205,
+        "id": 17317267503,
+        "manifest_sha256": "6dbcfcf8bff31ec47b5204d59be0a9fcc5ca59f2e871dfc9bfb6ea90a5785d43",
+        "name": "four-part-13",
+        "sha256": "2d856bbdc66d27974a8ee1f476dd827d8b28340ce7d25070b0fbe3431db0b3c3",
+        "zip_sha256": "d770550c015a28f8a0e578688cee6f2d29d9b3d58546b6eb0db8a85a59e3385f"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T15:54:25Z",
+      "id": 155818531896,
+      "label": "part-13",
+      "name": "Four-point receipts / part-13",
+      "started": "2026-12-19T14:30:44Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531896"
+    },
+    {
+      "artifact": {
+        "bytes": 77608,
+        "files": 205,
+        "id": 17322247971,
+        "manifest_sha256": "699baf01e81d5dabc4697244763de6c5d8b13d8e1fa186a17a4edfc7a1a58849",
+        "name": "four-part-14",
+        "sha256": "ac10f76f80d59175f55906f2ec8b87cd1898f25450e5e4bfd9f189a0839929e1",
+        "zip_sha256": "35d71dbc922f1e9ccce44fcccbabd08d7dfa29af11e70180368cc2169fe482bb"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:46:55Z",
+      "id": 155818531850,
+      "label": "part-14",
+      "name": "Four-point receipts / part-14",
+      "started": "2026-12-19T16:06:21Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531850"
+    },
+    {
+      "artifact": {
+        "bytes": 92957,
+        "files": 205,
+        "id": 17321532810,
+        "manifest_sha256": "3daf309891a20383873ace7feaa1d75fd4de9c352e33427975720363f246be2f",
+        "name": "four-part-15",
+        "sha256": "a85bc0d0282e84c995f8cf751cb7fb819be40a7b57d2d85abc366a2ca81a2394",
+        "zip_sha256": "f3b40ac72c33d42bea5bf59b5c81733ea8d1601938c4e853d3ce38a728c7deff"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:34:22Z",
+      "id": 155818531862,
+      "label": "part-15",
+      "name": "Four-point receipts / part-15",
+      "started": "2026-12-19T16:10:14Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531862"
+    },
+    {
+      "artifact": {
+        "bytes": 90768,
+        "files": 205,
+        "id": 17321282672,
+        "manifest_sha256": "73d24f02c88406b8e8a43fec9479c4f163f2d330328ed21fb7dbbaa31b014663",
+        "name": "four-part-16",
+        "sha256": "4d4f26f618363564af6f904f3eaebfa2abfb893323516b91ec0d0f671c176529",
+        "zip_sha256": "2a8465c4f6cc77c5621a3f2097b1ef334ae44f7a209376c6c3fe1a0b1df4c819"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:22:46Z",
+      "id": 155818531919,
+      "label": "part-16",
+      "name": "Four-point receipts / part-16",
+      "started": "2026-12-19T16:10:17Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531919"
+    },
+    {
+      "artifact": {
+        "bytes": 87241,
+        "files": 206,
+        "id": 17323020358,
+        "manifest_sha256": "24ce238b464678938da6f6b6d00da526cbcd098ab23ad348775fdb557a8b4c28",
+        "name": "four-part-17",
+        "sha256": "f2a36a73679928b57a14608f3a8141b0f9b0192196c72e227393704518119cd8",
+        "zip_sha256": "68a541627b72eed801db4114a854453431187c0114c127d30f346e32fb86bfbd"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:56:58Z",
+      "id": 155818531866,
+      "label": "part-17",
+      "name": "Four-point receipts / part-17",
+      "started": "2026-12-19T16:14:32Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531866"
+    },
+    {
+      "artifact": {
+        "bytes": 90210,
+        "files": 206,
+        "id": 17323163072,
+        "manifest_sha256": "e78c5e8aae93b107f6ce4ab0986e179bb671dc933e8a37185ea938691124e8a6",
+        "name": "four-part-18",
+        "sha256": "27ce5867575a38136122b97d172cfdc4065b85495be37d1cce8b206f55738973",
+        "zip_sha256": "2266991ca9abea9d32ccd629845b831429663ac1bb05ca98459c81a7288f55f2"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:11:34Z",
+      "id": 155818531851,
+      "label": "part-18",
+      "name": "Four-point receipts / part-18",
+      "started": "2026-12-19T16:30:55Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531851"
+    },
+    {
+      "artifact": {
+        "bytes": 81556,
+        "files": 206,
+        "id": 17325741330,
+        "manifest_sha256": "7e350ed70643f20bb62b9b17c035f8488cc23bde36eb8a987ebe1fefe87368ae",
+        "name": "four-part-19",
+        "sha256": "9bfe54a48397c640217891109184b3e51161e03756d8b56c7995de4b3ec1051e",
+        "zip_sha256": "de62e0219dcece3eebcd1f41af5e60dc0113c45abe3e5d0c0dc66631f70969d2"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:00:09Z",
+      "id": 155818531891,
+      "label": "part-19",
+      "name": "Four-point receipts / part-19",
+      "started": "2026-12-19T17:47:21Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531891"
+    },
+    {
+      "artifact": {
+        "bytes": 86805,
+        "files": 206,
+        "id": 17327085774,
+        "manifest_sha256": "cfec07984a78686be8cbfc2ae7db95996e35e9024f6875b763d7f4630be68471",
+        "name": "four-part-20",
+        "sha256": "714111badd1901df401fa9591d76e4edd6f78d6636e172018b8e14f8c69cdeb2",
+        "zip_sha256": "0c91f69e144d3fc8f38984a18b796d6cadd59a1e8044c6ce1e72c51e79158d53"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:33:55Z",
+      "id": 155818531879,
+      "label": "part-20",
+      "name": "Four-point receipts / part-20",
+      "started": "2026-12-19T17:50:58Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531879"
+    },
+    {
+      "artifact": {
+        "bytes": 100561,
+        "files": 206,
+        "id": 17326118913,
+        "manifest_sha256": "ba8a2373724ed074ef83d29bd3cb47ee9b67178246f1b918b50475106f733553",
+        "name": "four-part-21",
+        "sha256": "37fe2b74be762e39b049084f3e42df549a2f47add3753a29f22998c425db20d7",
+        "zip_sha256": "047eb09507282fafeb6c8d8d63746ec2db70f53b5f13cc7b296c2e6c9be23ba0"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:27:16Z",
+      "id": 155818531778,
+      "label": "part-21",
+      "name": "Four-point receipts / part-21",
+      "started": "2026-12-19T17:52:04Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531778"
+    },
+    {
+      "artifact": {
+        "bytes": 75265,
+        "files": 206,
+        "id": 17326371255,
+        "manifest_sha256": "1013f6552e9bc5a7985bd9615f413a6c050434abff2d2b45ceea26ce1c56dea9",
+        "name": "four-part-22",
+        "sha256": "c4c0b86ae018f5b419a3e84f67b529396cbe45180328bc6ca72d3da82ff4b794",
+        "zip_sha256": "c187fc4bccdc33223a94fed3c1c32ed852171f34bcd087180ded213861f9ae7c"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:18:48Z",
+      "id": 155818531864,
+      "label": "part-22",
+      "name": "Four-point receipts / part-22",
+      "started": "2026-12-19T17:57:00Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531864"
+    },
+    {
+      "artifact": {
+        "bytes": 86244,
+        "files": 206,
+        "id": 17327687795,
+        "manifest_sha256": "3be9ced81953d857a6805056807e3202192c166aa1f140b7734eb6ecaab9dfed",
+        "name": "four-part-23",
+        "sha256": "e29de5307dde522846e70dc7e794f2c7ccff997974f91fb65fbaa7fff41fb782",
+        "zip_sha256": "28d2cee5d7ddf40d44dcc4dba354de5ac54d3118b977c2941996aa8d067e1b3d"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:59:58Z",
+      "id": 155818531831,
+      "label": "part-23",
+      "name": "Four-point receipts / part-23",
+      "started": "2026-12-19T18:11:36Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818531831"
+    },
+    {
+      "artifact": {
+        "bytes": 81414,
+        "files": 206,
+        "id": 17327101440,
+        "manifest_sha256": "2c85aabd78f04270b109dc313629a011b9ce90c58955159479a7996b3b9ef8c4",
+        "name": "four-part-24",
+        "sha256": "6a17accc1de133e9e9cee7bc686f34f8c9550850d478f4b64b0b059357deb34a",
+        "zip_sha256": "668d32c4b02d137e615164591908f763f92a8edd2d2394fd8606d39a4061f090"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:39:45Z",
+      "id": 155818533400,
+      "label": "part-24",
+      "name": "Four-point receipts / part-24",
+      "started": "2026-12-19T18:23:19Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818533400"
+    },
+    {
+      "artifact": {
+        "bytes": 106188,
+        "files": 206,
+        "id": 17326951264,
+        "manifest_sha256": "279c26acb1e6acd1327840a430bdb228e3a00faf77070c7d9b00f497ffaf368c",
+        "name": "four-part-25",
+        "sha256": "b3afa017c4d252b29dbe7f0f8ccabe71d94aa363e0808a94c7093243e73779ae",
+        "zip_sha256": "df83eee65fdaa3d8e6333a9922dc7316845dfcaa4744e574acbd2d80d5cd9511"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:32:13Z",
+      "id": 155818533547,
+      "label": "part-25",
+      "name": "Four-point receipts / part-25",
+      "started": "2026-12-19T18:27:46Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818533547"
+    },
+    {
+      "artifact": {
+        "bytes": 91188,
+        "files": 206,
+        "id": 17327125940,
+        "manifest_sha256": "22c4b7ed6e5cb7af8d7c260eb4f8b545d37d6fbc85a9bf6905dd63f65208cce3",
+        "name": "four-part-26",
+        "sha256": "5d1e2454a835aa86f733a8c970699b4826f52f52132b3c44c75edc5e7bee3a7c",
+        "zip_sha256": "073d889f9ccfd3a2514b3a066b85375ef88a00e3455533026c10051ca161a790"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:37:02Z",
+      "id": 155818533585,
+      "label": "part-26",
+      "name": "Four-point receipts / part-26",
+      "started": "2026-12-19T18:32:28Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818533585"
+    },
+    {
+      "artifact": {
+        "bytes": 79318,
+        "files": 206,
+        "id": 17328274958,
+        "manifest_sha256": "e1a6a4b009a07863a5f56afbd80477cfe8a02b4f338c0de91f176854479cf9a1",
+        "name": "four-part-27",
+        "sha256": "27094cda314fe9b2db367336b59cbed11c5fecf2ea6b4d40d1d4d277ab94b8f8",
+        "zip_sha256": "5369a89c943d69e80e7eb66cdba710684c42653be7847050faa5754090fdcb7a"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:28:43Z",
+      "id": 155818533610,
+      "label": "part-27",
+      "name": "Four-point receipts / part-27",
+      "started": "2026-12-19T18:39:03Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818533610"
+    },
+    {
+      "artifact": {
+        "bytes": 74130,
+        "files": 206,
+        "id": 17329851655,
+        "manifest_sha256": "53d1a3b1f8a4b34b7847084133e20462d82330a22598d9a09892e0f9e3dfc2db",
+        "name": "four-part-28",
+        "sha256": "fe5cc5ff9c6be1c866b56fb76b6575ee87e99d76d72343260cbc7c7e14e5b432",
+        "zip_sha256": "0ef8c730871de8f62c9912dad6c4f5e19517c558c3f94218f4ef3d452b3e8d33"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:48:57Z",
+      "id": 155818533556,
+      "label": "part-28",
+      "name": "Four-point receipts / part-28",
+      "started": "2026-12-19T18:57:54Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818533556"
+    },
+    {
+      "artifact": {
+        "bytes": 84835,
+        "files": 206,
+        "id": 17327569804,
+        "manifest_sha256": "e53836ef459a5c00499153177f5abe5ec222cb07df6314362d7b79184ec2693e",
+        "name": "four-part-29",
+        "sha256": "1a18df497972ffc75eb6c3117a38f8b9e95c907d2518d0ad4197305c53ea7553",
+        "zip_sha256": "e419784d5455a49a38ccab6aaf6cf568cf4fdf66f8b381847e2d855e25c66f84"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:07:03Z",
+      "id": 155818533776,
+      "label": "part-29",
+      "name": "Four-point receipts / part-29",
+      "started": "2026-12-19T19:00:11Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818533776"
+    },
+    {
+      "artifact": {
+        "bytes": 87140,
+        "files": 206,
+        "id": 17327184325,
+        "manifest_sha256": "115637c1de2eaa4b1172cbb7f2b0d169715e2060e83d6d5a201dd79af962676d",
+        "name": "four-part-30",
+        "sha256": "d2648e7301e9c50045002c5add0a447d232a0b362b3a9320c6ce1b1b882d6bf3",
+        "zip_sha256": "574da84af24eb03ae00d84005e9864829ba9950d005affd6e65fb1028b1c4e3c"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:04:39Z",
+      "id": 155818533669,
+      "label": "part-30",
+      "name": "Four-point receipts / part-30",
+      "started": "2026-12-19T19:02:33Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818533669"
+    },
+    {
+      "artifact": {
+        "bytes": 93081,
+        "files": 206,
+        "id": 17329505676,
+        "manifest_sha256": "660ccd25e58e0641f0e2668d3234afbbd4a4060a01e34beb0f3059a3da76df56",
+        "name": "four-part-31",
+        "sha256": "2cbfbb8dd75dda8795994924d472d19430cd4eef733d0edbeddb995ec2239e95",
+        "zip_sha256": "6bb9a6130c06dc9ea16761b6e84be497af85b34519bec074c781dde7fe30c1e8"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:35:30Z",
+      "id": 155818533722,
+      "label": "part-31",
+      "name": "Four-point receipts / part-31",
+      "started": "2026-12-19T19:14:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818533722"
+    },
+    {
+      "artifact": {
+        "bytes": 90994,
+        "files": 206,
+        "id": 17329335376,
+        "manifest_sha256": "8f52c6161a12f5d24942bdd3380c5bb9ce7703130d38fcbd8327d6b4e93dff77",
+        "name": "four-part-32",
+        "sha256": "8adb32bd608beeeb82c7079866145cf42ffa591347a50c9b7d3fec6232020521",
+        "zip_sha256": "10b647a46e3890e1472773957219432a2bf153579f949fb766847accecbd80ff"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:29:09Z",
+      "id": 155818533687,
+      "label": "part-32",
+      "name": "Four-point receipts / part-32",
+      "started": "2026-12-19T19:18:50Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818533687"
+    },
+    {
+      "artifact": {
+        "bytes": 86432,
+        "files": 206,
+        "id": 17330691777,
+        "manifest_sha256": "25ffac841a5ed480b24942b80d79dd5a400fd98d65785a63e10419b7fa74f398",
+        "name": "four-part-33",
+        "sha256": "5a9cc5d29747e333af9df6a5c3cbe1a830c32dee445e149bc689f00d16b5c14b",
+        "zip_sha256": "1fbce30081414aafcbd0335738b42807b7f792f8fba3419b3dd088eb28191b8b"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T21:08:49Z",
+      "id": 155818533866,
+      "label": "part-33",
+      "name": "Four-point receipts / part-33",
+      "started": "2026-12-19T19:21:24Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818533866"
+    },
+    {
+      "artifact": {
+        "bytes": 85664,
+        "files": 206,
+        "id": 17329084073,
+        "manifest_sha256": "ccf8529e78be9cca99a1f378dd44e65b431c2609e8ab2c52ef364f69da8bd68c",
+        "name": "four-part-34",
+        "sha256": "161f9bfcde8f6f460df665925eeec0f4c4efbd54da513c7aa1dad1cef12c9cac",
+        "zip_sha256": "8d12b24cd30bccd5a8d700ce7da3b47d1be737acf8cb4431952463492f1d7294"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:47:36Z",
+      "id": 155818535013,
+      "label": "part-34",
+      "name": "Four-point receipts / part-34",
+      "started": "2026-12-19T19:22:54Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818535013"
+    },
+    {
+      "artifact": {
+        "bytes": 86120,
+        "files": 206,
+        "id": 17329257293,
+        "manifest_sha256": "9b26a8fb93eb33692b73e2f14a5dbadfd156729fa35d063e106ea091c04fc302",
+        "name": "four-part-35",
+        "sha256": "5ad52eaed8fcb8dac2199b2f2abfb393581bb6b3794358efdacbe374ff482689",
+        "zip_sha256": "99730f1b540eec32f8f5f2840f51f7764951e8faf8536e124a8540212340d92f"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:41:07Z",
+      "id": 155818535074,
+      "label": "part-35",
+      "name": "Four-point receipts / part-35",
+      "started": "2026-12-19T19:30:30Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818535074"
+    },
+    {
+      "artifact": {
+        "bytes": 82667,
+        "files": 206,
+        "id": 17328759130,
+        "manifest_sha256": "f51e7246755e3d7d27b42c9f77c85f8d2b8f9a8b1948e39d78dad4ad9e039d67",
+        "name": "four-part-36",
+        "sha256": "7738f66be5b904721b68c73272f7785014eb5e88e674d002995bc782498c3d10",
+        "zip_sha256": "a124f6bd421e63445c290b264ccb2d984ae095818417432f03e04471ffe4d264"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:34:39Z",
+      "id": 155818535132,
+      "label": "part-36",
+      "name": "Four-point receipts / part-36",
+      "started": "2026-12-19T19:32:14Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818535132"
+    },
+    {
+      "artifact": {
+        "bytes": 85510,
+        "files": 206,
+        "id": 17329907248,
+        "manifest_sha256": "a0b50be2a5ba14869bd25628563d2b7dff9778920762203b2cd86768f3615e05",
+        "name": "four-part-37",
+        "sha256": "1ffb6e75e402c50d546e121100851460ee52f1c7c7b16003e4ca7c205b292853",
+        "zip_sha256": "657057dc4268bce6c0ab40ec820c0ea60ba86d3d51262c37a412a878f418a7ba"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:54:01Z",
+      "id": 155818535095,
+      "label": "part-37",
+      "name": "Four-point receipts / part-37",
+      "started": "2026-12-19T19:33:57Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818535095"
+    },
+    {
+      "artifact": {
+        "bytes": 76765,
+        "files": 206,
+        "id": 17329119421,
+        "manifest_sha256": "c810b88fbe173380216f06b2aa4075f65a5f0b776b1ad58e2672cb7a794453b0",
+        "name": "four-part-38",
+        "sha256": "941921698662a52f65700d87652de405c2153e7010930d86d9307a3ad7c2f934",
+        "zip_sha256": "01098f1e39815be466a5a2203c75241315fabc15a95287b60e7367d5abb13ce8"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:49:01Z",
+      "id": 155818535112,
+      "label": "part-38",
+      "name": "Four-point receipts / part-38",
+      "started": "2026-12-19T19:37:04Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818535112"
+    },
+    {
+      "artifact": {
+        "bytes": 80282,
+        "files": 206,
+        "id": 17329058777,
+        "manifest_sha256": "dde875a854ee39ab1be8c9828f022109c169c763a337bf962f064eb31fdcb4e1",
+        "name": "four-part-39",
+        "sha256": "6ecd4755cd30176cd6ba0b635d4a7768290561cc8721de3877e8aab92b50714d",
+        "zip_sha256": "d634dbbb31cd5d5945ce9fe8e88395a896483ecca3edeed3025227bd33126e22"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:49:57Z",
+      "id": 155818535251,
+      "label": "part-39",
+      "name": "Four-point receipts / part-39",
+      "started": "2026-12-19T19:39:47Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818535251"
+    },
+    {
+      "artifact": {
+        "bytes": 85787,
+        "files": 206,
+        "id": 17330084537,
+        "manifest_sha256": "2d5d34fd253ccce843453ed6c383d304b61f890fd83b4bbcb1c53e972407b8e3",
+        "name": "four-part-40",
+        "sha256": "be7542a99814ceb98b42651a76f7e8a55c7953d42f568f056fbc3e4a6121f3a8",
+        "zip_sha256": "eb5a8172f5f3850533f2a0906f8286ae6ca07117ddd362cada1248474adcf77b"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T21:14:42Z",
+      "id": 155818535294,
+      "label": "part-40",
+      "name": "Four-point receipts / part-40",
+      "started": "2026-12-19T20:00:01Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818535294"
+    },
+    {
+      "artifact": {
+        "bytes": 81783,
+        "files": 206,
+        "id": 17330986381,
+        "manifest_sha256": "49a8ff7b1348093564db534397f8f45eb15373cf61bedb553eed4fbfb6e5adac",
+        "name": "four-part-41",
+        "sha256": "e656209cb888f272cd1cc0a1322c50f68ff65471b9da8c5f96f6e0f4bf0ff210",
+        "zip_sha256": "212aaf82208491b3c4e51b7aa2a3731a460bd390126c8a45ec36f76af233d68a"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T21:13:41Z",
+      "id": 155818535259,
+      "label": "part-41",
+      "name": "Four-point receipts / part-41",
+      "started": "2026-12-19T20:04:41Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818535259"
+    },
+    {
+      "artifact": {
+        "bytes": 84928,
+        "files": 206,
+        "id": 17332306141,
+        "manifest_sha256": "9ef7974c755f38379828cc66b9418bc9e0253e65fb0893107dfe2db48d350847",
+        "name": "four-part-42",
+        "sha256": "3f38447ae5fbc719cff18245d00a000bef184596ad9d21505a78e2e48ea0ce6d",
+        "zip_sha256": "c6b6109277eee93302937339139f218ec0f01148a0d83734965a1e709cc49d2b"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T21:48:44Z",
+      "id": 155818535187,
+      "label": "part-42",
+      "name": "Four-point receipts / part-42",
+      "started": "2026-12-19T20:07:05Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818535187"
+    },
+    {
+      "artifact": {
+        "bytes": 87838,
+        "files": 206,
+        "id": 17332933494,
+        "manifest_sha256": "cbd96bcf70fabda0d08622c61a62f9a477ac8030070b80c55807de8f5585004d",
+        "name": "four-part-43",
+        "sha256": "fa4d4c61499e43d95c4b97a68963a496f05ef3371ba2b60d5b645aeaf608bb04",
+        "zip_sha256": "45b758c49d2dea873b1573658491a2e93107d48d09b4a66dc40a93c4b4a15032"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T22:19:16Z",
+      "id": 155818535590,
+      "label": "part-43",
+      "name": "Four-point receipts / part-43",
+      "started": "2026-12-19T20:28:44Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818535590"
+    },
+    {
+      "artifact": {
+        "bytes": 83564,
+        "files": 205,
+        "id": 17332699009,
+        "manifest_sha256": "809a463cc8bc6e6549600ab166cc6d1a1ca7cff34c28cd48422e748b55945e7e",
+        "name": "four-part-44",
+        "sha256": "36c9f7797aa1f927d1ee791c7b441d20761d58c1ad560f4348d7f56a639140f0",
+        "zip_sha256": "4d1ed2c4017f489cab0b6b0858ec03a0c8c0a3ec9f345cfca03442677d400794"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T22:18:28Z",
+      "id": 155818536462,
+      "label": "part-44",
+      "name": "Four-point receipts / part-44",
+      "started": "2026-12-19T20:29:10Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818536462"
+    },
+    {
+      "artifact": {
+        "bytes": 85975,
+        "files": 205,
+        "id": 17333187340,
+        "manifest_sha256": "08ce7a24150fd23ba1eb7f800dd03352e46d8ba8dfc811099ed677a8a2326155",
+        "name": "four-part-45",
+        "sha256": "4aa6ef93d7ac7f88a3bbb6ba929520ac1f3322dd616488260b3472ef95d56bf7",
+        "zip_sha256": "dff74f34e3d02ccdaeb0875719b871d67347a9432b1d2b3e97e47975ba4251b8"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T22:10:35Z",
+      "id": 155818536639,
+      "label": "part-45",
+      "name": "Four-point receipts / part-45",
+      "started": "2026-12-19T20:34:41Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818536639"
+    },
+    {
+      "artifact": {
+        "bytes": 93134,
+        "files": 205,
+        "id": 17334061015,
+        "manifest_sha256": "6f0686313300c10b2a1b03bda76dcca3c09c3419cf002102b0c8b0003021459c",
+        "name": "four-part-46",
+        "sha256": "fb00c9473860475bbd5505d9d39914e126263f6a7c0dd4cc0a5296eebfba9cff",
+        "zip_sha256": "2a1bb201730a557d0a6fbb0fc9ea48848b1b3e99dc3e6e3f458987987850b05c"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T22:26:18Z",
+      "id": 155818536607,
+      "label": "part-46",
+      "name": "Four-point receipts / part-46",
+      "started": "2026-12-19T20:35:32Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818536607"
+    },
+    {
+      "artifact": {
+        "bytes": 80266,
+        "files": 205,
+        "id": 17332635580,
+        "manifest_sha256": "bd49863502c7a0e6e54c4a5953152cfa7d1911f0b375de6b781ffbc996edc3f6",
+        "name": "four-part-47",
+        "sha256": "012100d49e90fba9069cb8ca47880bd4808d7515edbeeaf7e88d90c930ce6811",
+        "zip_sha256": "6a154e261323ee216bee6d5eadd836c9225b70b80fbf3888d35bdbb8d576c43d"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T21:51:00Z",
+      "id": 155818536647,
+      "label": "part-47",
+      "name": "Four-point receipts / part-47",
+      "started": "2026-12-19T20:41:09Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155818536647"
+    },
+    {
+      "artifact": {
+        "bytes": 31368,
+        "files": 1,
+        "id": 17320049699,
+        "manifest_sha256": "1c1d9bf8dc6742a0438a779d12d9d44b402238f2cf1d70d9291780fc703274dc",
+        "name": "four-spark",
+        "sha256": "94b32e911fdfa7f29f00bcd8d813d21d4725989c9a23e64ab2bdf16cb1d10bbe",
+        "zip_sha256": "3068808afca4b39d47490d47f1ff01fa49ea165070c0a4b19527c3af1f52d4ad"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:05:28Z",
+      "id": 155817449470,
+      "label": "spark",
+      "name": "Independent check / spark",
+      "started": "2026-12-19T14:27:11Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155817449470"
+    }
+  ],
+  "run": {
+    "attempt": 1,
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "groups": "10, 11",
+    "head": "47446fc104372fdaa0fec9201be85a2e4fbc02d2",
+    "id": 50498846263,
+    "url": "https://github.com/samyakj5/erdos-272/actions/runs/50498846263",
+    "workflow": ".github/workflows/four-replay.yml"
+  }
+}

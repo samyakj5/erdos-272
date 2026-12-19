@@ -138,6 +138,17 @@ def geometry(pieces, report, lines):
         require(len(found) == calls and [found[i + 1] for i in range(calls)] == prior[:calls], tag)
         require(sum(len(s.split()[-2].split(",")) for s in found.values()) == choices and
                 sum(int(s.split()[-1]) for s in found.values()) == total, tag)
+    # The published plan prints a single slot. CI prints the same list in
+    # the same order but routes its rows round-robin over 32 slots.
+    schedule = text(report, "upper-plan.txt")
+    prior = old("09")[1:258]
+    require(len(schedule) == len(prior) == 257 and schedule[-1] == prior[-1], "Upper plan size")
+    planned = set()
+    for i, (new, old_row) in enumerate(zip(schedule[:-1], prior[:-1], strict=True)):
+        slot, rank, key, method = new.split()
+        require(slot == str(i % 32) and ["0", rank, key, method] == old_row.split()
+                and key not in planned, "Upper worklist " + str(i))
+        planned.add(key)
     expected = {}
     for band in range(8):
         rows = old(f"09-band{band}")
@@ -152,10 +163,11 @@ def geometry(pieces, report, lines):
             key, _, _, pin, boxes = load(data)
             require(name == "upper/" + key + ".json" and sha(report[name[:-5] + ".log"]) == pin, key)
             add(observed, key, boxes)
-    require(observed == expected and len(observed) == 256 and sum(observed.values()) == 13260783,
+    require(set(observed) == planned and observed == expected and len(observed) == 256
+            and sum(observed.values()) == 13260783,
             "Upper counts")
     print("Certificate and supporting pass lines matched, along with 42 price tests,")
-    print("795 middle geometry calls and 256 upper geometry counts.")
+    print("795 middle geometry calls and 256 upper geometry assignments and counts.")
 
 
 def appendix(pieces, report, lines):

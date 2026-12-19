@@ -1,6 +1,6 @@
 # Public numerical checks for Erdős #272
 
-On 19 December 2026 we launched the five manual GitHub Actions runs below. They cover the long numerical groups in the [v3.7.2 replay](../REPLAY.md), plus the certificate at 21 and two supporting calculations. **Four of five final audits passed.** The four-point run is in progress. The group numbers refer to the [original internal logs](logs/README.md).
+On 19 December 2026 we launched the five manual GitHub Actions runs below. They cover the long numerical groups in the [v3.7.2 replay](../REPLAY.md), plus the certificate at 21 and two supporting calculations. **All five final audits passed.** The group numbers refer to the [original internal logs](logs/README.md).
 
 | Groups | Calculation and method | GitHub run | Required final check |
 | --- | --- | --- | --- |
@@ -12,6 +12,8 @@ On 19 December 2026 we launched the five manual GitHub Actions runs below. They 
 
 ## Saved audit results
 
+All 116 jobs passed. The 111 input jobs include two builds that supply compiled libraries. The other 109 input jobs and all five final jobs have saved text archives below.
+
 The final jobs check that every required task ran and that the results agree with the release tests. Each row below links to the final job, the job records with SHA-256 digests and a copy of the numerical output. These copies are part of the repository, so they remain available after the temporary GitHub artifacts expire.
 
 | Calculation | Final job | Finished in UTC | Record | Output |
@@ -20,6 +22,7 @@ The final jobs check that every required task ran and that the results agree wit
 | Pivots | [Passed](https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155912855404) | 2026-12-19 19:42:33 | [14 inputs](ci-numerical/pivots.json) | [15 archives](ci-numerical/pivots.zip) |
 | Certificate and geometry | [Passed](https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155932679362) | 2026-12-19 20:28:14 | [19 inputs](ci-numerical/geometry.json) | [19 archives](ci-numerical/geometry.zip) |
 | Appendix B | [Passed](https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155934519101) | 2026-12-19 20:34:36 | [13 inputs](ci-numerical/appendix.json) | [14 archives](ci-numerical/appendix.zip) |
+| Four-point comparisons | [Passed](https://github.com/samyakj5/erdos-272/actions/runs/50498846263/job/155969626453) | 2026-12-19 22:34:09 | [51 inputs](ci-numerical/four.json) | [51 archives](ci-numerical/four.zip) |
 
 From a checkout containing this page, use Python 3.11 or later. The first command verifies all the saved records. The other two list the files from the size-five audit and print its ledger.
 
@@ -29,11 +32,11 @@ python3 -ISB examples/check_numerical_ci.py five --show five-report
 python3 -ISB examples/check_numerical_ci.py five --show five-report/ledger-audit.txt
 ```
 
-The [reader](../examples/check_numerical_ci.py) checks 60 input records, 4 audits and 63 archives. Each ZIP contains the original GitHub job archives, including the final audit. We keep only the digests for jobs transferring compiled libraries. The reader verifies the job list, file sizes, hashes, run IDs and the links between the outputs and the final audit. It does not execute the archived files. For a fresh calculation use the [replay instructions](../REPLAY.md).
+The [reader](../examples/check_numerical_ci.py) checks 111 input records, 5 audits and 114 archives. Each ZIP contains the original GitHub job archives, including the final audit. We keep only the digests for jobs transferring compiled libraries. The reader verifies the job list, file sizes, hashes, run IDs and the links between the outputs and the final audit. It does not execute the archived files. For a fresh calculation use the [replay instructions](../REPLAY.md).
 
 Use any saved group name in place of `five` and a job label from the corresponding JSON record. To check separately downloaded GitHub archives, put the unmodified `audit-<group>.zip` and any additional job ZIPs in a directory and pass `--archives DIRECTORY` with the group name.
 
-The [preliminary bounds and case selection](inputs-ci.md) have a separate Lean check. Its status is independent of these numerical results.
+The [Lean check of preliminary bounds and case selection](inputs-ci.md) is separate from these numerical results.
 
 ### Quick comparison with the release
 
@@ -41,8 +44,11 @@ Run `python3 -ISB examples/compare_numerical_ci.py` from the same checkout. It c
 
 * **Size five.** Match the 1,106 primary keys and 935 further entries to the two lists in the original ledger. Check the margins, exceptional entry and summary.
 * **Pivots.** Match the 489 lower, 705 ordinary and nine supplementary calls to the joined files. Check the two reported pivot totals against the original logs.
-* **Geometry.** Compare the pass lines for groups 02, 03 and 06, the 42 selected tests except for their elapsed times, all 795 middle calls and each of the 256 upper box counts.
+* **Geometry.** Compare the pass lines for groups 02, 03 and 06, the 42 selected tests except for their elapsed times, all 795 middle calls and all 256 upper ranks, methods and box counts. The single-slot plan is distributed over 32 slots in the same order.
 * **Appendix B.** Reconstruct the 660 indices and 684 logs, check the three subdivisions of board 61 for gaps or overlap, and compare the outcome counts and direct margin against the released records.
+* **Four points.** Compare the 9,813 ordinary commands and the identifiers and methods of all 9,814 index entries. Match the new log hashes to the new index, including the guarded case, and compare the common calculation and every SPARK placement against the original outputs.
+
+For a more detailed check, run `python3 -ISB examples/read_four_ci.py`. This applies the [release readers](four-ci.md#reading-the-saved-outputs) to all 9,814 four-point logs, including the 11 arms of the guarded case.
 
 The comparison checks the recorded data. It cannot recover an unprinted branch of a search or establish the mathematical rules used to discard it.
 
@@ -50,7 +56,7 @@ The comparison checks the recorded data. It cannot recover an unprinted branch o
 
 1. Open the run and check its commit against the workflow links below. Each workflow starts from a clean checkout. The [shared checks](../examples/replay_ci/records.py) pin the release inputs under `buildkits/`. The 21-point certificate also requires two archives with pinned hashes.
 2. Open the final job, labelled **Check** or **Read all**. It must have run to completion. A green build or individual shard only certifies that step. The final job checks that the outputs belong to this run and cover the prescribed worklist, then applies the full checks described in the method link.
-3. Compare the final output with the relevant [release logs](logs/README.md). The job artifacts contain more detail while GitHub retains them. The [verification guide](../REPLAY.md) gives the single-machine commands.
+3. Compare the final output with the relevant [release logs](logs/README.md). The saved records preserve the final checks and numerical outputs. The [verification guide](../REPLAY.md) gives the single-machine commands.
 
 ### Exact workflow revisions
 

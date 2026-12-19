@@ -37,8 +37,8 @@
    null
   ],
   "README.md": [
-   "c42b31bd22b055fcf3c66f6079a208f7a1a9ae07de1fa9b619b4cd180ca9abd4",
-   6302,
+   "db27ed3a204493c890ca99913dce16ab10fb5559c78597c0698eb3882cee1cb7",
+   6974,
    null
   ],
   "REPLAY.md": [
@@ -102486,6 +102486,16 @@
    2304710,
    null
   ],
+  "docs/ci-numerical/four.json": [
+   "40e8c7b9fb62257a3b79c27aedc8ea583d80fee54473badea24ea5bf3d1ecc04",
+   45150,
+   null
+  ],
+  "docs/ci-numerical/four.zip": [
+   "ab364d8b570fe56cb6de579c0215cf8c2d0b045bc20e7bc04f6b6e2b4293d177",
+   4975833,
+   null
+  ],
   "docs/ci-numerical/geometry.json": [
    "0183e5d2c54182832c4d0c59feffd3bdb56bbcd7a10c8635126f5f52793bff17",
    18170,
@@ -102542,8 +102552,8 @@
    null
   ],
   "docs/four-ci.md": [
-   "8efbc3e622e29b85069459be9146a0e1ab69dafbcc504080dd9b28df9aa5eb8e",
-   2550,
+   "c8548c76f73d4d61e960ee168629feaea9a2f90fcf66cc273cd8341c08de7b66",
+   3777,
    null
   ],
   "docs/four.md": [
@@ -102802,8 +102812,8 @@
    null
   ],
   "docs/numerical-ci.md": [
-   "c9ebf326fabf36bbc41802230a62954a480c9871a7ab122cf64edf061cf0dd54",
-   7640,
+   "d63c0b2cc9946a3dc6e7d3cc2440b6fe290c5b969af302658e0b9d33908675ac",
+   8546,
    null
   ],
   "docs/pivots-ci.md": [
@@ -102857,8 +102867,8 @@
    null
   ],
   "docs/status.md": [
-   "c688ce2e040d6109fcdfacfbda18f91ce2049c6ad886458bc5daa0829df2c891",
-   5879,
+   "0b9762de118514fbbabbf07137fdf693fc716fdbef7eb38b93180058da08de65",
+   6382,
    null
   ],
   "docs/upper-70-149.md": [
@@ -102922,8 +102932,8 @@
    null
   ],
   "examples/check_numerical_ci.py": [
-   "be75ffa85c414ccb5f88c31dadb1152872192b6c643da3711964c492593b132d",
-   10286,
+   "63db41d48e95858f456e97d74f44313614c1d4f2a57577a16de0ec533cb0201e",
+   10294,
    null
   ],
   "examples/check_run_logs.py": [
@@ -102932,8 +102942,8 @@
    null
   ],
   "examples/compare_numerical_ci.py": [
-   "e729a811a76cbff8f5c3cfcff695859b8f3ec316430cba6933d0ed2509d94cc8",
-   12335,
+   "96f237732e95c9c0a6d4fd36548f4306b72f0c2805dd7228dcc09d8a4f6cc54f",
+   13034,
    null
   ],
   "examples/coverage_ci.py": [
@@ -102979,6 +102989,11 @@
   "examples/prices.py": [
    "f65c0c8ea0378ce6a968ab327e0bdac43c3e6eb02fe35a3bb42e6fa4fa2756dd",
    5017,
+   null
+  ],
+  "examples/read_four_ci.py": [
+   "fbd3a8122fbd3b70aee47aa92d6f1b774c58f54fac0ed4ce2a5a39f1fb5d73d9",
+   5112,
    null
   ],
   "examples/replay_ci/appendix.py": [

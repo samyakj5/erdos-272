@@ -6,7 +6,9 @@ The proposed result is optimality for all positive integers. The proof combines 
 
 ## Results and scope
 
-All 19 groups of the internal Linux replay passed. On 19 December we launched [five public workflows](numerical-ci.md) to repeat the longer numerical calculations on GitHub. Each has a separate final audit. This record distinguishes that effort from the original Linux replay and the [public endpoint build](endpoint-ci.md).
+All 19 groups of the internal Linux replay passed. All five [public numerical audits](numerical-ci.md#saved-audit-results) then passed on GitHub. The last audit finished at 2026-12-19 22:34:09 UTC. These runs comprise 111 input jobs and five final checks. They cover groups 02, 03, 05, 06, 09–14 and 16 of the original replay. The [public endpoint build](endpoint-ci.md) and the [Lean work on the preliminary bounds](inputs-ci.md) have separate records.
+
+The [saved archives and comparison commands](numerical-ci.md#quick-comparison-with-the-release) allow a reader to check the numerical outputs against the release. The proof also needs the counting arguments that translate possible families into those comparisons. In particular a successful calculation alone does not prove the height and large-minimum estimates in §6.
 
 The [recorded group logs](logs/README.md) and [case assignment](coverage.md) accompany the numerical results. The [axiom report](axioms.md) records a separate inspection of an earlier build of the endpoint theorems and the linear-error variant.
 
