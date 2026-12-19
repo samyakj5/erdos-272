@@ -1,0 +1,307 @@
+{
+  "audit_lines": [
+    "PASS clean v3.7.2 buildkit sources and 20,477-entry inventory 772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+    "Checked endpoints 11 files, ZIP SHA256 2dfefd835f6eb11ebb7fc8d700fae1a3e8f7cdb988d16788e9d2959d00fb9e6a",
+    "PASS size-six endpoints 37 48 59",
+    "Checked triples 10 files, ZIP SHA256 cdc37405296f6b09dea2e1516db874c62389940980bca1e0abe9508057a69f11",
+    "PASS weighted triples, 2318 inputs including the independent refinement at 30 13 13",
+    "Checked base-00 186 files, ZIP SHA256 fbbf5da731d6b041bdd8100eb3089f27c1c920fcd8c4e639fd3a509015de0d71",
+    "Checked base-01 186 files, ZIP SHA256 2f19bd7cc6e285b111479ad9dabd3dc7f72d851439b291075697efcb1102e337",
+    "Checked base-02 185 files, ZIP SHA256 c40976b9be5dd416b4e1cf2be295899a9f7158164ced8aa240123d44dceadd5b",
+    "Checked base-03 185 files, ZIP SHA256 f7f9ccc4933f85b27da25bf272fceea46f2724f07bef17120216709e38ebd367",
+    "Checked base-04 185 files, ZIP SHA256 2893155379fe2e8da78cab540e4271fefc28772c9207601463f6c4a707a82d46",
+    "Checked base-05 185 files, ZIP SHA256 2604f5309d023c9115c71735af803a17a1e791c6c52ecb6649fa1ad7baa08ce5",
+    "PASS every assigned command consumed exactly once, 1106",
+    "Checked article-00 156 files, ZIP SHA256 cc403405c09261548f3090fa3472f3d87dc284ce91db0f0b383a1d980d1f55bf",
+    "Checked article-01 156 files, ZIP SHA256 65538a5909e6e4d865eb24cfdeb6a7bbf0f96f822d087577501ec5b9564b4120",
+    "Checked article-02 156 files, ZIP SHA256 8cafa1522a66eeeeab8c9a178560b0eafacb7d3f898e26f9182927f7273f3eec",
+    "Checked article-03 156 files, ZIP SHA256 adc73839b50cbaf835a1b0aca58b2f78d65993f5bf2ac73a69a38f638f4b467d",
+    "Checked article-04 156 files, ZIP SHA256 2e565632fef3ebec4784325d271c8f194967570ba57cd254ce34876769f9f415",
+    "Checked article-05 155 files, ZIP SHA256 36cdb08e91b0cffcfb11fec721f067745e271da50a4f4be0ca341555322e0b38",
+    "PASS Portico, Penthouse, weighted triples and size-five ledger",
+    "five-report 2069 files, ZIP SHA256 29703bc34cc16c3dc745208b105af21c13c25c0ed18fe856bb457a0ce6702f24"
+  ],
+  "buildkits_sha256": "772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+  "jobs": [
+    {
+      "artifact": {
+        "bytes": 63093,
+        "files": 156,
+        "id": 17320060734,
+        "manifest_sha256": "b8a1269a6ba2bca05b9db92e9b74d94b5441ef422cf000859e54b5269d3d606c",
+        "name": "five-article-00",
+        "sha256": "6b0557900857e25664ff54293ca2b04476d7dee15576ddd28cd90beacc3d19dd",
+        "zip_sha256": "cc403405c09261548f3090fa3472f3d87dc284ce91db0f0b383a1d980d1f55bf"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:44:43Z",
+      "id": 155820300335,
+      "label": "article-00",
+      "name": "Fresh size-five calculations / article-00",
+      "started": "2026-12-19T16:23:34Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300335"
+    },
+    {
+      "artifact": {
+        "bytes": 60570,
+        "files": 156,
+        "id": 17317824581,
+        "manifest_sha256": "f61ab56f8930ae08f5831efe3861857b94c098e825474c3fa65b464ed685db60",
+        "name": "five-article-01",
+        "sha256": "cb660d61abf5e69cb59f87e14d99ef60a9ae39a73962c49e01fb7e97bf4ba572",
+        "zip_sha256": "65538a5909e6e4d865eb24cfdeb6a7bbf0f96f822d087577501ec5b9564b4120"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:18:56Z",
+      "id": 155820300265,
+      "label": "article-01",
+      "name": "Fresh size-five calculations / article-01",
+      "started": "2026-12-19T16:03:13Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300265"
+    },
+    {
+      "artifact": {
+        "bytes": 59659,
+        "files": 156,
+        "id": 17323101294,
+        "manifest_sha256": "9a87ce18667ecd28e106f7d8b66f7af91f56e8adce8e73689dc0d70e619be084",
+        "name": "five-article-02",
+        "sha256": "dc06f6642ff672fcb6bb4e6dd735b1a4df2bbfacc79f912bccf6a531b2c3e1c0",
+        "zip_sha256": "8cafa1522a66eeeeab8c9a178560b0eafacb7d3f898e26f9182927f7273f3eec"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:01:58Z",
+      "id": 155820300168,
+      "label": "article-02",
+      "name": "Fresh size-five calculations / article-02",
+      "started": "2026-12-19T17:46:57Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300168"
+    },
+    {
+      "artifact": {
+        "bytes": 55936,
+        "files": 156,
+        "id": 17322719477,
+        "manifest_sha256": "2720289fd4d7cae52c32d70380a68e6d50ac394d05891588735d527df70c1051",
+        "name": "five-article-03",
+        "sha256": "4b3a88bda279424c95506f843928e55f71004492e9969b8d422fad807e965bae",
+        "zip_sha256": "adc73839b50cbaf835a1b0aca58b2f78d65993f5bf2ac73a69a38f638f4b467d"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:07:54Z",
+      "id": 155820300243,
+      "label": "article-03",
+      "name": "Fresh size-five calculations / article-03",
+      "started": "2026-12-19T17:53:21Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300243"
+    },
+    {
+      "artifact": {
+        "bytes": 62763,
+        "files": 156,
+        "id": 17323438723,
+        "manifest_sha256": "966800121fb5556e237e3b9aa4bc0edebf2c4a144efed5daad2eca43e8f4cb98",
+        "name": "five-article-04",
+        "sha256": "fca826f15f407ab4f5148f98e00e5cfc172a6f0335040b2e021351183fce44e3",
+        "zip_sha256": "2e565632fef3ebec4784325d271c8f194967570ba57cd254ce34876769f9f415"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:19:22Z",
+      "id": 155820300329,
+      "label": "article-04",
+      "name": "Fresh size-five calculations / article-04",
+      "started": "2026-12-19T17:56:26Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300329"
+    },
+    {
+      "artifact": {
+        "bytes": 63468,
+        "files": 155,
+        "id": 17323941854,
+        "manifest_sha256": "78dd27757bec503cc1afbd56c33376fe8aea7c1524870152fba63acfbad96f0e",
+        "name": "five-article-05",
+        "sha256": "794bc1a54e5d489ca150e9a79f4af2efeae65399634dcfd653e38764d3ccfa06",
+        "zip_sha256": "36cdb08e91b0cffcfb11fec721f067745e271da50a4f4be0ca341555322e0b38"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:27:44Z",
+      "id": 155820300259,
+      "label": "article-05",
+      "name": "Fresh size-five calculations / article-05",
+      "started": "2026-12-19T18:06:25Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300259"
+    },
+    {
+      "artifact": {
+        "bytes": 116385,
+        "files": 186,
+        "id": 17321853228,
+        "manifest_sha256": "9d6c5eb0eaf71e599e0a9baefdb3d83a8fc60f41cd25f6405d16a58842db57b2",
+        "name": "five-base-00",
+        "sha256": "7c9bf1b37e2bab1297b323886a8b503e9637695bf679c0a7cb4aee4b9f60ec87",
+        "zip_sha256": "fbbf5da731d6b041bdd8100eb3089f27c1c920fcd8c4e639fd3a509015de0d71"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:49:31Z",
+      "id": 155820300413,
+      "label": "base-00",
+      "name": "Fresh size-five calculations / base-00",
+      "started": "2026-12-19T17:00:17Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300413"
+    },
+    {
+      "artifact": {
+        "bytes": 110595,
+        "files": 186,
+        "id": 17321074208,
+        "manifest_sha256": "2ca305cf9d3765ad9adb79835003e5e4f1068bf9a78eb3b3a41892f95e45d719",
+        "name": "five-base-01",
+        "sha256": "76346b712639f648315b607bd954ea8d869f1e97419673a752e3623af59378ca",
+        "zip_sha256": "2f19bd7cc6e285b111479ad9dabd3dc7f72d851439b291075697efcb1102e337"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:30:08Z",
+      "id": 155820300288,
+      "label": "base-01",
+      "name": "Fresh size-five calculations / base-01",
+      "started": "2026-12-19T16:53:48Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300288"
+    },
+    {
+      "artifact": {
+        "bytes": 105816,
+        "files": 185,
+        "id": 17318939616,
+        "manifest_sha256": "8402a029e79623a05011a7634032617a823b661dc4ff5ea6c9d1d09695903add",
+        "name": "five-base-02",
+        "sha256": "bab2dbad9db012b90367c22cbd9b1d8bce292e1c5aaf160c0ba3f9821c8dacf4",
+        "zip_sha256": "c40976b9be5dd416b4e1cf2be295899a9f7158164ced8aa240123d44dceadd5b"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:37:19Z",
+      "id": 155820300285,
+      "label": "base-02",
+      "name": "Fresh size-five calculations / base-02",
+      "started": "2026-12-19T16:18:58Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300285"
+    },
+    {
+      "artifact": {
+        "bytes": 113157,
+        "files": 185,
+        "id": 17317773956,
+        "manifest_sha256": "9ea66512cf5d1b0a8ac02f2acd5ba3d9b3e690c5d11afa9e489ec4dbf97228be",
+        "name": "five-base-03",
+        "sha256": "8b8343bdc4112cb86610e61f884926baf5bc3cd4ac4c145b7de763dddf307cfd",
+        "zip_sha256": "f7f9ccc4933f85b27da25bf272fceea46f2724f07bef17120216709e38ebd367"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:10:12Z",
+      "id": 155820300185,
+      "label": "base-03",
+      "name": "Fresh size-five calculations / base-03",
+      "started": "2026-12-19T15:49:54Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300185"
+    },
+    {
+      "artifact": {
+        "bytes": 119767,
+        "files": 185,
+        "id": 17321750795,
+        "manifest_sha256": "4d72871bce05df3fba43ead3b5f89a84c806d8bedaf5b40eca420ad7a6690f28",
+        "name": "five-base-04",
+        "sha256": "3a1e963bb8132199bbaf1c86414127046f5d5285f0517a30f19cd87666658cb9",
+        "zip_sha256": "2893155379fe2e8da78cab540e4271fefc28772c9207601463f6c4a707a82d46"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:30:42Z",
+      "id": 155820300409,
+      "label": "base-04",
+      "name": "Fresh size-five calculations / base-04",
+      "started": "2026-12-19T17:05:30Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300409"
+    },
+    {
+      "artifact": {
+        "bytes": 130671,
+        "files": 185,
+        "id": 17319319199,
+        "manifest_sha256": "92daf9b1fb46e1fc16ad12fbd71e6b0f60c799b50b7f783d5b2e52b95c494d23",
+        "name": "five-base-05",
+        "sha256": "6b280acd195a42c9111aaf83a951c6e8d126c22123a8b5c7894ced5b14b02d22",
+        "zip_sha256": "2604f5309d023c9115c71735af803a17a1e791c6c52ecb6649fa1ad7baa08ce5"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:53:46Z",
+      "id": 155820300238,
+      "label": "base-05",
+      "name": "Fresh size-five calculations / base-05",
+      "started": "2026-12-19T16:08:46Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300238"
+    },
+    {
+      "artifact": {
+        "bytes": 29939,
+        "files": 11,
+        "id": 17316758859,
+        "manifest_sha256": "7f8e1aeb1c20de00b1b00c4f9e3bf007c1d2530140eef264207898b110bfe868",
+        "name": "five-endpoints",
+        "sha256": "cb4431b3c4faa5c11812f63d7c8abd2122962b9cfcac04bc2355c75475e37dad",
+        "zip_sha256": "2dfefd835f6eb11ebb7fc8d700fae1a3e8f7cdb988d16788e9d2959d00fb9e6a"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T15:49:53Z",
+      "id": 155820299939,
+      "label": "endpoints",
+      "name": "Standalone / endpoints",
+      "started": "2026-12-19T15:49:01Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820299939"
+    },
+    {
+      "artifact": {
+        "bytes": 1188169,
+        "files": 2069,
+        "id": 17325488680,
+        "manifest_sha256": "aaf1de1a412a5af12fd0a4bca1bca3d4d65d9884e062904198bdc91d31b6163f",
+        "name": "audit-five",
+        "sha256": "f677fb873d28488bea31c50444b761e1ec8b675bd5c8ff96c42ebbd64a3877b3",
+        "zip_sha256": "29703bc34cc16c3dc745208b105af21c13c25c0ed18fe856bb457a0ce6702f24"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:17:27Z",
+      "id": 155894208373,
+      "label": "five-report",
+      "name": "Check all 2,041 entries, weighted cases and endpoints",
+      "started": "2026-12-19T19:17:17Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155894208373"
+    },
+    {
+      "artifact": {
+        "bytes": 23044,
+        "files": 10,
+        "id": 17319185346,
+        "manifest_sha256": "5f1272c95a3912fe15dbd2446723cf2a1165f8897291066740118d9e1f51a20a",
+        "name": "five-triples",
+        "sha256": "7470cb00080f8d2fb9b3e201aa4f9382acfc7e7f4af18f32660c59637831587d",
+        "zip_sha256": "cdc37405296f6b09dea2e1516db874c62389940980bca1e0abe9508057a69f11"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:21:35Z",
+      "id": 155820300323,
+      "label": "triples",
+      "name": "Standalone / triples",
+      "started": "2026-12-19T16:15:09Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155820300323"
+    }
+  ],
+  "run": {
+    "attempt": 1,
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "groups": "12",
+    "head": "5733d4fe27ac2daf68e3390991ed7d7d5e876f46",
+    "id": 50499770616,
+    "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499770616",
+    "workflow": ".github/workflows/five-replay.yml"
+  }
+}

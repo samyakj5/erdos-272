@@ -1,6 +1,6 @@
 # Public numerical checks for Erdős #272
 
-On 19 December 2026 we launched the five manual GitHub Actions runs below. They cover the long numerical groups in the [v3.7.2 replay](../REPLAY.md), plus the certificate at 21 and two supporting calculations. **The final audits are pending.** Follow the run links for live progress. The group numbers refer to the [original internal logs](logs/README.md).
+On 19 December 2026 we launched the five manual GitHub Actions runs below. They cover the long numerical groups in the [v3.7.2 replay](../REPLAY.md), plus the certificate at 21 and two supporting calculations. **1 of 5 final audits passed.** The other runs are in progress. The group numbers refer to the [original internal logs](logs/README.md).
 
 | Groups | Calculation and method | GitHub run | Required final check |
 | --- | --- | --- | --- |
@@ -9,6 +9,28 @@ On 19 December 2026 we launched the five manual GitHub Actions runs below. They 
 | 13, 14 | [Size-six pivots](pivots-ci.md) | [50499397732](https://github.com/samyakj5/erdos-272/actions/runs/50499397732) | Lower comparisons, upper lists and their union of 710 |
 | 16 | [Appendix B](appendix-ci.md) | [50499576950](https://github.com/samyakj5/erdos-272/actions/runs/50499576950) | Both verifiers on 684 outputs covering 660 comparisons |
 | 12 | [Size five and the common-pair endpoints](five-ci.md) | [50499770616](https://github.com/samyakj5/erdos-272/actions/runs/50499770616) | 2,041 entries, weighted triples and endpoint tables |
+
+## Saved audit results
+
+The final jobs check that every required task ran and that the results agree with the release tests. Each row below links to the final job, the job records with SHA-256 digests and a copy of the numerical output. These copies are part of the repository, so they remain available after the temporary GitHub artifacts expire.
+
+| Calculation | Final job | Finished in UTC | Record | Output |
+| --- | --- | --- | ---: | ---: |
+| Size five | [Passed](https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155894208373) | 2026-12-19 19:17:27 | [14 inputs](ci-numerical/five.json) | [15 archives](ci-numerical/five.zip) |
+
+From a checkout containing this page, use Python 3.11 or later. The first command verifies all the saved records. The other two list the files from the size-five audit and print its ledger.
+
+```bash
+python3 -ISB examples/check_numerical_ci.py
+python3 -ISB examples/check_numerical_ci.py five --show five-report
+python3 -ISB examples/check_numerical_ci.py five --show five-report/ledger-audit.txt
+```
+
+The [reader](../examples/check_numerical_ci.py) checks 14 input records, 1 audit and 15 archives. Each ZIP contains the original GitHub job archives, including the final audit. We keep only the digests for jobs transferring compiled libraries. The reader verifies the job list, file sizes, hashes, run IDs and the links between the outputs and the final audit. It does not execute the archived files. For a fresh calculation use the [replay instructions](../REPLAY.md).
+
+Use any saved group name in place of `five` and a job label from the corresponding JSON record. To check separately downloaded GitHub archives, put the unmodified `audit-<group>.zip` and any additional job ZIPs in a directory and pass `--archives DIRECTORY` with the group name.
+
+The separate [Lean run](https://github.com/samyakj5/erdos-272/actions/runs/50529522831) checks the [preliminary bounds and case selection](inputs-ci.md).
 
 ## How to check a run
 

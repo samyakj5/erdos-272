@@ -102466,6 +102466,16 @@
    569,
    null
   ],
+  "docs/ci-numerical/five.json": [
+   "28a83c74d0b8f961415cfada57822c55dff95ff9dbc7c1c3f556bf9a461767eb",
+   13578,
+   null
+  ],
+  "docs/ci-numerical/five.zip": [
+   "e22c500864c52300664eded3582fef4e69fb25b73502fc070db8651bfa4bc10a",
+   2304710,
+   null
+  ],
   "docs/coverage.md": [
    "34f2afb3c2ef9373de508e7c0b970af2e3841dd97216098de2f550ba2c872dba",
    5990,
@@ -102762,8 +102772,8 @@
    null
   ],
   "docs/numerical-ci.md": [
-   "50f675015f1166b129ff0891bab1c76e5c91530b46934793461ce19787e2a922",
-   3885,
+   "ae9541583c5995ed2fc7785f79d47459b4ac327861f3a8898aad17f454029d4d",
+   5835,
    null
   ],
   "docs/pivots-ci.md": [
@@ -102874,6 +102884,11 @@
   "examples/ReleaseRanges.lean": [
    "1021267ccfe3fee09e2c3913e9e11b350a32e28d8b414895ee7407135e5d5fee",
    2370,
+   null
+  ],
+  "examples/check_numerical_ci.py": [
+   "8bb576ce05aefb0330ee2bb961dce68ddcd3e51f1ca1212ca8266dd751a58c31",
+   10252,
    null
   ],
   "examples/check_run_logs.py": [
