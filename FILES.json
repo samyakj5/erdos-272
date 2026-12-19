@@ -102741,6 +102741,11 @@
    1015,
    null
   ],
+  "docs/pivots-ci.md": [
+   "96597998e4be4cd3ef2c3e3b8d41e18e3ed2aa6128bd983fa0fcfc1c9f8de550",
+   2156,
+   null
+  ],
   "docs/pivots.md": [
    "9ced6c46699a78885f1836f7b37f6de1af44ef8d06ec9d89384dc868c839a91f",
    1140,
@@ -102866,6 +102871,11 @@
    5017,
    null
   ],
+  "examples/replay_ci/batches.py": [
+   "c5a4b595a39563b8201ae8b05f37ee6dfb62ea1e08a88b154a3afed2189b4f50",
+   5732,
+   null
+  ],
   "examples/replay_ci/four.py": [
    "57b0df2de152d7a98647223ca39f3de60eb90dd4c11e2099215c44f1573a9a73",
    11311,
@@ -102874,6 +102884,11 @@
   "examples/replay_ci/geometry.py": [
    "e29881a1332b062e4af76c4ba93c78fc06e577c5cafb8258f793059cc3789037",
    12943,
+   null
+  ],
+  "examples/replay_ci/pivots.py": [
+   "c7fdf808366e9ccd4c71e41f304e9b6b79708cb4b64078788b8763cef326bb7b",
+   8233,
    null
   ],
   "examples/replay_ci/records.py": [
