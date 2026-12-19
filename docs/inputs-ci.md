@@ -31,19 +31,25 @@ For example, the [range audit](../paper/tex/large.tex#L2673) has 81 choices on 4
 
 ## Public build
 
-Two [single-runner attempts](https://github.com/samyakj5/erdos-272/actions/runs/50500813495) stopped when the runner shut down. The [first split run](https://github.com/samyakj5/erdos-272/actions/runs/50524570652) lost its runner during the shared build. The [revised build](../examples/coverage_parts.py) uses the same Lean sources and divides their dependency graph into disjoint sets. Each stage imports the checked results of the preceding stages.
+Two [single-runner attempts](https://github.com/samyakj5/erdos-272/actions/runs/50500813495) stopped when the runner shut down. The [first split run](https://github.com/samyakj5/erdos-272/actions/runs/50524570652) lost its runner during the shared build. In the [next run](https://github.com/samyakj5/erdos-272/actions/runs/50529522831/job/155929530445) the height job stopped after 165 of 341 modules. The log shows less than 200 MiB of memory available before shutdown.
+
+The [current build](../examples/coverage_parts.py) checks the original source manifests and substitutes one proof in its temporary build tree. Compare [the original](../extensions/LeanNext/LargeHeightShortA.lean) and [the replacement](../examples/LargeHeightShortA.lean). Both prove the same statement of `LargeHeightShortA.first` for boards 100–109. The new proof uses the fast row calculation already used for boards 110–299. The [identity `LargeHeightFast.row_eq`](../extensions/LeanNext/LargeHeightFast.lean#L40) proves equality of those Boolean results for every board. Function extensionality and congruence of the scan give the original conclusion from the fast scan. Neither the statement nor the public release files change.
+
+Each stage imports only the checked results of preceding stages in this run.
 
 | Stage | Newly compiled modules |
 | --- | ---: |
 | Shared dependencies | 310 |
 | Serial table checks and their joint lemma | 16 + 1 |
-| Prices, triples and height in parallel | 192 + 423 + 341 |
+| Prices, triples and height in parallel | 192 + 423 + 311 |
+| Height checks in five groups of forty boards | 5 × 4 |
+| Consequences of the twenty ten-board checks | 10 |
 | Pairs and further filters in parallel | 260 + 239 |
 | Remaining library | 76 |
 | ReleaseRanges and CoverageInputs | 2 |
 | Total | 1,860 |
 
-Each runner compiles one module at a time. Each job checks the source revision, toolchain and manifests. A handoff records the hash of each input archive and each compiled file, including private declarations. The final job checks the exact list of modules and all eight handoffs before running the axiom and kernel checks. Its `coverage-inputs` artifact includes `parts.json`. Compare those hashes with the `Packed` lines from the eight producers.
+Each runner compiles one module at a time. Each job checks the source revision, toolchain and manifests. A handoff records the hash of each input archive and each compiled file, including private declarations. The final job checks the exact list of modules and all fourteen handoffs before running the axiom and kernel checks. Its `coverage-inputs` artifact includes `parts.json`. Compare those hashes with the `Packed` lines from the fourteen producers.
 
 ## Reproduce on a clean Linux machine
 

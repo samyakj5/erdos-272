@@ -28,7 +28,10 @@ SOURCE = {
     SUP: (52, "d349e4b9baf937051ea8adc554dff4113388c6c6228dedacfadee0bb22b59103"),
     EXT: (1229, "d97e9b3c38c0858d299e6f8fb85ec265bff0d0bb6d10c736520dde710e7b6d27"),
 }
+SHORT = "LeanNext/LargeHeightShortA.lean"
+SHORT_SHA = "58965d80abe8728c2b1f0d680cdb661a3693a376ce973d3843b57265a71a2f77"
 TOOLS = {
+    "LargeHeightShortA.lean": "e9e6489876f74066f4c99235bcc694cb24a0a736e2251a46e295cc2194ca1a77",
     "CoverageInputs.lean": "75a02665ec143d2a541d24714acac7187e74b8a6d84bbaa5e24da3fdc7fed6d5",
     "ReleaseRanges.lean": "1021267ccfe3fee09e2c3913e9e11b350a32e28d8b414895ee7407135e5d5fee",
     "PrintCoverage.lean": "9d02fe8ac9db97549620ca41833ccb6ead6f0d45474dda651571113fd36212c5",
@@ -95,7 +98,17 @@ def catalog():
                 require(sha(base / name) == h, name)
         print("Manifest", base.name, size, pin, flush=True)
     for name, h in TOOLS.items():
-        if name.endswith(".lean"):
+        if name == "LargeHeightShortA.lean":
+            # Only in the new work tree, use the proven equivalent fast row
+            # for the first ten boards. The original source stays pinned.
+            src, orig = files[SHORT]
+            require(orig == SHORT_SHA and sha(src) == orig, SHORT)
+            target = "theorem first : scan (fun i => row (100+i)) 10 = true :="
+            for p in [src, HERE / name]:
+                lines = [s for s in p.read_text().splitlines() if s.startswith("theorem ")]
+                require(len(lines) == 1 and lines[0].startswith(target), "Height statement")
+            files[SHORT] = (HERE / name, h)
+        elif name.endswith(".lean"):
             require(name not in files, name)
             files[name] = (HERE / name, h)
     return files

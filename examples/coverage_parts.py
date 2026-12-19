@@ -25,8 +25,10 @@ CLASS = {
     "1000": "pairs", "0010": "filters", "0000": "library",
 }
 LAYERS = [("core",), ("checks",), ("prices", "triples", "height"),
+          ("rows0", "rows1", "rows2", "rows3", "rows4"), ("joinrows",),
           ("pairs", "filters"), ("library",), ("audit",)]
-SIZES = dict(core=310, checks=17, prices=192, triples=423, height=341,
+SIZES = dict(core=310, checks=17, prices=192, triples=423, height=311,
+             rows0=4, rows1=4, rows2=4, rows3=4, rows4=4, joinrows=10,
              pairs=260, filters=239, library=76, audit=2)
 
 
@@ -41,7 +43,7 @@ def source(name, digest):
     return runpy.run_path(str(path))
 
 
-main_driver = source("coverage_ci.py", "cdd4695f816800442f9f9d5ec1be0d456c0d4d4dd5ed0a2fa1ac3072dcd20b41")
+main_driver = source("coverage_ci.py", "ca9544586e40f2170bd2cf2687f88f04520df060b55584bdeb96923d1f6ad75c")
 main_driver["helper"]()
 builder = source("endpoint_ci.py", "05d785e33021e7f93286a124e7f684c7d15b3d05d07733b2787fd2aaef7f1f05")
 sha, check_rows = builder["sha"], builder["verify_record"]
@@ -66,6 +68,17 @@ def partition(deps):
             require(name == "core", "Unexpected certificate " + m)
             name = "checks"
         groups[name].add(m)
+    # Four independent ten-board checks per job. Keep their joint consequences
+    # separate so that none can use an unchecked range.
+    blocks = ["LeanNext.LargeHeightShortA"] + [
+        "LeanNext.LargeHeightFast" + str(start) for start in range(110, 300, 10)]
+    for i, m in enumerate(blocks):
+        groups["height"].remove(m)
+        groups["rows" + str(i // 4)].add(m)
+    for m in groups["height"].copy():
+        if builder["closure"](deps, [m]).intersection(blocks):
+            groups["height"].remove(m)
+            groups["joinrows"].add(m)
     require({k: len(v) for k, v in groups.items()} == SIZES, "Partition sizes")
     require(Counter(m for g in groups.values() for m in g) == Counter(deps.keys()),
             "Not a partition")
