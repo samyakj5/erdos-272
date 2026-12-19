@@ -102486,6 +102486,11 @@
    1939,
    null
   ],
+  "docs/five-ci.md": [
+   "ba421a279e4768b157b0b1f24c98a29e4027b571549dcf457145ab4afeeb68e0",
+   1837,
+   null
+  ],
   "docs/five.md": [
    "0bdcde4a52fe63369b5ba33deb04186e8fd28323e0ad15113533faef1b169178",
    1391,
@@ -102884,6 +102889,11 @@
   "examples/replay_ci/batches.py": [
    "c5a4b595a39563b8201ae8b05f37ee6dfb62ea1e08a88b154a3afed2189b4f50",
    5732,
+   null
+  ],
+  "examples/replay_ci/five.py": [
+   "9b4f248a5d0b0ff9db92b765d7f39acf91de566c5333d734ba136b154a2a6c61",
+   9986,
    null
   ],
   "examples/replay_ci/four.py": [

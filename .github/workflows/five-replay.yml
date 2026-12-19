@@ -1,0 +1,121 @@
+name: Weighted triples, size five and size-six endpoints
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: erdos-272-five
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+jobs:
+  separate:
+    name: Standalone / ${{ matrix.part }}
+    if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        part:
+          - endpoints
+          - triples
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Replay the complete release calculation
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/five.py "$PART"
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: five-${{ matrix.part }}
+          path: ${{ runner.temp }}/out/${{ matrix.part }}.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  compare:
+    name: Fresh size-five calculations / ${{ matrix.part }}
+    if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        part:
+          - base-00
+          - base-01
+          - base-02
+          - base-03
+          - base-04
+          - base-05
+          - article-00
+          - article-01
+          - article-02
+          - article-03
+          - article-04
+          - article-05
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build the assigned solvers and regenerate all selected records
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/five.py "$PART"
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: five-${{ matrix.part }}
+          path: ${{ runner.temp }}/out/${{ matrix.part }}.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  audit:
+    name: Check all 2,041 entries, weighted cases and endpoints
+    needs: [separate, compare]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download this run's evidence
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: five-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Verify the complete results against the unsplit schedules
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/five.py join
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: audit-five
+          path: ${{ runner.temp }}/out/five-report.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
