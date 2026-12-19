@@ -14,20 +14,36 @@ Write $S(n)=\binom n2+\lceil n/4\rceil$. In Lean, §3 uses $1+\lfloor(n-1)/4\rfl
 
 **Limit of the result.** In step 5, `High` and `Large` are predicates on integers. The theorem includes these cases as routes a hypothetical counterexample might take. It does not assert the family bound throughout those predicates. In particular the formal height cap in step 2 is weaker than the collection of bounds in §6. The written estimates for the cases and their connections to the numerical programs still require review. The certificate at 21 is separate.
 
+## From the bounds to the calculations
+
+The cap $h\le1+\lfloor n/2\rfloor$ and the five columns of §6.7 have different roles. The cap follows at once from the avoider in step 2. For example, on board 61 this gives $h\le31$. The conclusion for $k\ge5$ and $h\ge11$ on that board uses a further [counting argument](../paper/tex/large.tex#L526). Just comparing $h$ with 31 cannot give that conclusion.
+
+For $100\le n\le299$ and $k\ge4$, the theorem `PublicCoverage.filters` gives necessary conditions in addition to the cap. By [the box and tail theorems](../extensions/LeanNext/ReducedMiddle.lean#L88) we must have $k\le15$ and $h\le36$. The lower limit on $k$ advances to $5,6,7$ at $n=188,234,262$, respectively. From 262 onward, $h\le21$. In particular, at 299 every remaining index goes to the $k\ge7$ clause. This identifies the next estimate to review. The estimate itself still needs justification.
+
+| Paper step | Where to check its numerical inputs | Question for the mathematical review |
+| --- | --- | --- |
+| [Large first minimum](../paper/tex/large.tex#L1568) | [70–149](upper-70-149.md) and [150–299](upper-direct.md) | Do the two bounds combined at the common point count every relevant member with the recorded cost? |
+| [Thresholds at the second minimum](../paper/tex/large.tex#L2339) | [Pairs and prices](prices.md) and the [range audit](../paper/tex/large.tex#L2673) | Are both prescribed points present in every member of size below the chosen threshold? |
+| [Grouped cases through 149](../paper/tex/large.tex#L2707) | [Middle geometry](geometric.md) and [group 05](geometry-ci.md) | Do the inequalities apply on each whole group, including the combined witness alternatives? |
+| [Cases from 150 onward](../paper/tex/large.tex#L2771) | [Direct comparisons](upper-direct.md), [upper geometry](upper-groups.md) and [group 09](geometry-ci.md) | Are the entries left out of the geometric index covered by the corresponding direct or separate checks? |
+
+For example, the [range audit](../paper/tex/large.tex#L2673) has 81 choices on 42–59 and 1,890 on 60–149 for $k=7,8$ together. The threshold at 8 already covers $n=60,\ldots,65$, $k=8$, $h=8,9,10$ in all three alternatives. This removes $6\cdot3\cdot3=54$ choices and leaves 1,917. For $91\le n\le149$ the three pairs $(9,9),(9,10),(10,10)$ give another $59\cdot3\cdot3=531$ choices. These are the two totals in the public middle geometry check. The distinction between a choice and a program invocation matters because one invocation can cover several choices.
+
 ## Public build
 
-Two [single-runner attempts](https://github.com/samyakj5/erdos-272/actions/runs/50500813495) stopped when the runner shut down. The [split build](../examples/coverage_parts.py) uses the same Lean sources and divides their dependency graph into disjoint sets. Each stage imports the checked results of the preceding stages.
+Two [single-runner attempts](https://github.com/samyakj5/erdos-272/actions/runs/50500813495) stopped when the runner shut down. The [first split run](https://github.com/samyakj5/erdos-272/actions/runs/50524570652) lost its runner during the shared build. The [revised build](../examples/coverage_parts.py) uses the same Lean sources and divides their dependency graph into disjoint sets. Each stage imports the checked results of the preceding stages.
 
 | Stage | Newly compiled modules |
 | --- | ---: |
-| Shared dependencies | 327 |
+| Shared dependencies | 310 |
+| Serial table checks and their joint lemma | 16 + 1 |
 | Prices, triples and height in parallel | 192 + 423 + 341 |
 | Pairs and further filters in parallel | 260 + 239 |
 | Remaining library | 76 |
 | ReleaseRanges and CoverageInputs | 2 |
 | Total | 1,860 |
 
-Each job checks the source revision, toolchain and manifests. A handoff records the hash of each input archive and each compiled file, including private declarations. The final job checks the exact list of modules and all seven handoffs before running the axiom and kernel checks. Its `coverage-inputs` artifact includes `parts.json`. Compare those hashes with the `Packed` lines from the seven producers.
+Each runner compiles one module at a time. Each job checks the source revision, toolchain and manifests. A handoff records the hash of each input archive and each compiled file, including private declarations. The final job checks the exact list of modules and all eight handoffs before running the axiom and kernel checks. Its `coverage-inputs` artifact includes `parts.json`. Compare those hashes with the `Packed` lines from the eight producers.
 
 ## Reproduce on a clean Linux machine
 
@@ -43,7 +59,7 @@ python3 -ISBu examples/coverage_ci.py prepare "$work/inputs"
   bash ../../../examples/install_lean_ci.sh "$work/tools" "$work/inputs/mathlib.txt"
 )
 export PATH="$work/tools/bin:$PATH"
-python3 -ISBu examples/coverage_ci.py check "$work/inputs"
+python3 -ISBu examples/coverage_ci.py check "$work/inputs" --jobs 1
 ```
 
 The [driver](../examples/coverage_ci.py) verifies the three source manifests. It reads one module from the first [Lean source archive](https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2), checking both hashes. To use a local copy, add `--archive /path/to/erdos-272-lean-01.tar.gz` to the prepare command. The check builds 1,860 modules, verifies their hashes against the build record, prints [17 statements and their axiom dependencies](../examples/PrintCoverage.lean), runs the [extension audit](../extensions/AuditExtensions.lean) and invokes `leanchecker --fresh --verbose CoverageInputs`. Require the complete run to exit successfully.

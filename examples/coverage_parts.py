@@ -12,6 +12,7 @@ import json
 from pathlib import Path
 import runpy
 import shutil
+import threading
 import zipfile
 
 HERE = Path(__file__).resolve().parent
@@ -23,9 +24,9 @@ CLASS = {
     "0011": "height", "0001": "height",
     "1000": "pairs", "0010": "filters", "0000": "library",
 }
-LAYERS = [("core",), ("prices", "triples", "height"),
+LAYERS = [("core",), ("checks",), ("prices", "triples", "height"),
           ("pairs", "filters"), ("library",), ("audit",)]
-SIZES = dict(core=327, prices=192, triples=423, height=341,
+SIZES = dict(core=310, checks=17, prices=192, triples=423, height=341,
              pairs=260, filters=239, library=76, audit=2)
 
 
@@ -61,6 +62,9 @@ def partition(deps):
     for m in deps:
         mask = "".join("1" if m in r else "0" for r in roots)
         name = "audit" if m in {"CoverageInputs", "ReleaseRanges"} else CLASS[mask]
+        if m.startswith("LeanNext.ADMixedOneCheck") or m == "LeanNext.ADMixedOne":
+            require(name == "core", "Unexpected certificate " + m)
+            name = "checks"
         groups[name].add(m)
     require({k: len(v) for k, v in groups.items()} == SIZES, "Partition sizes")
     require(Counter(m for g in groups.values() for m in g) == Counter(deps.keys()),
@@ -111,6 +115,25 @@ def restore(work, path, name, part, files, pins):
     return check_rows(record["rows"], part, files, obj)
 
 
+def show_capacity(work):
+    """Report only the temporary build's progress and runner resource totals."""
+    table = work / "core.tsv"
+    rows = len(table.read_bytes().splitlines()) if table.exists() else 0
+    free = shutil.disk_usage(work).free // (1024 * 1024)
+    ram = Path("/proc/meminfo")
+    memory = "unknown"
+    if ram.is_file():
+        for line in ram.read_text().splitlines():
+            if line.startswith("MemAvailable:"):
+                memory = str(int(line.split()[1]) // 1024)
+    print("Completed", rows, "modules. Available MiB, disk", free, "memory", memory, flush=True)
+
+
+def status(work, finished):
+    while not finished.wait(45):
+        show_capacity(work)
+
+
 def compile_layer(name, inputs, work, env, deps, files, n):
     groups = partition(deps)
     needed = earlier(name)
@@ -126,7 +149,9 @@ def compile_layer(name, inputs, work, env, deps, files, n):
         print("Checked", label, len(rows), "modules", pins[label], flush=True)
     # In core mode the endpoint compiler keeps all five output files and
     # compiles each source directly with Lean, without an import override.
-    print("Building", name, len(groups[name]), "new modules on", n, "workers", flush=True)
+    print("Building", name, len(groups[name]), "new modules on", n, "worker" if n == 1 else "workers", flush=True)
+    if name == "checks":
+        require(n == 1, "Run the independent table checks one at a time")
     done = builder["compile_part"]("core", work, env, deps, {"core": groups[name]}, files, n)
     require(done == groups[name] and records.keys().isdisjoint(done), "Repeated build")
     obj = work / "obj"
@@ -150,13 +175,22 @@ def main():
     p.add_argument("name", choices=SIZES)
     p.add_argument("work", type=Path)
     p.add_argument("incoming", type=Path)
-    p.add_argument("--jobs", type=int, default=3)
+    p.add_argument("--jobs", type=int, default=1)
     args = p.parse_args()
     require(Path.cwd() == HERE.parent, "Run at the repository root")
     work, incoming = args.work.resolve(), args.incoming.resolve()
     require(not work.is_relative_to(HERE.parent) and not incoming.is_relative_to(HERE.parent),
             "Use a separate build directory")
-    main_driver["check"](work, args.jobs, stage=lambda *a: compile_layer(args.name, incoming, *a))
+    show_capacity(work)
+    finished = threading.Event()
+    progress = threading.Thread(target=status, args=(work, finished), daemon=True)
+    progress.start()
+    try:
+        main_driver["check"](work, args.jobs, stage=lambda *a: compile_layer(args.name, incoming, *a))
+    finally:
+        finished.set()
+        progress.join()
+        show_capacity(work)
 
 
 if __name__ == "__main__":
