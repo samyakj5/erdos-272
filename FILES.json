@@ -102522,8 +102522,8 @@
    null
   ],
   "docs/inputs-ci.md": [
-   "3e837a20a98d2ef0bc3c59ac52187f537beb71f569b6a7bf6c69350cd3a9f253",
-   5053,
+   "00913f122c87c871b6f61bef6b536b58f0ad2e0e05df5a18601b0ff4ef2b1312",
+   6083,
    null
   ],
   "docs/lean.md": [
@@ -102882,8 +102882,13 @@
    null
   ],
   "examples/coverage_ci.py": [
-   "17c836fbefe7827addcb6d17c4713a5a1b34e055fe04943bc04d7d9cff7c7194",
-   12398,
+   "cdd4695f816800442f9f9d5ec1be0d456c0d4d4dd5ed0a2fa1ac3072dcd20b41",
+   12502,
+   null
+  ],
+  "examples/coverage_parts.py": [
+   "2c62e67aa8341fb31794f12253d50df63d4f5aa8aa47169a90e1eac382b481cd",
+   6963,
    null
   ],
   "examples/endpoint_ci.py": [

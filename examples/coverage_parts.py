@@ -1,0 +1,163 @@
+"""Split the coverage proof by the dependency closures of four existing theorems.
+
+Run on fresh workers of the same manual workflow. No action caches are used
+for project code. For a single machine, use coverage_ci.py prepare and check.
+"""
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+import runpy
+import shutil
+import zipfile
+
+HERE = Path(__file__).resolve().parent
+ROOTS = ["StarExtraJoin", "ADJointLowerEnd", "ReducedMiddle", "FixedBridge15Top"]
+# Each bit says whether the module is used by the corresponding root.
+CLASS = {
+    "1111": "core", "0111": "core",
+    "1010": "prices", "0110": "triples", "0100": "triples",
+    "0011": "height", "0001": "height",
+    "1000": "pairs", "0010": "filters", "0000": "library",
+}
+LAYERS = [("core",), ("prices", "triples", "height"),
+          ("pairs", "filters"), ("library",), ("audit",)]
+SIZES = dict(core=327, prices=192, triples=423, height=341,
+             pairs=260, filters=239, library=76, audit=2)
+
+
+def require(ok, why):
+    if not ok:
+        raise RuntimeError(why)
+
+
+def source(name, digest):
+    path = HERE / name
+    require(not path.is_symlink() and hashlib.sha256(path.read_bytes()).hexdigest() == digest, name)
+    return runpy.run_path(str(path))
+
+
+main_driver = source("coverage_ci.py", "cdd4695f816800442f9f9d5ec1be0d456c0d4d4dd5ed0a2fa1ac3072dcd20b41")
+main_driver["helper"]()
+builder = source("endpoint_ci.py", "05d785e33021e7f93286a124e7f684c7d15b3d05d07733b2787fd2aaef7f1f05")
+sha, check_rows = builder["sha"], builder["verify_record"]
+
+
+def earlier(name):
+    result = []
+    for layer in LAYERS:
+        if name in layer:
+            return result
+        result.extend(layer)
+    raise ValueError(name)
+
+
+def partition(deps):
+    roots = [builder["closure"](deps, ["LeanNext." + m]) for m in ROOTS]
+    groups = {k: set() for k in SIZES}
+    for m in deps:
+        mask = "".join("1" if m in r else "0" for r in roots)
+        name = "audit" if m in {"CoverageInputs", "ReleaseRanges"} else CLASS[mask]
+        groups[name].add(m)
+    require({k: len(v) for k, v in groups.items()} == SIZES, "Partition sizes")
+    require(Counter(m for g in groups.values() for m in g) == Counter(deps.keys()),
+            "Not a partition")
+    for name, part in groups.items():
+        available = set(part).union(*(groups[p] for p in earlier(name)))
+        require(all(deps[m] <= available for m in part), "Missing dependency for " + name)
+    return groups
+
+
+def identity():
+    return dict(source=builder["ticket"](), inventories=[h for _, h in main_driver["SOURCE"].values()],
+                lean=builder["release"]["LEAN_COMMIT"], driver=sha(Path(__file__)))
+
+
+def save(work, name, part, files, prior):
+    obj = work / "obj"
+    rows = (work / "core.tsv").read_text()
+    check_rows(rows, part, files, obj)
+    # Each module-mode output has five files, including its private declarations.
+    paths = builder["members"](part, "core")
+    sums = {p: sha(obj / p) for p in paths}
+    meta = dict(identity=identity(), group=name, inputs=prior, rows=rows, objects=sums)
+    archive = work / (name + ".zip")
+    with zipfile.ZipFile(archive, "x", compression=zipfile.ZIP_DEFLATED, compresslevel=2) as z:
+        z.writestr("record.json", json.dumps(meta, sort_keys=True))
+        for p in paths:
+            z.write(obj / p, p)
+    print("Packed", name, len(part), "modules", len(paths), "objects", sha(archive), flush=True)
+
+
+def restore(work, path, name, part, files, pins):
+    obj = work / "obj"
+    paths = builder["members"](part, "core")
+    with zipfile.ZipFile(path) as z:
+        require(z.namelist() == ["record.json", *paths], "Archive members " + name)
+        record = json.loads(z.read("record.json"))
+        require(record["identity"] == identity() and record["group"] == name, "Build identity")
+        require(record["inputs"] == {key: pins[key] for key in earlier(name)},
+                "Inconsistent prerequisites " + name)
+        require(set(record["objects"]) == set(paths), "Object inventory")
+        for rel in paths:
+            dest = obj / rel
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            with z.open(rel) as source_file, dest.open("xb") as out:
+                shutil.copyfileobj(source_file, out, 1024 * 1024)
+            require(sha(dest) == record["objects"][rel], "Changed " + rel)
+    return check_rows(record["rows"], part, files, obj)
+
+
+def compile_layer(name, inputs, work, env, deps, files, n):
+    groups = partition(deps)
+    needed = earlier(name)
+    require(not needed or {p.name for p in inputs.iterdir()} == {k + ".zip" for k in needed},
+            "Missing or extra groups")
+    records, pins = {}, {}
+    for label in needed:
+        archive = inputs / (label + ".zip")
+        rows = restore(work, archive, label, groups[label], files, pins)
+        require(records.keys().isdisjoint(rows), "Duplicate module")
+        records.update(rows)
+        pins[label] = sha(archive)
+        print("Checked", label, len(rows), "modules", pins[label], flush=True)
+    # In core mode the endpoint compiler keeps all five output files and
+    # compiles each source directly with Lean, without an import override.
+    print("Building", name, len(groups[name]), "new modules on", n, "workers", flush=True)
+    done = builder["compile_part"]("core", work, env, deps, {"core": groups[name]}, files, n)
+    require(done == groups[name] and records.keys().isdisjoint(done), "Repeated build")
+    obj = work / "obj"
+    require({str(p.relative_to(obj)) for p in obj.rglob("*.olean")} ==
+            {builder["name_of"](m, ".olean") for m in set(records) | done}, "Unaccounted object")
+    if name != "audit":
+        save(work, name, done, files, pins)
+        return False
+    records.update(check_rows((work / "core.tsv").read_text(), done, files, obj))
+    require(len(records) == 1860 and set(records) == set(deps), "Incomplete proof")
+    with (work / "built.tsv").open("x") as f:
+        for m in sorted(records):
+            print(records[m], file=f)
+    (work / "report/parts.json").write_text(json.dumps(pins, indent=2, sort_keys=True) + "\n")
+    print("All 1,860 module records match their sources and compiled interfaces.", flush=True)
+    return True
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("name", choices=SIZES)
+    p.add_argument("work", type=Path)
+    p.add_argument("incoming", type=Path)
+    p.add_argument("--jobs", type=int, default=3)
+    args = p.parse_args()
+    require(Path.cwd() == HERE.parent, "Run at the repository root")
+    work, incoming = args.work.resolve(), args.incoming.resolve()
+    require(not work.is_relative_to(HERE.parent) and not incoming.is_relative_to(HERE.parent),
+            "Use a separate build directory")
+    main_driver["check"](work, args.jobs, stage=lambda *a: compile_layer(args.name, incoming, *a))
+
+
+if __name__ == "__main__":
+    main()

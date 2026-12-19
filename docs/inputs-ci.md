@@ -14,6 +14,21 @@ Write $S(n)=\binom n2+\lceil n/4\rceil$. In Lean, §3 uses $1+\lfloor(n-1)/4\rfl
 
 **Limit of the result.** In step 5, `High` and `Large` are predicates on integers. The theorem includes these cases as routes a hypothetical counterexample might take. It does not assert the family bound throughout those predicates. In particular the formal height cap in step 2 is weaker than the collection of bounds in §6. The written estimates for the cases and their connections to the numerical programs still require review. The certificate at 21 is separate.
 
+## Public build
+
+Two [single-runner attempts](https://github.com/samyakj5/erdos-272/actions/runs/50500813495) stopped when the runner shut down. The [split build](../examples/coverage_parts.py) uses the same Lean sources and divides their dependency graph into disjoint sets. Each stage imports the checked results of the preceding stages.
+
+| Stage | Newly compiled modules |
+| --- | ---: |
+| Shared dependencies | 327 |
+| Prices, triples and height in parallel | 192 + 423 + 341 |
+| Pairs and further filters in parallel | 260 + 239 |
+| Remaining library | 76 |
+| ReleaseRanges and CoverageInputs | 2 |
+| Total | 1,860 |
+
+Each job checks the source revision, toolchain and manifests. A handoff records the hash of each input archive and each compiled file, including private declarations. The final job checks the exact list of modules and all seven handoffs before running the axiom and kernel checks. Its `coverage-inputs` artifact includes `parts.json`. Compare those hashes with the `Packed` lines from the seven producers.
+
 ## Reproduce on a clean Linux machine
 
 Use a fresh checkout of the run's commit. The scripts need Python 3.11 or later, Bash, Git, curl, tar and zstd on x86-64 Linux. The installer fetches Lean 4.36.0 and the external dependencies at the pinned revisions. Only the external libraries use a package cache. No previously compiled project objects are used.

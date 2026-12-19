@@ -206,7 +206,7 @@ def check_axioms(text):
     require(Counter(seen) == Counter(NAMES), "Axiom report incomplete")
 
 
-def check(work, n):
+def check(work, n, *, stage=None):
     lib, files = helper(), catalog()
     deps, hashes = staged(work, lib, files)
     require(1 <= n <= 4, "Use one to four workers")
@@ -225,7 +225,10 @@ def check(work, n):
     env = dict(os.environ, LEAN_PATH=os.pathsep.join([str(obj), *paths]), LEAN_NUM_THREADS="1")
     compiler = ["lean", "-j1", "-DautoImplicit=false", "-DwarningAsError=true"]
     os.chdir(work / "src")
-    lib["build"](deps, obj, env, compiler, n, 0, hashes)
+    if stage is None:
+        lib["build"](deps, obj, env, compiler, n, 0, hashes)
+    elif not stage(work, env, deps, hashes, n):
+        return
     built = work / "built.tsv"
     table = [row.split("\t") for row in built.read_text().splitlines()]
     require(len(table) == len(deps) and {r[0] for r in table} == set(deps), "Object list")
