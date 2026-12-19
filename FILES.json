@@ -102486,6 +102486,11 @@
    1391,
    null
   ],
+  "docs/four-ci.md": [
+   "8efbc3e622e29b85069459be9146a0e1ab69dafbcc504080dd9b28df9aa5eb8e",
+   2550,
+   null
+  ],
   "docs/four.md": [
    "384071b518102c770aaca487177866682f4679f524f79a62a0506694654ac9a8",
    2211,
@@ -102854,6 +102859,16 @@
   "examples/prices.py": [
    "f65c0c8ea0378ce6a968ab327e0bdac43c3e6eb02fe35a3bb42e6fa4fa2756dd",
    5017,
+   null
+  ],
+  "examples/replay_ci/four.py": [
+   "57b0df2de152d7a98647223ca39f3de60eb90dd4c11e2099215c44f1573a9a73",
+   11311,
+   null
+  ],
+  "examples/replay_ci/records.py": [
+   "1d3ba51f74eaf7da0533dc0852f89dd96ea752ecf380329f6ae9b55105d684ac",
+   6814,
    null
   ],
   "examples/run_endpoint_ci.sh": [

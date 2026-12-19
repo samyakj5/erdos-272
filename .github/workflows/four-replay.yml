@@ -1,0 +1,190 @@
+name: Four-point replay and guarded diagnostic
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: erdos-272-four-point
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+jobs:
+  build:
+    name: Check inputs, compile and generate the complete plan
+    if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    outputs:
+      sha256: ${{ steps.compile.outputs.sha256 }}
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build fresh Linux objects and audit the schedule
+        id: compile
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/four.py build
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: four-native
+          path: ${{ runner.temp }}/out/native.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  companions:
+    name: Independent check / ${{ matrix.part }}
+    if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [common, spark]
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Compute and verify the independent comparison
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/four.py "$PART"
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: four-${{ matrix.part }}
+          path: ${{ runner.temp }}/out/${{ matrix.part }}.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  comparisons:
+    name: Four-point receipts / ${{ matrix.part }}
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        part:
+          - part-00
+          - part-01
+          - part-02
+          - part-03
+          - part-04
+          - part-05
+          - part-06
+          - part-07
+          - part-08
+          - part-09
+          - part-10
+          - part-11
+          - part-12
+          - part-13
+          - part-14
+          - part-15
+          - part-16
+          - part-17
+          - part-18
+          - part-19
+          - part-20
+          - part-21
+          - part-22
+          - part-23
+          - part-24
+          - part-25
+          - part-26
+          - part-27
+          - part-28
+          - part-29
+          - part-30
+          - part-31
+          - part-32
+          - part-33
+          - part-34
+          - part-35
+          - part-36
+          - part-37
+          - part-38
+          - part-39
+          - part-40
+          - part-41
+          - part-42
+          - part-43
+          - part-44
+          - part-45
+          - part-46
+          - part-47
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download this run's evidence
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: four-native
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Check binary hashes and recompute assigned cases
+        env:
+          PART: ${{ matrix.part }}
+          NATIVE_SHA256: ${{ needs.build.outputs.sha256 }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/four.py "$PART"
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: four-${{ matrix.part }}
+          path: ${{ runner.temp }}/out/${{ matrix.part }}.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  audit:
+    name: Check every receipt, inequality and SPARK node count
+    needs: [build, comparisons, companions]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download this run's evidence
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: four-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Run the guarded calculation and both unfiltered audits
+        env:
+          NATIVE_SHA256: ${{ needs.build.outputs.sha256 }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/four.py join
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: audit-four
+          path: ${{ runner.temp }}/out/four-report.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
