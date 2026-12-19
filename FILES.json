@@ -102501,6 +102501,11 @@
    1588,
    null
   ],
+  "docs/geometry-ci.md": [
+   "96b028fb6ed2eb8dc82a708a8e0b466d5b8afb060c6ac902e61d35a7c9924e3f",
+   2278,
+   null
+  ],
   "docs/lean.md": [
    "f9ce75f3051fe3e8d110cee7f64c2461c3bb0ccb30282aa8a582cdde32cb8440",
    2936,
@@ -102864,6 +102869,11 @@
   "examples/replay_ci/four.py": [
    "57b0df2de152d7a98647223ca39f3de60eb90dd4c11e2099215c44f1573a9a73",
    11311,
+   null
+  ],
+  "examples/replay_ci/geometry.py": [
+   "e29881a1332b062e4af76c4ba93c78fc06e577c5cafb8258f793059cc3789037",
+   12943,
    null
   ],
   "examples/replay_ci/records.py": [

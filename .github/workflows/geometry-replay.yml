@@ -1,0 +1,161 @@
+name: Certificate for 21 and geometric calculations
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: erdos-272-geometry
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+jobs:
+  build:
+    name: Rebuild from pinned release sources
+    if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    outputs:
+      sha256: ${{ steps.compile.outputs.sha256 }}
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Generate the plans, compile and test both sets of libraries
+        id: compile
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/geometry.py build
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: geometry-tools
+          path: ${{ runner.temp }}/out/tools.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  separate:
+    name: Standalone / ${{ matrix.part }}
+    if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        part:
+          - small
+          - prices
+          - mixed
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Replay the complete release calculation
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/geometry.py "$PART"
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: geometry-${{ matrix.part }}
+          path: ${{ runner.temp }}/out/${{ matrix.part }}.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  compare:
+    name: Geometry / ${{ matrix.part }}
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        part:
+          - selected
+          - upper-00
+          - upper-01
+          - upper-02
+          - upper-03
+          - upper-04
+          - upper-05
+          - upper-06
+          - upper-07
+          - middle-00
+          - middle-01
+          - middle-02
+          - middle-03
+          - middle-04
+          - middle-05
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download this run's evidence
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: geometry-tools
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Verify the build and recompute the assigned arithmetic
+        env:
+          PART: ${{ matrix.part }}
+          TOOLS_SHA256: ${{ needs.build.outputs.sha256 }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/geometry.py "$PART"
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: geometry-${{ matrix.part }}
+          path: ${{ runner.temp }}/out/${{ matrix.part }}.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  audit:
+    name: Check the certificate, prices and both geometric schedules
+    needs: [build, separate, compare]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download this run's evidence
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: geometry-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Verify the complete results against the unsplit schedules
+        env:
+          TOOLS_SHA256: ${{ needs.build.outputs.sha256 }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          python3 -ISBu examples/replay_ci/geometry.py join
+      - name: Preserve checked output
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: audit-geometry
+          path: ${{ runner.temp }}/out/geometry-report.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
