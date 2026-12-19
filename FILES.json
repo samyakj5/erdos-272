@@ -102467,8 +102467,8 @@
    null
   ],
   "docs/coverage.md": [
-   "3b90aff92148f204b3bf3784d5ea1764cc0e2535ac487ceb0c733da14ced828b",
-   5904,
+   "34f2afb3c2ef9373de508e7c0b970af2e3841dd97216098de2f550ba2c872dba",
+   5990,
    null
   ],
   "docs/endpoint-ci.md": [
@@ -102519,6 +102519,11 @@
   "docs/geometry-ci.md": [
    "96b028fb6ed2eb8dc82a708a8e0b466d5b8afb060c6ac902e61d35a7c9924e3f",
    2278,
+   null
+  ],
+  "docs/inputs-ci.md": [
+   "3e837a20a98d2ef0bc3c59ac52187f537beb71f569b6a7bf6c69350cd3a9f253",
+   5053,
    null
   ],
   "docs/lean.md": [
@@ -102841,9 +102846,19 @@
    1200,
    null
   ],
+  "examples/CoverageInputs.lean": [
+   "75a02665ec143d2a541d24714acac7187e74b8a6d84bbaa5e24da3fdc7fed6d5",
+   7305,
+   null
+  ],
   "examples/InspectSmall.lean": [
    "2756c1fac311100389cfdd55c54e86324710474056c4a945f08f249419e2617f",
    791,
+   null
+  ],
+  "examples/PrintCoverage.lean": [
+   "9d02fe8ac9db97549620ca41833ccb6ead6f0d45474dda651571113fd36212c5",
+   2182,
    null
   ],
   "examples/PrintEndpoints.lean": [
@@ -102856,9 +102871,19 @@
    303,
    null
   ],
+  "examples/ReleaseRanges.lean": [
+   "1021267ccfe3fee09e2c3913e9e11b350a32e28d8b414895ee7407135e5d5fee",
+   2370,
+   null
+  ],
   "examples/check_run_logs.py": [
    "3304625ad394219f380cceb0f23248f2d038e8c55538604543282a7ac768c6f9",
    3397,
+   null
+  ],
+  "examples/coverage_ci.py": [
+   "17c836fbefe7827addcb6d17c4713a5a1b34e055fe04943bc04d7d9cff7c7194",
+   12398,
    null
   ],
   "examples/endpoint_ci.py": [

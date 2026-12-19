@@ -8,7 +8,7 @@ For $22\le n\le299$, let $B(n)=\binom n2+\lceil n/4\rceil$. Assume that an admis
 2. For each $x\in[n]$ put $m(x)=\min\{|A|:A\in\mathcal F,\ x\notin A\}$. The minimum exists by step 1. Choose $c$ maximizing $m$, then $d$ maximizing it **among points other than $c$**. Put $h=m(c)$ and $k=m(d)$. We allow ties, including $h=k$. A member of size below $h$ contains $c$, and one below $k$ contains both $c$ and $d$. There is a member of size exactly $k$ missing $d$.
 3. The [preliminary estimate](../paper/tex/pairs.tex#L157) gives at most one two-element member and $h\le H_n=1+\lfloor n/2\rfloor$. With no two-element member all minima are at least three. If the unique pair is $\{x,y\}$, every member missing $x$ or missing $y$ has size at least three. Thus at least two minima are at least three in either case. This proves $3\le k\le h\le H_n$.
 
-The pair restriction and the height estimate are substantive inputs. Neither follows from the case counts.
+The pair restriction and the height estimate are substantive inputs. See the [public Lean check](inputs-ci.md) for the relevant theorems and for the precise limits of the formalized reduction.
 
 ## Choosing the alternative
 
