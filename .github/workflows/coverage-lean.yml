@@ -135,6 +135,7 @@ jobs:
         run: |
           set -euo pipefail
           ulimit -s 65536
+          source examples/coverage_memory.sh
           export PATH="$RUNNER_TEMP/tools/bin:$PATH"
           python3 -ISBu examples/coverage_parts.py "$PART" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/incoming"
       - name: Pass the checked objects to the next stage
@@ -155,7 +156,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [rows0, rows1, rows2, rows3, rows4]
+        part: [rows0, rows1, rows2, rows3, rows4, panel0, panel1, panel2, panel3, panel4, common0, common1, common2, common3]
     steps:
       - name: Check out the exact run revision
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -196,6 +197,7 @@ jobs:
         run: |
           set -euo pipefail
           ulimit -s 65536
+          source examples/coverage_memory.sh
           export PATH="$RUNNER_TEMP/tools/bin:$PATH"
           python3 -ISBu examples/coverage_parts.py "$PART" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/incoming"
       - name: Pass the checked objects to the next stage
@@ -207,12 +209,16 @@ jobs:
           compression-level: 0
           retention-days: 3
 
-  joinrows:
-    name: Build coverage inputs / joinrows
+  joins:
+    name: Build coverage inputs / ${{ matrix.part }}
     needs: rows
     if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 335
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [joinrows, jointriples, window]
     steps:
       - name: Check out the exact run revision
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -226,40 +232,62 @@ jobs:
           python3 -ISBu examples/coverage_ci.py prepare "$RUNNER_TEMP/inputs"
           cd buildkits/Lean/endpoint-review-v2
           bash ../../../examples/install_lean_ci.sh "$RUNNER_TEMP/tools" "$RUNNER_TEMP/inputs/mathlib.txt"
-      - name: Fetch the verified build inputs
+      - name: Fetch the verified build inputs 1
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          pattern: 'coverage-*-*'
+          pattern: 'coverage-0-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Fetch the verified build inputs 2
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'coverage-1-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Fetch the verified build inputs 3
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'coverage-2-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Fetch the verified build inputs 4
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'coverage-3-*'
           merge-multiple: true
           path: ${{ runner.temp }}/incoming
           digest-mismatch: error
       - name: Build the assigned modules from source and hash the outputs
         env:
-          PART: joinrows
+          PART: ${{ matrix.part }}
         run: |
           set -euo pipefail
           ulimit -s 65536
+          source examples/coverage_memory.sh
           export PATH="$RUNNER_TEMP/tools/bin:$PATH"
           python3 -ISBu examples/coverage_parts.py "$PART" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/incoming"
       - name: Pass the checked objects to the next stage
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: coverage-4-joinrows
-          path: ${{ runner.temp }}/inputs/joinrows.zip
+          name: coverage-4-${{ matrix.part }}
+          path: ${{ runner.temp }}/inputs/${{ matrix.part }}.zip
           if-no-files-found: error
           compression-level: 0
           retention-days: 3
 
-  bounds:
+  scans:
     name: Build coverage inputs / ${{ matrix.part }}
-    needs: joinrows
+    needs: joins
     if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 335
     strategy:
       fail-fast: false
       matrix:
-        part: [pairs, filters]
+        part: [scan0, scan1, scan2]
     steps:
       - name: Check out the exact run revision
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -314,6 +342,7 @@ jobs:
         run: |
           set -euo pipefail
           ulimit -s 65536
+          source examples/coverage_memory.sh
           export PATH="$RUNNER_TEMP/tools/bin:$PATH"
           python3 -ISBu examples/coverage_parts.py "$PART" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/incoming"
       - name: Pass the checked objects to the next stage
@@ -325,9 +354,143 @@ jobs:
           compression-level: 0
           retention-days: 3
 
+  bounds:
+    name: Build coverage inputs / pairs
+    needs: scans
+    if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 335
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify sources and prepare the pinned Lean and Mathlib dependencies
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "Run $GITHUB_RUN_ID at $GITHUB_SHA"
+          python3 -ISBu examples/coverage_ci.py prepare "$RUNNER_TEMP/inputs"
+          cd buildkits/Lean/endpoint-review-v2
+          bash ../../../examples/install_lean_ci.sh "$RUNNER_TEMP/tools" "$RUNNER_TEMP/inputs/mathlib.txt"
+      - name: Fetch the verified build inputs
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'coverage-*-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Build the assigned modules from source and hash the outputs
+        env:
+          PART: pairs
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          source examples/coverage_memory.sh
+          export PATH="$RUNNER_TEMP/tools/bin:$PATH"
+          python3 -ISBu examples/coverage_parts.py "$PART" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/incoming"
+      - name: Pass the checked objects to the next stage
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: coverage-6-pairs
+          path: ${{ runner.temp }}/inputs/pairs.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 3
+
+  extra:
+    name: Build coverage inputs / ${{ matrix.part }}
+    needs: bounds
+    if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 335
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [filters, extra0, extra1, extra2, extra3, extra4]
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify sources and prepare the pinned Lean and Mathlib dependencies
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "Run $GITHUB_RUN_ID at $GITHUB_SHA"
+          python3 -ISBu examples/coverage_ci.py prepare "$RUNNER_TEMP/inputs"
+          cd buildkits/Lean/endpoint-review-v2
+          bash ../../../examples/install_lean_ci.sh "$RUNNER_TEMP/tools" "$RUNNER_TEMP/inputs/mathlib.txt"
+      - name: Fetch the verified build inputs 1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'coverage-0-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Fetch the verified build inputs 2
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'coverage-1-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Fetch the verified build inputs 3
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'coverage-2-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Fetch the verified build inputs 4
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'coverage-3-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Fetch the verified build inputs 5
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'coverage-4-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Fetch the verified build inputs 6
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'coverage-5-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Fetch the verified build inputs 7
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'coverage-6-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/incoming
+          digest-mismatch: error
+      - name: Build the assigned modules from source and hash the outputs
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          source examples/coverage_memory.sh
+          export PATH="$RUNNER_TEMP/tools/bin:$PATH"
+          python3 -ISBu examples/coverage_parts.py "$PART" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/incoming"
+      - name: Pass the checked objects to the next stage
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: coverage-7-${{ matrix.part }}
+          path: ${{ runner.temp }}/inputs/${{ matrix.part }}.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 3
+
   library:
     name: Build coverage inputs / library
-    needs: bounds
+    needs: extra
     if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 335
@@ -357,12 +520,13 @@ jobs:
         run: |
           set -euo pipefail
           ulimit -s 65536
+          source examples/coverage_memory.sh
           export PATH="$RUNNER_TEMP/tools/bin:$PATH"
           python3 -ISBu examples/coverage_parts.py "$PART" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/incoming"
       - name: Pass the checked objects to the next stage
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: coverage-6-library
+          name: coverage-8-library
           path: ${{ runner.temp }}/inputs/library.zip
           if-no-files-found: error
           compression-level: 0
@@ -400,6 +564,7 @@ jobs:
         run: |
           set -euo pipefail
           ulimit -s 65536
+          source examples/coverage_memory.sh
           export PATH="$RUNNER_TEMP/tools/bin:$PATH"
           python3 -ISBu examples/coverage_parts.py "$PART" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/incoming"
       - name: Publish the build record, axiom lists and kernel log

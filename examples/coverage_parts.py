@@ -24,12 +24,25 @@ CLASS = {
     "0011": "height", "0001": "height",
     "1000": "pairs", "0010": "filters", "0000": "library",
 }
-LAYERS = [("core",), ("checks",), ("prices", "triples", "height"),
-          ("rows0", "rows1", "rows2", "rows3", "rows4"), ("joinrows",),
-          ("pairs", "filters"), ("library",), ("audit",)]
-SIZES = dict(core=310, checks=17, prices=192, triples=423, height=311,
-             rows0=4, rows1=4, rows2=4, rows3=4, rows4=4, joinrows=10,
-             pairs=260, filters=239, library=76, audit=2)
+LAYERS = [
+    ("core",),
+    ("checks",),
+    ("prices", "triples", "height"),
+    ("rows0", "rows1", "rows2", "rows3", "rows4", "panel0", "panel1", "panel2", "panel3", "panel4", "common0", "common1", "common2", "common3"),
+    ("joinrows", "jointriples", "window"),
+    ("scan0", "scan1", "scan2"),
+    ("pairs",),
+    ("filters", "extra0", "extra1", "extra2", "extra3", "extra4"),
+    ("library",),
+    ("audit",),
+]
+SIZES = dict(core=310, checks=17, prices=31, triples=183, height=311,
+             rows0=4, rows1=4, rows2=4, rows3=4, rows4=4,
+             panel0=23, panel1=22, panel2=22, panel3=22, panel4=22,
+             common0=59, common1=59, common2=59, common3=59,
+             joinrows=10, jointriples=4, window=15, scan0=10, scan1=10, scan2=10,
+             pairs=53, filters=239, extra0=42, extra1=42, extra2=42, extra3=41, extra4=41,
+             library=80, audit=2)
 
 
 def require(ok, why):
@@ -79,6 +92,25 @@ def partition(deps):
         if builder["closure"](deps, [m]).intersection(blocks):
             groups["height"].remove(m)
             groups["joinrows"].add(m)
+    # A cut isolates independent tables. Keep their prerequisites in the
+    # source group and move every downstream proof to the destination.
+    def cut(src, dest, label, n, families):
+        selected = {m for m in groups[src] if m.startswith(families)}
+        groups[src] -= selected
+        for i, m in enumerate(sorted(selected)):
+            groups[label + str(i % n)].add(m)
+        for m in groups[src].copy():
+            if builder["closure"](deps, [m]) & selected:
+                groups[src].remove(m)
+                groups[dest].add(m)
+
+    cut("prices", "window", "panel", 5,
+        ("LeanNext.StarCertIntervals", "LeanNext.StarCertWidths",
+         "LeanNext.StarTariffMono", "LeanNext.StarWindowMono"))
+    cut("triples", "jointriples", "common", 4, ("LeanNext.ADCommonBlock",))
+    cut("window", "pairs", "scan", 3, ("LeanNext.StarWindowScan60X", "LeanNext.StarTariffScan51U112X"))
+    cut("pairs", "library", "extra", 5, ("LeanNext.StarExtraChecks", "LeanNext.StarExtraMarkers"))
+    require([k for layer in LAYERS for k in layer] == list(SIZES), "Unexpected layer order")
     require({k: len(v) for k, v in groups.items()} == SIZES, "Partition sizes")
     require(Counter(m for g in groups.values() for m in g) == Counter(deps.keys()),
             "Not a partition")
@@ -134,12 +166,15 @@ def show_capacity(work):
     rows = len(table.read_bytes().splitlines()) if table.exists() else 0
     free = shutil.disk_usage(work).free // (1024 * 1024)
     ram = Path("/proc/meminfo")
-    memory = "unknown"
+    memory = swap = "unknown"
     if ram.is_file():
         for line in ram.read_text().splitlines():
             if line.startswith("MemAvailable:"):
                 memory = str(int(line.split()[1]) // 1024)
-    print("Completed", rows, "modules. Available MiB, disk", free, "memory", memory, flush=True)
+            if line.startswith("SwapFree:"):
+                swap = str(int(line.split()[1]) // 1024)
+    print("Completed", rows, "modules. Available MiB, disk", free, "memory", memory,
+          "swap", swap, flush=True)
 
 
 def status(work, finished):

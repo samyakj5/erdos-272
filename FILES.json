@@ -102562,8 +102562,8 @@
    null
   ],
   "docs/inputs-ci.md": [
-   "6d7eb1dd1c7e1e1e8e4d1251d14dc9aa90215e5e454b86afd275b484633563ba",
-   9812,
+   "c19b79d9a9f81e5f68cdbd1ff921b610e8dfc205b7a1ae616c39720e4eb59c42",
+   10407,
    null
   ],
   "docs/lean.md": [
@@ -102941,9 +102941,14 @@
    13372,
    null
   ],
+  "examples/coverage_memory.sh": [
+   "bcbc21dd26c33ccf5a7d4f5f0bd699ab385a38552da1d8c2ecfac074254d11a6",
+   1138,
+   null
+  ],
   "examples/coverage_parts.py": [
-   "2bc19c8ab274831653f2aad2359d25d15b02cf84049da3b30bdc589bd3c1ad75",
-   8958,
+   "dc09a16834a52bbf35ad12621b471524975499824e1793b8bee496c7652eabfe",
+   10674,
    null
   ],
   "examples/endpoint_ci.py": [
