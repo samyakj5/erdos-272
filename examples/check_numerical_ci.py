@@ -23,7 +23,7 @@ PINS = {
     "appendix": (50499576950, "97da17856bad02ea2e354fac8cf2fb5837e28399"),
     "five": (50499770616, "5733d4fe27ac2daf68e3390991ed7d7d5e876f46"),
 }
-PUBLISHED = ("five",)
+PUBLISHED = ("five", "pivots", "geometry", "appendix",)
 BUILD = "772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f"
 WEB = "https://github.com/samyakj5/erdos-272/actions/runs/"
 FOLDER = Path(__file__).resolve().parents[1] / "docs/ci-numerical"

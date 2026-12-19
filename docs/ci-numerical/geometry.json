@@ -1,0 +1,411 @@
+{
+  "audit_lines": [
+    "PASS clean v3.7.2 buildkit sources and 20,477-entry inventory 772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+    "Checked tools 1645 files, ZIP SHA256 75b3ff70f9aafd14e29bf8989d6bcb9fd60bd67e51f893f756997bc7f4f5f5f2",
+    "Checked small 1 files, ZIP SHA256 e5bf4e060b5adcf2267af0d87ed98f94015057df692ff1f0ff9a35ded9ddf84d",
+    "PASS n=21 size=216 23220 witness intersections, 791 ordinary roots, 3016 tail cases, 386629 nodes and 94147979 classes in the main proof. Root 166 passed separately.",
+    "PASS 38 fresh native checks and the arithmetic audit",
+    "PASS n=21 and the common-pair cases for n=22,23,24",
+    "Checked prices 2 files, ZIP SHA256 5e697b17033dce132f13d3063cfff93a4a74746b057311e163c46e57289a56df",
+    "PASS cove, anchored prices 53/59/69 and seven supplements",
+    "Fixed-pair iterations 12997",
+    "Additional avoidance threshold 8 iterations 1526",
+    "Additional avoidance threshold 9 iterations 2753",
+    "Checked mixed 1 files, ZIP SHA256 4230837653319cdc55c833d4dcaf198f38f7de471682499e91b0918c1e4227a2",
+    "COMMON5 RECORDS 760ed7d667ba06166fc06e5af42a7db78688257acbdcabd6fa7971c131795f95",
+    "COMMON5 COMPLETE 41 boards 20599 boxes",
+    "Checked selected 1 files, ZIP SHA256 1b486f496cf8ef9157b63b2e1558ceae3f83085ec647e9311d6c420f6bd71d47",
+    "Checked middle-00 8 files, ZIP SHA256 213b60964e4eadb1ddcfe12daa83d3d60b85ec1aa9caf29a88b72691fb5ec960",
+    "Checked middle-01 8 files, ZIP SHA256 cee716d1689895601066e193563fc4c7b17b0c1e78834cd904d8d8880a87cc69",
+    "Checked middle-02 8 files, ZIP SHA256 c2ea75cf30b86afa866a57ca0cafec0d801a877173bb3257968ccd12d18a25a2",
+    "Checked middle-03 8 files, ZIP SHA256 af0001252bdcdd999f9e41e4a7439659fd660af2bdbd8c0f6b48e63f2efd28f8",
+    "Checked middle-04 8 files, ZIP SHA256 227928aa9d753d957fb7aecc76d5d1ebb41f37e440100daacbd8aa6d96a5b1f0",
+    "Checked middle-05 8 files, ZIP SHA256 153665982d1c9829a04044fec631cb09a9c88d98a9ca50bbf2a49d0541afe482",
+    "PASS core 499 invocations covering 1917 choices and 5869948 boxes",
+    "PASS nine 296 invocations covering 531 choices and 587866 boxes",
+    "Both plans and all selected arithmetic checks reproduced (distributed)",
+    "Checked upper-00 64 files, ZIP SHA256 f7411cae120eaf73bad948b6c38d74f49e141b412a92bbfd6ce4eb32c20fbffd",
+    "Checked upper-01 64 files, ZIP SHA256 51458d01f0f75a8537776dcd8e7fb981a20e3a98f582fbbc14977b942cf759be",
+    "Checked upper-02 64 files, ZIP SHA256 b71d34a64106d6588a1ca9b6867d6ba6cb32a867df63b6c728168ee819f8ca3a",
+    "Checked upper-03 64 files, ZIP SHA256 f63bc93c1205fdef8d79e900abefbc58ee1203af6e9c73a67b39aa3ff2ab0aeb",
+    "Checked upper-04 64 files, ZIP SHA256 c3316ae6cb081a1ae8ab37f0dd760e6a8742f5ca4e81e0715a6deb7cf20b117f",
+    "Checked upper-05 64 files, ZIP SHA256 dcc34d98043e3676171988c3079f3769048c18519270a52eea094724c85af8dd",
+    "Checked upper-06 64 files, ZIP SHA256 c47c5319134337d1c97ff9c43046397c7c0767a1211155a600e96c0eb2590b42",
+    "Checked upper-07 64 files, ZIP SHA256 2421f33bbe536a7a3134720de091ade13b533f4492bd69f6d1b625db9a72a37a",
+    "PASS upper geometry 256 groups, 8994 primary codes, 13260783 boxes",
+    "geometry-report 568 files, ZIP SHA256 a220e289339df8f679024f8290d77ac1803891f3d8360deda32db8d7671f991d"
+  ],
+  "buildkits_sha256": "772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+  "jobs": [
+    {
+      "artifact": {
+        "bytes": 221267,
+        "files": 568,
+        "id": 17328584848,
+        "manifest_sha256": "e408e3f2e448ece20d9c6789ea1b02fd2c224d47238b5b86db8ccfbc42ce1b8d",
+        "name": "audit-geometry",
+        "sha256": "1a7096a299c74234cd53d8f1fcef4c2fffcbfaa04dde40f0d7011b9d707cce08",
+        "zip_sha256": "a220e289339df8f679024f8290d77ac1803891f3d8360deda32db8d7671f991d"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:28:14Z",
+      "id": 155932679362,
+      "label": "geometry-report",
+      "name": "Check the certificate, prices and both geometric schedules",
+      "started": "2026-12-19T20:28:06Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155932679362"
+    },
+    {
+      "artifact": {
+        "bytes": 3451,
+        "files": 8,
+        "id": 17320288713,
+        "manifest_sha256": "db89ef32f11b4bfcb645da0f4fc91e874d7d5584f03a8cdcd93df54bc50d89a8",
+        "name": "geometry-middle-00",
+        "sha256": "014ca9e775bccd06279ae2300e144fedf07b567fc0e64b8787a59e80a4badfe7",
+        "zip_sha256": "213b60964e4eadb1ddcfe12daa83d3d60b85ec1aa9caf29a88b72691fb5ec960"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:08:48Z",
+      "id": 155818891914,
+      "label": "middle-00",
+      "name": "Geometry / middle-00",
+      "started": "2026-12-19T15:17:17Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891914"
+    },
+    {
+      "artifact": {
+        "bytes": 3423,
+        "files": 8,
+        "id": 17325056650,
+        "manifest_sha256": "1bd1962b7628eda075d19f6ae310c6dca890f76b513efc66321089f4331ad521",
+        "name": "geometry-middle-01",
+        "sha256": "dfaff022188f8b99e94ef9b9fa70a80e244dc8fe3cdf63c06b1eca9eef1336de",
+        "zip_sha256": "cee716d1689895601066e193563fc4c7b17b0c1e78834cd904d8d8880a87cc69"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:53:10Z",
+      "id": 155818891880,
+      "label": "middle-01",
+      "name": "Geometry / middle-01",
+      "started": "2026-12-19T17:16:48Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891880"
+    },
+    {
+      "artifact": {
+        "bytes": 3444,
+        "files": 8,
+        "id": 17324158910,
+        "manifest_sha256": "6f8731033524cb2fb4f811f1076ab515253877abb337798e028d6ce57953c086",
+        "name": "geometry-middle-02",
+        "sha256": "3e446281e06a8ab957c92a78cbfea7b2dc1f1e751675645fa11775784d1fc1f0",
+        "zip_sha256": "c2ea75cf30b86afa866a57ca0cafec0d801a877173bb3257968ccd12d18a25a2"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:43:54Z",
+      "id": 155818891909,
+      "label": "middle-02",
+      "name": "Geometry / middle-02",
+      "started": "2026-12-19T17:34:25Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891909"
+    },
+    {
+      "artifact": {
+        "bytes": 3474,
+        "files": 8,
+        "id": 17325663699,
+        "manifest_sha256": "07987a8316b4bcbb985f821efc98cba243946da9607ea96fc4706ec1f5fca657",
+        "name": "geometry-middle-03",
+        "sha256": "4f62dd7071c389604da4169adb19858b56cc687bcc26f8a919f17e44b1cc183b",
+        "zip_sha256": "af0001252bdcdd999f9e41e4a7439659fd660af2bdbd8c0f6b48e63f2efd28f8"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:17:15Z",
+      "id": 155818891933,
+      "label": "middle-03",
+      "name": "Geometry / middle-03",
+      "started": "2026-12-19T18:01:59Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891933"
+    },
+    {
+      "artifact": {
+        "bytes": 3505,
+        "files": 8,
+        "id": 17325401976,
+        "manifest_sha256": "1c74b0d526c2f670ac02eee0ea389aafa1119c19832fb39bc179c73686be8f75",
+        "name": "geometry-middle-04",
+        "sha256": "d8944345662d2080626d77a5094ceb2968b51603afe642f0f1c436e5591ab62b",
+        "zip_sha256": "227928aa9d753d957fb7aecc76d5d1ebb41f37e440100daacbd8aa6d96a5b1f0"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:02:31Z",
+      "id": 155818892091,
+      "label": "middle-04",
+      "name": "Geometry / middle-04",
+      "started": "2026-12-19T18:19:24Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818892091"
+    },
+    {
+      "artifact": {
+        "bytes": 3460,
+        "files": 8,
+        "id": 17328907880,
+        "manifest_sha256": "a8491df329a490c57bd4f60f3483b2b43e6d507c1515862793308324b3e7dff9",
+        "name": "geometry-middle-05",
+        "sha256": "c124829dbcfd7e971e0972387952756f85055ae6a81442170349b16a830b494f",
+        "zip_sha256": "153665982d1c9829a04044fec631cb09a9c88d98a9ca50bbf2a49d0541afe482"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:27:20Z",
+      "id": 155818891881,
+      "label": "middle-05",
+      "name": "Geometry / middle-05",
+      "started": "2026-12-19T18:55:59Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891881"
+    },
+    {
+      "artifact": {
+        "bytes": 1466,
+        "files": 1,
+        "id": 17314187824,
+        "manifest_sha256": "bf864b73bfcfec3ca94b361ff41271848e04107474a10d6eb1169631ad2f0848",
+        "name": "geometry-mixed",
+        "sha256": "f1014958188280fe6f2c852c5579f7fa6ebe6fd7a72ff14e9af3468fd48a21b3",
+        "zip_sha256": "4230837653319cdc55c833d4dcaf198f38f7de471682499e91b0918c1e4227a2"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T14:35:02Z",
+      "id": 155818250917,
+      "label": "mixed",
+      "name": "Standalone / mixed",
+      "started": "2026-12-19T14:29:51Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818250917"
+    },
+    {
+      "artifact": {
+        "bytes": 1211,
+        "files": 2,
+        "id": 17315519584,
+        "manifest_sha256": "d834dcf7a27fbebcad040e3342e196ec2f5d81cfc3be67525ab962a7b0f960a1",
+        "name": "geometry-prices",
+        "sha256": "89b071e63547cff10d5d34f8459dfce413a454e2830e8e3bba36b2418a40390d",
+        "zip_sha256": "5e697b17033dce132f13d3063cfff93a4a74746b057311e163c46e57289a56df"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T15:17:15Z",
+      "id": 155818251133,
+      "label": "prices",
+      "name": "Standalone / prices",
+      "started": "2026-12-19T14:29:52Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818251133"
+    },
+    {
+      "artifact": {
+        "bytes": 1679,
+        "files": 1,
+        "id": 17317239721,
+        "manifest_sha256": "636f2bafd9a386a23fd6974ecc8aa1c96a9a37ba8d6f41420dd9a1190ba04df0",
+        "name": "geometry-selected",
+        "sha256": "48a03321cb0c06ccdeb33fce9f30943eecb14632640a54586345c2d5cfbf0a46",
+        "zip_sha256": "1b486f496cf8ef9157b63b2e1558ceae3f83085ec647e9311d6c420f6bd71d47"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:10:16Z",
+      "id": 155818891865,
+      "label": "selected",
+      "name": "Geometry / selected",
+      "started": "2026-12-19T16:07:21Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891865"
+    },
+    {
+      "artifact": {
+        "bytes": 1617,
+        "files": 1,
+        "id": 17318012192,
+        "manifest_sha256": "16c0d8f18881531e3e658015793bb4f0e358bcbccf84c16933fa428b2357026e",
+        "name": "geometry-small",
+        "sha256": "56e6ce34eef2300a1b6952500f6a7f02efb4e602f06439ac2210c8da3f28f7b1",
+        "zip_sha256": "e5bf4e060b5adcf2267af0d87ed98f94015057df692ff1f0ff9a35ded9ddf84d"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:00:03Z",
+      "id": 155818251132,
+      "label": "small",
+      "name": "Standalone / small",
+      "started": "2026-12-19T14:29:52Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818251132"
+    },
+    {
+      "artifact": {
+        "bytes": 4228757,
+        "files": 1645,
+        "id": 17313774289,
+        "manifest_sha256": "180459f6b2ae1ef4ef6ab0651a42a11c02749f4c66cca2f1c0d7a160495b4bbe",
+        "name": "geometry-tools",
+        "sha256": "ecd9792b8bf4b1779f0199a6132fecff89272651914b77d57731ef0f0709cc6e",
+        "zip_sha256": "75b3ff70f9aafd14e29bf8989d6bcb9fd60bd67e51f893f756997bc7f4f5f5f2"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T14:31:50Z",
+      "id": 155818251156,
+      "label": "tools",
+      "name": "Rebuild from pinned release sources",
+      "started": "2026-12-19T14:29:52Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818251156"
+    },
+    {
+      "artifact": {
+        "bytes": 24525,
+        "files": 64,
+        "id": 17321016511,
+        "manifest_sha256": "4da8874d320407aa8964e33f0e78be6540b78f7b9c3813c0d31625c236907f12",
+        "name": "geometry-upper-00",
+        "sha256": "8cb283d010a2cebe2417635f82a08c4b45bd878ec6ee77091913e0fc99359a6e",
+        "zip_sha256": "f7411cae120eaf73bad948b6c38d74f49e141b412a92bbfd6ce4eb32c20fbffd"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:15:56Z",
+      "id": 155818891852,
+      "label": "upper-00",
+      "name": "Geometry / upper-00",
+      "started": "2026-12-19T14:52:32Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891852"
+    },
+    {
+      "artifact": {
+        "bytes": 24563,
+        "files": 64,
+        "id": 17319789736,
+        "manifest_sha256": "415907de693277dec26b4bd3d312e8a196c7dbc305d943cb15218b1042d9805a",
+        "name": "geometry-upper-01",
+        "sha256": "01fc5fc4182a26ce0acfc6ea1cc210b5971fbc857e04f7f9c8f8070b15c90e33",
+        "zip_sha256": "51458d01f0f75a8537776dcd8e7fb981a20e3a98f582fbbc14977b942cf759be"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:00:15Z",
+      "id": 155818891893,
+      "label": "upper-01",
+      "name": "Geometry / upper-01",
+      "started": "2026-12-19T14:35:54Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891893"
+    },
+    {
+      "artifact": {
+        "bytes": 23047,
+        "files": 64,
+        "id": 17325778268,
+        "manifest_sha256": "920c891d3bafce7f2d12d746766114e2bcb35dd4098deb3adf2f861dd3f40b35",
+        "name": "geometry-upper-02",
+        "sha256": "257002958db65bfae3a1c835dbc6de34f9200e77b3b8464c06a9e70a8f85f45a",
+        "zip_sha256": "b71d34a64106d6588a1ca9b6867d6ba6cb32a867df63b6c728168ee819f8ca3a"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:11:59Z",
+      "id": 155818891875,
+      "label": "upper-02",
+      "name": "Geometry / upper-02",
+      "started": "2026-12-19T15:54:27Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891875"
+    },
+    {
+      "artifact": {
+        "bytes": 26006,
+        "files": 64,
+        "id": 17319885015,
+        "manifest_sha256": "c8bb1dccc89fd3a077b8f157e4f0fbe8871882f784e4bff2c735e16cd7947d3a",
+        "name": "geometry-upper-03",
+        "sha256": "b033a0284e90e1175f4d0155c3a040db40ffc49eee4251cd20bfbdac25b957c1",
+        "zip_sha256": "f63bc93c1205fdef8d79e900abefbc58ee1203af6e9c73a67b39aa3ff2ab0aeb"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:38:23Z",
+      "id": 155818891896,
+      "label": "upper-03",
+      "name": "Geometry / upper-03",
+      "started": "2026-12-19T14:31:52Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891896"
+    },
+    {
+      "artifact": {
+        "bytes": 23613,
+        "files": 64,
+        "id": 17324473366,
+        "manifest_sha256": "abb3e5eba67403d13198090fcc540d4131622251fdf176199a4d06f11db5658a",
+        "name": "geometry-upper-04",
+        "sha256": "b2dbf93e2751f7ceea20a9010f906fbfebbc14dae464de71e2739d33a8c3e975",
+        "zip_sha256": "c3316ae6cb081a1ae8ab37f0dd760e6a8742f5ca4e81e0715a6deb7cf20b117f"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:42:12Z",
+      "id": 155818891874,
+      "label": "upper-04",
+      "name": "Geometry / upper-04",
+      "started": "2026-12-19T16:12:19Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891874"
+    },
+    {
+      "artifact": {
+        "bytes": 23469,
+        "files": 64,
+        "id": 17323892973,
+        "manifest_sha256": "f267e0935aa2d4e97b607013ce53e12e56503df26591d38f775f088ff116c274",
+        "name": "geometry-upper-05",
+        "sha256": "edf2c599dcdbe70d3934af8f1b6b2edb4c5ae83c9d013bdc21be2e39405f06c5",
+        "zip_sha256": "dcc34d98043e3676171988c3079f3769048c18519270a52eea094724c85af8dd"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:31:44Z",
+      "id": 155818891945,
+      "label": "upper-05",
+      "name": "Geometry / upper-05",
+      "started": "2026-12-19T16:21:36Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891945"
+    },
+    {
+      "artifact": {
+        "bytes": 23076,
+        "files": 64,
+        "id": 17329260204,
+        "manifest_sha256": "bc5a49c14b6a8a3a53081a91468ed22c94610b3122ca5a97c42c5e18e213273c",
+        "name": "geometry-upper-06",
+        "sha256": "04897e7141a75cdb02d2d437af5f8ecb0c54523e05dff468715b70acd5631b4b",
+        "zip_sha256": "c47c5319134337d1c97ff9c43046397c7c0767a1211155a600e96c0eb2590b42"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:28:04Z",
+      "id": 155818891941,
+      "label": "upper-06",
+      "name": "Geometry / upper-06",
+      "started": "2026-12-19T16:43:42Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891941"
+    },
+    {
+      "artifact": {
+        "bytes": 24319,
+        "files": 64,
+        "id": 17325518316,
+        "manifest_sha256": "b197b90794b20dca6f93ea0ffbc691012deb3500259d7903c1f4aba6caadc213",
+        "name": "geometry-upper-07",
+        "sha256": "1e8dd7a36edf9119b7046b664a9f017320efceaa79d14b921613179e67c861dc",
+        "zip_sha256": "2421f33bbe536a7a3134720de091ade13b533f4492bd69f6d1b625db9a72a37a"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:14:44Z",
+      "id": 155818891981,
+      "label": "upper-07",
+      "name": "Geometry / upper-07",
+      "started": "2026-12-19T16:37:21Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155818891981"
+    }
+  ],
+  "run": {
+    "attempt": 1,
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "groups": "02, 03, 05, 06, 09",
+    "head": "ae88471100bec4c7f5d07c5633604ed1ebd21635",
+    "id": 50499092597,
+    "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499092597",
+    "workflow": ".github/workflows/geometry-replay.yml"
+  }
+}

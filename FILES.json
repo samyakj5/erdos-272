@@ -102466,6 +102466,16 @@
    569,
    null
   ],
+  "docs/ci-numerical/appendix.json": [
+   "7a875787e71150a7c46e27bf38cf5de71efe0a05c1b424bcd3a81f3a3d979d3c",
+   12789,
+   null
+  ],
+  "docs/ci-numerical/appendix.zip": [
+   "fa77108be1e1609a2355a4c2ae7f937a18914cb289b3bbb013dc37f32d8a92c1",
+   453506,
+   null
+  ],
   "docs/ci-numerical/five.json": [
    "28a83c74d0b8f961415cfada57822c55dff95ff9dbc7c1c3f556bf9a461767eb",
    13578,
@@ -102474,6 +102484,26 @@
   "docs/ci-numerical/five.zip": [
    "e22c500864c52300664eded3582fef4e69fb25b73502fc070db8651bfa4bc10a",
    2304710,
+   null
+  ],
+  "docs/ci-numerical/geometry.json": [
+   "0183e5d2c54182832c4d0c59feffd3bdb56bbcd7a10c8635126f5f52793bff17",
+   18170,
+   null
+  ],
+  "docs/ci-numerical/geometry.zip": [
+   "3f49b113dc82dfea70c6fe063b3d070c92575e48a538919f677a39c05042c455",
+   442869,
+   null
+  ],
+  "docs/ci-numerical/pivots.json": [
+   "62722aeb09454f945e80db997ec07e89395a02dabb1ee0e90de204194f560155",
+   13833,
+   null
+  ],
+  "docs/ci-numerical/pivots.zip": [
+   "78b1bdea77a652a344a3e4dd8a39f76c6d5315c62304998ae15998a5ee7430da",
+   1810085,
    null
   ],
   "docs/coverage.md": [
@@ -102772,8 +102802,8 @@
    null
   ],
   "docs/numerical-ci.md": [
-   "ae9541583c5995ed2fc7785f79d47459b4ac327861f3a8898aad17f454029d4d",
-   5835,
+   "c9ebf326fabf36bbc41802230a62954a480c9871a7ab122cf64edf061cf0dd54",
+   7640,
    null
   ],
   "docs/pivots-ci.md": [
@@ -102887,13 +102917,18 @@
    null
   ],
   "examples/check_numerical_ci.py": [
-   "8bb576ce05aefb0330ee2bb961dce68ddcd3e51f1ca1212ca8266dd751a58c31",
-   10252,
+   "be75ffa85c414ccb5f88c31dadb1152872192b6c643da3711964c492593b132d",
+   10286,
    null
   ],
   "examples/check_run_logs.py": [
    "3304625ad394219f380cceb0f23248f2d038e8c55538604543282a7ac768c6f9",
    3397,
+   null
+  ],
+  "examples/compare_numerical_ci.py": [
+   "e729a811a76cbff8f5c3cfcff695859b8f3ec316430cba6933d0ed2509d94cc8",
+   12335,
    null
   ],
   "examples/coverage_ci.py": [

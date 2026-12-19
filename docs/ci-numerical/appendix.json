@@ -1,0 +1,290 @@
+{
+  "audit_lines": [
+    "PASS clean v3.7.2 buildkit sources and 20,477-entry inventory 772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+    "Checked range-00 58 files, ZIP SHA256 1ab6aef6a9ed8a54471cd4b77d5dfd69552735b732d69b36bccb56d13ece11d8",
+    "Checked range-01 58 files, ZIP SHA256 6cfdc4dd04638c3fd5f64e8716a9214e0d5f5c795f80beb9913001b9da594c37",
+    "Checked range-02 60 files, ZIP SHA256 ab991e151bc4f037566f2c32c388b67e02528d91e378367c82e445946d33e45f",
+    "Checked range-03 59 files, ZIP SHA256 ca6a00cb494830d06983bd644aaa175e88631dd48dd434a899d47829f6a9ccd0",
+    "Checked range-04 59 files, ZIP SHA256 4fc5c1b557fd23672a134caa7a9cbbeb68524b5b4714fa918549ebfa82427760",
+    "Checked range-05 59 files, ZIP SHA256 0a22310cfc93d3a4d7e8e5e7fcaf82c3b98a81bf41cffe5bc24a21518c5194ef",
+    "Checked range-06 59 files, ZIP SHA256 84ffe363cf6194aa4051b3f195424919d23cce3a5d8e42a6d5ef83f515daec45",
+    "Checked range-07 59 files, ZIP SHA256 1508bf5ac828ced76408155715be8b4b621d1e60cdfb28a7fd3b84984f8d3819",
+    "Checked range-08 59 files, ZIP SHA256 ea58598311464e17ae4ac7f74b2da673d4e3482949b7dcb0e7f9e33281154de0",
+    "Checked range-09 59 files, ZIP SHA256 ea9541f5665e9d266e9a73e90add9662df76b856d30d8dd05a0b9f8f3c80451a",
+    "Checked range-10 60 files, ZIP SHA256 2fe29f4b0aa57c47edd60ade89192773c748b92e8060247bca875223a513e427",
+    "Checked range-11 59 files, ZIP SHA256 766e4c8d77f084f555df232ecef3a0caf8a1e0e19cf029dc0eea07ed5d019534",
+    "Checked support 10 files, ZIP SHA256 0a659fcc37ce7a1762c8492164aee0ea4ecafc01f4f94c1df716d9b31c5b3c97",
+    "PASS 312 primitive signed patterns, 104 positive, maximum total fee 66",
+    "Verified 7 33 entries.",
+    "Verified 8 36 entries.",
+    "Checked 684 fresh output files with 11071785 boxes.",
+    "Matched all 660 comparisons including the margin calculation.",
+    "PASS 660/660 schedule and support checks, full replay receipts matched.",
+    "appendix-report 722 files, ZIP SHA256 18f0086fe83024e0d9dbce32b8d00bfb52f3d57de7b643d745eae9d9eca8d094"
+  ],
+  "buildkits_sha256": "772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+  "jobs": [
+    {
+      "artifact": {
+        "bytes": 227093,
+        "files": 722,
+        "id": 17329166419,
+        "manifest_sha256": "1776780791b8aeed8d082d1ec27cdef27aec118f9bf4fb2e9a36bf22c119b88a",
+        "name": "audit-appendix",
+        "sha256": "25f808ef37e639b3c9a61ec7fc406e5828efc73b83b4654b591869ce23287a2e",
+        "zip_sha256": "18f0086fe83024e0d9dbce32b8d00bfb52f3d57de7b643d745eae9d9eca8d094"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:34:36Z",
+      "id": 155934519101,
+      "label": "appendix-report",
+      "name": "Read all 684 outputs with both full verifiers",
+      "started": "2026-12-19T20:33:54Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155934519101"
+    },
+    {
+      "artifact": {
+        "bytes": 18014,
+        "files": 58,
+        "id": 17325586424,
+        "manifest_sha256": "5cdf1ec184d18774f57c0d5360fe4c2558bd8812693a5d821072d4bad2a34312",
+        "name": "appendix-range-00",
+        "sha256": "0d987bb3384da1f605aa896decb429ed9374f51dd9a5bd5445187d2a92a20ba9",
+        "zip_sha256": "1ab6aef6a9ed8a54471cd4b77d5dfd69552735b732d69b36bccb56d13ece11d8"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:57:52Z",
+      "id": 155819705441,
+      "label": "range-00",
+      "name": "Recompute labelled ranges / range-00",
+      "started": "2026-12-19T17:51:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819705441"
+    },
+    {
+      "artifact": {
+        "bytes": 17642,
+        "files": 58,
+        "id": 17324126230,
+        "manifest_sha256": "b9b66f50af7ca86de457d8a9deb251bd1771d09db7b321a3f00730791dd2c9da",
+        "name": "appendix-range-01",
+        "sha256": "5418f78b53adbfbf3e3bf4ce241548cd305e72ff9a58c022dfaf197380744b92",
+        "zip_sha256": "6cfdc4dd04638c3fd5f64e8716a9214e0d5f5c795f80beb9913001b9da594c37"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:23:17Z",
+      "id": 155819705107,
+      "label": "range-01",
+      "name": "Recompute labelled ranges / range-01",
+      "started": "2026-12-19T17:30:44Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819705107"
+    },
+    {
+      "artifact": {
+        "bytes": 18402,
+        "files": 60,
+        "id": 17322439150,
+        "manifest_sha256": "c1a916d28e94c641693fa99d1adb2a78a838b86448a07c742d35fae9fc605001",
+        "name": "appendix-range-02",
+        "sha256": "1fd5d38dfb7b795a877209795957d07d5b3dc4bc705ee4fee57a4e113c9b8c55",
+        "zip_sha256": "ab991e151bc4f037566f2c32c388b67e02528d91e378367c82e445946d33e45f"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:56:23Z",
+      "id": 155819704936,
+      "label": "range-02",
+      "name": "Recompute labelled ranges / range-02",
+      "started": "2026-12-19T17:08:50Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819704936"
+    },
+    {
+      "artifact": {
+        "bytes": 18540,
+        "files": 59,
+        "id": 17324172699,
+        "manifest_sha256": "cb55dda546a674002d78a1b969f906a1ae7995e9d6f661c33f33fefaf24c3c3b",
+        "name": "appendix-range-03",
+        "sha256": "c75548147b4dae9909c23d23bdf114e922d516b89f4a91aa49b5abbb30824228",
+        "zip_sha256": "ca6a00cb494830d06983bd644aaa175e88631dd48dd434a899d47829f6a9ccd0"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:32:26Z",
+      "id": 155819705077,
+      "label": "range-03",
+      "name": "Recompute labelled ranges / range-03",
+      "started": "2026-12-19T17:30:10Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819705077"
+    },
+    {
+      "artifact": {
+        "bytes": 18004,
+        "files": 59,
+        "id": 17322237473,
+        "manifest_sha256": "60b2ec8e3e08adef681bb8e04d993771d3ec14c6b1dac422de7c8008f8465351",
+        "name": "appendix-range-04",
+        "sha256": "4f9963708a92a0c5a4b9ceb540ccce028007d9a8f775e469958f08f0efdd74e2",
+        "zip_sha256": "4fc5c1b557fd23672a134caa7a9cbbeb68524b5b4714fa918549ebfa82427760"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:51:44Z",
+      "id": 155819704967,
+      "label": "range-04",
+      "name": "Recompute labelled ranges / range-04",
+      "started": "2026-12-19T17:13:33Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819704967"
+    },
+    {
+      "artifact": {
+        "bytes": 18230,
+        "files": 59,
+        "id": 17321042074,
+        "manifest_sha256": "fc841c984f660bcf6afbe17df0d0fe81bc44a259d851e35350adb307c359aa9d",
+        "name": "appendix-range-05",
+        "sha256": "85477018583597d6c1ba650a2908402b83cddf7de1c12a1b5b0dc4371fe29a73",
+        "zip_sha256": "0a22310cfc93d3a4d7e8e5e7fcaf82c3b98a81bf41cffe5bc24a21518c5194ef"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:13:32Z",
+      "id": 155819704914,
+      "label": "range-05",
+      "name": "Recompute labelled ranges / range-05",
+      "started": "2026-12-19T16:24:34Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819704914"
+    },
+    {
+      "artifact": {
+        "bytes": 17901,
+        "files": 59,
+        "id": 17324413133,
+        "manifest_sha256": "b9fb4e6404b2f1d830eb2a8309c58b99d81598ea6354b8f8bb5be790a754c0ca",
+        "name": "appendix-range-06",
+        "sha256": "5175706e2347d6d0ec5c76ec24d1af36e4f8cf3d0b8a5ff6287d31948005f847",
+        "zip_sha256": "84ffe363cf6194aa4051b3f195424919d23cce3a5d8e42a6d5ef83f515daec45"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:39:01Z",
+      "id": 155819705110,
+      "label": "range-06",
+      "name": "Recompute labelled ranges / range-06",
+      "started": "2026-12-19T17:49:33Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819705110"
+    },
+    {
+      "artifact": {
+        "bytes": 18537,
+        "files": 59,
+        "id": 17323052576,
+        "manifest_sha256": "e609fa2654ca7a22746f6671d43c422c99195f97793e27199919e812eea8de24",
+        "name": "appendix-range-07",
+        "sha256": "89bb782397c8d6efd738bd65fa973884fafed9c9fdc663e23f9f46bea23f06e3",
+        "zip_sha256": "1508bf5ac828ced76408155715be8b4b621d1e60cdfb28a7fd3b84984f8d3819"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:06:24Z",
+      "id": 155819705078,
+      "label": "range-07",
+      "name": "Recompute labelled ranges / range-07",
+      "started": "2026-12-19T17:15:58Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819705078"
+    },
+    {
+      "artifact": {
+        "bytes": 18396,
+        "files": 59,
+        "id": 17326940749,
+        "manifest_sha256": "69279aafc4bbd240097c0d50e8c304d1855e22f39ce1b0356c7c972b424b9412",
+        "name": "appendix-range-08",
+        "sha256": "8b83fe02541f001c7bef40d48ca4a2fa5ee634edc102ddc005df6d8fe32fe701",
+        "zip_sha256": "ea58598311464e17ae4ac7f74b2da673d4e3482949b7dcb0e7f9e33281154de0"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:30:28Z",
+      "id": 155819704905,
+      "label": "range-08",
+      "name": "Recompute labelled ranges / range-08",
+      "started": "2026-12-19T18:31:46Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819704905"
+    },
+    {
+      "artifact": {
+        "bytes": 18091,
+        "files": 59,
+        "id": 17326357093,
+        "manifest_sha256": "648824910bdb82dd65a703974be3a24a0af6febaf4d0a3807ce1807ccb1f195b",
+        "name": "appendix-range-09",
+        "sha256": "cc949f7c4306e1605c238d780602b93e001a6307c40e1d25322f6ce76221f17d",
+        "zip_sha256": "ea9541f5665e9d266e9a73e90add9662df76b856d30d8dd05a0b9f8f3c80451a"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:22:52Z",
+      "id": 155819704989,
+      "label": "range-09",
+      "name": "Recompute labelled ranges / range-09",
+      "started": "2026-12-19T18:42:14Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819704989"
+    },
+    {
+      "artifact": {
+        "bytes": 18786,
+        "files": 60,
+        "id": 17328211046,
+        "manifest_sha256": "67a7c6fed92909a1d48cf812fe42b41e528866e4f9d9e12cfa9d9b3b73c44ab2",
+        "name": "appendix-range-10",
+        "sha256": "aaaaea43e704733c348878d11982a6289f1c9b460dfa2664313e51cd37761c18",
+        "zip_sha256": "2fe29f4b0aa57c47edd60ade89192773c748b92e8060247bca875223a513e427"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:02:37Z",
+      "id": 155819704940,
+      "label": "range-10",
+      "name": "Recompute labelled ranges / range-10",
+      "started": "2026-12-19T19:05:59Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819704940"
+    },
+    {
+      "artifact": {
+        "bytes": 18677,
+        "files": 59,
+        "id": 17328494814,
+        "manifest_sha256": "3fead4c60a441c300d02d87886040e2db8dd0ddb9ea03f01ca1d1fa15e43e3d6",
+        "name": "appendix-range-11",
+        "sha256": "7a7e78899eb26833cea5ad6f2bdce6bad9e4b2be7daf1eccaac66953f2c72bb5",
+        "zip_sha256": "766e4c8d77f084f555df232ecef3a0caf8a1e0e19cf029dc0eea07ed5d019534"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T20:33:52Z",
+      "id": 155819704878,
+      "label": "range-11",
+      "name": "Recompute labelled ranges / range-11",
+      "started": "2026-12-19T19:17:29Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819704878"
+    },
+    {
+      "artifact": {
+        "bytes": 5527,
+        "files": 10,
+        "id": 17314043740,
+        "manifest_sha256": "a05a1808de3d0365b9c315ecfc7c11d277c8140ecfbc2a8fde6c71095e2fc82e",
+        "name": "appendix-support",
+        "sha256": "668eda07db2048ab2e1821fbe2b7cbf3ce20ff5a37ef287f4cf7365b2246a9cb",
+        "zip_sha256": "0a659fcc37ce7a1762c8492164aee0ea4ecafc01f4f94c1df716d9b31c5b3c97"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T14:35:52Z",
+      "id": 155819704546,
+      "label": "support",
+      "name": "Standalone / support",
+      "started": "2026-12-19T14:35:04Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155819704546"
+    }
+  ],
+  "run": {
+    "attempt": 1,
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "groups": "16",
+    "head": "97da17856bad02ea2e354fac8cf2fb5837e28399",
+    "id": 50499576950,
+    "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499576950",
+    "workflow": ".github/workflows/long-replay.yml"
+  }
+}

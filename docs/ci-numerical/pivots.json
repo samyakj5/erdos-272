@@ -1,0 +1,313 @@
+{
+  "audit_lines": [
+    "PASS clean v3.7.2 buildkit sources and 20,477-entry inventory 772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+    "Checked lower-00 123 files, ZIP SHA256 f2b48974da6c9b9c2439d5346cd41331c7f54ef9c126aa781bec3107bebabe05",
+    "Checked lower-01 123 files, ZIP SHA256 e4f4229ff33dd0911562104ff68244639ccf6e9f43503351b69014e425493fe6",
+    "Checked lower-02 124 files, ZIP SHA256 9703f08b1bb553d42584e02a08e93e41d92ccd48a5a95732ade140fc6a75287a",
+    "Checked lower-03 123 files, ZIP SHA256 6cb4f666eebeefb3a5fb0201aa764f2378b8916202b4c8b68bfb0e204da645cf",
+    "PASS triple table [(8328, 7468, 5479), (725, 18, 3), (19, 0, 0), (6, 0, 0)] primitive rows 5482",
+    "PASS 31 16 pivots 0 recursive calls",
+    "PASS 32 16 pivots 0 recursive calls",
+    "PASS 33 17 pivots 82648 recursive calls",
+    "PASS 34 17 pivots 3052463 recursive calls",
+    "PASS 66 common-pair pivots, 423 rank pivots, 423 short-or-split pivots",
+    "PASS every assigned command consumed exactly once, 489",
+    "Checked ordinary-00 102 files, ZIP SHA256 0aa9fb4855ea5e37c8a34117cc73624060b0a49b5a38ef0fba9fd366df801f7b",
+    "Checked ordinary-01 102 files, ZIP SHA256 95f9c8a4e2d28cab06c8518e3aa955706621056bdcd50431073e36e47b945d82",
+    "Checked ordinary-02 102 files, ZIP SHA256 c75eb71f4ba39fd38a4e7d1eb0956f7ca11d421bb4261e5a7899c55100fecd5f",
+    "Checked ordinary-03 102 files, ZIP SHA256 332175782530580367d6362a0a7de0eebe802527770be819bca720244329b1d5",
+    "Checked ordinary-04 102 files, ZIP SHA256 cfec9066b6f700aae8e7220f4a47f3d0c11f33d111e00270f0eec24dec101bd1",
+    "Checked ordinary-05 101 files, ZIP SHA256 1f9f32b014b52a50017e8003089c821e896d8b70c08f6d144664a26748e1ef11",
+    "Checked ordinary-06 101 files, ZIP SHA256 3b82331df03b4e879d727862a4c48c04c51dbeb9d3de7545987be6cd817afc88",
+    "Checked extra-00 4 files, ZIP SHA256 f9d96995dfff83b0b7b8060ce9ed438a7d88700243ff6381c18d8fd10d51fb1c",
+    "Checked extra-01 4 files, ZIP SHA256 d472d3707d7a695c2c04aae44749c77a47415be2a0b4f40f234bb7a8aa95a39d",
+    "Checked extra-02 4 files, ZIP SHA256 f39b8a2b4b06da4237b9c84b3729f73c768e69d1ce55e0f03ec590b2782fc849",
+    "PASS 59 30 retained pairs, 11223 translations",
+    "CHECKED union 710 nominal inputs, 705 ordinary plus 6 supplements minus 1 overlap",
+    "PASS every assigned command consumed exactly once, 714",
+    "pivots-report 1224 files, ZIP SHA256 abcd396e4737625bf8c8027245375964fbf0b31f64ee6ddd9fef4462d9e87b5e"
+  ],
+  "buildkits_sha256": "772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+  "jobs": [
+    {
+      "artifact": {
+        "bytes": 3640,
+        "files": 4,
+        "id": 17325026894,
+        "manifest_sha256": "4d2f819a3f66b1580c216b0d95aaba1b3f52e74013e89af38b27a76056cc5758",
+        "name": "pivots-extra-00",
+        "sha256": "54ffb9923a8af2ce0c3b0df30833503de545cbe0968ce5f2b7ef2e09b3c9cccf",
+        "zip_sha256": "f9d96995dfff83b0b7b8060ce9ed438a7d88700243ff6381c18d8fd10d51fb1c"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:55:57Z",
+      "id": 155819148266,
+      "label": "extra-00",
+      "name": "Fresh pivots / extra-00",
+      "started": "2026-12-19T18:53:11Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148266"
+    },
+    {
+      "artifact": {
+        "bytes": 2499,
+        "files": 4,
+        "id": 17324782792,
+        "manifest_sha256": "d7f8893a951af54fb91bbf6160960cb8a8f4fb928e67543f67352e55fba0f772",
+        "name": "pivots-extra-01",
+        "sha256": "63ce0285649e843cf6d0062aa61519fab5a8877b0a1fe2931596c556634fa1dd",
+        "zip_sha256": "d472d3707d7a695c2c04aae44749c77a47415be2a0b4f40f234bb7a8aa95a39d"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:56:59Z",
+      "id": 155819148373,
+      "label": "extra-01",
+      "name": "Fresh pivots / extra-01",
+      "started": "2026-12-19T18:55:52Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148373"
+    },
+    {
+      "artifact": {
+        "bytes": 7810,
+        "files": 4,
+        "id": 17325472444,
+        "manifest_sha256": "078889f6a62c784e4d4e95a82ad143f49d163d2e76f87620a2e25f2e93d124ea",
+        "name": "pivots-extra-02",
+        "sha256": "3081c883ba7dc3ca488f1afc18df3e10103873124576dcecf7e2dfe49d155a10",
+        "zip_sha256": "f39b8a2b4b06da4237b9c84b3729f73c768e69d1ce55e0f03ec590b2782fc849"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:05:56Z",
+      "id": 155819148380,
+      "label": "extra-02",
+      "name": "Fresh pivots / extra-02",
+      "started": "2026-12-19T18:57:01Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148380"
+    },
+    {
+      "artifact": {
+        "bytes": 68377,
+        "files": 123,
+        "id": 17319133584,
+        "manifest_sha256": "13040fd8ad3fa7fbb0713c80c159085a4ce46c0a3cd95f8e4c6e39ba8e88b8c2",
+        "name": "pivots-lower-00",
+        "sha256": "cf9770dc28e2742a44118008ebb24adb1e668879fa88d14aebb8b2fbd57a84b9",
+        "zip_sha256": "f2b48974da6c9b9c2439d5346cd41331c7f54ef9c126aa781bec3107bebabe05"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:43:40Z",
+      "id": 155819148311,
+      "label": "lower-00",
+      "name": "Fresh pivots / lower-00",
+      "started": "2026-12-19T16:00:04Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148311"
+    },
+    {
+      "artifact": {
+        "bytes": 68674,
+        "files": 123,
+        "id": 17321375675,
+        "manifest_sha256": "3913ab151b9116aaac636beae008255b8b37a60b9c48d8df5668788a266881ca",
+        "name": "pivots-lower-01",
+        "sha256": "5fcea5729da41c03a871f85588cb02b46b6a2d490c4963d58a8e30e30f800c78",
+        "zip_sha256": "e4f4229ff33dd0911562104ff68244639ccf6e9f43503351b69014e425493fe6"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:17:02Z",
+      "id": 155819148322,
+      "label": "lower-01",
+      "name": "Fresh pivots / lower-01",
+      "started": "2026-12-19T16:33:40Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148322"
+    },
+    {
+      "artifact": {
+        "bytes": 72504,
+        "files": 124,
+        "id": 17319395804,
+        "manifest_sha256": "6c219d81bf6535115f5a777ae992a015b038f79cc2d6b10afb3fed9edfcc4eff",
+        "name": "pivots-lower-02",
+        "sha256": "7c80c292467f913dfab73c4338deaf59455f73c89b4fa3995b2a6b48e5f008ab",
+        "zip_sha256": "9703f08b1bb553d42584e02a08e93e41d92ccd48a5a95732ade140fc6a75287a"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:30:54Z",
+      "id": 155819148081,
+      "label": "lower-02",
+      "name": "Fresh pivots / lower-02",
+      "started": "2026-12-19T15:43:51Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148081"
+    },
+    {
+      "artifact": {
+        "bytes": 72613,
+        "files": 123,
+        "id": 17317304909,
+        "manifest_sha256": "5930a05a963d4baa7c8f494ecdefaa8711fe88955e33a82908b5313bb3f1f5f1",
+        "name": "pivots-lower-03",
+        "sha256": "4a7fdd3b485b402afd6d31bdc4b6030bf38d040c421cfb728600dba6a0eeb924",
+        "zip_sha256": "6cb4f666eebeefb3a5fb0201aa764f2378b8916202b4c8b68bfb0e204da645cf"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T16:12:17Z",
+      "id": 155819148270,
+      "label": "lower-03",
+      "name": "Fresh pivots / lower-03",
+      "started": "2026-12-19T15:46:13Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148270"
+    },
+    {
+      "artifact": {
+        "bytes": 69098,
+        "files": 102,
+        "id": 17320606582,
+        "manifest_sha256": "53d372f14b8e08d4689087ac42961b2d15a096bc98ab4289e26a4ed79e3e9ece",
+        "name": "pivots-ordinary-00",
+        "sha256": "eed5c502b97798d89add062dccfb73f72e53fa8a776fe6ca839388874b1a84aa",
+        "zip_sha256": "0aa9fb4855ea5e37c8a34117cc73624060b0a49b5a38ef0fba9fd366df801f7b"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:07:44Z",
+      "id": 155819148331,
+      "label": "ordinary-00",
+      "name": "Fresh pivots / ordinary-00",
+      "started": "2026-12-19T16:44:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148331"
+    },
+    {
+      "artifact": {
+        "bytes": 91165,
+        "files": 102,
+        "id": 17322525889,
+        "manifest_sha256": "1e3965c88de33b3196bb9d32c67a1fc0604b47eeb64380f7b49a10b316ab4af7",
+        "name": "pivots-ordinary-01",
+        "sha256": "1745961b06ca6f805a9a54dd72df6f9aa080186a260cb8ae710e97e0ec7cd0cf",
+        "zip_sha256": "95f9c8a4e2d28cab06c8518e3aa955706621056bdcd50431073e36e47b945d82"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:47:19Z",
+      "id": 155819148344,
+      "label": "ordinary-01",
+      "name": "Fresh pivots / ordinary-01",
+      "started": "2026-12-19T16:38:24Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148344"
+    },
+    {
+      "artifact": {
+        "bytes": 85675,
+        "files": 102,
+        "id": 17321151794,
+        "manifest_sha256": "63c1169ee5f47d63d7f053b7152fabf14e7b2ebf4a90a22b08df3040fbda1408",
+        "name": "pivots-ordinary-02",
+        "sha256": "12a8bea15a2096fafc64afcaae6242343e6de0ad79588598362e244b215323ac",
+        "zip_sha256": "c75eb71f4ba39fd38a4e7d1eb0956f7ca11d421bb4261e5a7899c55100fecd5f"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:16:46Z",
+      "id": 155819148372,
+      "label": "ordinary-02",
+      "name": "Fresh pivots / ordinary-02",
+      "started": "2026-12-19T16:10:04Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148372"
+    },
+    {
+      "artifact": {
+        "bytes": 79964,
+        "files": 102,
+        "id": 17322197649,
+        "manifest_sha256": "7514dbd20fee895ee19e92f8e2764b5d24decb38da3ec52bc3aaa15908b8635e",
+        "name": "pivots-ordinary-03",
+        "sha256": "d341241f10902ce2f9608c06a8bdd1de86bf44d7349ce4907199c94386240c1d",
+        "zip_sha256": "332175782530580367d6362a0a7de0eebe802527770be819bca720244329b1d5"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:52:03Z",
+      "id": 155819148353,
+      "label": "ordinary-03",
+      "name": "Fresh pivots / ordinary-03",
+      "started": "2026-12-19T17:07:46Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148353"
+    },
+    {
+      "artifact": {
+        "bytes": 70589,
+        "files": 102,
+        "id": 17321804408,
+        "manifest_sha256": "4dcc6912dc00e3503e903d485c5ed16461e153621ec8563716253f9a0fccae2d",
+        "name": "pivots-ordinary-04",
+        "sha256": "f37bf4ebc73f22effe34dadfec42d2e55ce6fd06a425a101a4d05689ae06bfca",
+        "zip_sha256": "cfec9066b6f700aae8e7220f4a47f3d0c11f33d111e00270f0eec24dec101bd1"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T17:50:56Z",
+      "id": 155819148368,
+      "label": "ordinary-04",
+      "name": "Fresh pivots / ordinary-04",
+      "started": "2026-12-19T17:17:04Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148368"
+    },
+    {
+      "artifact": {
+        "bytes": 75716,
+        "files": 101,
+        "id": 17325282023,
+        "manifest_sha256": "b191b4f495fffe9a3d075c835ef666758c1405e1b67beeece050a2e0e41d192f",
+        "name": "pivots-ordinary-05",
+        "sha256": "5aad18b90eb49b20223becb3958b3dca3ce8c6dd71aae9a6fc90a34a7f7c5298",
+        "zip_sha256": "1f9f32b014b52a50017e8003089c821e896d8b70c08f6d144664a26748e1ef11"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T18:55:50Z",
+      "id": 155819148251,
+      "label": "ordinary-05",
+      "name": "Fresh pivots / ordinary-05",
+      "started": "2026-12-19T18:07:57Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148251"
+    },
+    {
+      "artifact": {
+        "bytes": 74211,
+        "files": 101,
+        "id": 17326437296,
+        "manifest_sha256": "0230bd914808eb971813e648e8d3338918312ed915b70a4f9b64b480357eb027",
+        "name": "pivots-ordinary-06",
+        "sha256": "1713145acbf381ae1352c844b068fc2128b96c1dae42db69d01cb41d778f1cd4",
+        "zip_sha256": "3b82331df03b4e879d727862a4c48c04c51dbeb9d3de7545987be6cd817afc88"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:25:33Z",
+      "id": 155819148367,
+      "label": "ordinary-06",
+      "name": "Fresh pivots / ordinary-06",
+      "started": "2026-12-19T18:43:56Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155819148367"
+    },
+    {
+      "artifact": {
+        "bytes": 965782,
+        "files": 1224,
+        "id": 17327535204,
+        "manifest_sha256": "60474d174d6b44f5d6e3ab6273ce1efcad37034457175204041c222f442b4775",
+        "name": "audit-pivots",
+        "sha256": "6030c4432a4735e84fe3cf4b426eb543ddb88372dd2322c6251a6f3175345e3d",
+        "zip_sha256": "abcd396e4737625bf8c8027245375964fbf0b31f64ee6ddd9fef4462d9e87b5e"
+      },
+      "conclusion": "success",
+      "finished": "2026-12-19T19:42:33Z",
+      "id": 155912855404,
+      "label": "pivots-report",
+      "name": "Check all lower pivots and the upper union of 710",
+      "started": "2026-12-19T19:27:17Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155912855404"
+    }
+  ],
+  "run": {
+    "attempt": 1,
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "groups": "13, 14",
+    "head": "380bfb0a40bd07cf3240711797f257ba455a3d56",
+    "id": 50499397732,
+    "url": "https://github.com/samyakj5/erdos-272/actions/runs/50499397732",
+    "workflow": ".github/workflows/pivots-replay.yml"
+  }
+}

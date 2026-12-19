@@ -1,6 +1,6 @@
 # Public numerical checks for Erdős #272
 
-On 19 December 2026 we launched the five manual GitHub Actions runs below. They cover the long numerical groups in the [v3.7.2 replay](../REPLAY.md), plus the certificate at 21 and two supporting calculations. **1 of 5 final audits passed.** The other runs are in progress. The group numbers refer to the [original internal logs](logs/README.md).
+On 19 December 2026 we launched the five manual GitHub Actions runs below. They cover the long numerical groups in the [v3.7.2 replay](../REPLAY.md), plus the certificate at 21 and two supporting calculations. **Four of five final audits passed.** The four-point run is in progress. The group numbers refer to the [original internal logs](logs/README.md).
 
 | Groups | Calculation and method | GitHub run | Required final check |
 | --- | --- | --- | --- |
@@ -17,6 +17,9 @@ The final jobs check that every required task ran and that the results agree wit
 | Calculation | Final job | Finished in UTC | Record | Output |
 | --- | --- | --- | ---: | ---: |
 | Size five | [Passed](https://github.com/samyakj5/erdos-272/actions/runs/50499770616/job/155894208373) | 2026-12-19 19:17:27 | [14 inputs](ci-numerical/five.json) | [15 archives](ci-numerical/five.zip) |
+| Pivots | [Passed](https://github.com/samyakj5/erdos-272/actions/runs/50499397732/job/155912855404) | 2026-12-19 19:42:33 | [14 inputs](ci-numerical/pivots.json) | [15 archives](ci-numerical/pivots.zip) |
+| Certificate and geometry | [Passed](https://github.com/samyakj5/erdos-272/actions/runs/50499092597/job/155932679362) | 2026-12-19 20:28:14 | [19 inputs](ci-numerical/geometry.json) | [19 archives](ci-numerical/geometry.zip) |
+| Appendix B | [Passed](https://github.com/samyakj5/erdos-272/actions/runs/50499576950/job/155934519101) | 2026-12-19 20:34:36 | [13 inputs](ci-numerical/appendix.json) | [14 archives](ci-numerical/appendix.zip) |
 
 From a checkout containing this page, use Python 3.11 or later. The first command verifies all the saved records. The other two list the files from the size-five audit and print its ledger.
 
@@ -26,11 +29,22 @@ python3 -ISB examples/check_numerical_ci.py five --show five-report
 python3 -ISB examples/check_numerical_ci.py five --show five-report/ledger-audit.txt
 ```
 
-The [reader](../examples/check_numerical_ci.py) checks 14 input records, 1 audit and 15 archives. Each ZIP contains the original GitHub job archives, including the final audit. We keep only the digests for jobs transferring compiled libraries. The reader verifies the job list, file sizes, hashes, run IDs and the links between the outputs and the final audit. It does not execute the archived files. For a fresh calculation use the [replay instructions](../REPLAY.md).
+The [reader](../examples/check_numerical_ci.py) checks 60 input records, 4 audits and 63 archives. Each ZIP contains the original GitHub job archives, including the final audit. We keep only the digests for jobs transferring compiled libraries. The reader verifies the job list, file sizes, hashes, run IDs and the links between the outputs and the final audit. It does not execute the archived files. For a fresh calculation use the [replay instructions](../REPLAY.md).
 
 Use any saved group name in place of `five` and a job label from the corresponding JSON record. To check separately downloaded GitHub archives, put the unmodified `audit-<group>.zip` and any additional job ZIPs in a directory and pass `--archives DIRECTORY` with the group name.
 
-The separate [Lean run](https://github.com/samyakj5/erdos-272/actions/runs/50529522831) checks the [preliminary bounds and case selection](inputs-ci.md).
+The [preliminary bounds and case selection](inputs-ci.md) have a separate Lean check. Its status is independent of these numerical results.
+
+### Quick comparison with the release
+
+Run `python3 -ISB examples/compare_numerical_ci.py` from the same checkout. It compares the saved evidence with the [original logs](logs/README.md) in memory, without installing a compiler. The [comparison code](../examples/compare_numerical_ci.py) checks the following.
+
+* **Size five.** Match the 1,106 primary keys and 935 further entries to the two lists in the original ledger. Check the margins, exceptional entry and summary.
+* **Pivots.** Match the 489 lower, 705 ordinary and nine supplementary calls to the joined files. Check the two reported pivot totals against the original logs.
+* **Geometry.** Compare the pass lines for groups 02, 03 and 06, the 42 selected tests except for their elapsed times, all 795 middle calls and each of the 256 upper box counts.
+* **Appendix B.** Reconstruct the 660 indices and 684 logs, check the three subdivisions of board 61 for gaps or overlap, and compare the outcome counts and direct margin against the released records.
+
+The comparison checks the recorded data. It cannot recover an unprinted branch of a search or establish the mathematical rules used to discard it.
 
 ## How to check a run
 
