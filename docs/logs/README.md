@@ -1,6 +1,6 @@
 # Recorded computation output
 
-All numerical groups in this internal Linux replay passed. These files contain the **top-level command output** for each of the 18 completed groups, including the distribution checks and two supporting Lean checks. We include 23 additional logs and tables used in the checks. The full temporary working directories are omitted. The endpoint Lean replay is a separate nineteenth group.
+All numerical groups in this internal Linux replay passed. These files contain the **top-level command output** for the first 18 groups, including the distribution checks and two supporting Lean checks. We include 23 additional logs and tables used in the checks. The full temporary working directories are omitted. The [nineteenth group](../endpoint-internal.json) checked the endpoint theorems. See the [verification record](../status.md) for the timeout and successful resumption and the [public runs](../numerical-ci.md) for the separate GitHub calculations.
 
 The run used the v3.7.1 inputs. All 20,477 entries under `buildkits/` and the six archive digests and sizes match [v3.7.2](https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2). The additional printed-table program ran on v3.7.2. The [machine-readable record](../replay-numerical.json) gives the original transcript digests, selected lines, times and exit codes. [FILES.json](../../FILES.json) gives the digests of these public copies. Where marked, temporary paths are abbreviated and trailing whitespace removed. No calculation lines were omitted.
 

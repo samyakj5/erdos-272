@@ -2,7 +2,7 @@
 
 **Samyak Jain** · University of Illinois Urbana-Champaign · December 2026
 
-**Erdős #272 · Preprint for review.** The manuscript proposes a computer-assisted proof for every positive integer. A fresh end-to-end replay is in progress. The Lean development covers the outer ranges and parts of the reduction. No independent human review or all-range Lean verification is claimed.
+**Erdős #272 · Preprint for review.** The manuscript presents a computer-assisted proof for every positive integer. All 19 groups in the [internal replay](docs/status.md) passed. The [public numerical checks](docs/numerical-ci.md) are in progress. The reductions and calculations for 21–299 still require independent review.
 
 [19-page guide](paper/guide/Erdos-272-guide.pdf) · [525-page preprint](paper/Erdos-272.pdf) · [Paper, code and six archives](https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2) · [LaTeX](paper/tex/main.tex) · [Verification guide](REPLAY.md) · [Lean statements](docs/bridge.md) · [Further Lean results](extensions/README.md)
 
@@ -14,7 +14,7 @@ $$t(n)=\binom n2+\left\lceil\frac n4\right\rceil \qquad(n\ge 1).$$
 
 This is the value attained by Szabó's construction. The result addresses [Erdős problem 272](https://www.erdosproblems.com/272) and the conjecture in [Yang's paper](https://arxiv.org/abs/2607.23004). The theorem concerns the maximum size. It makes no assertion that every extremal family has a common point.
 
-[Why the cases cover every family](docs/coverage.md) · [Numerical replay logs](docs/logs/README.md) · [Endpoint axiom report](docs/axioms.md) · [Public Lean checks](docs/endpoint-ci.md)
+[Why the cases cover every family](docs/coverage.md) · [Public numerical runs](docs/numerical-ci.md) · [Internal replay logs](docs/logs/README.md) · [Endpoint axiom report](docs/axioms.md) · [Public Lean checks](docs/endpoint-ci.md)
 
 The [linear-error theorem](https://github.com/samyakj5/erdos-272/actions/runs/49543497638/job/152538632778) passed a public build from source and a fresh Lean kernel replay on 15 December 2026. It establishes $t(n)=n^2/2+O(n)$ without using the middle-range computations.
 
@@ -22,7 +22,7 @@ The [public endpoint check](https://github.com/samyakj5/erdos-272/actions/runs/4
 
 ## Reading the proof
 
-The [short guide](paper/guide/Erdos-272-guide.pdf) gives the construction and proves the upper bound for families with a common point. Sections 4–8 explain how the proposed proof handles the remaining families. Section 9 assembles the ranges and cites the finite comparisons in the full preprint. The [guide’s LaTeX source](paper/guide/tex/main.tex) builds with pdfLaTeX.
+The [short guide](paper/guide/Erdos-272-guide.pdf) gives the construction and proves the upper bound for families with a common point. Sections 4–8 explain how the proof handles the remaining families. Section 9 assembles the ranges and cites the finite comparisons in the full preprint. The [guide’s LaTeX source](paper/guide/tex/main.tex) builds with pdfLaTeX.
 
 To check the counts in Section 9 and the estimate for equal minima of three on 94–299, run
 

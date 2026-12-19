@@ -1,0 +1,105 @@
+{
+  "scope": "Group 19 of the internal Linux run. The second attempt reused the objects built by the first and ran a fresh kernel check of OuterBridge and its imports.",
+  "numerical_record": "replay-numerical.json",
+  "numerical_record_sha256": "c9e2b03fbdd852c71d680b634de2103113690122ce2972be20631733eeef049a",
+  "buildkits_sha256": "772c528c81bfaeb614525fd5827a38850edb3c429d49313f626430b34a03811f",
+  "attempts": [
+    {
+      "started_utc": "2026-12-14T14:08:53Z",
+      "finished_utc": "2026-12-16T14:08:53Z",
+      "wall_limit_seconds": 172800,
+      "exit_code": 124,
+      "transcript_sha256": "266e5d9df0c22bf1aef1fee387aff79b34725c236b93f9528de9732e1079a844"
+    },
+    {
+      "started_utc": "2026-12-16T14:09:06Z",
+      "finished_utc": "2026-12-17T23:46:56Z",
+      "wall_limit_seconds": 518400,
+      "exit_code": 0,
+      "transcript_sha256": "e350376fd6524441ada0c20826702cec44da491a26e39f5e2e676dec61f55666"
+    }
+  ],
+  "last_attempt_lines": [
+    "PASS nine dependencies at pinned revisions",
+    "Fresh replay passed for OuterBridge and its imports.",
+    "The all-board equality still requires the interval from 21 through 299."
+  ],
+  "last_attempt_axioms": {
+    "Conjectures.Erdos272.erdos_272_to_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Conjectures.Erdos272.erdos_272_twenty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Conjectures.Erdos272.erdos_272_300": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Conjectures.Erdos272.erdos_272_outer_20_300": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos272.erdos_272.answer": [],
+    "Erdos272.ap_equiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos272.sizes_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos272.maximum_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos272.statement_equiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos272.full_statement_equiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos272.missing_range_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos272.eventual_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos272.erdos_272.variants.szabo_strong": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos272.outer_value_20_300": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos272.remaining_21_299": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos272.remaining_values_21_299": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
