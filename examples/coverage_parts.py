@@ -56,7 +56,7 @@ def source(name, digest):
     return runpy.run_path(str(path))
 
 
-main_driver = source("coverage_ci.py", "ca9544586e40f2170bd2cf2687f88f04520df060b55584bdeb96923d1f6ad75c")
+main_driver = source("coverage_ci.py", "010a6baae3a84889ee2b417d73062ac8cd469eee5de5a0419abce35a78a8e64b")
 main_driver["helper"]()
 builder = source("endpoint_ci.py", "05d785e33021e7f93286a124e7f684c7d15b3d05d07733b2787fd2aaef7f1f05")
 sha, check_rows = builder["sha"], builder["verify_record"]
@@ -141,13 +141,37 @@ def save(work, name, part, files, prior):
     print("Packed", name, len(part), "modules", len(paths), "objects", sha(archive), flush=True)
 
 
-def restore(work, path, name, part, files, pins):
+def saved_build():
+    """Only the 33 source jobs already verified in run 50556030999."""
+    p = HERE.parent / "docs/ci-coverage/producers.json"
+    require(not p.is_symlink() and sha(p) ==
+            "932e60d4994f04597586f092fbbd6f67a81e3f8e5feeb1541963661578c734a6", "Producer record")
+    data = json.loads(p.read_text())
+    require(data["revision"] == "bab56f8c7f0ac0e5655e692603248edf5812e459"
+            and data["run"] == 50556030999 and data["tools"] == main_driver["TOOLS"]
+            and data["compiler"] == builder["release"]["LEAN_COMMIT"]
+            and data["driver"] == "dc09a16834a52bbf35ad12621b471524975499824e1793b8bee496c7652eabfe"
+            and set(data["parts"]) == set(data["jobs"]) == set(earlier("audit")), "Previous build")
+    for name, job in data["jobs"].items():
+        require(job["result"] == "success" and job["source"] == data["revision"]
+                and job["name"] == name and job["count"] == SIZES[name], "Original job " + name)
+        expected = [f'Checked {k} {SIZES[k]} modules {data["parts"][k]}' for k in earlier(name)]
+        require(job["checked"] == expected, "Original input hashes " + name)
+    return data
+
+
+def restore(work, path, name, part, files, pins, prior=None):
     obj = work / "obj"
     paths = builder["members"](part, "core")
+    expected = identity()
+    if prior is not None:
+        require(sha(path) == prior["parts"][name], "Previous artifact hash " + name)
+        expected["source"][:2] = [prior["revision"], str(prior["run"])]
+        expected["driver"] = prior["driver"]
     with zipfile.ZipFile(path) as z:
         require(z.namelist() == ["record.json", *paths], "Archive members " + name)
         record = json.loads(z.read("record.json"))
-        require(record["identity"] == identity() and record["group"] == name, "Build identity")
+        require(record["identity"] == expected and record["group"] == name, "Build identity")
         require(record["inputs"] == {key: pins[key] for key in earlier(name)},
                 "Inconsistent prerequisites " + name)
         require(set(record["objects"]) == set(paths), "Object inventory")
@@ -182,7 +206,9 @@ def status(work, finished):
         show_capacity(work)
 
 
-def compile_layer(name, inputs, work, env, deps, files, n):
+def compile_layer(name, inputs, work, env, deps, files, n, *, resume=False):
+    require(not resume or name == "audit", "Only the final audit can use this previous build")
+    prior = saved_build() if resume else None
     groups = partition(deps)
     needed = earlier(name)
     require(not needed or {p.name for p in inputs.iterdir()} == {k + ".zip" for k in needed},
@@ -190,7 +216,7 @@ def compile_layer(name, inputs, work, env, deps, files, n):
     records, pins = {}, {}
     for label in needed:
         archive = inputs / (label + ".zip")
-        rows = restore(work, archive, label, groups[label], files, pins)
+        rows = restore(work, archive, label, groups[label], files, pins, prior)
         require(records.keys().isdisjoint(rows), "Duplicate module")
         records.update(rows)
         pins[label] = sha(archive)
@@ -224,6 +250,8 @@ def main():
     p.add_argument("work", type=Path)
     p.add_argument("incoming", type=Path)
     p.add_argument("--jobs", type=int, default=1)
+    p.add_argument("--resume", action="store_true",
+                   help="For audit only, verify and use the pinned 33 input archives of run 50556030999")
     args = p.parse_args()
     require(Path.cwd() == HERE.parent, "Run at the repository root")
     work, incoming = args.work.resolve(), args.incoming.resolve()
@@ -234,7 +262,8 @@ def main():
     progress = threading.Thread(target=status, args=(work, finished), daemon=True)
     progress.start()
     try:
-        main_driver["check"](work, args.jobs, stage=lambda *a: compile_layer(args.name, incoming, *a))
+        main_driver["check"](work, args.jobs, stage=lambda *a: compile_layer(
+            args.name, incoming, *a, resume=args.resume))
     finally:
         finished.set()
         progress.join()

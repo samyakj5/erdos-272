@@ -204,14 +204,22 @@ def staged(work, lib, files):
 
 
 def check_axioms(text):
+    """Accept Lean's line breaks only inside the printed bracketed lists."""
     valid = {"propext", "Classical.choice", "Quot.sound"}
     seen = []
-    for line in text.splitlines():
+    lines = iter(text.splitlines())
+    for line in lines:
         if "axioms" not in line:
             continue
-        m = re.fullmatch(r"'([^']+)' depends on axioms: \[([^\]]+)\]", line)
-        if m:
-            require(set(m[2].split(", ")) <= valid, line)
+        if "' depends on axioms:" in line:
+            while "]" not in line:
+                extra = next(lines, None)
+                require(extra and "axioms" not in extra, "Truncated axiom list")
+                line += "\n" + extra
+            m = re.fullmatch(r"'([^']+)' depends on axioms:\s*\[([^\[\]]+)\]", line)
+            require(m, line)
+            names = [s.strip() for s in m[2].split(",")]
+            require(len(names) == len(set(names)) and set(names) <= valid, line)
         else:
             m = re.fullmatch(r"'([^']+)' does not depend on any axioms", line)
             require(m, line)

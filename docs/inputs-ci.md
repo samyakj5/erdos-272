@@ -35,7 +35,7 @@ Two [single-runner attempts](https://github.com/samyakj5/erdos-272/actions/runs/
 
 The [current build](../examples/coverage_parts.py) checks the original source manifests and substitutes one proof in its temporary build tree. Compare [the original](../extensions/LeanNext/LargeHeightShortA.lean) and [the replacement](../examples/LargeHeightShortA.lean). Both prove the same statement of `LargeHeightShortA.first` for boards 100–109. The new proof uses the fast row calculation already used for boards 110–299. The [identity `LargeHeightFast.row_eq`](../extensions/LeanNext/LargeHeightFast.lean#L40) proves equality of those Boolean results for every board. Function extensionality and congruence of the scan give the original conclusion from the fast scan. Neither the statement nor the public release files change.
 
-Each stage imports only the checked results of preceding stages in this run.
+In a full build each stage imports only the checked results of preceding stages in the same run.
 
 | Stage | Newly compiled modules |
 | --- | ---: |
@@ -52,6 +52,12 @@ Each stage imports only the checked results of preceding stages in this run.
 | Total | 1,860 |
 
 Each runner compiles one module at a time. For jobs after the shared dependencies and serial checks, the [resource setup](../examples/coverage_memory.sh) allows a GitHub-hosted Linux runner to use up to 16 GiB of temporary disk space for swap during compilation. The proof commands and acceptance conditions are the same with or without this space. Each job checks the source revision, toolchain and manifests. A handoff records the hash of each input archive and each compiled file, including private declarations. The final job checks the exact list of modules and all 33 handoffs before running the axiom and kernel checks. Its `coverage-inputs` artifact includes `parts.json`. Compare those hashes with the `Packed` lines from the 33 producers.
+
+### Source build and final audit
+
+[Run 50556030999](https://github.com/samyakj5/erdos-272/actions/runs/50556030999) built all 1,860 modules from source at [`bab56f8`](https://github.com/samyakj5/erdos-272/commit/bab56f8c7f0ac0e5655e692603248edf5812e459). Two hosted runners lost contact. The second attempt preserved 17 completed jobs, repeated the two interrupted jobs and finished the remaining builds. The [last job](https://github.com/samyakj5/erdos-272/actions/runs/50556030999/job/156101816527) matched all 33 input hashes, compiled `ReleaseRanges` and `CoverageInputs` and printed 17 axiom lists. Its reader stopped before the extension audit and fresh replay because Lean printed two lists over multiple lines. The corrected reader accepts whitespace inside a bracketed list and still requires all 17 theorem names, each exactly once, with only the permitted axiom dependencies.
+
+The [producer record](ci-coverage/producers.json) links to the jobs that built the 1,858 prerequisite modules. Each entry identifies the original job, the job ID GitHub shows on the second attempt and the uploaded archive. The `parts` field gives the inner SHA-256 digests printed by the 33 jobs. For as long as GitHub retains those files the manual workflow has a `resume` option restricted to these specific archives. It checks the pinned record, run, revision, compiler, driver, dependency chain, source and object hashes, then recompiles both final modules before checking the axiom lists, declarations and kernel. No Lean source has changed since that run. Leave the option off to rebuild everything from source.
 
 ## Reproduce on a clean Linux machine
 

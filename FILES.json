@@ -102446,6 +102446,11 @@
    2819,
    null
   ],
+  "docs/ci-coverage/producers.json": [
+   "932e60d4994f04597586f092fbbd6f67a81e3f8e5feeb1541963661578c734a6",
+   67550,
+   null
+  ],
   "docs/ci-endpoints/Audit.txt": [
    "f440949ffa96dd45a7e429cf3a43a8b8ca5fab5ebeb113ee72786912a7043198",
    1691,
@@ -102577,8 +102582,8 @@
    null
   ],
   "docs/inputs-ci.md": [
-   "c19b79d9a9f81e5f68cdbd1ff921b610e8dfc205b7a1ae616c39720e4eb59c42",
-   10407,
+   "c40a135fce19378be3febd3b317c429637ce97a2b646f74d075615b4da68301c",
+   12034,
    null
   ],
   "docs/lean.md": [
@@ -102952,8 +102957,8 @@
    null
   ],
   "examples/coverage_ci.py": [
-   "ca9544586e40f2170bd2cf2687f88f04520df060b55584bdeb96923d1f6ad75c",
-   13372,
+   "010a6baae3a84889ee2b417d73062ac8cd469eee5de5a0419abce35a78a8e64b",
+   13814,
    null
   ],
   "examples/coverage_memory.sh": [
@@ -102962,8 +102967,8 @@
    null
   ],
   "examples/coverage_parts.py": [
-   "dc09a16834a52bbf35ad12621b471524975499824e1793b8bee496c7652eabfe",
-   10674,
+   "f3429665dbecc561ffc1ab97b4196d88747505a4780a004b5f9b6b916f6f345a",
+   12465,
    null
   ],
   "examples/endpoint_ci.py": [
