@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       resume:
-        description: "Only audit the 33 pinned outputs of run 50556030999 while they remain available"
+        description: "Verify and use the original 33 outputs from 50556030999 while available"
         required: false
         type: boolean
         default: false
@@ -538,12 +538,21 @@ jobs:
           compression-level: 0
           retention-days: 3
 
-  audit:
-    name: Audit the compiled modules, axiom lists and fresh kernel replay
+  bundle:
+    name: Verify input archives and audit the 1860-module build
     needs: library
-    if: github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
+    if: >-
+      always() && !cancelled() &&
+      github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main' &&
+      ((inputs.resume && needs.library.result == 'skipped') ||
+       (!inputs.resume && needs.library.result == 'success'))
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      snapshot: ${{ steps.compile.outputs.snapshot }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 330
+    timeout-minutes: 45
     steps:
       - name: Check out the exact run revision
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -557,52 +566,16 @@ jobs:
           python3 -ISBu examples/coverage_ci.py prepare "$RUNNER_TEMP/inputs"
           cd buildkits/Lean/endpoint-review-v2
           bash ../../../examples/install_lean_ci.sh "$RUNNER_TEMP/tools" "$RUNNER_TEMP/inputs/mathlib.txt"
-      - name: Fetch the verified build inputs
+      - name: Fetch the 33 inputs built in this run
+        if: inputs.resume == false
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           pattern: 'coverage-*-*'
           merge-multiple: true
           path: ${{ runner.temp }}/incoming
           digest-mismatch: error
-      - name: Check all records, compile the two new modules and replay the proof
-        env:
-          PART: audit
-        run: |
-          set -euo pipefail
-          ulimit -s 65536
-          source examples/coverage_memory.sh
-          export PATH="$RUNNER_TEMP/tools/bin:$PATH"
-          python3 -ISBu examples/coverage_parts.py "$PART" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/incoming"
-      - name: Publish the build record, axiom lists and kernel log
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: coverage-inputs
-          path: ${{ runner.temp }}/inputs/report/
-          if-no-files-found: error
-          retention-days: 30
-
-  finish:
-    name: Finish the pinned coverage build and perform the fresh kernel replay
-    permissions:
-      contents: read
-      actions: read
-    if: inputs.resume && github.repository == 'samyakj5/erdos-272' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-24.04
-    timeout-minutes: 354
-    steps:
-      - name: Check out the exact run revision
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - name: Verify sources and prepare the pinned Lean and Mathlib dependencies
-        run: |
-          set -euo pipefail
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          echo "Run $GITHUB_RUN_ID at $GITHUB_SHA"
-          python3 -ISBu examples/coverage_ci.py prepare "$RUNNER_TEMP/inputs"
-          cd buildkits/Lean/endpoint-review-v2
-          bash ../../../examples/install_lean_ci.sh "$RUNNER_TEMP/tools" "$RUNNER_TEMP/inputs/mathlib.txt"
-      - name: Fetch the verified build inputs
+      - name: Fetch the 33 inputs from the pinned source jobs
+        if: inputs.resume
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           github-token: ${{ github.token }}
@@ -611,28 +584,120 @@ jobs:
           merge-multiple: true
           path: ${{ runner.temp }}/incoming
           digest-mismatch: error
-      - name: Verify all 33 pinned archives, build the two new modules and replay the proof
-        timeout-minutes: 342
+      - name: Compile both top-level proofs and check axiom and declaration lists
+        id: compile
         env:
-          PART: audit
+          RESUME: ${{ inputs.resume }}
         run: |
           set -euo pipefail
           ulimit -s 65536
           source examples/coverage_memory.sh
           export PATH="$RUNNER_TEMP/tools/bin:$PATH"
-          python3 -ISBu examples/coverage_parts.py "$PART" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/incoming" --resume
-      - name: Preserve diagnostics only when the final check fails
-        if: failure()
+          opts=()
+          if [[ "$RESUME" == true ]]; then opts+=(--resume); fi
+          python3 -ISBu examples/coverage_kernel.py bundle "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/incoming" "${opts[@]}"
+      - name: Make exactly these objects available for kernel replay
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: incomplete-coverage-diagnostics-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/inputs/report/
-          if-no-files-found: warn
+          name: checked-coverage
+          path: ${{ runner.temp }}/inputs/checked.zip
+          if-no-files-found: error
+          compression-level: 0
           retention-days: 3
-      - name: Publish the build record, axiom lists and kernel log
+
+  replay:
+    name: Replay coverage / ${{ matrix.branch }}
+    needs: bundle
+    if: always() && !cancelled() && needs.bundle.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: [base, common0, common1, interval0, interval1, interval2, interval3, next0, next1, next2]
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify sources and prepare the pinned Lean and Mathlib dependencies
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "Run $GITHUB_RUN_ID at $GITHUB_SHA"
+          python3 -ISBu examples/coverage_ci.py prepare "$RUNNER_TEMP/inputs"
+          cd buildkits/Lean/endpoint-review-v2
+          bash ../../../examples/install_lean_ci.sh "$RUNNER_TEMP/tools" "$RUNNER_TEMP/inputs/mathlib.txt"
+      - name: Fetch the single compiled object set
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: checked-coverage
+          path: ${{ runner.temp }}/source
+          digest-mismatch: error
+      - name: Check the object hashes and replay the assigned modules
+        env:
+          PART: ${{ matrix.branch }}
+          SNAPSHOT: ${{ needs.bundle.outputs.snapshot }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          source examples/coverage_memory.sh
+          export PATH="$RUNNER_TEMP/tools/bin:$PATH"
+          python3 -ISBu examples/coverage_kernel.py "$PART" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/source" --snapshot "$SNAPSHOT"
+      - name: Pass the replay record to the final job
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: coverage-inputs
+          name: kernel-branch-${{ matrix.branch }}
+          path: ${{ runner.temp }}/inputs/${{ matrix.branch }}.json
+          if-no-files-found: error
+          retention-days: 3
+
+  kernel:
+    name: Match ten replay records and check CoverageInputs
+    needs: [bundle, replay]
+    if: always() && !cancelled() && needs.bundle.result == 'success' && needs.replay.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Check out the exact run revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify sources and prepare the pinned Lean and Mathlib dependencies
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "Run $GITHUB_RUN_ID at $GITHUB_SHA"
+          python3 -ISBu examples/coverage_ci.py prepare "$RUNNER_TEMP/inputs"
+          cd buildkits/Lean/endpoint-review-v2
+          bash ../../../examples/install_lean_ci.sh "$RUNNER_TEMP/tools" "$RUNNER_TEMP/inputs/mathlib.txt"
+      - name: Fetch the single compiled object set
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: checked-coverage
+          path: ${{ runner.temp }}/source
+          digest-mismatch: error
+      - name: Fetch the ten records
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: 'kernel-branch-*'
+          merge-multiple: true
+          path: ${{ runner.temp }}/branches
+          digest-mismatch: error
+      - name: Verify coverage and check the final theorem against the replayed imports
+        env:
+          SNAPSHOT: ${{ needs.bundle.outputs.snapshot }}
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          source examples/coverage_memory.sh
+          export PATH="$RUNNER_TEMP/tools/bin:$PATH"
+          python3 -ISBu examples/coverage_kernel.py join "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/source" \
+            --snapshot "$SNAPSHOT" --records "$RUNNER_TEMP/branches"
+      - name: Publish the reports and the coverage check
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: coverage-kernel-report
           path: ${{ runner.temp }}/inputs/report/
           if-no-files-found: error
           retention-days: 30

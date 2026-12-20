@@ -102446,6 +102446,21 @@
    2819,
    null
   ],
+  "docs/ci-coverage/build/AuditExtensions.txt": [
+   "4965682a72168cbfc9580ac1f3f0be8eccb8525710ed913cbd5fe1bb0d703b35",
+   72353,
+   null
+  ],
+  "docs/ci-coverage/build/PrintCoverage.txt": [
+   "667c8f2e1db5f81d23da3769fa48fa3717c6ed30173cfc2868a5c48796ef6ba1",
+   7812,
+   null
+  ],
+  "docs/ci-coverage/build/modules.tsv": [
+   "2352fb0b98dc000e9237627d95894fa7a564134cb04b664e9af5efbb4eb7bb15",
+   306946,
+   null
+  ],
   "docs/ci-coverage/producers.json": [
    "932e60d4994f04597586f092fbbd6f67a81e3f8e5feeb1541963661578c734a6",
    67550,
@@ -102582,8 +102597,8 @@
    null
   ],
   "docs/inputs-ci.md": [
-   "c40a135fce19378be3febd3b317c429637ce97a2b646f74d075615b4da68301c",
-   12034,
+   "a54a24a1d5c508f1c1b438e5e83d1d40594caf2ffc0f6f8860d067f7dc694e51",
+   14753,
    null
   ],
   "docs/lean.md": [
@@ -102959,6 +102974,11 @@
   "examples/coverage_ci.py": [
    "010a6baae3a84889ee2b417d73062ac8cd469eee5de5a0419abce35a78a8e64b",
    13814,
+   null
+  ],
+  "examples/coverage_kernel.py": [
+   "efc5b91fff3594da034c38a3a0426c547f0c6a7c07cd2e632a516f66afb80496",
+   16915,
    null
   ],
   "examples/coverage_memory.sh": [
