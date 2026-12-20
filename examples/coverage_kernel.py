@@ -114,15 +114,23 @@ def module_counts(work, env, root, expected):
         require(root in {ENTRY, WRAPPER}, "Root")
         q.write_text("import " + root + "\n" + r"""
 import Lean.Elab.Command
+import Lean.Util.CollectAxioms
 
 open Lean Elab Command in
 elab "#coverage_modules" : command => do
   let env ← getEnv
+  let allowed := #[``propext, ``Classical.choice, ``Quot.sound]
   for name in env.header.moduleNames, md in env.header.moduleData do
     let s := name.toString
     if s.startsWith "Conjectures." || s.startsWith "LeanNext." ||
         s.startsWith "Lean272." || s == "LeanNext" || s == "CoverageInputs" ||
         s == "ReleaseRanges" then
+      if s.startsWith "LeanNext." || s == "CoverageInputs" || s == "ReleaseRanges" then
+        for decl in md.constNames do
+          let axioms ← collectAxioms decl
+          let unexpected := axioms.filter fun ax => !allowed.contains ax
+          unless unexpected.isEmpty do
+            throwError "{decl} depends on unexpected axioms {unexpected}"
       logInfo m!"coverage-module {name} {md.constNames.size}"
 
 #coverage_modules
@@ -136,9 +144,26 @@ elab "#coverage_modules" : command => do
     require(set(counts) == set(expected), "Lean import graph differs from the source inventory")
     if root == ENTRY:
         require(counts[BRIDGE] == 0 and counts[ENTRY] > 0, "Unexpected declarations in the join")
-        require(sum(v for m, v in counts.items() if m.startswith("LeanNext.")) == 12837,
-                "Extension counts")
+        # The original audit is a Lean 'module'. This additional inspector
+        # imports the entire proof without 'module', including private data.
+        # Check both inventories and all their axiom dependencies.
+        audit = (work / "report/AuditExtensions.txt").read_text()
+        check_extension_counts(counts, audit)
     return counts
+
+
+def check_extension_counts(counts, audit):
+    matches = re.findall(r"^(LeanNext\.[\w.]+) passed\. Checked (\d+) declarations\.$", audit, re.M)
+    public = {m: int(v) for m, v in matches}
+    loaded = {m: v for m, v in counts.items() if m.startswith("LeanNext.")}
+    print("LeanNext declarations in module audit and full import", sum(public.values()),
+          sum(loaded.values()), flush=True)
+    require(len(matches) == len(public) == 1227 and sum(public.values()) == 12837
+            and MAIN["AUDIT"] in audit, "Module audit entries")
+    require(set(public) == set(loaded), "Different module inventories")
+    smaller = {m: (n, loaded[m]) for m, n in public.items() if loaded[m] < n}
+    require(not smaller, "Missing declarations in full import " + str(list(smaller.items())[:8]))
+    return sum(loaded.values())
 
 
 def reports(work, env, files, deps):
