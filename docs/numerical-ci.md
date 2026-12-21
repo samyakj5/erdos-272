@@ -36,7 +36,7 @@ The [reader](../examples/check_numerical_ci.py) checks 111 input records, 5 audi
 
 Use any saved group name in place of `five` and a job label from the corresponding JSON record. To check separately downloaded GitHub archives, put the unmodified `audit-<group>.zip` and any additional job ZIPs in a directory and pass `--archives DIRECTORY` with the group name.
 
-The [Lean check of preliminary bounds and case selection](inputs-ci.md) is separate from these numerical results.
+The [split Lean replay](inputs-ci.md#public-result) passed for the preliminary bounds and case selection on 22–299. The [review questions](inputs-ci.md#from-the-bounds-to-the-calculations) explain which mathematical arguments connect the cases to the computations.
 
 ### Quick comparison with the release
 

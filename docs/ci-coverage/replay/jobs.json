@@ -1,0 +1,202 @@
+{
+  "attempt": 2,
+  "conclusion": "success",
+  "jobs": {
+    "base": {
+      "artifact": {
+        "digest": "sha256:4b96669472e3c89758485f92abc86e9dc86e9796d820f09b5c602d37478e1439",
+        "id": 17368969949,
+        "name": "kernel-branch-base",
+        "size_in_bytes": 6987
+      },
+      "finished": "2026-12-20T14:01:04Z",
+      "id": 156206753481,
+      "latest_id": 156477468839,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 1,
+      "started": "2026-12-20T12:14:11Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156206753481"
+    },
+    "bundle": {
+      "artifact": {
+        "digest": "sha256:dcd320161cfee6d380af643a45af60a2378376a2cbd320fb6d54cf7b6e5a87a9",
+        "id": 17364244161,
+        "name": "checked-coverage",
+        "size_in_bytes": 244287207
+      },
+      "finished": "2026-12-20T12:14:09Z",
+      "id": 156205984508,
+      "latest_id": 156477467969,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 1,
+      "started": "2026-12-20T12:11:45Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156205984508"
+    },
+    "common0": {
+      "artifact": {
+        "digest": "sha256:66ce81839a060b6cd85cd3a77616fe4047b3cb3a743f432795f0cf22cf605822",
+        "id": 17372156520,
+        "name": "kernel-branch-common0",
+        "size_in_bytes": 2852
+      },
+      "finished": "2026-12-20T14:57:39Z",
+      "id": 156206753462,
+      "latest_id": 156477469239,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 1,
+      "started": "2026-12-20T12:14:12Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156206753462"
+    },
+    "common1": {
+      "artifact": {
+        "digest": "sha256:203caad0e63cd46e524847f51825dd863376d92e8e25b26b5f43e86257e9ec4b",
+        "id": 17372062579,
+        "name": "kernel-branch-common1",
+        "size_in_bytes": 2853
+      },
+      "finished": "2026-12-20T15:00:51Z",
+      "id": 156206753478,
+      "latest_id": 156477468939,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 1,
+      "started": "2026-12-20T12:14:11Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156206753478"
+    },
+    "interval0": {
+      "artifact": {
+        "digest": "sha256:032d555a871cbf49489a6483141b09dcce1f8fef07899e1c769e2028d1ca0cef",
+        "id": 17367378448,
+        "name": "kernel-branch-interval0",
+        "size_in_bytes": 2197
+      },
+      "finished": "2026-12-20T13:20:08Z",
+      "id": 156206753535,
+      "latest_id": 156477468778,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 1,
+      "started": "2026-12-20T12:14:11Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156206753535"
+    },
+    "interval1": {
+      "artifact": {
+        "digest": "sha256:67f8c067ed898d7ceacef705580a3aa4f4e275790c94fb4a3c33a027c40d423b",
+        "id": 17402651090,
+        "name": "kernel-branch-interval1",
+        "size_in_bytes": 2193
+      },
+      "finished": "2026-12-21T02:39:56Z",
+      "id": 156477468066,
+      "latest_id": 156477468066,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 2,
+      "started": "2026-12-21T01:47:28Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156477468066"
+    },
+    "interval2": {
+      "artifact": {
+        "digest": "sha256:2232cbe7a3586d00c98c37d5de116685e95d7ff0bc7ceedca36baf95b4d40b2e",
+        "id": 17367951912,
+        "name": "kernel-branch-interval2",
+        "size_in_bytes": 2194
+      },
+      "finished": "2026-12-20T13:24:56Z",
+      "id": 156206753512,
+      "latest_id": 156477469291,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 1,
+      "started": "2026-12-20T12:14:11Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156206753512"
+    },
+    "interval3": {
+      "artifact": {
+        "digest": "sha256:b7508bd7ad7a09b3dbeb9bc03f90681e5e4df55e303a8d52a7d869c6df422f2c",
+        "id": 17367614703,
+        "name": "kernel-branch-interval3",
+        "size_in_bytes": 2190
+      },
+      "finished": "2026-12-20T13:28:32Z",
+      "id": 156206753541,
+      "latest_id": 156477468910,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 1,
+      "started": "2026-12-20T12:14:12Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156206753541"
+    },
+    "join": {
+      "artifact": {
+        "digest": "sha256:65dd5aae845464579b10fa6ca5bf93e60af296d60d48c6120d795f866f17e27c",
+        "id": 17402138013,
+        "name": "coverage-kernel-report",
+        "size_in_bytes": 602752
+      },
+      "finished": "2026-12-21T02:41:12Z",
+      "id": 156496654549,
+      "latest_id": 156496654549,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 2,
+      "started": "2026-12-21T02:39:59Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156496654549"
+    },
+    "next0": {
+      "artifact": {
+        "digest": "sha256:da630ac2092122073a35c6721f8f32a8668ff4cfd9e62b9a417d975e4bd96af4",
+        "id": 17366801790,
+        "name": "kernel-branch-next0",
+        "size_in_bytes": 1574
+      },
+      "finished": "2026-12-20T12:56:55Z",
+      "id": 156206753526,
+      "latest_id": 156477468841,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 1,
+      "started": "2026-12-20T12:14:11Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156206753526"
+    },
+    "next1": {
+      "artifact": {
+        "digest": "sha256:8d5f0d0a40dc8ff77378767a5a362db3212f68c817423cb824aea5042b8268da",
+        "id": 17366638755,
+        "name": "kernel-branch-next1",
+        "size_in_bytes": 1555
+      },
+      "finished": "2026-12-20T13:01:37Z",
+      "id": 156206753455,
+      "latest_id": 156477468922,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 1,
+      "started": "2026-12-20T12:14:12Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156206753455"
+    },
+    "next2": {
+      "artifact": {
+        "digest": "sha256:af222280e0d5336b85c9ef3d1dc356747a544cc6b9db4c099d97f50cb261b65f",
+        "id": 17366947584,
+        "name": "kernel-branch-next2",
+        "size_in_bytes": 1560
+      },
+      "finished": "2026-12-20T13:00:48Z",
+      "id": 156206753550,
+      "latest_id": 156477469226,
+      "result": "success",
+      "source": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "source_attempt": 1,
+      "started": "2026-12-20T12:14:12Z",
+      "url": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156206753550"
+    }
+  },
+  "revision": "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+  "run": "https://github.com/samyakj5/erdos-272/actions/runs/50623428542",
+  "snapshot": "a910b3a8f7c645b356947c562194111ee3fe330e770c3a4e3222555e6635170c",
+  "source_run": 50556030999
+}

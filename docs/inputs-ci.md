@@ -2,6 +2,25 @@
 
 The [manual Lean workflow](../.github/workflows/coverage-lean.yml) tests a reduction for boards $22\le n\le299$. See the [coverage note](coverage.md) for the mathematical definitions, [CoverageInputs.lean](../examples/CoverageInputs.lean) for the new theorem and [ReleaseRanges.lean](../examples/ReleaseRanges.lean) for the integer ranges. The [numerical runs](numerical-ci.md) address a separate part of the proof.
 
+## Public result
+
+**[All ten replay jobs](https://github.com/samyakj5/erdos-272/actions/runs/50623428542) and the [final proof check](https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156496654549) passed.** The final job finished at 2026-12-21 02:41:12 UTC on revision [`f80d83a`](https://github.com/samyakj5/erdos-272/commit/f80d83af760ef09dd784548e6d744e7d941e3ba3). Lean checked that a family exceeding Szabó’s bound on 22–299 must enter one of the stated cases, after reflection if needed. The argument still relies on written upper bounds within those cases and on the [external calculations](numerical-ci.md#saved-audit-results). The certificate at 21 is separate.
+
+* The [build job](https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156205984508) verified [33 earlier builds](ci-coverage/producers.json) covering 1,858 modules. It recompiled `ReleaseRanges` and `CoverageInputs`. All ten jobs then used [the same compiled files](ci-coverage/replay/objects.json). GitHub lost contact with the first [interval1 runner](https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156206753543). The second attempt kept nine successful results, [reran interval1](https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156477468066) and checked the combined result.
+* The [17 theorem statements and axiom lists](ci-coverage/replay/PrintCoverage.txt) give only `propext`, `Classical.choice` and `Quot.sound`. The [module audit](ci-coverage/replay/AuditExtensions.txt) checked 12,837 declarations across the 1,227 extension modules. The [full import](ci-coverage/replay/imports.tsv) exposes 32,926 declarations in those same modules, including private ones. The build checked their axiom dependencies as well. The counts overlap.
+* The [job record](ci-coverage/replay/jobs.json) links each result to its original run log. The [final receipt](ci-coverage/replay/receipt.json) binds the ten results to one build. See [how the replay was split](#split-kernel-check) and the [earlier single-process timeout](#what-passed-before-the-time-limit).
+
+### Check the saved evidence
+
+Use Python 3.11 or later at the root of a checkout containing the [saved results](ci-coverage/replay). The first command reads the files in Git. The second also checks the bytes of the one source found only in [the first Lean archive of v3.7.2](https://github.com/samyakj5/erdos-272/releases/download/v3.7.2/erdos-272-lean-01.tar.gz).
+
+```sh
+python3 -ISB examples/check_coverage_ci.py
+python3 -ISB examples/check_coverage_ci.py --archive ../assets/erdos-272-lean-01.tar.gz
+```
+
+The [reader](../examples/check_coverage_ci.py) checks the saved hashes, job order, module lists and axiom reports. It reconstructs the dependencies of each replay from its targets and checks the union against the 1,860 project modules. This takes no Lean installation. For a new kernel replay see the [build instructions](#reproduce-on-a-clean-linux-machine).
+
 ## What to inspect
 
 Write $S(n)=\binom n2+\lceil n/4\rceil$. In Lean, §3 uses $1+\lfloor(n-1)/4\rfloor$ for the ceiling on positive boards. Assume that an admissible family on the board has more than $S(n)$ members.
@@ -71,9 +90,11 @@ The [split driver](../examples/coverage_kernel.py) uses the same Lean sources. A
 * Three jobs cover the 307 subsequent modules in disjoint lists of 103, 102 and 102. Each invocation of `leanchecker --verbose MODULE` checks that module's declarations against its imported environment. Its imports are part of the same audited graph. Every invocation must exit successfully and name exactly the intended module. The jobs can run in parallel since their inputs are fixed by the shared build.
 * The final job requires complete records from all ten jobs with the same source, run and object hashes. It verifies that [`LeanNext`](../extensions/LeanNext.lean) imports the 1,227 extension modules and has zero declarations of its own. It then checks `CoverageInputs` against its imports, `LeanNext` and `ReleaseRanges`. Thus the inventory has $1{,}551+307+1+1=1{,}860$ entries.
 
-A split replay checks the declarations against a linked collection of environments. The command below attempts the separate one-process replay from an empty environment. Neither procedure checks the external computations or proves the remaining case bounds.
+A split replay checks the declarations against a linked collection of environments. The [first split replay attempt](https://github.com/samyakj5/erdos-272/actions/runs/50623186246) stopped before the ten jobs because it expected identical counts from the module audit and the full import. The successful run checks each inventory separately and requires every extension module to have at least as many declarations in the full import as in the module audit. The command below attempts the separate one-process replay from an empty environment. Neither procedure checks the external computations or proves the remaining case bounds.
 
 ## Reproduce on a clean Linux machine
+
+To reproduce the ten-job split on GitHub, the repository owner can run the [manual workflow](../.github/workflows/coverage-lean.yml) with `resume` off. This rebuilds the prerequisites. The commands below run the single-process version locally. Allow more time than the earlier 342-minute limit.
 
 Use a fresh checkout of the run's commit. The scripts need Python 3.11 or later, Bash, Git, curl, tar and zstd on x86-64 Linux. The installer fetches Lean 4.36.0 and the external dependencies at the pinned revisions. Only the external libraries use a package cache. No previously compiled project objects are used.
 

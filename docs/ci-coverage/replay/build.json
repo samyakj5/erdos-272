@@ -1,0 +1,46 @@
+{
+  "mode": "split-leanchecker-4.36.0",
+  "resume": true,
+  "script": "9912f91c2d93622843ad333429a48a6b23cc346518eac8f047bc6a5eb75edc00",
+  "source": {
+    "driver": "f3429665dbecc561ffc1ab97b4196d88747505a4780a004b5f9b6b916f6f345a",
+    "inventories": [
+      "71c8eaf7e5395e1a141221c20088523925f93504992b2cf960ed5959933d13da",
+      "d349e4b9baf937051ea8adc554dff4113388c6c6228dedacfadee0bb22b59103",
+      "d97e9b3c38c0858d299e6f8fb85ec265bff0d0bb6d10c736520dde710e7b6d27"
+    ],
+    "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "source": [
+      "f80d83af760ef09dd784548e6d744e7d941e3ba3",
+      "50623428542",
+      "71c8eaf7e5395e1a141221c20088523925f93504992b2cf960ed5959933d13da"
+    ]
+  },
+  "statements": [
+    "Conjectures.Erdos272.sharp_star_bound",
+    "Conjectures.Erdos272.Middle.HeightConclusion.every_point",
+    "Conjectures.Erdos272.Middle.StarExtraJoin.pairs",
+    "Conjectures.Erdos272.Middle.PublicCoverage.preliminary",
+    "Conjectures.Erdos272.Middle.PublicCoverage.necessary",
+    "Conjectures.Erdos272.Middle.ADJointLowerEnd.bound",
+    "Conjectures.Erdos272.Middle.FixedBridge15Top.bound",
+    "Conjectures.Erdos272.Middle.LargeHeightLabelFastComplete.uniform",
+    "Conjectures.Erdos272.Middle.ReducedMiddle.box",
+    "Conjectures.Erdos272.Middle.ReducedMiddle.tail",
+    "Conjectures.Erdos272.Middle.ReleaseRanges.triples",
+    "Conjectures.Erdos272.Middle.ReleaseRanges.complement",
+    "Conjectures.Erdos272.Middle.MiddlePartition.choose_alternative",
+    "Conjectures.Erdos272.Middle.PublicCoverage.unique_label",
+    "Conjectures.Erdos272.Middle.PublicCoverage.filters",
+    "Conjectures.Erdos272.Middle.PublicCoverage.selected",
+    "Conjectures.Erdos272.Middle.PublicCoverage.counterexample"
+  ],
+  "tools": {
+    "CoverageInputs.lean": "75a02665ec143d2a541d24714acac7187e74b8a6d84bbaa5e24da3fdc7fed6d5",
+    "LargeHeightShortA.lean": "e9e6489876f74066f4c99235bcc694cb24a0a736e2251a46e295cc2194ca1a77",
+    "PrintCoverage.lean": "9d02fe8ac9db97549620ca41833ccb6ead6f0d45474dda651571113fd36212c5",
+    "ReleaseRanges.lean": "1021267ccfe3fee09e2c3913e9e11b350a32e28d8b414895ee7407135e5d5fee",
+    "install_lean_ci.sh": "5a98ba4ef922cae8250bdddb7c7fa3b2def24902da8b363d09eb984fb784922e",
+    "lean_from_source.py": "8bd56df72c840b60fd0b3e8c0d2e613350b176814194dec0306fecc8c6bbd7ba"
+  }
+}

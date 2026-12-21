@@ -20,6 +20,8 @@ The [linear-error theorem](https://github.com/samyakj5/erdos-272/actions/runs/49
 
 The [public endpoint check](https://github.com/samyakj5/erdos-272/actions/runs/49595510452/job/152817911584) passed the same day. It built all 9,277 modules from source and checked the exact formula for $1\le n\le20$ and $n\ge300$. The [Lean output](docs/ci-endpoints/PrintEndpoints.txt) gives the statements and their axiom dependencies.
 
+The [split Lean replay](docs/inputs-ci.md#public-result) passed for the preliminary bounds and case selection on $22\le n\le299$. It verifies where a hypothetical counterexample must appear. Ruling out those cases still requires the written estimates and the numerical evidence.
+
 ## Checking the numerical evidence
 
 The [public record](docs/numerical-ci.md#saved-audit-results) includes the certificate at 21 and the longer calculations for 22–299. To check the saved outputs against their hashes and the original logs, run these commands from a checkout with Python 3.11 or later.

@@ -1,12 +1,14 @@
 # Verification record
 
-19 December 2026 · Preprint v3.7.2
+21 December 2026 (UTC) · Preprint v3.7.2
 
 The proposed result is optimality for all positive integers. The proof combines a written argument, external calculations and Lean proofs. Its correctness depends both on the computations and on the mathematical reduction to the inputs they check. We welcome independent review of both parts.
 
 ## Results and scope
 
 All 19 groups of the internal Linux replay passed. All five [public numerical audits](numerical-ci.md#saved-audit-results) then passed on GitHub. The last audit finished at 2026-12-19 22:34:09 UTC. These runs comprise 111 input jobs and five final checks. They cover groups 02, 03, 05, 06, 09–14 and 16 of the original replay. The [public endpoint build](endpoint-ci.md) and the [Lean work on the preliminary bounds](inputs-ci.md) have separate records.
+
+All ten jobs in the [split Lean replay](inputs-ci.md#public-result) and the [final check](https://github.com/samyakj5/erdos-272/actions/runs/50623428542/job/156496654549) passed. The 1,860 project modules include the common-point theorem, the preliminary pair and height bounds, and the case selection theorem on 22–299. See the [saved results and reader](inputs-ci.md#check-the-saved-evidence) and [remaining mathematical questions](inputs-ci.md#from-the-bounds-to-the-calculations).
 
 The [saved archives and comparison commands](numerical-ci.md#quick-comparison-with-the-release) allow a reader to check the numerical outputs against the release. The proof also needs the counting arguments that translate possible families into those comparisons. In particular a successful calculation alone does not prove the height and large-minimum estimates in §6.
 

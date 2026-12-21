@@ -37,8 +37,8 @@
    null
   ],
   "README.md": [
-   "db27ed3a204493c890ca99913dce16ab10fb5559c78597c0698eb3882cee1cb7",
-   6974,
+   "1c58bec7fee9c53de792347a346dba9b97aa1980fc48200732fef13df1b58c84",
+   7254,
    null
   ],
   "REPLAY.md": [
@@ -102466,6 +102466,111 @@
    67550,
    null
   ],
+  "docs/ci-coverage/replay/AuditExtensions.txt": [
+   "4965682a72168cbfc9580ac1f3f0be8eccb8525710ed913cbd5fe1bb0d703b35",
+   72353,
+   null
+  ],
+  "docs/ci-coverage/replay/Kernel.txt": [
+   "9cfb2c5f9b08b11b0e4f45e07f3c90cbce488fcfe872d3dd1a4f46d70be9433b",
+   25,
+   null
+  ],
+  "docs/ci-coverage/replay/PrintCoverage.txt": [
+   "667c8f2e1db5f81d23da3769fa48fa3717c6ed30173cfc2868a5c48796ef6ba1",
+   7812,
+   null
+  ],
+  "docs/ci-coverage/replay/base.json": [
+   "70d3c3668462858ea7a8ff4092f51791636b483aa2df7d28415c0040dcd8fa92",
+   51339,
+   null
+  ],
+  "docs/ci-coverage/replay/build.json": [
+   "678cacd9a11fb0597061bb93e6cc8a06feb76751acf8e48e7f444d7e38eec7e5",
+   2332,
+   null
+  ],
+  "docs/ci-coverage/replay/common0.json": [
+   "9443c8df22d4975508f837aec2223ed1d4d3148085bc91515115d063f2143771",
+   21317,
+   null
+  ],
+  "docs/ci-coverage/replay/common1.json": [
+   "4f3eab314385d3b17f8f738cbaa01604ae02c39d7c4c5891c7bd872a29bcf497",
+   21317,
+   null
+  ],
+  "docs/ci-coverage/replay/imports.tsv": [
+   "3b51d6ef5173570fac657a63e0b3f1477ac853811d8ae539b6b5e7e1bb49c7ed",
+   58404,
+   null
+  ],
+  "docs/ci-coverage/replay/interval0.json": [
+   "b416844f9ccbc7d728c8dc02659525e93378ca417bb7d0fa71c41314bd78cfac",
+   12049,
+   null
+  ],
+  "docs/ci-coverage/replay/interval1.json": [
+   "d178cef42decb0e062d00035187de7a2a48dc40097009ef841bd4e063c02c89c",
+   12049,
+   null
+  ],
+  "docs/ci-coverage/replay/interval2.json": [
+   "8fd66f382670702650eadf7e804146b20c0e086769241dfb4aac34f6aa74f8dc",
+   12049,
+   null
+  ],
+  "docs/ci-coverage/replay/interval3.json": [
+   "7c37796997fc6d63887f503be7cc974dbedffe73b460bda6eca06e8677a46901",
+   11971,
+   null
+  ],
+  "docs/ci-coverage/replay/jobs.json": [
+   "37fe3309c553693bf6e7847577cd8837afa47abc4bd22427336ccb5631dac9ae",
+   7443,
+   null
+  ],
+  "docs/ci-coverage/replay/modules.tsv": [
+   "29aa80bb68ee2602ec2113e610efd2c3c14f2f163d70605fffc7f6861dae55cc",
+   306946,
+   null
+  ],
+  "docs/ci-coverage/replay/next0.json": [
+   "78b45550e1ef3e09a83c1303a4488c5c5fae3e022f6f95a361b65ef4239c9804",
+   13851,
+   null
+  ],
+  "docs/ci-coverage/replay/next1.json": [
+   "d3d9b1cab64abfd77ea7312f19aa1cc05d4b5d313d90ceb9c123076c1d379848",
+   13720,
+   null
+  ],
+  "docs/ci-coverage/replay/next2.json": [
+   "dfa58c17debf2427210a6cb420a63a5999f41205cdd8d58e0e3bf2264189b51e",
+   13675,
+   null
+  ],
+  "docs/ci-coverage/replay/objects.json": [
+   "e35418da36b209b6335d193d2b34687dc9bf451658496be355492adefd2106e4",
+   1025204,
+   null
+  ],
+  "docs/ci-coverage/replay/parts.json": [
+   "435b29a1259979d7685b32f00072eb4a550c5fa9b4bfcc4ea05e270671ea3787",
+   2646,
+   null
+  ],
+  "docs/ci-coverage/replay/plan.json": [
+   "87957dbb39811a3459d989338d575af349eb2941998ae2f620ca2db36d6b65cc",
+   161525,
+   null
+  ],
+  "docs/ci-coverage/replay/receipt.json": [
+   "516c138abeaa33756b4b35074fd37a5b0ec00a364424a5be506b489931bb0eed",
+   3431,
+   null
+  ],
   "docs/ci-endpoints/Audit.txt": [
    "f440949ffa96dd45a7e429cf3a43a8b8ca5fab5ebeb113ee72786912a7043198",
    1691,
@@ -102597,8 +102702,8 @@
    null
   ],
   "docs/inputs-ci.md": [
-   "a54a24a1d5c508f1c1b438e5e83d1d40594caf2ffc0f6f8860d067f7dc694e51",
-   14753,
+   "b5f03732584b53b3cfa671f1544073b9b4b085cda1cda0bade12fd5eeada08b4",
+   18393,
    null
   ],
   "docs/lean.md": [
@@ -102837,8 +102942,8 @@
    null
   ],
   "docs/numerical-ci.md": [
-   "5bd4fd0c069c25d0ab64e2d369fe9b8c2fe2a29047d3073ffe4ca48b5da90cc0",
-   8774,
+   "b86b1beadfd69e8c94edd7749bc31902f3b740ffc232f6c2e105cba3c8df473f",
+   8927,
    null
   ],
   "docs/pivots-ci.md": [
@@ -102892,8 +102997,8 @@
    null
   ],
   "docs/status.md": [
-   "0b9762de118514fbbabbf07137fdf693fc716fdbef7eb38b93180058da08de65",
-   6382,
+   "5ead63da81432d42c55457e974ae694f164f3ee12f4aab21e4fb3adf412a8631",
+   6876,
    null
   ],
   "docs/upper-70-149.md": [
@@ -102954,6 +103059,11 @@
   "examples/ReleaseRanges.lean": [
    "1021267ccfe3fee09e2c3913e9e11b350a32e28d8b414895ee7407135e5d5fee",
    2370,
+   null
+  ],
+  "examples/check_coverage_ci.py": [
+   "2af3658ab38c757d7980ce480f378958d1540f89a78805ff1a9599a259ca839b",
+   9288,
    null
   ],
   "examples/check_numerical_ci.py": [

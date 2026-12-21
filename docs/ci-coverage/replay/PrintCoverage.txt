@@ -1,0 +1,91 @@
+Conjectures.Erdos272.sharp_star_bound {n : ℕ} {F : Conjectures.Erdos272.Family} {c : ℤ}
+  (hf : Conjectures.Erdos272.Good F) (hb : Conjectures.Erdos272.Inside n F) (hc : Conjectures.Erdos272.Star F c) :
+  Finset.card F ≤ Conjectures.Erdos272.szabo n
+'Conjectures.Erdos272.sharp_star_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.HeightConclusion.every_point {F : Conjectures.Erdos272.Family} {n : ℕ} {c : ℤ}
+  (hf : Conjectures.Erdos272.Good F) (hb : Conjectures.Erdos272.Inside n F)
+  (big : Conjectures.Erdos272.szabo n < Finset.card F) (hc : c ∈ Conjectures.Erdos272.board n) :
+  ∃ S ∈ Conjectures.Erdos272.avoids F c, Finset.card S ≤ 1 + n / 2
+'Conjectures.Erdos272.Middle.HeightConclusion.every_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.StarExtraJoin.pairs {n : ℕ} (hl : 22 ≤ n) (hu : n ≤ 299) :
+  Conjectures.Erdos272.Middle.MiddleBridge.PairCase n
+'Conjectures.Erdos272.Middle.StarExtraJoin.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.PublicCoverage.preliminary {n : ℕ} (lo : 22 ≤ n) (hi : n ≤ 299) :
+  Conjectures.Erdos272.Middle.MiddlePartition.Preliminary n
+'Conjectures.Erdos272.Middle.PublicCoverage.preliminary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.PublicCoverage.necessary {n : ℕ} {F : Conjectures.Erdos272.Family} (lo : 22 ≤ n)
+  (hi : n ≤ 299) (hf : Conjectures.Erdos272.Good F) (hb : Conjectures.Erdos272.Inside n F)
+  (bad : Conjectures.Erdos272.szabo n < Finset.card F) :
+  (¬∃ x, Conjectures.Erdos272.Star F x) ∧
+    (Conjectures.Erdos272.tiny F).card ≤ 1 ∧
+      ∃ c D v Z,
+        Conjectures.Erdos272.WorstPoint.Witness F n c D ∧
+          Conjectures.Erdos272.WorstPoint.Second F c v Z ∧
+            v ∈ Conjectures.Erdos272.board n ∧
+              3 ≤ Finset.card Z ∧ Finset.card Z ≤ Finset.card D ∧ Finset.card D ≤ 1 + n / 2
+'Conjectures.Erdos272.Middle.PublicCoverage.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.ADJointLowerEnd.bound {F : Conjectures.Erdos272.Family} {W Y : Conjectures.Erdos272.Block}
+  {n : ℕ} {c u : ℤ} (w : Conjectures.Erdos272.WorstPoint.Witness F n c W)
+  (r : Conjectures.Erdos272.WorstPoint.Second F c u Y) (hk : Finset.card Y = 3) (hn : 82 ≤ n) (hu : n ≤ 299) :
+  Finset.card F ≤ Conjectures.Erdos272.szabo n
+'Conjectures.Erdos272.Middle.ADJointLowerEnd.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.FixedBridge15Top.bound {n : ℕ} {F : Conjectures.Erdos272.Family}
+  {W Y : Conjectures.Erdos272.Block} {c x : ℤ} (w : Conjectures.Erdos272.WorstPoint.Witness F n c W)
+  (r : Conjectures.Erdos272.WorstPoint.Second F c x Y) (hn : 100 ≤ n) (hu : n ≤ 299)
+  (hk : Conjectures.Erdos272.Middle.FixedBridge15Top.threshold n ≤ Finset.card Y) :
+  Finset.card F ≤ Conjectures.Erdos272.szabo n
+'Conjectures.Erdos272.Middle.FixedBridge15Top.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.LargeHeightLabelFastComplete.uniform {F : Conjectures.Erdos272.Family}
+  {W Y : Conjectures.Erdos272.Block} {c x : ℤ} {n : ℕ} (w : Conjectures.Erdos272.WorstPoint.Witness F n c W)
+  (r : Conjectures.Erdos272.WorstPoint.Second F c x Y) (hn : 100 ≤ n) (hu : n ≤ 299) (hk : 4 ≤ Finset.card Y)
+  (hm : Conjectures.Erdos272.Middle.LargeHeightLabelFastComplete.limit (Finset.card Y) ≤ Finset.card W)
+  (top : Finset.card W ≤ 1 + n / 2) : Finset.card F ≤ Conjectures.Erdos272.szabo n
+'Conjectures.Erdos272.Middle.LargeHeightLabelFastComplete.uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Conjectures.Erdos272.Middle.ReducedMiddle.box {n k h : ℕ}
+  (pass : Conjectures.Erdos272.Middle.ReducedMiddle.allowed n k h = true) :
+  4 ≤ k ∧ k ≤ h ∧ k ≤ 15 ∧ h ≤ 36 ∧ (188 ≤ n → 5 ≤ k) ∧ (234 ≤ n → 6 ≤ k) ∧ (262 ≤ n → 7 ≤ k)
+'Conjectures.Erdos272.Middle.ReducedMiddle.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.ReducedMiddle.tail {n k h : ℕ} (lo : 262 ≤ n)
+  (pass : Conjectures.Erdos272.Middle.ReducedMiddle.allowed n k h = true) :
+  7 ≤ k ∧ k ≤ 15 ∧ h ≤ 21 ∧ (n < 275 → h ≤ 20) ∧ (294 ≤ n → h ≤ 15 → 8 ≤ k)
+'Conjectures.Erdos272.Middle.ReducedMiddle.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.ReleaseRanges.triples {n h : ℕ} (lo : 22 ≤ n) (hi : n ≤ 299) (low : 3 ≤ h) :
+  Conjectures.Erdos272.Middle.ReleaseRanges.Three n h
+'Conjectures.Erdos272.Middle.ReleaseRanges.triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.ReleaseRanges.complement {n k h : ℕ} (lo : 22 ≤ n) (hi : n ≤ 299) (low : 4 ≤ k)
+  (cap : h ≤ 1 + n / 2) :
+  ¬(Conjectures.Erdos272.Middle.ReleaseRanges.High n k h ∨ Conjectures.Erdos272.Middle.ReleaseRanges.Large n k h) ↔
+    Conjectures.Erdos272.Middle.ReleaseRanges.Four n k h ∨ Conjectures.Erdos272.Middle.ReleaseRanges.FiveSix n k h
+'Conjectures.Erdos272.Middle.ReleaseRanges.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.MiddlePartition.choose_alternative {n : ℕ} {F : Conjectures.Erdos272.Family} {c u : ℤ}
+  {B Y : Conjectures.Erdos272.Block} (w : Conjectures.Erdos272.WorstPoint.Witness F n c B)
+  (r : Conjectures.Erdos272.WorstPoint.Second F c u Y) :
+  ∃ j, 1 ≤ j ∧ j ≤ 3 ∧ Conjectures.Erdos272.Middle.MiddlePartition.Alternative F Y j
+'Conjectures.Erdos272.Middle.MiddlePartition.choose_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Conjectures.Erdos272.Middle.PublicCoverage.unique_label {j l : ℕ} {F : Conjectures.Erdos272.Family}
+  {Y : Conjectures.Erdos272.Block} (hk : 4 ≤ Finset.card Y)
+  (p : Conjectures.Erdos272.Middle.MiddlePartition.Alternative F Y j)
+  (q : Conjectures.Erdos272.Middle.MiddlePartition.Alternative F Y l) : j = l
+'Conjectures.Erdos272.Middle.PublicCoverage.unique_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.PublicCoverage.filters {n a i : ℕ} {F : Conjectures.Erdos272.Family} {u : ℤ}
+  {B Y : Conjectures.Erdos272.Block} (d : Conjectures.Erdos272.Middle.MiddlePartition.Frame n F a i u B Y)
+  (bad : Conjectures.Erdos272.szabo n < Finset.card F) (hk : 4 ≤ Finset.card Y) :
+  Conjectures.Erdos272.Middle.PublicCoverage.Filters n (Finset.card Y) (Finset.card B)
+'Conjectures.Erdos272.Middle.PublicCoverage.filters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.PublicCoverage.selected {n a i : ℕ} {F : Conjectures.Erdos272.Family} {u : ℤ}
+  {B Y : Conjectures.Erdos272.Block} (d : Conjectures.Erdos272.Middle.MiddlePartition.Frame n F a i u B Y)
+  (bad : Conjectures.Erdos272.szabo n < Finset.card F) : Conjectures.Erdos272.Middle.PublicCoverage.Selected n F B Y
+'Conjectures.Erdos272.Middle.PublicCoverage.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Erdos272.Middle.PublicCoverage.counterexample {n : ℕ} {F : Conjectures.Erdos272.Family} (lo : 22 ≤ n)
+  (hi : n ≤ 299) (hf : Conjectures.Erdos272.Good F) (hb : Conjectures.Erdos272.Inside n F)
+  (bad : Conjectures.Erdos272.szabo n < Finset.card F) :
+  ∃ G b p v D Z,
+    (G = F ∨ G = Conjectures.Erdos272.reflect n F) ∧
+      Finset.card G = Finset.card F ∧
+        Conjectures.Erdos272.Middle.MiddlePartition.Frame n G b p v D Z ∧
+          Conjectures.Erdos272.Middle.PublicCoverage.Selected n G D Z
+'Conjectures.Erdos272.Middle.PublicCoverage.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
